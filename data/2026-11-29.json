@@ -1,0 +1,447 @@
+{
+ "datum": "2026-11-29",
+ "typ": "wochenende",
+ "erstellt": "2026-11-29T08:50:00+01:00",
+ "schlagzeile": "Wochenrückblick: Beste Börsenwoche seit April 2025 – Bitcoin hängt bei 59.500 Dollar fest, am Montag fliegt Strategy aus dem MSCI",
+ "kurz": [
+  "Die vergangene Woche war an der Wall Street die beste seit April 2025: S&P 500 +5,6 %, Nasdaq +6,7 %, Dow Jones +5,5 %.",
+  "Auslöser war der Montag: Jensen Huang wurde wieder Nvidia-Chef, die Aktie stieg an einem Tag um 31,5 %. Chipwerte waren die Gewinner der Woche (Halbleiter-Index +9,3 %).",
+  "Der DAX schloss am Freitag bei 25.441 Punkten und gewann in der Woche rund 2,6 %.",
+  "Bitcoin kommt am Wochenende nicht vom Fleck und steht am Sonntagmorgen bei rund 59.500 Dollar, Ethereum bei rund 1.650 Dollar. Mehr Bitcoin liegen jetzt im Verlust als im Gewinn.",
+  "Heute (Sonntag) treffen sich die Ölländer der OPEC+. Erwartet wird, dass sie die Fördermengen bis Januar unverändert lassen.",
+  "Am Montag wird Strategy (früher MicroStrategy) zum Handelsschluss aus den MSCI-Indizes genommen. Außerdem endet der November – für Bitcoin der schwächste Monat seit Langem.",
+  "Die wichtigsten Termine der neuen Woche: deutsche Inflation (Mo.), Eurozone-Inflation (Di.) und der US-Arbeitsmarktbericht (Fr.). Danach folgt am 9. Dezember die US-Zinsentscheidung."
+ ],
+ "kennzahlen": [
+  {
+   "gruppe": "Schluss Freitag (27.11.)",
+   "werte": [
+    {
+     "name": "Dow Jones",
+     "wert": "50.774,94",
+     "veraenderung": 1.18,
+     "hinweis": "Woche: +5,46 %, beste Woche seit Oktober 2022"
+    },
+    {
+     "name": "S&P 500",
+     "wert": "7.297,49",
+     "veraenderung": 1.6,
+     "hinweis": "Woche: +5,60 %, beste Woche seit April 2025"
+    },
+    {
+     "name": "Nasdaq Composite",
+     "wert": "24.129,50",
+     "veraenderung": 2.31,
+     "hinweis": "Woche: +6,68 %"
+    },
+    {
+     "name": "DAX",
+     "wert": "25.441,24",
+     "veraenderung": 0.9,
+     "hinweis": "Woche: ca. +2,6 %"
+    },
+    {
+     "name": "Halbleiter-Index (SOX)",
+     "wert": "9.186,71",
+     "veraenderung": 4.69,
+     "hinweis": "Woche: +9,25 %"
+    },
+    {
+     "name": "Nvidia",
+     "wert": "150,49 $",
+     "veraenderung": 0.8,
+     "hinweis": "Woche: ca. +19,9 %"
+    },
+    {
+     "name": "Anthropic (ANT)",
+     "wert": "91,88 $",
+     "veraenderung": 10.98,
+     "hinweis": "Ausgabepreis 83 $"
+    }
+   ]
+  },
+  {
+   "gruppe": "Rohstoffe & Devisen (Freitag)",
+   "werte": [
+    {
+     "name": "Öl Brent",
+     "wert": "95,44 $",
+     "veraenderung": -1.2,
+     "hinweis": "Woche: ca. +3,1 %"
+    },
+    {
+     "name": "Öl WTI",
+     "wert": "83,08 $",
+     "veraenderung": -0.7,
+     "hinweis": "Woche: ca. −0,4 %"
+    },
+    {
+     "name": "Gold",
+     "wert": "ca. 3.653 $",
+     "veraenderung": 2.45,
+     "hinweis": "Anfang der Woche noch 14-Monats-Tief"
+    },
+    {
+     "name": "Silber",
+     "wert": "ca. 43,62 $",
+     "veraenderung": 5.32
+    },
+    {
+     "name": "Euro/Dollar",
+     "wert": "ca. 1,095",
+     "veraenderung": -0.31,
+     "hinweis": "Stand Freitagnachmittag"
+    }
+   ]
+  },
+  {
+   "gruppe": "Krypto (Sonntagmorgen)",
+   "werte": [
+    {
+     "name": "Bitcoin",
+     "wert": "ca. 59.500 $",
+     "veraenderung": -0.4,
+     "hinweis": "24 Std.; November: ca. −26 %"
+    },
+    {
+     "name": "Ethereum",
+     "wert": "ca. 1.651 $",
+     "veraenderung": -0.4,
+     "hinweis": "24 Std."
+    }
+   ]
+  },
+  {
+   "gruppe": "Zinsen & Angst-Index (US)",
+   "werte": [
+    {
+     "name": "Rendite 10 J. USA",
+     "wert": "ca. 4,93 %",
+     "veraenderung": 1.8,
+     "umgekehrt": true,
+     "hinweis": "Quellen leicht uneinheitlich"
+    },
+    {
+     "name": "VIX",
+     "wert": "23,81",
+     "veraenderung": -11.16,
+     "umgekehrt": true,
+     "hinweis": "vor einer Woche noch 35,89"
+    }
+   ]
+  }
+ ],
+ "maerkte": [
+  {
+   "titel": "USA: Die große Erholung",
+   "text": [
+    "Eine Woche nach dem schweren Einbruch (S&P 500 −8,6 %) kam die Erholung. Der S&P 500 schloss am Freitag bei 7.297 Punkten (+5,6 % in der Woche), der Nasdaq bei 24.130 (+6,7 %) und der Dow bei 50.775 Punkten (+5,5 %, beste Woche seit Oktober 2022).",
+    "Fast das ganze Plus kam am Montag, als Nvidia Jensen Huang zurückholte. Dienstag und Mittwoch gaben Chipwerte etwas nach, am Freitag ging es im kurzen Black-Friday-Handel wieder deutlich nach oben – vor allem bei Speicher-Firmen wie Sandisk (+16 %) und Micron (+7,6 %).",
+    "Bis zum Rekord vom Oktober (7.819 Punkte) fehlen dem S&P 500 noch rund 6,7 %. Der Angst-Index VIX fiel in der Woche von 35,9 auf 23,8."
+   ]
+  },
+  {
+   "titel": "Deutschland und Europa",
+   "text": [
+    "Der DAX gewann rund 2,6 % auf 25.441 Punkte und liegt wieder über der 200-Tage-Linie. Gestützt haben Chip-, Rüstungs-, Technik- und Autowerte.",
+    "Bremsend wirkten der Streit um die Rentenreform, neue US-Zollpläne und der gescheiterte EU-Haushaltsgipfel."
+   ]
+  },
+  {
+   "titel": "Zinsen, Rohstoffe und Krypto",
+   "text": [
+    "Die US-Zinsen bleiben hoch (10 Jahre: rund 4,9 %), weil die Inflation zu hoch ist. Eine Zinserhöhung der US-Notenbank am 9. Dezember gilt als fast sicher.",
+    "Gold erholte sich am Freitag auf rund 3.653 Dollar, Silber stieg um über 5 %. Öl Brent beendete die Woche mit rund +3 % bei 95,44 Dollar.",
+    "Bitcoin war am Montag noch bis rund 64.500 Dollar gestiegen, fiel dann aber wieder unter 60.000 Dollar. Am Wochenende blieb es ruhig: rund 59.500 Dollar am Sonntagmorgen. Der gesamte Kryptomarkt ist rund 2,03 Billionen Dollar wert."
+   ]
+  }
+ ],
+ "nachrichten": [
+  {
+   "titel": "Strategy fliegt am Montag aus den MSCI-Indizes",
+   "text": [
+    "Strategy (früher MicroStrategy) wird am Montag, 30.11., zum Handelsschluss aus den MSCI-Indizes genommen, auch aus dem MSCI World. Indexfonds müssen die Aktie dann verkaufen – Strategy selbst schätzt das auf rund 2,8 Mrd. Dollar.",
+    "Strategy hält über 851.000 Bitcoin, im Schnitt für rund 75.400 Dollar gekauft – also rund 20 % über dem heutigen Preis. Auch Metaplanet aus Japan ist von den MSCI-Regeln betroffen. Die Aktie von Strategy war zuletzt auf einem 52-Wochen-Tief."
+   ],
+   "quellen": [
+    {
+     "name": "FinanceFeeds",
+     "url": "https://financefeeds.com/msci-to-remove-strategy-from-global-indexes-on-november-30-as-bitcoin-trades-20-below-companys-cost-basis/"
+    },
+    {
+     "name": "U.Today",
+     "url": "https://u.today/msci-drops-saylors-strategy-from-its-index-amid-btc-sell-off"
+    },
+    {
+     "name": "Rolling Out",
+     "url": "https://rollingout.com/2026/11/27/strategy-bitcoin-buying-mstr-stock/"
+    }
+   ]
+  },
+  {
+   "titel": "Bitcoin: Mehr Coins im Verlust als im Gewinn",
+   "text": [
+    "Bitcoin steht am Sonntagmorgen bei rund 59.500 Dollar. Nach Daten von CryptoQuant liegen rund 11,1 Mio. Bitcoin im Verlust und nur 9 Mio. im Gewinn – mehr Verlust als auf dem Tiefpunkt 2022.",
+    "Als wichtige Marke gilt rund 53.000 Dollar (durchschnittlicher Kaufpreis aller Bitcoin laut 21Shares). Aus US-Bitcoin-ETFs flossen im November 5,78 Mrd. Dollar ab – ein Rekord. Binance will 7.500 Bitcoin aus einem Notfall-Fonds intern umschichten; laut Binance ist das kein Verkauf am Markt."
+   ],
+   "quellen": [
+    {
+     "name": "Investing.com",
+     "url": "https://de.investing.com/news/cryptocurrency-news/bitcoin-verharrt-nahe-59000-dollar-zunehmende-anlegerverluste-heizen-debatte-uber-bodenbildung-an-3789187"
+    },
+    {
+     "name": "CoinCodex",
+     "url": "https://coincodex.com/article/96153/daily-market-update-for-november-29-2026"
+    },
+    {
+     "name": "crypto.news",
+     "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026/"
+    }
+   ]
+  },
+  {
+   "titel": "OPEC+ berät heute über die Ölförderung",
+   "text": [
+    "Die Ölländer der OPEC+ treffen sich heute (Sonntag) online. Laut Delegierten wird erwartet, dass die Fördermengen auch im Januar gleich bleiben – Grund ist vor allem die Unsicherheit durch den Iran-Krieg.",
+    "Die neuen Fördermengen für ganz 2027 sind noch offen. Eine Überraschung könnte den Ölpreis am Montag bewegen."
+   ],
+   "quellen": [
+    {
+     "name": "Rio Times",
+     "url": "https://www.riotimesonline.com/opec-plus-weighs-january-oil-quota-rollover-2026"
+    },
+    {
+     "name": "Wisevoter",
+     "url": "https://wisevoter.com/world/2026/11/29/opec-ministers-meet-2027-oil-production-plans"
+    }
+   ]
+  },
+  {
+   "titel": "Nvidia: Huang zurück – aber neue Fragen",
+   "text": [
+    "Die Rückkehr von Jensen Huang hat die ganze Börse nach oben gezogen, Nvidia gewann in der Woche rund 20 %.",
+    "Es gibt aber auch kritische Schlagzeilen: ein Bericht über verbotene Nvidia-Chips in China und eine mögliche Herabstufung durch die Ratingagentur S&P. Huang muss nächste Woche vor dem US-Kongress aussagen."
+   ],
+   "quellen": [
+    {
+     "name": "MB Edge",
+     "url": "https://miltonbergedge.com/daily/2026-11-27?via=x#sp500-best-week-since-april-2025"
+    },
+    {
+     "name": "Admirals",
+     "url": "https://admiralmarkets.com/de/analysen/traders-blog/boerse-wochenausblick-kw-49-2026"
+    }
+   ]
+  },
+  {
+   "titel": "Fed vor Zinserhöhung – Arbeitsmarkt am Freitag entscheidet",
+   "text": [
+    "Weil die Inflation zu hoch ist (Kern-PCE 3,3 %), rechnet der Markt fest mit einer Zinserhöhung der US-Notenbank am 9. Dezember.",
+    "Der US-Arbeitsmarktbericht am Freitag um 14:30 Uhr ist der letzte große Test davor. Erwartet werden rund 90.000 bis 95.000 neue Stellen."
+   ],
+   "quellen": [
+    {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm"
+    },
+    {
+     "name": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/63938"
+    }
+   ]
+  }
+ ],
+ "termine": [
+  {
+   "tag": "So.",
+   "zeit": "",
+   "titel": "Treffen der OPEC+ (heute)",
+   "art": "Rohstoffe",
+   "warum": "Entscheidung zur Ölförderung kann den Ölpreis am Montag bewegen."
+  },
+  {
+   "tag": "Mo.",
+   "zeit": "11:00",
+   "titel": "Kapitalmarkttag MTU Aero Engines",
+   "art": "Unternehmen",
+   "warum": "Neue Ziele könnten die Aktie bewegen."
+  },
+  {
+   "tag": "Mo.",
+   "zeit": "14:00",
+   "titel": "Deutschland: Inflation November (vorläufig)",
+   "art": "Wirtschaftsdaten",
+   "wichtig": true,
+   "warum": "Im Oktober 2,8 %. Wichtig für die EZB-Entscheidung am 17. Dezember."
+  },
+  {
+   "tag": "Mo.",
+   "zeit": "15:30",
+   "titel": "EZB-Chefin Lagarde im Europäischen Parlament",
+   "art": "Notenbank",
+   "warum": "Mögliche Hinweise auf eine Zinserhöhung im Dezember."
+  },
+  {
+   "tag": "Mo.",
+   "zeit": "22:00",
+   "titel": "Strategy fliegt aus den MSCI-Indizes (Handelsschluss)",
+   "art": "Index-Änderung",
+   "wichtig": true,
+   "warum": "Indexfonds müssen verkaufen – kann Strategy und Krypto-Aktien bewegen."
+  },
+  {
+   "tag": "Di.",
+   "zeit": "11:00",
+   "titel": "Eurozone: Inflation November (Schnellschätzung)",
+   "art": "Wirtschaftsdaten",
+   "wichtig": true,
+   "warum": "Im Oktober 4,0 %. Zeigt, wie stark die EZB unter Druck ist."
+  },
+  {
+   "tag": "Di.",
+   "zeit": "16:00",
+   "titel": "USA: ISM-Industrie-Index und offene Stellen (JOLTS)",
+   "art": "Wirtschaftsdaten",
+   "warum": "Zeigt, wie stark die US-Industrie und der Arbeitsmarkt sind."
+  },
+  {
+   "tag": "Di.",
+   "zeit": "22:00",
+   "titel": "Quartalszahlen Marvell und CrowdStrike (nach US-Börsenschluss)",
+   "art": "Quartalszahlen",
+   "warum": "Marvell ist ein wichtiger KI-Chipwert – nach der starken Chip-Woche besonders beachtet."
+  },
+  {
+   "tag": "Mi.",
+   "zeit": "14:15",
+   "titel": "USA: ADP-Arbeitsmarktbericht",
+   "art": "Wirtschaftsdaten",
+   "warum": "Erster Hinweis auf den großen Arbeitsmarktbericht am Freitag."
+  },
+  {
+   "tag": "Mi.",
+   "zeit": "22:00",
+   "titel": "Quartalszahlen Salesforce und Snowflake",
+   "art": "Quartalszahlen",
+   "warum": "Zeigen, ob Software-Firmen mit KI Geld verdienen."
+  },
+  {
+   "tag": "Do.",
+   "zeit": "14:30",
+   "titel": "USA: Erstanträge auf Arbeitslosenhilfe",
+   "art": "Wirtschaftsdaten",
+   "warum": "Wöchentlicher Blick auf den US-Arbeitsmarkt."
+  },
+  {
+   "tag": "Do.",
+   "zeit": "16:00",
+   "titel": "USA: ISM-Dienstleistungs-Index",
+   "art": "Wirtschaftsdaten",
+   "warum": "Dienstleister sind der größte Teil der US-Wirtschaft."
+  },
+  {
+   "tag": "Do.",
+   "zeit": "22:00",
+   "titel": "Tesla-Hauptversammlung",
+   "art": "Unternehmen",
+   "warum": "Die Aktie ist vorher schon stark gestiegen."
+  },
+  {
+   "tag": "Do.",
+   "zeit": "22:05",
+   "titel": "Überprüfung der DAX-Indizes",
+   "art": "Index-Änderung",
+   "wichtig": true,
+   "warum": "Mögliche Auf- und Absteiger in DAX, MDAX und SDAX."
+  },
+  {
+   "tag": "Fr.",
+   "zeit": "14:30",
+   "titel": "USA: Arbeitsmarktbericht November",
+   "art": "Wirtschaftsdaten",
+   "wichtig": true,
+   "warum": "Erwartet: rund 90.000–95.000 neue Stellen, Arbeitslosenquote 4,1 %. Letzter großer Test vor der Fed-Entscheidung am 9. Dezember."
+  },
+  {
+   "tag": "Fr.",
+   "zeit": "16:00",
+   "titel": "USA: Verbraucherstimmung Uni Michigan (vorläufig)",
+   "art": "Wirtschaftsdaten",
+   "warum": "Zeigt Kauflaune und Inflationserwartungen der US-Bürger."
+  }
+ ],
+ "quellen": [
+  {
+   "name": "Yahoo Finance / Motley Fool",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-27-215016732.html"
+  },
+  {
+   "name": "Stock Titan",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026"
+  },
+  {
+   "name": "MB Edge",
+   "url": "https://miltonbergedge.com/daily/2026-11-27?via=x#sp500-best-week-since-april-2025"
+  },
+  {
+   "name": "Kitco",
+   "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm"
+  },
+  {
+   "name": "crypto.news (Monatsbilanz)",
+   "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026/"
+  },
+  {
+   "name": "crypto.news (Wochenrückblick)",
+   "url": "https://crypto.news/bitcoin-60k-binance-sec-tokenized-stocks-weekly-recap/"
+  },
+  {
+   "name": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/crypto-news-ether-4-percent-fear-greed-10/"
+  },
+  {
+   "name": "aktiencheck (DAX-Wochenbilanz)",
+   "url": "https://aktiencheck.de/artikel/dax-wochenbilanz-25441-punkte-plus-26-prozent-rente-zoelle-eu-gipfel-und-fed"
+  },
+  {
+   "name": "aktiencheck (Termine)",
+   "url": "https://aktiencheck.de/artikel/anleihen-termine-bis-8-dezember-inflationsdaten-am-30-november-und-1-dezember-us"
+  },
+  {
+   "name": "Admirals Wochenausblick KW 49",
+   "url": "https://admiralmarkets.com/de/analysen/traders-blog/boerse-wochenausblick-kw-49-2026"
+  },
+  {
+   "name": "FinanceFeeds",
+   "url": "https://financefeeds.com/msci-to-remove-strategy-from-global-indexes-on-november-30-as-bitcoin-trades-20-below-companys-cost-basis/"
+  },
+  {
+   "name": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/63938"
+  },
+  {
+   "name": "JournalArta",
+   "url": "https://journalarta.com/en/2026/11/28/nasdaq-jumps-2-31-and-sp-500-gains-1-61-as-chipmakers-lead-black-friday-rally/"
+  },
+  {
+   "name": "Investing.com (Bitcoin Sonntag)",
+   "url": "https://de.investing.com/news/cryptocurrency-news/bitcoin-verharrt-nahe-59000-dollar-zunehmende-anlegerverluste-heizen-debatte-uber-bodenbildung-an-3789187"
+  },
+  {
+   "name": "CoinCodex (29.11.)",
+   "url": "https://coincodex.com/article/96153/daily-market-update-for-november-29-2026"
+  },
+  {
+   "name": "Rio Times (OPEC+)",
+   "url": "https://www.riotimesonline.com/opec-plus-weighs-january-oil-quota-rollover-2026"
+  },
+  {
+   "name": "Wisevoter (OPEC+)",
+   "url": "https://wisevoter.com/world/2026/11/29/opec-ministers-meet-2027-oil-production-plans"
+  },
+  {
+   "name": "U.Today",
+   "url": "https://u.today/msci-drops-saylors-strategy-from-its-index-amid-btc-sell-off"
+  }
+ ]
+}
