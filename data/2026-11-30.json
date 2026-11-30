@@ -1,0 +1,428 @@
+{
+  "datum": "2026-11-30",
+  "typ": "werktag",
+  "erstellt": "2026-11-30T07:50:00+01:00",
+  "schlagzeile": "Asien zieht nach der starken Woche weiter an, DAX-Future bei 25.660 – heute deutsche Inflation, und Strategy fliegt aus dem MSCI",
+  "kurz": [
+    "Die Wall Street hat die Woche am Freitag stark beendet: S&P 500 +1,6 %, Nasdaq +2,3 %. Es war die beste Woche seit April 2025.",
+    "Grund war die Erholung der zuvor stark gefallenen KI- und Chipwerte. Der Halbleiter-Index stieg am Freitag um 4,7 %.",
+    "Heute früh geht es in Asien weiter nach oben: Nikkei +1,3 %, Kospi sogar +3,6 %, Australien +1,1 %.",
+    "Der DAX-Future steht bei rund 25.660 Punkten – etwa 0,7 % über dem Freitags-Schluss (25.441). Ein freundlicher Start ist also möglich.",
+    "Bitcoin pendelt um 60.000 Dollar, die Stimmung ist sehr ängstlich. Im November flossen 5,78 Mrd. Dollar aus Bitcoin-ETFs ab – ein Rekord.",
+    "Heute zum Handelsschluss fliegt Strategy (MicroStrategy) aus den MSCI-Indizes. Indexfonds müssen Aktien verkaufen.",
+    "Wichtigster Termin: die deutsche Inflation um 14:00 Uhr. Am Abend spricht EZB-Chefin Lagarde."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Freitag, verkürzter Handel)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.774,94",
+          "veraenderung": 1.18,
+          "hinweis": "Woche +5,5 %"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.297,49",
+          "veraenderung": 1.6,
+          "hinweis": "Woche +5,6 %, beste seit April 2025"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.129,50",
+          "veraenderung": 2.31,
+          "hinweis": "Woche +6,7 %"
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "26.726,39",
+          "veraenderung": 2.61
+        },
+        {
+          "name": "Halbleiter-Index (SOX)",
+          "wert": "9.186,71",
+          "veraenderung": 4.69
+        },
+        {
+          "name": "Nvidia",
+          "wert": "150,49 $",
+          "veraenderung": 0.8,
+          "hinweis": "Woche ca. +20 %"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Fr.)",
+          "wert": "25.441,24",
+          "veraenderung": 0.9,
+          "hinweis": "Woche ca. +2,6 %"
+        },
+        {
+          "name": "DAX-Future heute früh",
+          "wert": "25.661",
+          "veraenderung": 0.75,
+          "hinweis": "Stand ca. 6:00 Uhr, +190 Punkte"
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "59.465",
+          "veraenderung": 1.3,
+          "hinweis": "heute früh"
+        },
+        {
+          "name": "Kospi",
+          "wert": "5.094",
+          "veraenderung": 3.6,
+          "hinweis": "Berichte über größeren Stützungsfonds"
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.722",
+          "veraenderung": 0.1,
+          "hinweis": "heute früh"
+        },
+        {
+          "name": "Shanghai",
+          "wert": "3.612",
+          "veraenderung": 0.2
+        },
+        {
+          "name": "ASX 200 (Australien)",
+          "wert": "8.932",
+          "veraenderung": 1.1
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto (heute früh)",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "91,48 $",
+          "veraenderung": 0.7,
+          "hinweis": "neuer Februar-Kontrakt"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "83,78 $",
+          "veraenderung": 0.8
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.700 $",
+          "veraenderung": 1.4,
+          "hinweis": "zeitweise bis +1,4 %"
+        },
+        {
+          "name": "Silber",
+          "wert": "über 44 $",
+          "veraenderung": 1.0
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0915–1,0929",
+          "veraenderung": -0.1,
+          "hinweis": "Quellen leicht unterschiedlich"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 60.000 $",
+          "veraenderung": 0.0,
+          "hinweis": "schwankt zwischen 58.200 und 61.000 $"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.650–1.700 $",
+          "veraenderung": -1.6,
+          "hinweis": "24 Std., Quellen uneinheitlich"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX (US, Schluss Freitag)",
+      "werte": [
+        {
+          "name": "Rendite 10 J. USA",
+          "wert": "4,93 %",
+          "veraenderung": 1.8,
+          "umgekehrt": true,
+          "hinweis": "+7–9 Basispunkte"
+        },
+        {
+          "name": "VIX",
+          "wert": "ca. 24,0",
+          "veraenderung": -11.2,
+          "umgekehrt": true,
+          "hinweis": "vor 10 Tagen noch 35,89"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Am Freitag wurde wegen Black Friday nur bis 19:00 Uhr deutscher Zeit gehandelt. Trotzdem gab es kräftige Gewinne: Dow +1,2 %, S&P 500 +1,6 %, Nasdaq +2,3 %.",
+        "Vor allem die KI- und Chipwerte, die im November stark gefallen waren, erholten sich. Der Halbleiter-Index stieg um 4,7 %. Nvidia legte 0,8 % zu, nachdem Jensen Huang wieder Chef ist. Tesla (+5,2 %) und Amazon (+4,0 %, gute Black-Friday-Verkäufe) waren ebenfalls stark.",
+        "Auf die ganze Woche gerechnet war es die beste Woche seit April 2025. Der November insgesamt bleibt aber im Minus. Der Angst-Index VIX fiel auf rund 24."
+      ]
+    },
+    {
+      "titel": "Asien heute früh",
+      "text": [
+        "Asiens Börsen folgen der Wall Street nach oben. In Japan steigt der Nikkei um 1,3 %, angeführt von Kioxia und SoftBank. In Südkorea springt der Kospi um 3,6 % – es gibt Berichte, dass der Staat seinen Fonds zur Stützung der Börse verdoppeln könnte. SK Hynix steigt über 5 %.",
+        "Hongkong und Shanghai liegen nur leicht im Plus. Taiwan gewinnt 2,4 %. Auch die US-Futures notieren etwas höher."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX schloss am Freitag 0,9 % höher bei 25.441 Punkten. Heute früh steht der DAX-Future bei rund 25.660 Punkten. Damit könnte der DAX freundlich in den letzten Handelstag des Monats starten.",
+        "Schon um 8:00 Uhr kommen Einzelhandelsumsätze. Um 14:00 Uhr folgt die Inflation für November. Erwartet werden 2,8 % – wichtig für die Frage, ob die EZB im Dezember die Zinsen erhöht."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Zinsen",
+      "text": [
+        "Öl steigt leicht: Brent rund 91,50 Dollar, WTI rund 83,80 Dollar. Die OPEC+ hat am Sonntag keine Förderziele für 2027 genannt und warnt vor Angriffen auf Energieanlagen und Störungen auf den Schifffahrtswegen.",
+        "Gold erholt sich weiter vom 15-Monats-Tief der Vorwoche und steht bei rund 3.700 Dollar. Silber liegt über 44 Dollar.",
+        "Der Euro steht bei etwa 1,092 Dollar. Die Rendite 10-jähriger US-Anleihen stieg am Freitag auf 4,93 %, weil die Märkte für den 9. Dezember fest mit einer Zinserhöhung der Fed rechnen."
+      ]
+    },
+    {
+      "titel": "Krypto",
+      "text": [
+        "Bitcoin schwankt um 60.000 Dollar. Am Sonntag fiel er kurz bis 58.240 Dollar, in der Nacht ging es bis 61.000 Dollar und wieder zurück. Ethereum liegt bei rund 1.650 bis 1.700 Dollar.",
+        "Die Stimmung ist sehr schlecht: Der „Angst-und-Gier-Index“ steht bei 11 von 100 (extreme Angst)."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Strategy fliegt heute aus den MSCI-Indizes",
+      "text": [
+        "Zum Handelsschluss heute wird Strategy (MicroStrategy) aus dem MSCI USA und damit auch aus MSCI World und ACWI entfernt. Indexfonds müssen die Aktie verkaufen.",
+        "Strategy selbst schätzt, dass diese Fonds rund 13 Mio. Aktien halten (ca. 1 Mrd. Dollar) – weniger als ein Tagesumsatz. Ältere Schätzungen von JPMorgan lagen bei bis zu 2,8 Mrd. Dollar.",
+        "Strategy kauft zuletzt deutlich weniger Bitcoin: 457 BTC in der Woche bis 22. November. Die Firma hält 851.305 Bitcoin. Die nächste Meldung über Käufe wird heute erwartet."
+      ],
+      "quellen": [
+        {
+          "name": "Coindoo: Strategy verlässt MSCI",
+          "url": "https://coindoo.com/strategy-exits-msci-while-its-bitcoin-buying-falls-sharply/"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin-ETFs: Rekord-Abflüsse im November",
+      "text": [
+        "Aus den US-Bitcoin-ETFs flossen im November 5,78 Mrd. Dollar ab – so viel wie noch nie in einem Monat. Der alte Rekord lag bei 4,51 Mrd. Dollar im Juni.",
+        "Am Freitag gab es den achten Tag in Folge Abflüsse (389 Mio. Dollar), vor allem beim BlackRock-Fonds IBIT. Auch Ethereum-ETFs verlieren Geld."
+      ],
+      "quellen": [
+        {
+          "name": "crypto.news: Rekord-Abflüsse aus Bitcoin-ETFs",
+          "url": "https://crypto.news/bitcoin-price-etf-outflows-market-bottom"
+        },
+        {
+          "name": "crypto.news: Krypto-Marktüberblick",
+          "url": "https://crypto.news/crypto-market-watch-bitcoin-wlfi-rain-bitway"
+        }
+      ]
+    },
+    {
+      "titel": "OPEC+ ohne Pläne für 2027",
+      "text": [
+        "Sieben große OPEC+-Länder haben sich am Sonntag per Video getroffen. Sie nannten keine Förderziele für 2027 und änderten nichts für die nächsten Monate.",
+        "Sie warnten vor Angriffen auf Energieanlagen und gestörten Schifffahrtswegen. Der Ölpreis steigt heute früh leicht."
+      ],
+      "quellen": [
+        {
+          "name": "AP via WSLS: OPEC+ ohne Förderziele für 2027",
+          "url": "https://www.wsls.com/business/2026/11/29/major-opec-members-end-meeting-without-disclosing-2027-production-targets/"
+        },
+        {
+          "name": "AP via WSLS: Asiens Börsen legen zu (30.11.)",
+          "url": "https://www.wsls.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
+        }
+      ]
+    },
+    {
+      "titel": "KI- und Chipwerte erholen sich – Fed-Zinserhöhung erwartet",
+      "text": [
+        "Nach dem Ausverkauf im November kehrten Käufer zu KI- und Chipwerten zurück. Das trägt auch Asien heute früh.",
+        "Gleichzeitig ist die US-Inflation hoch. Die Märkte rechnen fest damit, dass die US-Notenbank am 9. Dezember die Zinsen um 0,25 Prozentpunkte erhöht. Der US-Arbeitsmarktbericht am Freitag ist deshalb sehr wichtig."
+      ],
+      "quellen": [
+        {
+          "name": "Saxo: Asia Market Quick Take (30.11.)",
+          "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take-30-november-2026-30112026"
+        },
+        {
+          "name": "The Company Chronicle: US-Schluss 27.11.",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "Deutschland: Einzelhandelsumsatz Oktober",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie viel die Menschen einkaufen. Erwartet: +1,5 % nach −2,1 %."
+    },
+    {
+      "tag": "",
+      "zeit": "10:00",
+      "titel": "Inflation aus den Bundesländern (z. B. Bayern, NRW)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erster Hinweis auf die deutsche Inflation am Nachmittag."
+    },
+    {
+      "tag": "",
+      "zeit": "10:30",
+      "titel": "Kapitalmarkttag MTU Aero Engines",
+      "art": "Unternehmen",
+      "warum": "Neue Ziele können die Aktie bewegen."
+    },
+    {
+      "tag": "",
+      "zeit": "14:00",
+      "titel": "Deutschland: Inflation November (vorläufig)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erwartet: 2,8 %. Wichtig für die EZB-Zinsentscheidung im Dezember."
+    },
+    {
+      "tag": "",
+      "zeit": "15:45",
+      "titel": "USA: Chicago-Einkaufsmanagerindex",
+      "art": "Wirtschaftsdaten",
+      "warum": "Stimmung in der US-Industrie. Erwartet: 55,7."
+    },
+    {
+      "tag": "",
+      "zeit": "16:30",
+      "titel": "USA: Dallas-Fed-Industrieindex",
+      "art": "Wirtschaftsdaten",
+      "warum": "Weiterer Hinweis auf die US-Industrie."
+    },
+    {
+      "tag": "",
+      "zeit": "17:30",
+      "titel": "EZB-Chefin Lagarde im Europäischen Parlament",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Hinweise auf die Zinsentscheidung am 17. Dezember."
+    },
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "Strategy verlässt die MSCI-Indizes (Handelsschluss)",
+      "art": "Index-Änderung",
+      "wichtig": true,
+      "warum": "Indexfonds verkaufen die Aktie – das kann Strategy und Krypto-Aktien bewegen."
+    },
+    {
+      "tag": "",
+      "zeit": "nach US-Schluss",
+      "titel": "Quartalszahlen Rubrik",
+      "art": "Quartalszahlen",
+      "warum": "Software für Datensicherung – Test für Software-Aktien."
+    },
+    {
+      "tag": "",
+      "zeit": "",
+      "titel": "Letzter Handelstag im November",
+      "art": "Börse",
+      "warum": "Fonds schichten zum Monatsende oft um, das kann für Schwankungen sorgen."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Di.",
+      "zeit": "14:00",
+      "titel": "Quartalszahlen Copart (vor US-Börsenstart), dazu NIO",
+      "art": "Quartalszahlen",
+      "warum": "Copart ist Gebrauchtwagen-Auktionär, NIO ein chinesischer E-Auto-Hersteller."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "15:45",
+      "titel": "Einkaufsmanagerindizes Industrie (endgültig)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Stimmung in der Industrie weltweit."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "16:00",
+      "titel": "USA: ISM-Industrieindex und offene Stellen (JOLTS)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Wichtige Daten vor dem Arbeitsmarktbericht am Freitag und der Fed-Sitzung."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "nach US-Schluss",
+      "titel": "Quartalszahlen Marvell, Credo, NetApp, MongoDB, Okta",
+      "art": "Quartalszahlen",
+      "wichtig": true,
+      "warum": "Marvell und Credo sind wichtige KI-Chipwerte – Test für die Erholung der Chipaktien."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "AP via WSLS: Asiens Börsen legen zu (30.11.)",
+      "url": "https://www.wsls.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
+    },
+    {
+      "name": "Saxo: Asia Market Quick Take (30.11.)",
+      "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take-30-november-2026-30112026"
+    },
+    {
+      "name": "finanzen.ch: DAX-Futures im Frühhandel fester",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/eurex-dax-futures-im-fruehhandel-fester-1036807201"
+    },
+    {
+      "name": "The Company Chronicle: US-Schluss 27.11.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026"
+    },
+    {
+      "name": "AP via WSLS: OPEC+ ohne Förderziele für 2027",
+      "url": "https://www.wsls.com/business/2026/11/29/major-opec-members-end-meeting-without-disclosing-2027-production-targets/"
+    },
+    {
+      "name": "Coindoo: Strategy verlässt MSCI",
+      "url": "https://coindoo.com/strategy-exits-msci-while-its-bitcoin-buying-falls-sharply/"
+    },
+    {
+      "name": "crypto.news: Rekord-Abflüsse aus Bitcoin-ETFs",
+      "url": "https://crypto.news/bitcoin-price-etf-outflows-market-bottom"
+    },
+    {
+      "name": "KuCoin: Bitcoin-Analyse 30.11.",
+      "url": "https://www.kucoin.com/news/insight/BTC/6b0ce201fe5fdf0007d5fa77"
+    },
+    {
+      "name": "crypto.news: Krypto-Marktüberblick",
+      "url": "https://crypto.news/crypto-market-watch-bitcoin-wlfi-rain-bitway"
+    },
+    {
+      "name": "finanzen.at: Tagesvorschau Montag, 30. November",
+      "url": "https://www.finanzen.at/nachrichten/aktien/tagesvorschau-montag-30-november-1036807204"
+    },
+    {
+      "name": "Investrade: Wochenkalender 30.11.–4.12.",
+      "url": "https://investrade.com/weekly-event-calendar-11-30-2026-12-04-2026/"
+    },
+    {
+      "name": "StockTitan: Quartalszahlen-Kalender",
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026"
+    }
+  ]
+}
