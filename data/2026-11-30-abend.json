@@ -1,0 +1,345 @@
+{
+ "datum": "2026-11-30",
+ "typ": "abend",
+ "erstellt": "2026-11-30T20:25:00+01:00",
+ "schlagzeile": "DAX schließt den November mit Minus (25.374, −0,3 %) – Wall Street erholt sich mit Chipwerten, Bitcoin fällt unter 59.000 Dollar vor dem MSCI-Rauswurf von Strategy",
+ "kurz": [
+  "Der DAX hat den Montag mit minus 0,27 % bei 25.373,68 Punkten beendet. Morgens lag er noch im Plus. Im ganzen November hat er rund 1,7 % verloren.",
+  "Die deutsche Inflation ist im November auf 2,6 % gesunken – weniger als erwartet. Grund ist vor allem der Tankrabatt.",
+  "Größter DAX-Verlierer war MTU Aero Engines mit −5,1 % nach dem Kapitalmarkttag. Rheinmetall fiel um 2,1 %, adidas um 2 %. Siemens Energy, Hochtief und Infineon stiegen um rund 2 %.",
+  "Die Wall Street liegt am Abend im Plus (Stand ca. 19:35 Uhr): Dow +0,2 %, S&P 500 +0,7 %, Nasdaq +1,3 %. Speicher- und Chipwerte wie Micron, Seagate und Western Digital erholen sich.",
+  "Bitcoin ist auf etwa 58.200 Dollar gefallen (rund −4 %). Heute um 22 Uhr wird Strategy (MicroStrategy) aus den MSCI-Indizes genommen – Indexfonds müssen Aktien für über 1 Mrd. Dollar verkaufen.",
+  "Gold und Silber sind etwas billiger, weil der Markt fest mit einer Zinserhöhung der US-Notenbank am 9. Dezember rechnet. Die US-Rendite liegt bei rund 4,95 %.",
+  "Morgen kommen die Inflation der Eurozone (11 Uhr) sowie der US-Industrieindex ISM und die JOLTS-Stellenzahlen (16 Uhr)."
+ ],
+ "kennzahlen": [
+  {
+   "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+   "werte": [
+    {
+     "name": "DAX",
+     "wert": "25.373,68",
+     "veraenderung": -0.27,
+     "hinweis": "November ca. −1,7 %"
+    },
+    {
+     "name": "MDAX",
+     "wert": "29.677,35",
+     "veraenderung": -0.1
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "wert": "6.092,09",
+     "veraenderung": 0.05
+    }
+   ]
+  },
+  {
+   "gruppe": "US-Börsen (Stand ca. 19:35 Uhr, Handel bis 22 Uhr)",
+   "werte": [
+    {
+     "name": "Dow Jones",
+     "wert": "50.880,47",
+     "veraenderung": 0.21
+    },
+    {
+     "name": "S&P 500",
+     "wert": "7.347,67",
+     "veraenderung": 0.69
+    },
+    {
+     "name": "Nasdaq Composite",
+     "wert": "24.444,12",
+     "veraenderung": 1.3
+    },
+    {
+     "name": "Russell 2000",
+     "wert": "2.757,51",
+     "veraenderung": 0.26
+    }
+   ]
+  },
+  {
+   "gruppe": "Rohstoffe, Devisen & Krypto (Stand ca. 15–19 Uhr)",
+   "werte": [
+    {
+     "name": "Öl Brent",
+     "wert": "ca. 96 $",
+     "veraenderung": 0.5,
+     "hinweis": "auslaufender Januar-Kontrakt; Februar-Kontrakt ca. 91,3 $"
+    },
+    {
+     "name": "Öl WTI",
+     "wert": "ca. 83,25 $",
+     "veraenderung": 0.2
+    },
+    {
+     "name": "Gold",
+     "wert": "ca. 3.635 $",
+     "veraenderung": -0.5,
+     "hinweis": "in Asien kurz über 3.700 $"
+    },
+    {
+     "name": "Silber",
+     "wert": "ca. 43,05 $",
+     "veraenderung": -1.31,
+     "hinweis": "ca. 15:10 Uhr"
+    },
+    {
+     "name": "Euro/Dollar",
+     "wert": "ca. 1,087",
+     "veraenderung": -0.6
+    },
+    {
+     "name": "Bitcoin",
+     "wert": "ca. 58.200 $",
+     "veraenderung": -3.9,
+     "hinweis": "November fast −24 %"
+    },
+    {
+     "name": "Ethereum",
+     "wert": "ca. 1.627 $",
+     "veraenderung": -2.7
+    }
+   ]
+  },
+  {
+   "gruppe": "Zinsen & Angst-Barometer",
+   "werte": [
+    {
+     "name": "Rendite 10 J. USA",
+     "wert": "4,95 %",
+     "veraenderung": 0.26,
+     "umgekehrt": true,
+     "hinweis": "+0,01 Prozentpunkte"
+    },
+    {
+     "name": "VIX",
+     "wert": "21,92",
+     "veraenderung": -7.94,
+     "umgekehrt": true
+    }
+   ]
+  }
+ ],
+ "maerkte": [
+  {
+   "titel": "Deutschland & Europa",
+   "text": [
+    "Der DAX startete mit 25.592 Punkten freundlich, rutschte im Lauf des Tages aber ins Minus und schloss bei 25.373,68 (−0,27 %). Tagestief war 25.360 Punkte. Mitte November lag der DAX noch knapp über 27.000 Punkten.",
+    "MTU Aero Engines verlor 5,1 %: Beim Kapitalmarkttag fielen die Aussagen vorsichtiger aus als erhofft. Rheinmetall gab 2,1 % nach, weil Analysten ihre Gewinnerwartungen gesenkt haben. adidas (−2 %) wurde von einem Analysten herabgestuft, auch Puma fiel (−1,7 %).",
+    "Gewinner waren Siemens Energy, Hochtief und Infineon mit jeweils rund +2 %. Im MDAX legten Chipwerte wie Aixtron, Elmos, Suss Microtec und Siltronic bis zu 3,6 % zu."
+   ]
+  },
+  {
+   "text": [
+    "Die US-Börsen erholen sich weiter. Vor allem Technik- und Speicherwerte sind gefragt: Seagate, Western Digital und SanDisk stiegen zur Eröffnung um 8 bis 10 %, auch Micron, SK Hynix und Broadcom legten zu. Vorige Woche war die schwächste Chip-Woche seit 2001.",
+    "Nvidia hinkt hinterher: Morgan Stanley hat Broadcom statt Nvidia zum Top-Chipwert gemacht. Nvidia hat im November über ein Viertel verloren. Softwarewerte wie Salesforce, ServiceNow und Adobe stehen unter Druck."
+   ],
+   "titel": "USA"
+  },
+  {
+   "titel": "Rohstoffe, Zinsen & Krypto",
+   "text": [
+    "Gold fiel auf rund 3.635 Dollar, Silber auf rund 43 Dollar. Grund ist der stärkere Dollar und die fast sichere Zinserhöhung der Fed am 9. Dezember (laut Terminmärkten ca. 99 % Wahrscheinlichkeit).",
+    "Öl ist leicht teurer. Die OPEC+ hat am Sonntag keine neuen Fördermengen für 2027 beschlossen und die Entscheidung vertagt.",
+    "Bitcoin fiel unter 59.000 Dollar und zeitweise bis etwa 58.200 Dollar. Im November hat Bitcoin fast 24 % verloren – der schwächste Monat seit Juni 2022."
+   ]
+  }
+ ],
+ "nachrichten": [
+  {
+   "titel": "Deutsche Inflation sinkt auf 2,6 %",
+   "text": [
+    "Die Verbraucherpreise stiegen im November um 2,6 % – deutlich weniger als erwartet. Hauptgrund ist der Tankrabatt. Die Commerzbank erwartet, dass die Inflation nach dem Ende des Rabatts wieder über 3 % steigt.",
+    "Die Importpreise waren höher als erwartet, die Einzelhandelsumsätze enttäuschten. Ein Analyst warnt vor der Gefahr einer Stagflation (schwaches Wachstum bei hohen Preisen)."
+   ],
+   "quellen": [
+    {
+     "name": "finanzen.net (dpa-AFX)",
+     "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-beendet-november-ohne-schwung-16094333"
+    },
+    {
+     "name": "ad-hoc-news",
+     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-27-prozent-tiefer-inflationsdaten-im-fokus/70570200"
+    }
+   ]
+  },
+  {
+   "titel": "Strategy fliegt heute um 22 Uhr aus den MSCI-Indizes",
+   "text": [
+    "Strategy (MicroStrategy) wird zum US-Börsenschluss aus MSCI USA, MSCI World und MSCI ACWI entfernt. Grund ist eine neue MSCI-Regel für Firmen, die vor allem Vermögenswerte wie Bitcoin halten. Auch Metaplanet verliert einen Platz in einem Nebenwerte-Index.",
+    "Indexfonds halten rund 13 Mio. Strategy-Aktien und müssen verkaufen – Schätzungen: über 1 Mrd. Dollar. Strategy hat trotzdem letzte Woche 1.195 Bitcoin für 71,5 Mio. Dollar gekauft und hält nun 852.500 Bitcoin. Der Durchschnittspreis liegt bei 75.424 Dollar – rund 21 % über dem aktuellen Kurs."
+   ],
+   "quellen": [
+    {
+     "name": "finanzen.net Kryptomarkt",
+     "url": "https://finanzen.net/nachricht/devisen/kryptomarkt-strategy-kauft-vor-msci-rauswurf-1-195-bitcoin-milliardenschwere-aktienverkaeufe-drohen-heute-abend-00-16093562"
+    },
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/market-updates/bitcoin-slips-below-59k-strategy-msci-exit-deepens-demand-concerns/"
+    }
+   ]
+  },
+  {
+   "titel": "Rekord-Abflüsse aus Bitcoin-ETFs",
+   "text": [
+    "Aus den US-Bitcoin-ETFs sind im November rund 5,8 Mrd. Dollar abgeflossen – so viel wie in keinem Monat seit Januar 2024. Dazu kam der Absturz des Krypto-Tokens WLFI (−67 % in drei Tagen). Insgesamt wurden heute Krypto-Wetten für über 340 Mio. Dollar zwangsweise aufgelöst."
+   ],
+   "quellen": [
+    {
+     "name": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/market-updates/bitcoin-slips-below-59k-strategy-msci-exit-deepens-demand-concerns/"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+    }
+   ]
+  },
+  {
+   "titel": "Chipwerte erholen sich, Nvidia bleibt zurück",
+   "text": [
+    "Nach der schwächsten Chip-Woche seit 2001 kaufen Anleger wieder Speicher- und Chipaktien. Nvidia bleibt hinter dem Markt zurück. Firmenchef Jensen Huang muss diese Woche vor Ausschüssen des US-Kongresses aussagen.",
+    "Microchip will seine Rechenzentrums-Sparte ab April 2027 als eigene Firma abspalten."
+   ],
+   "quellen": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+    },
+    {
+     "name": "Admirals Wochenausblick",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-30-november-4-december-2026"
+    }
+   ]
+  },
+  {
+   "titel": "Fed: Zinserhöhung im Dezember fest eingeplant",
+   "text": [
+    "Die Märkte rechnen fast sicher mit einer Zinserhöhung um 0,25 Prozentpunkte am 9. Dezember. Deshalb bleibt die US-Rendite hoch (rund 4,95 %) und der Dollar stark. Die Fed-Mitglieder sind jetzt in der Schweigephase vor der Sitzung."
+   ],
+   "quellen": [
+    {
+     "name": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist"
+    },
+    {
+     "name": "Admirals Wochenausblick",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-30-november-4-december-2026"
+    }
+   ]
+  }
+ ],
+ "termine": [
+  {
+   "tag": "",
+   "zeit": "22:00",
+   "titel": "MSCI-Umstellung: Strategy fliegt aus MSCI USA/World/ACWI",
+   "art": "Index-Änderung",
+   "wichtig": true,
+   "warum": "Indexfonds verkaufen zum Schluss Strategy-Aktien – kann Strategy und Bitcoin bewegen."
+  },
+  {
+   "tag": "",
+   "zeit": "nach 22:00",
+   "titel": "Quartalszahlen u. a. Rubrik",
+   "art": "Quartalszahlen",
+   "warum": "Software-/Cloud-Wert; Uhrzeit laut Quellen nicht genau angegeben."
+  },
+  {
+   "tag": "",
+   "zeit": "02:45",
+   "titel": "China: RatingDog-Einkaufsmanagerindex Industrie (Nov.)",
+   "art": "Wirtschaftsdaten",
+   "wichtig": true,
+   "warum": "Nach dem schwachen offiziellen Wert (49,4) zeigt er, wie es Chinas Industrie geht – wichtig für Rohstoffe und Asien."
+  },
+  {
+   "tag": "",
+   "zeit": "nachts",
+   "titel": "Japan & Südkorea: Industrie-Einkaufsmanager (Nov.)",
+   "art": "Wirtschaftsdaten",
+   "warum": "Stimmung in Asiens Industrie, wichtig für Chipwerte."
+  }
+ ],
+ "ausblick": [
+  {
+   "tag": "Di.",
+   "zeit": "09:55",
+   "titel": "Deutschland: Einkaufsmanagerindex Industrie (HCOB)",
+   "art": "Wirtschaftsdaten",
+   "warum": "Wie geht es der deutschen Industrie?"
+  },
+  {
+   "tag": "Di.",
+   "zeit": "11:00",
+   "titel": "Eurozone: Inflation November (erste Schätzung)",
+   "art": "Wirtschaftsdaten",
+   "warum": "Wichtig für die EZB und den Euro."
+  },
+  {
+   "tag": "Di.",
+   "zeit": "16:00",
+   "titel": "USA: ISM-Industrieindex und JOLTS-Stellenangebote",
+   "art": "Wirtschaftsdaten",
+   "warum": "Wichtige Daten vor dem Arbeitsmarktbericht am Freitag und der Fed-Sitzung."
+  },
+  {
+   "tag": "Di.",
+   "zeit": "ganztags",
+   "titel": "Nvidia-Chef Jensen Huang vor Ausschüssen des US-Kongresses",
+   "art": "Unternehmen",
+   "warum": "Nvidia steht nach turbulenten Wochen im Fokus."
+  },
+  {
+   "tag": "Di.",
+   "zeit": "nach 22:00",
+   "titel": "Quartalszahlen: MongoDB, Okta, NetApp (dazu NIO, Copart)",
+   "art": "Quartalszahlen",
+   "warum": "Zeigen, wie es Software- und Cloud-Firmen geht."
+  },
+  {
+   "tag": "Di.",
+   "zeit": "15:30",
+   "titel": "Erster Handelstag ohne Strategy in den MSCI-Indizes",
+   "art": "Index-Änderung",
+   "warum": "Zeigt, ob der Verkaufsdruck vorbei ist."
+  }
+ ],
+ "quellen": [
+  {
+   "name": "finanzen.net (dpa-AFX)",
+   "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-beendet-november-ohne-schwung-16094333"
+  },
+  {
+   "name": "ad-hoc-news",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-27-prozent-tiefer-inflationsdaten-im-fokus/70570200"
+  },
+  {
+   "name": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+  },
+  {
+   "name": "finanzen.net Kryptomarkt",
+   "url": "https://finanzen.net/nachricht/devisen/kryptomarkt-strategy-kauft-vor-msci-rauswurf-1-195-bitcoin-milliardenschwere-aktienverkaeufe-drohen-heute-abend-00-16093562"
+  },
+  {
+   "name": "Bitcoin.com News",
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-slips-below-59k-strategy-msci-exit-deepens-demand-concerns/"
+  },
+  {
+   "name": "Kitco",
+   "url": "https://www.kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist"
+  },
+  {
+   "name": "Admirals Wochenausblick",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-30-november-4-december-2026"
+  },
+  {
+   "name": "CMC Markets Wochenausblick",
+   "url": "https://www.cmcmarkets.com/en-ie/news-and-analysis/the-week-ahead-eurozone-cpi-us-jobs-report-salesforce-earnings"
+  }
+ ]
+}

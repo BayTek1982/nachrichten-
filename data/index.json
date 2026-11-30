@@ -2,6 +2,11 @@
  "ausgaben": [
   {
    "datum": "2026-11-30",
+   "datei": "2026-11-30-abend.json",
+   "schlagzeile": "DAX schließt den November mit Minus (25.374, −0,3 %) – Wall Street erholt sich mit Chipwerten, Bitcoin fällt unter 59.000 Dollar vor dem MSCI-Rauswurf von Strategy"
+  },
+  {
+   "datum": "2026-11-30",
    "datei": "2026-11-30.json",
    "schlagzeile": "Asien zieht nach der starken Woche weiter an, DAX-Future bei 25.660 – heute deutsche Inflation, und Strategy fliegt aus dem MSCI"
   },
