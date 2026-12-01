@@ -1,0 +1,380 @@
+{
+  "datum": "2026-12-01",
+  "typ": "abend",
+  "erstellt": "2026-12-01T20:06:00+01:00",
+  "schlagzeile": "DAX startet mit +0,7 % in den Dezember (25.559) – Wall Street legt zu, Nvidia +3 % nach Huang-Anhörung, Öl springt um 4 %, Bitcoin wieder über 60.000 Dollar",
+  "kurz": [
+    "Der DAX hat den ersten Dezember-Tag mit einem Plus von 0,73 % bei 25.558,80 Punkten beendet. MDAX +1,1 %, Euro Stoxx 50 +0,7 %.",
+    "Rückenwind kam von der Euro-Inflation: Sie lag im November bei 3,7 % – erwartet waren 3,9 %. Die Stimmung in Europas Industrie ist so gut wie seit viereinhalb Jahren nicht.",
+    "Beste DAX-Werte waren Siemens Energy (+3,9 %) und Bayer (+3,3 %), beide nach positiven Studien der Bank BofA.",
+    "Die Wall Street steigt weiter (Stand ca. 20:04 Uhr): Dow +0,45 %, S&P 500 +0,9 %, Nasdaq +1,3 %. Nvidia gewinnt gut 3 %, nachdem Chef Jensen Huang vor einem Kongress-Ausschuss Spionage-Vorwürfe zurückgewiesen hat.",
+    "Die US-Industrie läuft stark: ISM-Index 55,4 (erwartet 55,0), die Preise steigen aber langsamer. Offene Stellen (JOLTS) 7,7 Mio. – mehr als erwartet. Die Rendite 10-jähriger US-Anleihen steigt wieder über 5 %.",
+    "Öl wird deutlich teurer (WTI +4,6 % auf 86 Dollar) – wegen Sorgen um die Straße von Hormus. Gold fällt leicht auf rund 3.633 Dollar.",
+    "Bitcoin erholt sich auf rund 60.750 Dollar (+4,7 %). Krypto-Aktien wie Strategy und Coinbase steigen kräftig, obwohl Strategy seit heute nicht mehr im MSCI-Index ist.",
+    "Heute Abend nach 22 Uhr: Quartalszahlen von Marvell, Okta und MongoDB. Morgen: ADP-Arbeitsmarkt (14:15 Uhr) und Salesforce (22 Uhr)."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.558,80",
+          "veraenderung": 0.73,
+          "hinweis": "+185 Punkte"
+        },
+        {
+          "name": "MDAX",
+          "wert": "29.993,71",
+          "veraenderung": 1.07
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "6.137,36",
+          "veraenderung": 0.74
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (Stand ca. 20:04 Uhr, Handel bis 22 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "51.052,60",
+          "veraenderung": 0.45
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.412,11",
+          "veraenderung": 0.92
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.805,24",
+          "veraenderung": 1.33
+        },
+        {
+          "name": "Russell 2000",
+          "wert": "2.772,79",
+          "veraenderung": 0.78
+        },
+        {
+          "name": "Nvidia",
+          "wert": "ca. +3 %",
+          "veraenderung": 3.1,
+          "hinweis": "Huang-Anhörung, Bericht über mögliche Staatsbeteiligung"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe, Devisen & Krypto (Stand ca. 18–20 Uhr)",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "über 91 $",
+          "veraenderung": 4.0,
+          "hinweis": "Februar-Kontrakt"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "86,22 $",
+          "veraenderung": 4.64,
+          "hinweis": "ca. 20:04 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.633,00 $",
+          "veraenderung": -0.89,
+          "hinweis": "ca. 20:04 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "k. A.",
+          "hinweis": "heute keine verlässliche aktuelle Quelle gefunden"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "ca. 1,086",
+          "veraenderung": -0.2
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 60.750 $",
+          "veraenderung": 4.73,
+          "hinweis": "ca. 20:04 Uhr"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.690 $",
+          "veraenderung": 4.3,
+          "hinweis": "Stand Nachmittag"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & Angst-Barometer",
+      "werte": [
+        {
+          "name": "Rendite 10 J. USA",
+          "wert": "5,05 %",
+          "veraenderung": 2.6,
+          "umgekehrt": true,
+          "hinweis": "ca. +0,1 Prozentpunkte, wieder über 5 %"
+        },
+        {
+          "name": "VIX",
+          "wert": "19,42",
+          "veraenderung": -11.57,
+          "umgekehrt": true,
+          "hinweis": "ca. 20:04 Uhr"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX ist nach dem schwachen November wieder auf Erholungskurs: +0,73 % auf 25.558,80 Punkte. Händler nennen die niedrigere Euro-Inflation (3,7 % statt erwarteter 3,9 %) und die gute Industrie-Stimmung als Gründe.",
+        "Siemens Energy stieg um 3,9 % – die Bank BofA sieht bessere Chancen für Windkraft, vor allem in den USA. Davon profitierte auch Nordex im MDAX (+3,3 %). Bayer legte 3,3 % zu, weil BofA die Aktie zu den Favoriten der Pharma-Branche für 2027 zählt.",
+        "Schwächer: BASF (−0,3 %), weil Morgan Stanley die Kaufempfehlung zurückgenommen hat. Lufthansa fiel im MDAX um 2,1 % nach einer skeptischen Studie von JPMorgan. Gerresheimer sprang um 11,6 %, weil ein Firmenverkauf früher abgeschlossen wurde."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street setzt ihre Erholung fort (Stand ca. 20:04 Uhr): Dow +0,45 % auf 51.053, S&P 500 +0,9 % auf 7.412, Nasdaq +1,3 % auf 24.805. Zwischendurch lag der Dow kurz im Minus.",
+        "Chipwerte sind wieder gefragt: Nvidia gut +3 %, AMD und Broadcom ebenfalls im Plus, Micron steigt den dritten Tag in Folge. Marvell legt vor den Zahlen am Abend rund 3,5 % zu. Cerebras sprang nach einer Partnerschaft mit Nvidia zeitweise über 20 %, Bloom Energy um rund 17 % (großer Auftrag für ein Rechenzentrum).",
+        "Schwächer sind Software-Werte wie Microsoft und Adobe (bis −1,9 %) sowie Konsumwerte wie Walmart, Nike und McDonald's (−1,3 bis −2 %)."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Zinsen, Krypto",
+      "text": [
+        "Öl wird deutlich teurer: WTI +4,6 % auf rund 86 Dollar, Brent über 91 Dollar. Grund sind neue Zwischenfälle in der Straße von Hormus und Sorgen vor einer erneuten Eskalation mit dem Iran.",
+        "Die Rendite der 10-jährigen US-Anleihe ist wieder über 5 % gestiegen (ca. 5,05 %). Der Markt rechnet am 9. Dezember mit einer Zinserhöhung der US-Notenbank. Das Angstbarometer VIX fällt auf 19,4.",
+        "Bitcoin steigt auf rund 60.750 Dollar (+4,7 %), Ethereum auf rund 1.690 Dollar. Im November flossen aber rekordhohe 6,2 Mrd. Dollar aus den Bitcoin-ETFs ab, zuletzt neun Tage in Folge."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Euro-Inflation niedriger als erwartet",
+      "text": [
+        "Die Preise in der Eurozone stiegen im November um 3,7 % – erwartet waren 3,9 %. Gleichzeitig ist die Stimmung in der Industrie so gut wie seit viereinhalb Jahren nicht, besonders in Deutschland. Das gab dem DAX Rückenwind."
+      ],
+      "quellen": [
+        {
+          "name": "ad-hoc-news: DAX schließt 0,73 Prozent höher",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-73-prozent-hoeher-inflation-gibt-rueckenwind/70573246"
+        },
+        {
+          "name": "finanzen.net (dpa-AFX): Dax zu Monatsbeginn wieder auf Erholungskurs",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-16096487"
+        }
+      ]
+    },
+    {
+      "titel": "Nvidia-Chef Huang vor dem US-Kongress",
+      "text": [
+        "Jensen Huang hat in einer nicht öffentlichen Anhörung Spionage-Vorwürfe zurückgewiesen. Nvidia habe alle Exportregeln eingehalten, es seien keine starken Chips über eine Firma in Singapur nach China gelangt. Abgeordnete wollen mehr Details; eine öffentliche Anhörung ist für Donnerstag geplant.",
+        "Außerdem gibt es einen Medienbericht, dass Präsident Trump eine staatliche Beteiligung an Nvidia ins Gespräch gebracht haben soll – mit dem Unternehmen sei das noch nicht besprochen. Die Aktie stieg gut 3 %."
+      ],
+      "quellen": [
+        {
+          "name": "finanzen.at: Huang weist Vorwürfe zurück",
+          "url": "https://finanzen.at/nachrichten/aktien/nvidia-aktie-im-blick-jensen-huang-weist-spionagevorwuerfe-vor-us-kongress-zurueck-1036813041"
+        },
+        {
+          "name": "Yahoo Finance Live-Blog 1.12.",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+        },
+        {
+          "name": "onvista (dpa-AFX): Aktien New York",
+          "url": "https://onvista.de/news/2026/12-01-roundup-aktien-new-york-tech-erholung-geht-zum-dezember-start-moderater-weiter-0-10-26584185"
+        }
+      ]
+    },
+    {
+      "titel": "US-Industrie stark, Arbeitsmarkt robust – Zinsen steigen",
+      "text": [
+        "Der ISM-Industrieindex lag im November bei 55,4 (erwartet 55,0, Vormonat 55,5). Die Preiskomponente fiel auf 70,2 (erwartet 72,0). Die Zahl der offenen Stellen (JOLTS, Oktober) stieg auf 7,7 Mio. – den höchsten Stand seit über zwei Jahren und mehr als erwartet.",
+        "Starke Daten stützen die Erwartung einer Zinserhöhung der Fed am 9. Dezember; die 10-jährige Rendite stieg wieder über 5 %."
+      ],
+      "quellen": [
+        {
+          "name": "investingLive: ISM Industrie 55,4",
+          "url": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/"
+        },
+        {
+          "name": "Yahoo Finance Live-Blog 1.12.",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+        },
+        {
+          "name": "Motley Fool Midday 1.12.",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
+        }
+      ]
+    },
+    {
+      "titel": "Strategy und Metaplanet seit heute nicht mehr im MSCI – Krypto-Aktien trotzdem fest",
+      "text": [
+        "Seit heute sind Strategy (MicroStrategy) und Metaplanet aus dem MSCI-Index ACWI IMI gestrichen. Strategy hält über 852.000 Bitcoin und hat zuletzt mehr mit Bargeld als mit neuen Aktien gekauft. Die Aktie stieg trotzdem um rund 7 %, Coinbase ebenfalls um rund 7 %, weil Bitcoin wieder über 60.000 Dollar liegt.",
+        "Die Bitcoin-ETFs verloren im November rund 6,2 Mrd. Dollar – ein Rekord-Abfluss. Am Montag flossen weitere 423,5 Mio. Dollar ab, der neunte Abfluss-Tag in Folge."
+      ],
+      "quellen": [
+        {
+          "name": "CoinDesk Daybook 1.12.",
+          "url": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed"
+        },
+        {
+          "name": "crypto.news: Bitcoin über 60.000 Dollar",
+          "url": "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows/"
+        }
+      ]
+    },
+    {
+      "titel": "Ölpreis springt wegen Straße von Hormus",
+      "text": [
+        "Neue Zwischenfälle in der Straße von Hormus – ein Tanker soll auf eine Mine gelaufen sein – treiben den Ölpreis. WTI stieg um rund 4,6 %. In der OPEC+ gibt es Streit zwischen dem Irak und Saudi-Arabien über Fördermengen für 2027."
+      ],
+      "quellen": [
+        {
+          "name": "Finviz: Futures, Öl, Marvell",
+          "url": "https://finviz.com/news/428234/us-stock-futures-advance-ahead-of-nvidia-ceos-meetings-with-lawmakers-manufacturing-data-and-marvell-earnings-dow-jones-sp-nasdaq-wall-street"
+        },
+        {
+          "name": "Yahoo Finance Live-Blog 1.12.",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "ca. 22:00",
+      "titel": "Quartalszahlen Marvell",
+      "art": "Unternehmenszahlen",
+      "wichtig": true,
+      "warum": "Wichtiger Chip-Hersteller für KI-Rechenzentren – kann Nvidia, Broadcom und Co. morgen bewegen."
+    },
+    {
+      "tag": "",
+      "zeit": "ca. 22:00",
+      "titel": "Quartalszahlen Okta und MongoDB",
+      "art": "Unternehmenszahlen",
+      "warum": "Software-Firmen – zeigen, ob die Sorge um KI-Konkurrenz für Software berechtigt ist."
+    },
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "Schluss an der Wall Street",
+      "art": "Börse",
+      "warum": "Zeigt, ob die Erholung von Nasdaq und Chipwerten bis zum Ende hält."
+    },
+    {
+      "tag": "",
+      "zeit": "Nacht",
+      "titel": "Handel in Asien (Japan, Südkorea, China)",
+      "art": "Börse",
+      "warum": "Reaktion auf Marvell und die steigenden US-Zinsen; gibt die Richtung für den DAX-Start vor."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mi.",
+      "zeit": "07:00",
+      "titel": "Aurubis Jahreszahlen",
+      "art": "Unternehmenszahlen",
+      "warum": "Kupferkonzern aus dem MDAX."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "07:30",
+      "titel": "Inditex (Zara) 9-Monats-Zahlen",
+      "art": "Unternehmenszahlen",
+      "warum": "Hinweis auf das Weihnachtsgeschäft im Handel."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "11:00",
+      "titel": "Arbeitslosenquote Eurozone (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie robust Europas Arbeitsmarkt ist."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:15",
+      "titel": "ADP-Arbeitsmarktbericht USA (November)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Vorbote für den offiziellen Arbeitsmarktbericht am Freitag; Prognose laut Dow Jones ca. +75.000 Stellen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "16:30",
+      "titel": "US-Öllagerbestände (EIA)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für den Ölpreis nach dem heutigen Sprung."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "22:00",
+      "titel": "Quartalszahlen Salesforce (dazu Snowflake)",
+      "art": "Unternehmenszahlen",
+      "wichtig": true,
+      "warum": "Großer Software-Wert – Stimmungstest für die schwachen Software-Aktien."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "finanzen.net (dpa-AFX): Dax zu Monatsbeginn wieder auf Erholungskurs",
+      "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-zu-monatsbeginn-wieder-auf-erholungskurs-16096487"
+    },
+    {
+      "name": "ad-hoc-news: DAX schließt 0,73 Prozent höher",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-73-prozent-hoeher-inflation-gibt-rueckenwind/70573246"
+    },
+    {
+      "name": "Yahoo Finance Live-Blog 1.12.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+    },
+    {
+      "name": "onvista (dpa-AFX): Aktien New York",
+      "url": "https://onvista.de/news/2026/12-01-roundup-aktien-new-york-tech-erholung-geht-zum-dezember-start-moderater-weiter-0-10-26584185"
+    },
+    {
+      "name": "investingLive: ISM Industrie 55,4",
+      "url": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/"
+    },
+    {
+      "name": "finanzen.at: Huang weist Vorwürfe zurück",
+      "url": "https://finanzen.at/nachrichten/aktien/nvidia-aktie-im-blick-jensen-huang-weist-spionagevorwuerfe-vor-us-kongress-zurueck-1036813041"
+    },
+    {
+      "name": "CoinDesk Daybook 1.12.",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed"
+    },
+    {
+      "name": "crypto.news: Bitcoin über 60.000 Dollar",
+      "url": "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows/"
+    },
+    {
+      "name": "Finviz: Futures, Öl, Marvell",
+      "url": "https://finviz.com/news/428234/us-stock-futures-advance-ahead-of-nvidia-ceos-meetings-with-lawmakers-manufacturing-data-and-marvell-earnings-dow-jones-sp-nasdaq-wall-street"
+    },
+    {
+      "name": "Motley Fool Midday 1.12.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
+    },
+    {
+      "name": "finanzen.net: Tagesvorschau 2. Dezember",
+      "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-termine-am-2-dezember-2026-16096397"
+    },
+    {
+      "name": "MarketScreener: Konjunkturdaten USA KW 49",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/prognosen-konjunkturdaten-usa-fed-termine-30-november-bis-6-dezember-49-kw-ce7851ded089f32d"
+    }
+  ]
+}

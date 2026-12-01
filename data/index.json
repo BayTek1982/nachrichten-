@@ -1,119 +1,124 @@
 {
- "ausgaben": [
-  {
-   "datum": "2026-12-01",
-   "datei": "2026-12-01.json",
-   "schlagzeile": "Chipwerte ziehen Nasdaq hoch, Kospi springt auf Export-Rekord – DAX vorbörslich +0,4 %, heute Euro-Inflation und ISM"
-  },
-  {
-   "datum": "2026-11-30",
-   "datei": "2026-11-30-abend.json",
-   "schlagzeile": "DAX schließt den November mit Minus (25.374, −0,3 %) – Wall Street erholt sich mit Chipwerten, Bitcoin fällt unter 59.000 Dollar vor dem MSCI-Rauswurf von Strategy"
-  },
-  {
-   "datum": "2026-11-30",
-   "datei": "2026-11-30.json",
-   "schlagzeile": "Asien zieht nach der starken Woche weiter an, DAX-Future bei 25.660 – heute deutsche Inflation, und Strategy fliegt aus dem MSCI"
-  },
-  {
-   "datum": "2026-11-29",
-   "datei": "2026-11-29.json",
-   "schlagzeile": "Wochenrückblick: Beste Börsenwoche seit April 2025 – Bitcoin hängt bei 59.500 Dollar fest, am Montag fliegt Strategy aus dem MSCI"
-  },
-  {
-   "datum": "2026-11-28",
-   "datei": "2026-11-28.json",
-   "schlagzeile": "Beste Börsenwoche seit April 2025: S&P 500 +5,6 %, Nasdaq +6,7 %, DAX +2,6 % – Bitcoin bleibt unter 60.000 Dollar"
-  },
-  {
-   "datum": "2026-11-27",
-   "datei": "2026-11-27-abend.json",
-   "schlagzeile": "Starker Wochenschluss: DAX +0,9 % auf 25.441, Wall Street mit Chip-Rally im kurzen Black-Friday-Handel – Nasdaq +2,3 %"
-  },
-  {
-   "datum": "2026-11-27",
-   "datei": "2026-11-27.json",
-   "schlagzeile": "DAX zurück über 25.000 und heute weiter fester erwartet – Wall Street öffnet nach Thanksgiving nur kurz, Bitcoin-ETFs mit Rekord-Abflüssen im November"
-  },
-  {
-   "datum": "2026-11-26",
-   "datei": "2026-11-26.json",
-   "schlagzeile": "Aufholjagd am Abend: Dow dreht nach 1.100 Punkten Minus ins Plus, Asien erholt sich – heute ist die Wall Street wegen Thanksgiving geschlossen"
-  },
-  {
-   "datum": "2026-11-25",
-   "datei": "2026-11-25.json",
-   "schlagzeile": "Rückschlag nach der Rally: Chipwerte fallen kräftig – Nasdaq −1,5 %, DAX −1,3 %, Asien stürzt ab; Dow erstmals über 50.000"
-  },
-  {
-   "datum": "2026-11-24",
-   "datei": "2026-11-24.json",
-   "schlagzeile": "Riesen-Erholung: Jensen Huang zurück bei Nvidia – Aktie +31 %, Nasdaq +6,5 %, DAX +2,2 %; Asien zieht kräftig nach"
-  },
-  {
-   "datum": "2026-11-23",
-   "datei": "2026-11-23.json",
-   "schlagzeile": "Gegenbewegung nach der schwarzen Woche: US-Futures steigen um mehr als 2 %, DAX-Future stabil – Bitcoin wieder über 60.000 Dollar"
-  },
-  {
-   "datum": "2026-11-22",
-   "datei": "2026-11-22.json",
-   "schlagzeile": "Wochenrückblick: Schlechteste Börsenwoche seit 2025 – Nvidia −23 % in einer Woche; Bitcoin erholt sich am Wochenende auf rund 59.000 Dollar"
-  },
-  {
-   "datum": "2026-11-21",
-   "datei": "2026-11-21.json",
-   "schlagzeile": "Schwarze Woche an den Börsen: Nasdaq −5,3 % am Freitag und −10 % in der Woche, Nvidia −14 % an einem Tag – Bitcoin fällt unter 56.000 Dollar"
-  },
-  {
-   "datum": "2026-11-20",
-   "datei": "2026-11-20.json",
-   "schlagzeile": "Ausverkauf trotz Anthropic-Debüt: Dow fällt um 1.100 Punkte unter 50.000 – Asien bricht heute früh ein (Nikkei und Kospi rund −4,5 %)"
-  },
-  {
-   "datum": "2026-11-19",
-   "datei": "2026-11-19.json",
-   "schlagzeile": "Heute startet Anthropic an der Börse (83 Dollar je Aktie) – nach einem gemischten Tag (Dow −1,1 %, DAX −1,2 %) liegen die US-Futures im Plus"
-  },
-  {
-   "datum": "2026-11-18",
-   "datei": "2026-11-18.json",
-   "schlagzeile": "Nvidia übertrifft die Erwartungen deutlich – nach einem schwachen Börsentag (Dow −1,6 %, DAX −2 %) erholen sich die US-Futures"
-  },
-  {
-   "datum": "2026-11-17",
-   "datei": "2026-11-17.json",
-   "schlagzeile": "Ausverkauf bei Chipwerten: Nasdaq −2,5 %, Asien im Minus – heute Abend kommen die Nvidia-Zahlen"
-  },
-  {
-   "datum": "2026-11-16",
-   "datei": "2026-11-16.json",
-   "schlagzeile": "Chipwerte in Asien unter Druck, Bitcoin bei 64.500 Dollar – die Woche mit Nvidia-Zahlen und Anthropic-Börsengang beginnt nervös"
-  },
-  {
-   "datum": "2026-11-15",
-   "datei": "2026-11-15.json",
-   "schlagzeile": "Bitcoin stürzt am Wochenende bis auf 62.000 Dollar – die Woche mit Nvidia-Zahlen und Anthropic-Börsengang beginnt nervös"
-  },
-  {
-   "datum": "2026-11-14",
-   "datei": "2026-11-14.json",
-   "schlagzeile": "Gute Börsenwoche trotz Nvidia-Schock – Bitcoin fällt unter 67.000 Dollar, nächste Woche kommen Nvidia-Zahlen und der Anthropic-Börsengang"
-  },
-  {
-   "datum": "2026-11-13",
-   "datei": "2026-11-13.json",
-   "schlagzeile": "Nvidia-Chef Huang tritt zurück – heute wartet alles auf die US-Erzeugerpreise um 14:30 Uhr"
-  },
-  {
-   "datum": "2026-11-12",
-   "datei": "2026-11-12.json",
-   "schlagzeile": "Wall Street feiert CoreWeave – doch Nvidia rutscht nachbörslich wegen Skandal um Chef Huang ab"
-  },
-  {
-   "datum": "2026-11-11",
-   "datei": "2026-11-11.json",
-   "schlagzeile": "DAX schließt auf Rekordhoch – KI- und Chipwerte erholen sich dank CoreWeave"
-  }
- ]
+  "ausgaben": [
+    {
+      "datum": "2026-12-01",
+      "datei": "2026-12-01-abend.json",
+      "schlagzeile": "DAX startet mit +0,7 % in den Dezember (25.559) – Wall Street legt zu, Nvidia +3 % nach Huang-Anhörung, Öl springt um 4 %, Bitcoin wieder über 60.000 Dollar"
+    },
+    {
+      "datum": "2026-12-01",
+      "datei": "2026-12-01.json",
+      "schlagzeile": "Chipwerte ziehen Nasdaq hoch, Kospi springt auf Export-Rekord – DAX vorbörslich +0,4 %, heute Euro-Inflation und ISM"
+    },
+    {
+      "datum": "2026-11-30",
+      "datei": "2026-11-30-abend.json",
+      "schlagzeile": "DAX schließt den November mit Minus (25.374, −0,3 %) – Wall Street erholt sich mit Chipwerten, Bitcoin fällt unter 59.000 Dollar vor dem MSCI-Rauswurf von Strategy"
+    },
+    {
+      "datum": "2026-11-30",
+      "datei": "2026-11-30.json",
+      "schlagzeile": "Asien zieht nach der starken Woche weiter an, DAX-Future bei 25.660 – heute deutsche Inflation, und Strategy fliegt aus dem MSCI"
+    },
+    {
+      "datum": "2026-11-29",
+      "datei": "2026-11-29.json",
+      "schlagzeile": "Wochenrückblick: Beste Börsenwoche seit April 2025 – Bitcoin hängt bei 59.500 Dollar fest, am Montag fliegt Strategy aus dem MSCI"
+    },
+    {
+      "datum": "2026-11-28",
+      "datei": "2026-11-28.json",
+      "schlagzeile": "Beste Börsenwoche seit April 2025: S&P 500 +5,6 %, Nasdaq +6,7 %, DAX +2,6 % – Bitcoin bleibt unter 60.000 Dollar"
+    },
+    {
+      "datum": "2026-11-27",
+      "datei": "2026-11-27-abend.json",
+      "schlagzeile": "Starker Wochenschluss: DAX +0,9 % auf 25.441, Wall Street mit Chip-Rally im kurzen Black-Friday-Handel – Nasdaq +2,3 %"
+    },
+    {
+      "datum": "2026-11-27",
+      "datei": "2026-11-27.json",
+      "schlagzeile": "DAX zurück über 25.000 und heute weiter fester erwartet – Wall Street öffnet nach Thanksgiving nur kurz, Bitcoin-ETFs mit Rekord-Abflüssen im November"
+    },
+    {
+      "datum": "2026-11-26",
+      "datei": "2026-11-26.json",
+      "schlagzeile": "Aufholjagd am Abend: Dow dreht nach 1.100 Punkten Minus ins Plus, Asien erholt sich – heute ist die Wall Street wegen Thanksgiving geschlossen"
+    },
+    {
+      "datum": "2026-11-25",
+      "datei": "2026-11-25.json",
+      "schlagzeile": "Rückschlag nach der Rally: Chipwerte fallen kräftig – Nasdaq −1,5 %, DAX −1,3 %, Asien stürzt ab; Dow erstmals über 50.000"
+    },
+    {
+      "datum": "2026-11-24",
+      "datei": "2026-11-24.json",
+      "schlagzeile": "Riesen-Erholung: Jensen Huang zurück bei Nvidia – Aktie +31 %, Nasdaq +6,5 %, DAX +2,2 %; Asien zieht kräftig nach"
+    },
+    {
+      "datum": "2026-11-23",
+      "datei": "2026-11-23.json",
+      "schlagzeile": "Gegenbewegung nach der schwarzen Woche: US-Futures steigen um mehr als 2 %, DAX-Future stabil – Bitcoin wieder über 60.000 Dollar"
+    },
+    {
+      "datum": "2026-11-22",
+      "datei": "2026-11-22.json",
+      "schlagzeile": "Wochenrückblick: Schlechteste Börsenwoche seit 2025 – Nvidia −23 % in einer Woche; Bitcoin erholt sich am Wochenende auf rund 59.000 Dollar"
+    },
+    {
+      "datum": "2026-11-21",
+      "datei": "2026-11-21.json",
+      "schlagzeile": "Schwarze Woche an den Börsen: Nasdaq −5,3 % am Freitag und −10 % in der Woche, Nvidia −14 % an einem Tag – Bitcoin fällt unter 56.000 Dollar"
+    },
+    {
+      "datum": "2026-11-20",
+      "datei": "2026-11-20.json",
+      "schlagzeile": "Ausverkauf trotz Anthropic-Debüt: Dow fällt um 1.100 Punkte unter 50.000 – Asien bricht heute früh ein (Nikkei und Kospi rund −4,5 %)"
+    },
+    {
+      "datum": "2026-11-19",
+      "datei": "2026-11-19.json",
+      "schlagzeile": "Heute startet Anthropic an der Börse (83 Dollar je Aktie) – nach einem gemischten Tag (Dow −1,1 %, DAX −1,2 %) liegen die US-Futures im Plus"
+    },
+    {
+      "datum": "2026-11-18",
+      "datei": "2026-11-18.json",
+      "schlagzeile": "Nvidia übertrifft die Erwartungen deutlich – nach einem schwachen Börsentag (Dow −1,6 %, DAX −2 %) erholen sich die US-Futures"
+    },
+    {
+      "datum": "2026-11-17",
+      "datei": "2026-11-17.json",
+      "schlagzeile": "Ausverkauf bei Chipwerten: Nasdaq −2,5 %, Asien im Minus – heute Abend kommen die Nvidia-Zahlen"
+    },
+    {
+      "datum": "2026-11-16",
+      "datei": "2026-11-16.json",
+      "schlagzeile": "Chipwerte in Asien unter Druck, Bitcoin bei 64.500 Dollar – die Woche mit Nvidia-Zahlen und Anthropic-Börsengang beginnt nervös"
+    },
+    {
+      "datum": "2026-11-15",
+      "datei": "2026-11-15.json",
+      "schlagzeile": "Bitcoin stürzt am Wochenende bis auf 62.000 Dollar – die Woche mit Nvidia-Zahlen und Anthropic-Börsengang beginnt nervös"
+    },
+    {
+      "datum": "2026-11-14",
+      "datei": "2026-11-14.json",
+      "schlagzeile": "Gute Börsenwoche trotz Nvidia-Schock – Bitcoin fällt unter 67.000 Dollar, nächste Woche kommen Nvidia-Zahlen und der Anthropic-Börsengang"
+    },
+    {
+      "datum": "2026-11-13",
+      "datei": "2026-11-13.json",
+      "schlagzeile": "Nvidia-Chef Huang tritt zurück – heute wartet alles auf die US-Erzeugerpreise um 14:30 Uhr"
+    },
+    {
+      "datum": "2026-11-12",
+      "datei": "2026-11-12.json",
+      "schlagzeile": "Wall Street feiert CoreWeave – doch Nvidia rutscht nachbörslich wegen Skandal um Chef Huang ab"
+    },
+    {
+      "datum": "2026-11-11",
+      "datei": "2026-11-11.json",
+      "schlagzeile": "DAX schließt auf Rekordhoch – KI- und Chipwerte erholen sich dank CoreWeave"
+    }
+  ]
 }
