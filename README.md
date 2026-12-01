@@ -2,7 +2,7 @@
 
 Tägliches Börsen-Briefing – **https://nachrichten.kompassapps.de**
 
-Die Seite wird automatisch von Claude befüllt: jeden Morgen (Mo–Fr 6:38 Uhr, Sa/So 8:36 Uhr) und zusätzlich Mo–Fr um 20 Uhr mit einer Abend-Ausgabe.
+Die Seite wird automatisch von Claude befüllt: jeden Morgen (Mo–Fr 7:45 Uhr, Sa/So 8:36 Uhr) und zusätzlich Mo–Fr um 20 Uhr mit einer Abend-Ausgabe.
 Die Seite selbst (`index.html`) bleibt gleich, jeden Tag kommt nur eine neue Datei in `data/` dazu.
 
 ## Aufbau
