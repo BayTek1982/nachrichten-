@@ -1,0 +1,174 @@
+{
+  "datum": "2026-12-01",
+  "typ": "werktag",
+  "erstellt": "2026-12-01T08:00:00+01:00",
+  "schlagzeile": "Chipwerte ziehen Nasdaq hoch, Kospi springt auf Export-Rekord – DAX vorbörslich +0,4 %, heute Euro-Inflation und ISM",
+  "kurz": [
+    "Die Wall Street hat am Montag im Plus geschlossen: Dow +0,1 %, S&P 500 +0,65 %, Nasdaq +1,45 %. Im ganzen November haben die Indizes aber 2 bis 4 % verloren.",
+    "Treiber waren Chip- und Speicherwerte: Micron +6,7 %, Broadcom fast +4 %, Seagate und Western Digital je rund +10 %. Der Halbleiter-Index stieg um 2,7 %.",
+    "In Asien ist das Bild gemischt: Kospi +2,9 % nach Rekord-Exporten im November, Nikkei +0,6 %, Hongkong −0,8 %.",
+    "Der DAX wird vorbörslich bei rund 25.480 Punkten erwartet – etwa 0,4 % über dem Montags-Schluss (25.373,68).",
+    "Strategy (MicroStrategy) und Metaplanet sind seit gestern Abend nicht mehr in den MSCI-Indizes. Bitcoin hält sich knapp unter bzw. um 60.000 Dollar.",
+    "Öl ist teurer: Brent knapp 92 Dollar. Der Markt rechnet fest mit einer Zinserhöhung der US-Notenbank am 9. Dezember.",
+    "Wichtig heute: Euro-Inflation um 11 Uhr, US-Industrieindex ISM und JOLTS um 16 Uhr, abends Zahlen von Marvell."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Montag)",
+      "werte": [
+        { "name": "Dow Jones", "wert": "50.823,73", "veraenderung": 0.10, "hinweis": "November ca. −1,8 %" },
+        { "name": "S&P 500", "wert": "7.344,73", "veraenderung": 0.65, "hinweis": "November ca. −3,1 %" },
+        { "name": "Nasdaq Composite", "wert": "24.479,21", "veraenderung": 1.45, "hinweis": "November ca. −3,8 %" },
+        { "name": "Nasdaq 100", "wert": "27.065,43", "veraenderung": 1.27 },
+        { "name": "Halbleiter-Index (SOX)", "wert": "9.438,71", "veraenderung": 2.74 },
+        { "name": "Micron", "wert": "+6,7 %", "veraenderung": 6.73, "hinweis": "Speicherchips gefragt" },
+        { "name": "Nvidia", "wert": "+1,4 %", "veraenderung": 1.4, "hinweis": "nach schwachem Start" }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        { "name": "DAX (Schluss Mo.)", "wert": "25.373,68", "veraenderung": -0.27, "hinweis": "November ca. −1,7 %" },
+        { "name": "DAX vorbörslich", "wert": "ca. 25.480", "veraenderung": 0.4, "hinweis": "Stand ca. 6:35–7:30 Uhr" },
+        { "name": "Kospi", "wert": "5.374,16", "veraenderung": 2.9, "hinweis": "Rekord-Exporte im November" },
+        { "name": "Nikkei 225", "wert": "60.454,41", "veraenderung": 0.6, "hinweis": "SoftBank +6,8 %" },
+        { "name": "Hang Seng", "wert": "22.724,23", "veraenderung": -0.8 },
+        { "name": "Shanghai", "wert": "3.663,66", "veraenderung": -0.3 },
+        { "name": "ASX 200 (Australien)", "wert": "8.995,70", "veraenderung": 0.8 }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto (heute früh)",
+      "werte": [
+        { "name": "Öl Brent", "wert": "91,97 $", "veraenderung": 1.69, "hinweis": "Februar-Kontrakt, ca. 6:35 Uhr" },
+        { "name": "Öl WTI", "wert": "83,88 $", "veraenderung": 1.80 },
+        { "name": "Gold", "wert": "ca. 3.630 $", "veraenderung": -0.7, "hinweis": "Montag nahe 15-Monats-Tief" },
+        { "name": "Silber", "wert": "ca. 43 $", "veraenderung": -1.3, "hinweis": "Stand Montagnachmittag" },
+        { "name": "Euro/Dollar", "wert": "1,0889", "veraenderung": 0.05 },
+        { "name": "Bitcoin", "wert": "ca. 60.300 $", "veraenderung": 1.3, "hinweis": "November ca. −24 %" },
+        { "name": "Ethereum", "wert": "ca. 1.660 $", "veraenderung": 1.3 }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & Angst-Barometer",
+      "werte": [
+        { "name": "Rendite 10 J. USA", "wert": "4,94 %", "veraenderung": 0.0, "umgekehrt": true, "hinweis": "2 J.: 4,76 %" },
+        { "name": "VIX", "wert": "21,72", "veraenderung": -8.77, "umgekehrt": true, "hinweis": "Schluss Montag" }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Zum Monatsende ging es an der Wall Street nach oben, vor allem bei Technik. Der Nasdaq stieg um 1,45 %, lag im Tagesverlauf sogar fast 1,9 % im Plus. Der Dow kam kaum vom Fleck.",
+        "Gefragt waren Speicher- und Chipfirmen: Micron +6,7 %, Seagate +10,6 %, Western Digital +10,1 %, Broadcom fast +4 %. Morgan Stanley hat Broadcom zu seinem Favoriten unter den Chipwerten gemacht. Marvell stieg vor den Zahlen am Abend um rund 7 %.",
+        "Tesla legte um 3,4 % zu – laut Wall Street Journal könnten Tesla und SpaceX fusionieren. Software-Aktien wie Salesforce und Adobe gaben dagegen nach. Apple und Microsoft fielen um gut 1 %.",
+        "Trotz des guten Tages war der November schwach: S&P 500 rund −3 %, Nasdaq fast −4 %."
+      ]
+    },
+    {
+      "titel": "Asien",
+      "text": [
+        "Südkorea glänzt erneut: Der Kospi steigt um 2,9 %, weil die Exporte im November einen Rekord erreicht haben (über 121 Mrd. Dollar, mehr als doppelt so viel wie vor einem Jahr). SK Hynix +6,7 %, Samsung +3,2 %.",
+        "Japan leicht im Plus (Nikkei +0,6 %). Hongkong und Shanghai etwas schwächer – die US-Regierung warnt vor einem schlechteren Geschäftsklima in China. Chinas Industrie-Stimmung (PMI 49,4) zeigt weiter eine leichte Schrumpfung."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX hat den November mit rund −1,7 % beendet. Heute früh wird er etwa 0,4 % höher bei 25.480 Punkten erwartet. Widerstände liegen laut Händlern bei rund 25.520 (100-Tage-Linie) und 25.640 Punkten (50-Tage-Linie).",
+        "Gestern verlor MTU Aero Engines über 5 %. Chipwerte wie Infineon dürften heute von der starken Nasdaq profitieren."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Zinsen, Krypto",
+      "text": [
+        "Öl wird teurer: Brent knapp 92 Dollar, WTI knapp 84 Dollar. Im November war Öl aber stark gefallen. Die OPEC+ hat ihre Entscheidung über die Fördermengen für 2027 verschoben.",
+        "Gold liegt um 3.630 Dollar, in der Nähe eines 15-Monats-Tiefs. Grund: Der Markt rechnet zu über 90 % mit einer Zinserhöhung der US-Notenbank am 9. Dezember. Die US-Rendite liegt bei 4,94 %.",
+        "Bitcoin hat im November rund 24 % verloren – so viel wie seit Juni 2022 nicht. Heute früh steht er um 60.000 Dollar. Das Stimmungsbarometer zeigt 'extreme Angst'."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Strategy und Metaplanet nicht mehr in den MSCI-Indizes",
+      "text": [
+        "Seit Handelsschluss am Montag gehören Strategy (MicroStrategy) und Metaplanet nicht mehr zu den MSCI-Aktienindizes. MSCI hat neue Regeln für Firmen, die vor allem Bitcoin halten.",
+        "Indexfonds mussten Strategy-Aktien für über 1 Mrd. Dollar verkaufen. Strategy hat trotzdem weiter gekauft: 1.195 Bitcoin für 71,5 Mio. Dollar. Die Firma hält jetzt 852.500 Bitcoin, im Schnitt gekauft zu rund 75.400 Dollar – also deutlich über dem heutigen Preis."
+      ],
+      "quellen": [
+        { "name": "Cointelegraph", "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal" },
+        { "name": "CryptoTicker", "url": "https://cryptoticker.io/en/bitcoin-price-below-59000-strategy-msci-index-exit" }
+      ]
+    },
+    {
+      "titel": "Rekord-Abflüsse aus Bitcoin-ETFs im November",
+      "text": [
+        "Aus den US-Bitcoin-ETFs sind im November rund 5,8 Mrd. Dollar abgeflossen – so viel wie noch nie in einem Monat seit dem Start im Januar 2024.",
+        "Das hat den Bitcoin-Kurs stark belastet. Heute früh erholt er sich leicht auf rund 60.000 Dollar."
+      ],
+      "quellen": [
+        { "name": "Bytes Europe", "url": "https://www.byteseu.com/2558938/" }
+      ]
+    },
+    {
+      "titel": "Chip- und Speicherwerte erholen sich – Marvell heute mit Zahlen",
+      "text": [
+        "Nach dem schwachen November kehrten Käufer zu den Chipwerten zurück. Micron, Seagate, Western Digital und Broadcom stiegen deutlich, der Halbleiter-Index um 2,7 %.",
+        "Heute Abend nach US-Börsenschluss legt Marvell Quartalszahlen vor. Erwartet werden rund 3,15 Mrd. Dollar Umsatz. Nvidia-Chef Jensen Huang spricht heute vor Ausschüssen des US-Kongresses."
+      ],
+      "quellen": [
+        { "name": "KuCoin News (Marktbericht)", "url": "https://www.kucoin.com/news/flash/u-s-stocks-rise-on-11-30-ai-and-storage-chip-stocks-surge" },
+        { "name": "AktienCheck", "url": "https://aktiencheck.de/artikel/boersentermine-am-1-dezember-euro-inflation-ism-index-und-marvell-der-dienstag" }
+      ]
+    },
+    {
+      "titel": "Südkorea: Exporte auf Rekordhoch",
+      "text": [
+        "Südkoreas Exporte erreichten im November 121,6 Mrd. Dollar – ein Rekord und mehr als doppelt so viel wie vor einem Jahr. Grund ist vor allem die hohe Nachfrage nach Speicherchips für KI.",
+        "Der Kospi stieg daraufhin um fast 3 %, nachdem er schon am Montag über 6 % zugelegt hatte."
+      ],
+      "quellen": [
+        { "name": "AP (WSLS)", "url": "https://www.wsls.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/" }
+      ]
+    },
+    {
+      "titel": "US-Notenbank: Zinserhöhung am 9. Dezember fast sicher",
+      "text": [
+        "Die Märkte rechnen zu über 90 % damit, dass die US-Notenbank die Zinsen am 9. Dezember um 0,25 Prozentpunkte erhöht. Auch die Bank of Japan könnte im Dezember die Zinsen anheben.",
+        "Wichtig dafür ist der US-Arbeitsmarktbericht am Freitag."
+      ],
+      "quellen": [
+        { "name": "Saxo", "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-1-december-2026-01122026" }
+      ]
+    }
+  ],
+  "termine": [
+    { "tag": "", "zeit": "09:55", "titel": "Deutschland: Einkaufsmanagerindex Industrie (endgültig)", "art": "Wirtschaftsdaten", "warum": "Zeigt, wie es der deutschen Industrie geht." },
+    { "tag": "", "zeit": "10:00", "titel": "Eurozone: Einkaufsmanagerindex Industrie", "art": "Wirtschaftsdaten", "warum": "Stimmung in der Industrie im ganzen Euroraum." },
+    { "tag": "", "zeit": "11:00", "titel": "Eurozone: Inflation November (erste Schätzung)", "art": "Wirtschaftsdaten", "wichtig": true, "warum": "Erwartet 3,9 % nach 4,0 %. Wichtig für die EZB (Sitzung am 17. Dezember) und den Euro." },
+    { "tag": "", "zeit": "16:00", "titel": "USA: ISM-Industrieindex November", "art": "Wirtschaftsdaten", "wichtig": true, "warum": "Erwartet 55 nach 55,5. Wichtig vor der Zinsentscheidung der US-Notenbank." },
+    { "tag": "", "zeit": "16:00", "titel": "USA: JOLTS – offene Stellen", "art": "Wirtschaftsdaten", "wichtig": true, "warum": "Erwartet rund 7,45 Mio. Hinweis auf den Arbeitsmarktbericht am Freitag." },
+    { "tag": "", "zeit": "ganztags", "titel": "Nvidia-Chef Jensen Huang vor Ausschüssen des US-Kongresses", "art": "Unternehmen", "warum": "Nvidia ist der wichtigste KI-Wert – Aussagen zu Exporten können die Chipwerte bewegen." },
+    { "tag": "", "zeit": "nach 22:00", "titel": "Quartalszahlen: Marvell, MongoDB, Okta, NetApp", "art": "Quartalszahlen", "wichtig": true, "warum": "Marvell zeigt, wie stark die KI-Nachfrage nach Chips ist – wichtig auch für Infineon & Co. am Mittwoch." },
+    { "tag": "", "zeit": "vor 15:30", "titel": "Quartalszahlen: NIO, Trip.com", "art": "Quartalszahlen", "warum": "Zeigen, wie es chinesischen Verbrauchern und Autobauern geht." }
+  ],
+  "ausblick": [
+    { "tag": "Mi.", "zeit": "vorbörslich", "titel": "Reaktion auf die Marvell-Zahlen", "art": "Unternehmen", "warum": "Kann deutsche Chipwerte wie Infineon bewegen." },
+    { "tag": "Mi.", "zeit": "morgens", "titel": "Quartalszahlen: Inditex (Zara)", "art": "Quartalszahlen", "warum": "Wichtig für den europäischen Einzelhandel im Weihnachtsgeschäft." },
+    { "tag": "Mi.", "zeit": "14:15", "titel": "USA: ADP-Arbeitsmarktbericht (Privatwirtschaft)", "art": "Wirtschaftsdaten", "warum": "Vorbote für den offiziellen Arbeitsmarktbericht am Freitag." },
+    { "tag": "Mi.", "zeit": "nach 22:00", "titel": "Quartalszahlen: Salesforce, Snowflake", "art": "Quartalszahlen", "warum": "Software-Aktien stehen wegen KI unter Druck – zeigen, ob das Geschäft trotzdem wächst." }
+  ],
+  "quellen": [
+    { "name": "onvista / dpa-AFX: Börsentag auf einen Blick", "url": "https://www.onvista.de/news/2026/12-01-dpa-afx-boersentag-auf-einen-blick-leicht-im-plus-erwartet-0-10-26583787" },
+    { "name": "finanzen.at: Tagesvorschau 1. Dezember 2026", "url": "https://www.finanzen.at/nachrichten/aktien/tagesvorschau-termine-am-1-dezember-2026-1036811231" },
+    { "name": "AktienCheck: Börsentermine am 1. Dezember", "url": "https://aktiencheck.de/artikel/boersentermine-am-1-dezember-euro-inflation-ism-index-und-marvell-der-dienstag" },
+    { "name": "AP: Asian shares trade mixed", "url": "https://www.wsls.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/" },
+    { "name": "Saxo: Asia Market Quick Take", "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-1-december-2026-01122026" },
+    { "name": "NBC Palm Springs: Wall Street closes higher", "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/11/30/wall-street-closes-higher-as-nasdaq-leads-monday-market-gains" },
+    { "name": "Vista Partners: Stocks Rally Into Month End", "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/" },
+    { "name": "Cointelegraph: Strategy vor MSCI-Ausstieg", "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal" },
+    { "name": "Bytes Europe: Bitcoin unter 60.000 Dollar", "url": "https://www.byteseu.com/2558938/" }
+  ]
+}

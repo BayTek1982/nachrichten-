@@ -1,6 +1,11 @@
 {
  "ausgaben": [
   {
+   "datum": "2026-12-01",
+   "datei": "2026-12-01.json",
+   "schlagzeile": "Chipwerte ziehen Nasdaq hoch, Kospi springt auf Export-Rekord – DAX vorbörslich +0,4 %, heute Euro-Inflation und ISM"
+  },
+  {
    "datum": "2026-11-30",
    "datei": "2026-11-30-abend.json",
    "schlagzeile": "DAX schließt den November mit Minus (25.374, −0,3 %) – Wall Street erholt sich mit Chipwerten, Bitcoin fällt unter 59.000 Dollar vor dem MSCI-Rauswurf von Strategy"
