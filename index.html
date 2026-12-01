@@ -31,7 +31,8 @@ h3{font-size:1rem;margin:0 0 4px}
 .sub{font-size:.82rem;color:var(--muted)}
 .steuer{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .tagwahl{position:relative;display:flex;gap:6px;align-items:center}
-.pfeil{min-width:40px;font-size:1.1rem;line-height:1;padding:8px 10px}
+.pfeil{min-width:44px;font-size:1rem;font-weight:700;line-height:1;padding:6px 12px}
+#aelter:disabled,#neuer:disabled{display:none}
 .btn:disabled{opacity:.35;cursor:default}
 .datumknopf{font-family:var(--f-num)}
 .kal{position:absolute;top:calc(100% + 8px);left:0;z-index:20;width:min(330px,calc(100vw - 32px));background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
@@ -147,9 +148,9 @@ main h2::before{content:"";width:4px;height:1.05em;border-radius:2px;background:
   </div>
   <div class="steuer">
     <div class="tagwahl" id="tagwahl" hidden>
-      <button class="btn zweit pfeil" id="aelter" type="button" aria-label="Ältere Ausgabe">‹</button>
+      <button class="btn zweit pfeil" id="aelter" type="button" aria-label="Ältere Ausgabe">❮</button>
       <button class="btn zweit datumknopf" id="kalknopf" type="button" aria-haspopup="dialog" aria-expanded="false"><span aria-hidden="true">📅</span> <span id="kaltext">–</span> <span aria-hidden="true">▾</span></button>
-      <button class="btn zweit pfeil" id="neuer" type="button" aria-label="Neuere Ausgabe">›</button>
+      <button class="btn zweit pfeil" id="neuer" type="button" aria-label="Neuere Ausgabe">❯</button>
       <div class="kal" id="kal" role="dialog" aria-label="Ausgabe im Kalender wählen" hidden>
         <div class="kalkopf">
           <button class="btn zweit pfeil" id="kalvor" type="button" aria-label="Vorheriger Monat">‹</button>
