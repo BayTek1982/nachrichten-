@@ -1,0 +1,458 @@
+{
+  "datum": "2026-12-02",
+  "typ": "werktag",
+  "erstellt": "2026-12-02T07:55:00+01:00",
+  "schlagzeile": "Warren Buffett ist tot – Chipwerte treiben Wall Street, Öl über 94 Dollar, DAX vorbörslich +0,2 %, heute ADP und Salesforce",
+  "kurz": [
+    "Die Wall Street hat am Dienstag im Plus geschlossen: Dow +0,22 %, S&P 500 +0,81 %, Nasdaq +1,31 %. Es war der dritte Plus-Tag in Folge.",
+    "Chip- und KI-Werte waren gefragt: Nvidia gut +2,5 %, AMD über +6 %, Broadcom rund +3 bis 4 %. Auslöser waren u. a. die beruhigende Anhörung von Nvidia-Chef Huang im US-Kongress.",
+    "Große Nachricht am Abend: Warren Buffett, die Investoren-Legende von Berkshire Hathaway, ist mit 96 Jahren gestorben. Die Berkshire-Aktie gab nachbörslich rund 1 % nach.",
+    "Marvell hat Rekordzahlen gemeldet und den Ausblick angehoben – die Aktie fällt trotzdem, weil viel schon im Kurs war.",
+    "Asien ist gemischt: Japan und Südkorea im Plus (Chipwerte), Hongkong im Minus. Der DAX wird vorbörslich bei rund 25.605 Punkten erwartet, etwa +0,2 %.",
+    "Öl bleibt teuer: Brent rund 95 Dollar nach Angriffen auf Schiffe in der Straße von Hormus. Die Rendite 10-jähriger US-Anleihen liegt über 5 %. Bitcoin pendelt knapp unter 60.000 Dollar.",
+    "Wichtig heute: ADP-Arbeitsmarkt um 14:15 Uhr, Öllager um 16:30 Uhr und nach US-Börsenschluss Salesforce und Snowflake."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Dienstag)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.935,33",
+          "veraenderung": 0.22
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.404,20",
+          "veraenderung": 0.81,
+          "hinweis": "3. Plus-Tag in Folge"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.800,05",
+          "veraenderung": 1.31
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "ca. 27.524",
+          "veraenderung": 1.7
+        },
+        {
+          "name": "Russell 2000",
+          "wert": "2.766,06",
+          "veraenderung": 0.54
+        },
+        {
+          "name": "Nvidia",
+          "wert": "ca. +2,8 %",
+          "veraenderung": 2.8,
+          "hinweis": "Huang-Anhörung im Kongress"
+        },
+        {
+          "name": "AMD",
+          "wert": "über +6 %",
+          "veraenderung": 6.0,
+          "hinweis": "breite Chip-Erholung"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "ca. +3 bis 4 %",
+          "veraenderung": 3.5
+        },
+        {
+          "name": "Micron",
+          "wert": "über +2 %",
+          "veraenderung": 2.0
+        },
+        {
+          "name": "Marvell (nachbörslich)",
+          "wert": "ca. −2 %",
+          "veraenderung": -2.0,
+          "hinweis": "trotz Rekordumsatz; vorher +6 %"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Di.)",
+          "wert": "25.558,80",
+          "veraenderung": 0.73
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "ca. 25.605",
+          "veraenderung": 0.2,
+          "hinweis": "Broker IG, Stand früher Morgen"
+        },
+        {
+          "name": "MDAX (Schluss Di.)",
+          "wert": "29.993,71",
+          "veraenderung": 1.07
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "ca. 60.700",
+          "veraenderung": 0.6,
+          "hinweis": "zeitweise fast +2 %, Gewinne abgegeben"
+        },
+        {
+          "name": "Kospi",
+          "wert": "im Plus",
+          "veraenderung": 1.2,
+          "hinweis": "zeitweise über +3 %, SK Hynix stark"
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.645,91",
+          "veraenderung": -0.68
+        },
+        {
+          "name": "Shanghai",
+          "wert": "3.677,02",
+          "veraenderung": 0.65
+        },
+        {
+          "name": "ASX 200 (Australien)",
+          "wert": "9.050,30",
+          "veraenderung": 0.6
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto (heute früh)",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "ca. 95 $",
+          "veraenderung": 0.2,
+          "hinweis": "Di. +4,8 % (Hormus)"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "ca. 86,5–87 $",
+          "veraenderung": 0.2,
+          "hinweis": "Di. +4,9 %"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.580–3.610 $",
+          "veraenderung": -0.7
+        },
+        {
+          "name": "Silber",
+          "wert": "43,35 $",
+          "veraenderung": 0.0,
+          "hinweis": "Stand Mittwochmorgen, Veränderung unklar"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0854",
+          "veraenderung": -0.07,
+          "hinweis": "nahe 20-Monats-Tief"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 59.850 $",
+          "veraenderung": -0.7
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.672 $",
+          "veraenderung": -1.6
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "Rendite 10 J. USA",
+          "wert": "5,06 %",
+          "veraenderung": 2.6,
+          "umgekehrt": true,
+          "hinweis": "Montag 4,93 %"
+        },
+        {
+          "name": "VIX",
+          "wert": "19,39",
+          "veraenderung": -11.7,
+          "umgekehrt": true,
+          "hinweis": "Schluss Dienstag"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Nach dem schwachen November ging es an der Wall Street den dritten Tag in Folge nach oben. Der Nasdaq stieg um 1,3 %, der Dow nur leicht.",
+        "Chip- und KI-Aktien waren gesucht: Nvidia stieg um rund 2,8 %, AMD um über 6 %, Broadcom und Intel um über 3 %. Nvidia-Chef Jensen Huang hatte vor einem Kongress-Ausschuss Vorwürfe zurückgewiesen; zudem gab es Berichte über eine mögliche Staatsbeteiligung. Nvidia liegt aber noch rund ein Drittel unter dem Rekord vom Oktober.",
+        "Auch Dell, Vertiv und Corning stiegen um 6 bis 7 %, Bloom Energy sogar um rund 18 %. Robinhood gewann 6,5 % – die Firma will ab Januar Handel am Wochenende anbieten. Microsoft fiel dagegen um gut 2 %.",
+        "Die US-Daten waren stark: Industrie-Index ISM 55,4, offene Stellen 7,7 Millionen. Das stützt die Erwartung, dass die US-Notenbank am 9. Dezember die Zinsen erhöht."
+      ]
+    },
+    {
+      "titel": "Asien über Nacht",
+      "text": [
+        "In Japan und Südkorea zogen Chipwerte die Börsen nach oben (Tokyo Electron, Advantest, SK Hynix). Nikkei und Kospi gaben einen Teil der Gewinne im Verlauf wieder ab.",
+        "In Hongkong ging es um rund 0,7 % abwärts, Anleger warten auf neue Hilfen aus Peking. Japans Finanzministerin warnt wegen des schwachen Yen (über 160 je Dollar) vor Eingriffen."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX hat am Dienstag 0,73 % auf 25.558,80 Punkte gewonnen. Siemens Energy (+3,9 %) und Bayer (+3,3 %) waren vorn, SAP (−1,3 %) hinten.",
+        "Heute dürfte der DAX leicht höher starten (IG: ca. 25.605). Citigroup stuft Siemens Energy hoch, JPMorgan senkt MTU. Aixtron kauft eine Firma zu und kauft eigene Aktien zurück."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Zinsen & Krypto",
+      "text": [
+        "Öl ist am Dienstag um fast 5 % gestiegen – wegen neuer Angriffe auf Schiffe in der Straße von Hormus. Brent kostet rund 95 Dollar. Gold fällt auf rund 3.600 Dollar, Silber liegt bei gut 43 Dollar.",
+        "Der Dollar ist stark, der Euro kostet nur noch rund 1,085 Dollar. Die Rendite 10-jähriger US-Anleihen ist wieder über 5 %. Das Angst-Barometer VIX fiel auf 19,4.",
+        "Bitcoin hält sich knapp unter 60.000 Dollar, Ethereum bei rund 1.670 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Warren Buffett mit 96 Jahren gestorben",
+      "text": [
+        "Berkshire Hathaway hat am Dienstagabend mitgeteilt, dass Warren Buffett gestorben ist. Er war jahrzehntelang der bekannteste Investor der Welt.",
+        "Den Chefposten hatte er zum Jahreswechsel an Greg Abel abgegeben. Die Berkshire-Aktie (B) fiel nachbörslich um rund 1 %."
+      ],
+      "quellen": [
+        {
+          "name": "CNBC: Warren Buffett dies at 96",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+        },
+        {
+          "name": "Business Wire: Mitteilung Berkshire Hathaway",
+          "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"
+        },
+        {
+          "name": "AP (via WSLS): Asiens Börsen",
+          "url": "https://www.wsls.com/business/2026/12/02/asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/"
+        }
+      ]
+    },
+    {
+      "titel": "Marvell: Rekordzahlen, aber Aktie fällt",
+      "text": [
+        "Der Chip-Spezialist hat den Umsatz um 52 % auf 3,16 Mrd. Dollar gesteigert und erwartet fürs nächste Quartal rund 3,9 Mrd. Dollar – mehr als Analysten dachten.",
+        "Trotzdem fiel die Aktie nachbörslich um rund 2 %, auf Tradegate heute früh noch deutlich stärker. Sie war vorher um 6 % gestiegen."
+      ],
+      "quellen": [
+        {
+          "name": "wallstreet-online: Marvell hebt Ausblick an",
+          "url": "https://www.wallstreet-online.de/nachricht/21776840-aktie-zahlen-druck-marvell-hebt-ausblick-an-ki-boom-treibt-chipspezialisten"
+        },
+        {
+          "name": "Der Aktionär: DAX-Prognose 2.12.",
+          "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-stabil-buffett-ist-tot-siemens-energy-bayer-sap-mtu-salesforce-nvidia-im-fokus-20458087.html"
+        }
+      ]
+    },
+    {
+      "titel": "Ölpreis springt wegen Straße von Hormus",
+      "text": [
+        "Neue Angriffe auf Schiffe in der Straße von Hormus haben Öl am Dienstag fast 5 % teurer gemacht. Brent schloss bei 94,79 Dollar.",
+        "Teures Öl kann die Inflation antreiben – das ist ein Grund, warum die US-Notenbank die Zinsen wohl erhöht."
+      ],
+      "quellen": [
+        {
+          "name": "Eurasia Business News: US-Markt 1.12.",
+          "url": "https://eurasiabusinessnews.com/2026/12/02/u-s-stock-market-today-december-1-2026-nasdaq-climbs-1-3-oil-price-at-91-gold-at-3654"
+        },
+        {
+          "name": "Reuters (via Business Standard): Asien, Dollar, Renditen",
+          "url": "https://www.business-standard.com/markets/news/asian-stocks-rally-as-kospi-jumps-3-dollar-us-yields-climb-on-fed-bets-126120200117_1.html"
+        }
+      ]
+    },
+    {
+      "titel": "Krypto: Rekord-Abflüsse aus Bitcoin-ETFs, Strategy-Aktie trotzdem fester",
+      "text": [
+        "Aus US-Bitcoin-ETFs sind im November 6,2 Mrd. Dollar abgeflossen – so viel wie noch nie in einem Monat. Allein BlackRocks IBIT verlor 5,24 Mrd. Dollar.",
+        "Die Strategy-Aktie (MicroStrategy) stieg am Dienstag kräftig, obwohl sie seit Montagabend nicht mehr im MSCI-Index ist. Auch Metaplanet ist dort raus."
+      ],
+      "quellen": [
+        {
+          "name": "The Block: Rekord-Abflüsse bei Bitcoin-ETFs",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336"
+        },
+        {
+          "name": "TheStreet: Strategy-Aktie steigt trotz MSCI-Aus",
+          "url": "https://www.thestreet.com/crypto/markets/strategy-stock-jumps-despite-msci-drop-"
+        }
+      ]
+    },
+    {
+      "titel": "Index-Termin: DAX-Überprüfung am Donnerstagabend",
+      "text": [
+        "Die Deutsche Börse prüft am Donnerstag um 22:05 Uhr die Zusammensetzung von DAX, MDAX und Co. Mögliche Auf- und Abstiege werden dann bekannt.",
+        "Solche Änderungen können einzelne Aktien bewegen, weil Indexfonds danach kaufen oder verkaufen müssen."
+      ],
+      "quellen": [
+        {
+          "name": "onvista / dpa-AFX: Wochenvorschau bis 15. Dezember",
+          "url": "https://www.onvista.de/news/2026/12-02-wochenvorschau-termine-bis-15-dezember-2026-0-10-26584436"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "07:00",
+      "titel": "Aurubis Jahreszahlen",
+      "art": "Unternehmenszahlen",
+      "warum": "Kupferkonzern aus dem MDAX."
+    },
+    {
+      "tag": "",
+      "zeit": "07:30",
+      "titel": "Inditex (Zara) 9-Monats-Zahlen",
+      "art": "Unternehmenszahlen",
+      "warum": "Hinweis auf das Weihnachtsgeschäft im Handel."
+    },
+    {
+      "tag": "",
+      "zeit": "11:00",
+      "titel": "Arbeitslosenquote Eurozone (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Prognose 6,5 % – zeigt, wie robust Europas Arbeitsmarkt ist."
+    },
+    {
+      "tag": "",
+      "zeit": "14:15",
+      "titel": "USA: ADP-Arbeitsmarktbericht (November)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Vorbote für den offiziellen Arbeitsmarktbericht am Freitag; Prognose ca. 80.000 neue Stellen."
+    },
+    {
+      "tag": "",
+      "zeit": "16:30",
+      "titel": "USA: Öllagerbestände (EIA)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für den Ölpreis nach dem Sprung am Dienstag."
+    },
+    {
+      "tag": "",
+      "zeit": "nach 22:00",
+      "titel": "Quartalszahlen Salesforce und Snowflake",
+      "art": "Unternehmenszahlen",
+      "wichtig": true,
+      "warum": "Stimmungstest für die schwachen Software-Aktien; Salesforce-Prognose ca. 11,46 Mrd. $ Umsatz."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Do.",
+      "zeit": "10:00",
+      "titel": "Eurozone: Einkaufsmanager Dienste (endgültig)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie es Europas Dienstleistern geht."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "USA: Erstanträge Arbeitslosenhilfe",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wöchentlicher Blick auf den US-Arbeitsmarkt."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "16:00",
+      "titel": "USA: ISM-Dienstleistungsindex (November)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Dienstleister sind der größte Teil der US-Wirtschaft – wichtig vor der Zinsentscheidung."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "22:00",
+      "titel": "Tesla Hauptversammlung",
+      "art": "Unternehmen",
+      "warum": "Kann die Tesla-Aktie bewegen."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "22:05",
+      "titel": "Deutsche Börse: Überprüfung der DAX-Indizes",
+      "art": "Index-Änderung",
+      "wichtig": true,
+      "warum": "Mögliche Auf- und Abstiege in DAX, MDAX, SDAX und TecDAX."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Der Aktionär: DAX-Prognose 2.12.",
+      "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-stabil-buffett-ist-tot-siemens-energy-bayer-sap-mtu-salesforce-nvidia-im-fokus-20458087.html"
+    },
+    {
+      "name": "finanzen.net / dpa-AFX: Tagesvorschau 2. Dezember",
+      "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-termine-am-2-dezember-2026-16097111"
+    },
+    {
+      "name": "aktiencheck: Börsentermine am 2. Dezember",
+      "url": "https://aktiencheck.de/artikel/boersentermine-am-2-dezember-adp-bericht-oellager-und-salesforce-us-rendite"
+    },
+    {
+      "name": "onvista / dpa-AFX: Wochenvorschau bis 15. Dezember",
+      "url": "https://www.onvista.de/news/2026/12-02-wochenvorschau-termine-bis-15-dezember-2026-0-10-26584436"
+    },
+    {
+      "name": "finanzen.at: Asiens Börsen 2.12.",
+      "url": "https://www.finanzen.at/nachrichten/aktien/boerse-aktuell-02-12-2026-1036815759"
+    },
+    {
+      "name": "AP (via WSLS): Asiens Börsen",
+      "url": "https://www.wsls.com/business/2026/12/02/asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/"
+    },
+    {
+      "name": "Reuters (via Business Standard): Asien, Dollar, Renditen",
+      "url": "https://www.business-standard.com/markets/news/asian-stocks-rally-as-kospi-jumps-3-dollar-us-yields-climb-on-fed-bets-126120200117_1.html"
+    },
+    {
+      "name": "US-Schlussbericht 1.12.2026 (The Library)",
+      "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
+    },
+    {
+      "name": "Motley Fool: Stock Market Today, Dec. 1",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+    },
+    {
+      "name": "BigGo Finance: Chipwerte legen zu",
+      "url": "https://finance.biggo.com/news/f7b5bfac-cdfa-4f4b-8f48-5ba9050f183b"
+    },
+    {
+      "name": "ad-hoc-news: VIX schließt bei 19,39",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-at-19-39-as-ai-rally-eases-volatility/70573773"
+    },
+    {
+      "name": "Eurasia Business News: US-Markt 1.12.",
+      "url": "https://eurasiabusinessnews.com/2026/12/02/u-s-stock-market-today-december-1-2026-nasdaq-climbs-1-3-oil-price-at-91-gold-at-3654"
+    },
+    {
+      "name": "wallstreet-online: Marvell hebt Ausblick an",
+      "url": "https://www.wallstreet-online.de/nachricht/21776840-aktie-zahlen-druck-marvell-hebt-ausblick-an-ki-boom-treibt-chipspezialisten"
+    },
+    {
+      "name": "CNBC: Warren Buffett dies at 96",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+    },
+    {
+      "name": "The Block: Rekord-Abflüsse bei Bitcoin-ETFs",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336"
+    },
+    {
+      "name": "TheStreet: Strategy-Aktie steigt trotz MSCI-Aus",
+      "url": "https://www.thestreet.com/crypto/markets/strategy-stock-jumps-despite-msci-drop-"
+    }
+  ]
+}

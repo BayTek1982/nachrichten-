@@ -1,6 +1,11 @@
 {
   "ausgaben": [
     {
+      "datum": "2026-12-02",
+      "datei": "2026-12-02.json",
+      "schlagzeile": "Warren Buffett ist tot – Chipwerte treiben Wall Street, Öl über 94 Dollar, DAX vorbörslich +0,2 %, heute ADP und Salesforce"
+    },
+    {
       "datum": "2026-12-01",
       "datei": "2026-12-01-abend.json",
       "schlagzeile": "DAX startet mit +0,7 % in den Dezember (25.559) – Wall Street legt zu, Nvidia +3 % nach Huang-Anhörung, Öl springt um 4 %, Bitcoin wieder über 60.000 Dollar"
