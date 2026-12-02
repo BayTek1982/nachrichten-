@@ -2,6 +2,11 @@
   "ausgaben": [
     {
       "datum": "2026-12-02",
+      "datei": "2026-12-02-abend.json",
+      "schlagzeile": "DAX springt um fast 1 % auf 25.801 – Airbus +6,4 %, Wall Street geteilt: Dow im Plus, Nvidia unter Druck wegen Kongress-Befragung, Gold und Silber steigen kräftig"
+    },
+    {
+      "datum": "2026-12-02",
       "datei": "2026-12-02.json",
       "schlagzeile": "Warren Buffett ist tot – Chipwerte treiben Wall Street, Öl über 94 Dollar, DAX vorbörslich +0,2 %, heute ADP und Salesforce"
     },

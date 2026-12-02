@@ -1,0 +1,164 @@
+{
+  "datum": "2026-12-02",
+  "typ": "abend",
+  "erstellt": "2026-12-02T20:25:00+01:00",
+  "schlagzeile": "DAX springt um fast 1 % auf 25.801 – Airbus +6,4 %, Wall Street geteilt: Dow im Plus, Nvidia unter Druck wegen Kongress-Befragung, Gold und Silber steigen kräftig",
+  "kurz": [
+    "Der DAX hat seine Erholung fortgesetzt und 0,95 % höher bei 25.801,24 Punkten geschlossen. MDAX +1,1 %, Euro Stoxx 50 +1,2 %.",
+    "Bester DAX-Wert war Airbus mit +6,4 %: Ein Zeitungsbericht macht Hoffnung auf gute Auslieferungszahlen im November. Daimler Truck stieg um 3,2 %.",
+    "Schwächer waren die Rückversicherer Munich Re (−0,8 %) und Hannover Rück (−0,5 %) nach einer skeptischen Studie von Goldman Sachs.",
+    "Die Wall Street ist geteilt (Stand ca. 18:50 Uhr): Dow +0,8 %, S&P 500 +0,2 %, Nasdaq −0,3 %. Nvidia verliert rund 2,5 % – Abgeordnete befragen heute den Chefjuristen der Firma zu Chip-Lieferungen nach China.",
+    "Der US-Arbeitsmarkt kühlt etwas ab: Laut ADP entstanden im November 76.000 neue Stellen, erwartet waren 80.000. Trotzdem rechnet der Markt zu rund 90 % mit einer Zinserhöhung der US-Notenbank am 9. Dezember.",
+    "Öl bleibt teuer, weil es in der Straße von Hormus erneut Angriffe auf Tanker gab. Gold steigt um gut 1 % auf rund 3.675 Dollar, Silber um fast 3 %.",
+    "Bitcoin fällt leicht auf rund 59.400 Dollar. Aus den US-Bitcoin-ETFs fließt seit zehn Handelstagen in Folge Geld ab.",
+    "Heute Abend nach 22 Uhr: Quartalszahlen von Salesforce und Snowflake. Morgen: ISM-Dienstleistungsindex (16 Uhr) und Nvidia-Chef Huang vor dem US-Senat."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        { "name": "DAX", "wert": "25.801,24", "veraenderung": 0.95, "hinweis": "über der 50-Tage-Linie" },
+        { "name": "MDAX", "wert": "30.311,77", "veraenderung": 1.06 },
+        { "name": "Euro Stoxx 50", "wert": "6.210,59", "veraenderung": 1.19 }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (Stand ca. 18:50 Uhr, Handel bis 22 Uhr)",
+      "werte": [
+        { "name": "Dow Jones", "wert": "51.343,21", "veraenderung": 0.8 },
+        { "name": "S&P 500", "wert": "7.419,36", "veraenderung": 0.2 },
+        { "name": "Nasdaq Composite", "wert": "24.732,37", "veraenderung": -0.27 },
+        { "name": "Nvidia", "wert": "ca. 152,80 $", "veraenderung": -2.5, "hinweis": "Kongress-Befragung, China-Exporte" },
+        { "name": "Broadcom", "wert": "ca. 341,90 $", "veraenderung": 0.0, "hinweis": "kaum verändert" },
+        { "name": "AMD", "wert": "zeitweise bis −3 %", "veraenderung": -2.0, "hinweis": "Micron zur Eröffnung −1,2 %" }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe, Devisen & Krypto (Stand Nachmittag/Abend)",
+      "werte": [
+        { "name": "Öl Brent", "wert": "ca. 93–96 $", "veraenderung": 1.2, "hinweis": "je nach Kontrakt; Angriffe auf Tanker" },
+        { "name": "Öl WTI", "wert": "ca. 87,70 $", "veraenderung": 1.7 },
+        { "name": "Gold", "wert": "ca. 3.675 $", "veraenderung": 1.3 },
+        { "name": "Silber", "wert": "ca. 44,50 $", "veraenderung": 2.9 },
+        { "name": "Euro/Dollar", "wert": "ca. 1,084", "veraenderung": -0.2, "hinweis": "Dollar nahe 21-Monats-Hoch" },
+        { "name": "Bitcoin", "wert": "ca. 59.400 $", "veraenderung": -2.0 },
+        { "name": "Ethereum", "wert": "ca. 1.666 $", "veraenderung": 0.3 }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & Angst-Barometer",
+      "werte": [
+        { "name": "Rendite 10 J. USA", "wert": "5,08 %", "veraenderung": 0.6, "umgekehrt": true, "hinweis": "Vortag 5,05 %" },
+        { "name": "VIX", "wert": "ca. 18,6", "veraenderung": -3.5, "umgekehrt": true }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX hat den zweiten Tag in Folge kräftig zugelegt: +0,95 % auf 25.801,24 Punkte. Damit liegt er wieder über seiner 50-Tage-Linie, die als Maß für den mittelfristigen Trend gilt. Händler sagen: Die Sorgen um teure KI-Investitionen treten vorerst in den Hintergrund. Auch andere Börsen in Europa stiegen um rund 1 %.",
+        "Airbus sprang um 6,4 %: Die französische Zeitung La Tribune berichtete, dass die Auslieferungen im November besser ausfallen könnten. Daimler Truck gewann 3,2 %, weil die US-Bank Citigroup die Aktie zu ihren Favoriten für 2027 zählt.",
+        "Munich Re (−0,8 %) und Hannover Rück (−0,5 %) gaben nach: Goldman Sachs erwartet eine lange Phase mit schwachen Preisen im Rückversicherungsgeschäft. Im MDAX stieg Aurubis nach Jahreszahlen um 3,6 %, im SDAX Mutares um 2,5 % (geplanter Börsengang einer Tochterfirma)."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "An der Wall Street gehen die Wege auseinander (Stand ca. 18:50 Uhr): Der Dow Jones steigt um 0,8 % auf 51.343, der S&P 500 um 0,2 %, die Nasdaq fällt um 0,3 %. Am Morgen lag die Nasdaq zeitweise fast 0,8 % im Minus. Gesundheits- und Versorgerwerte sind gefragt, Technikwerte nicht.",
+        "Nvidia verliert rund 2,5 %. Grund sind die Befragungen im US-Kongress zu möglichen Chip-Lieferungen nach China. Auch andere Chipwerte gaben nach, zur Eröffnung etwa AMD (−1,2 %), Micron (−1,2 %), Intel (−3 %) und Marvell (−2,8 %). Marvell hatte zwar gute Zahlen gemeldet, aber die geplante Übernahme von Lumentum für 115 Mrd. Dollar in Aktien macht Anleger skeptisch.",
+        "MongoDB brach um rund 16 % ein, Macy's um 10–13 % – beide trotz guter Zahlen, aber mit enttäuschendem Ausblick. Gewinner: Eli Lilly (+2 bis +3 %) nach höherer Jahresprognose, GitLab (+14 %) und Argenx (+16 %)."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Zinsen & Krypto",
+      "text": [
+        "Öl bleibt teuer: Laut iranischen Revolutionsgarden sind in der Straße von Hormus drei Tanker auf Minen gefahren. Brent kostet je nach Kontrakt etwa 93 bis 96 Dollar, WTI rund 87,70 Dollar.",
+        "Gold steigt um gut 1 % auf rund 3.675 Dollar, Silber um fast 3 % auf rund 44,50 Dollar. Die Rendite 10-jähriger US-Anleihen liegt bei 5,08 %, der Dollar ist stark (Euro ca. 1,084 Dollar).",
+        "Bitcoin rutscht wieder unter 60.000 Dollar (ca. 59.400 Dollar, rund −2 %). Ethereum liegt bei etwa 1.666 Dollar. Die Stimmung im Kryptomarkt ist laut Angst-und-Gier-Index bei „extremer Angst“."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Nvidia unter Druck: Kongress befragt Chefjuristen zu China-Lieferungen",
+      "text": [
+        "Nach Nvidia-Chef Jensen Huang am Dienstag ist heute Nvidias Chefjurist Tim Teter hinter verschlossenen Türen vor mehreren Ausschüssen des US-Repräsentantenhauses befragt worden. Es geht um die Frage, ob Nvidia-Chips über Umwege nach China gelangt sind. Laut Berichten räumte Huang ein, dass einige Chips umgeleitet wurden.",
+        "Morgen soll Huang öffentlich vor dem Bankenausschuss des US-Senats aussagen. Die Nvidia-Aktie verliert heute rund 2,5 %."
+      ],
+      "quellen": [
+        { "name": "AP / BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/" },
+        { "name": "HDFC Sky", "url": "https://hdfcsky.com/news/nasdaq-composite-slips-0-76percent-to-24611-68-as-nvidia-falls-3-31percent-on-capitol-hill-scrutiny-and-ai-trade-retreats" }
+      ]
+    },
+    {
+      "titel": "US-Arbeitsmarkt: ADP etwas schwächer als erwartet",
+      "text": [
+        "Die US-Privatwirtschaft hat im November 76.000 neue Stellen geschaffen (ADP-Bericht). Erwartet waren 80.000. Der Oktober wurde von 86.000 auf 67.000 nach unten korrigiert. Die Löhne stiegen um 3,3 % zum Vorjahr.",
+        "Trotzdem rechnet der Markt zu rund 90 % mit einer Zinserhöhung der US-Notenbank um 0,25 Prozentpunkte am 9. Dezember. Am Freitag kommt der offizielle Arbeitsmarktbericht (erwartet: +93.000 Stellen)."
+      ],
+      "quellen": [
+        { "name": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-02/gold-rallies-toward-3700-silver-surges-us-private-hiring-remains-subdued" },
+        { "name": "The Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/" }
+      ]
+    },
+    {
+      "titel": "Straße von Hormus: Neue Angriffe auf Öltanker",
+      "text": [
+        "Die Angriffe auf Schiffe im Persischen Golf nehmen zu. Laut iranischen Revolutionsgarden sind drei Tanker auf Minen gefahren. Der Ölpreis steigt deshalb weiter, nachdem er schon am Dienstag um rund 4 % zugelegt hatte.",
+        "Die Aktienmärkte in Europa ließen sich davon heute aber nicht bremsen."
+      ],
+      "quellen": [
+        { "name": "HDFC Sky", "url": "https://hdfcsky.com/news/nasdaq-composite-slips-0-76percent-to-24611-68-as-nvidia-falls-3-31percent-on-capitol-hill-scrutiny-and-ai-trade-retreats" },
+        { "name": "dpa-AFX / ARIVA", "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-12228284" }
+      ]
+    },
+    {
+      "titel": "Airbus zieht den DAX hoch",
+      "text": [
+        "Airbus war mit +6,4 % der klare Tagesgewinner im DAX. Ein Bericht der Zeitung La Tribune weckte Hoffnung auf eine positive Überraschung bei den Flugzeug-Auslieferungen im November.",
+        "Damit holte die Aktie einen Teil ihrer Verluste aus den letzten Wochen wieder auf."
+      ],
+      "quellen": [
+        { "name": "dpa-AFX / ARIVA", "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-12228284" }
+      ]
+    },
+    {
+      "titel": "Krypto: Bitcoin-ETFs verlieren seit zehn Tagen Geld",
+      "text": [
+        "Aus den US-Bitcoin-ETFs sind am Dienstag netto rund 314 Mio. Dollar abgeflossen – der zehnte Handelstag in Folge mit Abflüssen. Allein der größte Fonds IBIT verlor rund 398 Mio. Dollar. Im November flossen insgesamt rund 6,2 Mrd. Dollar ab, so viel wie nie in einem Monat.",
+        "Strategy (früher MicroStrategy) ist seit Montagabend nicht mehr in den MSCI-Indizes. Damit sind die erzwungenen Verkäufe durch Indexfonds vorbei; die Aktie war am Dienstag deutlich gestiegen."
+      ],
+      "quellen": [
+        { "name": "Admirals", "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows" }
+      ]
+    }
+  ],
+  "termine": [
+    { "tag": "", "zeit": "22:00", "titel": "Quartalszahlen Salesforce", "art": "Quartalszahlen", "wichtig": true, "warum": "Größter Test für Software- und KI-Firmen. Erwartet: 3,45 $ Gewinn je Aktie, 11,46 Mrd. $ Umsatz. Optionen preisen eine Bewegung von rund 8 % ein." },
+    { "tag": "", "zeit": "22:00", "titel": "Quartalszahlen Snowflake", "art": "Quartalszahlen", "wichtig": true, "warum": "Daten-Cloud und KI – wichtig nach dem Absturz von MongoDB heute. Erwartet: 1,65 Mrd. $ Umsatz." },
+    { "tag": "", "zeit": "22:00", "titel": "Quartalszahlen Five Below, American Eagle, C3.ai", "art": "Quartalszahlen", "warum": "Zeigen, wie die US-Verbraucher vor Weihnachten einkaufen (Five Below, American Eagle) und wie es kleineren KI-Firmen geht (C3.ai)." },
+    { "tag": "", "zeit": "Nacht", "titel": "Asien: Dienstleistungs-Stimmung (PMI) und Handelsbilanz Australien", "art": "Wirtschaftsdaten", "warum": "Zeigt, wie stark die Wirtschaft in Asien läuft." }
+  ],
+  "ausblick": [
+    { "tag": "Do.", "zeit": "10:00", "titel": "Eurozone: Einkaufsmanager Dienstleistungen (endgültig)", "art": "Wirtschaftsdaten", "warum": "Stimmung bei Europas Dienstleistern." },
+    { "tag": "Do.", "zeit": "11:00", "titel": "Eurozone: Erzeugerpreise Oktober", "art": "Wirtschaftsdaten", "warum": "Frühes Signal für die Inflation." },
+    { "tag": "Do.", "zeit": "14:30", "titel": "USA: Erstanträge auf Arbeitslosenhilfe", "art": "Wirtschaftsdaten", "warum": "Weiterer Hinweis auf den Arbeitsmarkt vor dem großen Bericht am Freitag." },
+    { "tag": "Do.", "zeit": "16:00", "titel": "USA: ISM-Dienstleistungsindex November", "art": "Wirtschaftsdaten", "wichtig": true, "warum": "Dienstleistungen sind der größte Teil der US-Wirtschaft – wichtig für die Zinsentscheidung am 9. Dezember." },
+    { "tag": "Do.", "zeit": "", "titel": "Nvidia-Chef Jensen Huang vor dem US-Senat (öffentlich)", "art": "Politik", "wichtig": true, "warum": "Es geht um Chip-Lieferungen nach China – kann Nvidia und den ganzen Chipsektor bewegen." },
+    { "tag": "Do.", "zeit": "", "titel": "Rede von EZB-Präsidentin Lagarde", "art": "Notenbank", "warum": "Hinweise auf den Zinskurs der EZB." },
+    { "tag": "Fr.", "zeit": "14:30", "titel": "US-Arbeitsmarktbericht November", "art": "Wirtschaftsdaten", "wichtig": true, "warum": "Wichtigste Zahl der Woche vor der Fed-Sitzung (erwartet: +93.000 Stellen)." }
+  ],
+  "quellen": [
+    { "name": "dpa-AFX / ARIVA: Aktien Frankfurt Schluss", "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-12228284" },
+    { "name": "The Library (AP): US-Märkte Mittag", "url": "https://thelibraryestate.com/united-states-markets-midday-update-dow-rises-as-nvidia-drag-weighs-on-nasdaq-dec-2-2026/" },
+    { "name": "The Motley Fool: Stock Market Today", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/" },
+    { "name": "HDFC Sky: US Markets Today", "url": "https://hdfcsky.com/news/nasdaq-composite-slips-0-76percent-to-24611-68-as-nvidia-falls-3-31percent-on-capitol-hill-scrutiny-and-ai-trade-retreats" },
+    { "name": "Trading Economics: US-Börse", "url": "https://tradingeconomics.com/united-states/stock-market" },
+    { "name": "AP / BNN Bloomberg", "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/" },
+    { "name": "Kitco: Gold und Silber", "url": "https://www.kitco.com/news/article/2026-12-02/gold-rallies-toward-3700-silver-surges-us-private-hiring-remains-subdued" },
+    { "name": "Admirals: Bitcoin heute", "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows" },
+    { "name": "Investing.com: Zahlen am Mittwoch", "url": "https://ph.investing.com/news/stock-market-news/salesforce-snowflake-donaldson-and-more-set-to-report-earnings-wednesday-93CH-2728932" },
+    { "name": "Unusual Whales: Salesforce-Vorschau", "url": "https://unusualwhales.com/news/salesforce-earnings-preview-implied-move-2026-12-02" }
+  ]
+}
