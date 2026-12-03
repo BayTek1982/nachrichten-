@@ -1,6 +1,11 @@
 {
   "ausgaben": [
     {
+      "datum": "2026-12-03",
+      "datei": "2026-12-03.json",
+      "schlagzeile": "Salesforce stürzt nachbörslich um 10 % ab, Snowflake +8 % – Nvidia −3 %, Dow 7. Plus-Tag in Folge, DAX kaum verändert erwartet, heute Abend DAX-Indexprüfung"
+    },
+    {
       "datum": "2026-12-02",
       "datei": "2026-12-02-abend.json",
       "schlagzeile": "DAX springt um fast 1 % auf 25.801 – Airbus +6,4 %, Wall Street geteilt: Dow im Plus, Nvidia unter Druck wegen Kongress-Befragung, Gold und Silber steigen kräftig"

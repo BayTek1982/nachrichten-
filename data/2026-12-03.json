@@ -1,0 +1,497 @@
+{
+  "datum": "2026-12-03",
+  "typ": "werktag",
+  "erstellt": "2026-12-03T07:55:00+01:00",
+  "schlagzeile": "Salesforce stürzt nachbörslich um 10 % ab, Snowflake +8 % – Nvidia −3 %, Dow 7. Plus-Tag in Folge, DAX kaum verändert erwartet, heute Abend DAX-Indexprüfung",
+  "kurz": [
+    "Die Wall Street war am Mittwoch geteilt: Der Dow Jones stieg um 0,63 % auf 51.257 Punkte – der siebte Plus-Tag in Folge. Der S&P 500 blieb fast unverändert (−0,04 %), der Nasdaq fiel um 0,45 %.",
+    "Chipwerte wurden verkauft: Nvidia fiel um 3 %, der Chip-Index SOX um 2,6 %. Grund: Kritik an Nvidia-Chef Huang wegen Chips, die nach China gelangt sind. Heute muss er vor dem US-Senat aussagen.",
+    "Nach Börsenschluss: Salesforce fällt um rund 10 %, weil der Ausblick schwächer ist als erwartet. Snowflake steigt um rund 8 % dank starkem Wachstum und höherer Jahresprognose.",
+    "Der DAX schloss gestern 0,95 % höher bei 25.801 Punkten, angeführt von Airbus (+6,4 %). Heute wird er kaum verändert erwartet. Asien ist gemischt: Japan und Südkorea im Plus, China leicht im Minus.",
+    "Die Zinsen bleiben hoch: Die Rendite 10-jähriger US-Anleihen liegt bei 5,08 %. Die Märkte rechnen fest mit einer Zinserhöhung der US-Notenbank am 9. Dezember.",
+    "Bitcoin rutscht auf rund 57.000 Dollar, obwohl die Bitcoin-ETFs erstmals seit zehn Tagen wieder Geld bekommen haben. Öl Brent liegt bei knapp 95 Dollar, Gold bei rund 3.650 Dollar.",
+    "Wichtig heute: US-Dienstleister-Index ISM um 16:00 Uhr, die Huang-Anhörung im Senat und um 22:05 Uhr die Entscheidung über Änderungen in DAX, MDAX und SDAX."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Mittwoch)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "51.257,32",
+          "veraenderung": 0.63,
+          "hinweis": "7. Plus-Tag in Folge"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.401,26",
+          "veraenderung": -0.04
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.689,01",
+          "veraenderung": -0.45,
+          "hinweis": "Serie von 3 Plus-Tagen beendet"
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "ca. 27.368",
+          "veraenderung": -0.56,
+          "hinweis": "Veränderung laut QQQ-Fonds"
+        },
+        {
+          "name": "Russell 2000",
+          "wert": "2.781,24",
+          "veraenderung": 0.55
+        },
+        {
+          "name": "Chip-Index SOX",
+          "wert": "9.626,80",
+          "veraenderung": -2.59
+        },
+        {
+          "name": "Nvidia",
+          "wert": "ca. −3 %",
+          "veraenderung": -3.0,
+          "hinweis": "Kritik im Kongress, China-Chips"
+        },
+        {
+          "name": "AMD",
+          "wert": "über −1 %",
+          "veraenderung": -1.0
+        },
+        {
+          "name": "Micron",
+          "wert": "−1,65 %",
+          "veraenderung": -1.65
+        },
+        {
+          "name": "Broadcom",
+          "wert": "−0,44 %",
+          "veraenderung": -0.44
+        },
+        {
+          "name": "Salesforce (nachbörslich)",
+          "wert": "ca. −10 %",
+          "veraenderung": -10.0,
+          "hinweis": "schwacher Ausblick"
+        },
+        {
+          "name": "Snowflake (nachbörslich)",
+          "wert": "ca. +8 %",
+          "veraenderung": 8.0,
+          "hinweis": "Prognose angehoben"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Mi.)",
+          "wert": "25.801,24",
+          "veraenderung": 0.95,
+          "hinweis": "Airbus +6,4 %"
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "ca. 25.800",
+          "veraenderung": 0.0,
+          "hinweis": "kaum verändert erwartet (dpa-AFX)"
+        },
+        {
+          "name": "MDAX (Schluss Mi.)",
+          "wert": "30.311,77",
+          "veraenderung": 1.06
+        },
+        {
+          "name": "Euro Stoxx 50 (Schluss Mi.)",
+          "wert": "6.210,59",
+          "veraenderung": 1.19
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "ca. 61.700",
+          "veraenderung": 1.8,
+          "hinweis": "Stand Handelsverlauf, Chip- und KI-Werte gefragt"
+        },
+        {
+          "name": "Topix",
+          "wert": "3.983,92",
+          "veraenderung": 1.7
+        },
+        {
+          "name": "Kospi",
+          "wert": "5.493,76",
+          "veraenderung": 2.7
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.537,58",
+          "veraenderung": -0.6
+        },
+        {
+          "name": "Shanghai",
+          "wert": "3.657,62",
+          "veraenderung": -0.3
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto (heute früh)",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "ca. 94,70 $",
+          "veraenderung": -0.6,
+          "hinweis": "Mi. +0,6 % (Hormus-Spannungen)"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "ca. 86,60 $",
+          "veraenderung": -0.5,
+          "hinweis": "Mi. +0,7 %"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.650 $",
+          "veraenderung": -0.3,
+          "hinweis": "Mi. +1,4 %"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 45 $",
+          "veraenderung": 1.5,
+          "hinweis": "Mi. +3,5 %"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0820",
+          "veraenderung": -0.2,
+          "hinweis": "tiefster Stand seit April 2023"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 57.000 $",
+          "veraenderung": -2.5,
+          "hinweis": "Angst-Index: „extreme Angst“"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.700 $",
+          "veraenderung": -1.6
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "Rendite 10 J. USA",
+          "wert": "5,08 %",
+          "veraenderung": 0.4,
+          "umgekehrt": true,
+          "hinweis": "2. Tag über 5 %"
+        },
+        {
+          "name": "Rendite 2 J. USA",
+          "wert": "4,87 %",
+          "veraenderung": 0.6,
+          "umgekehrt": true
+        },
+        {
+          "name": "VIX",
+          "wert": "18,38",
+          "veraenderung": -4.57,
+          "umgekehrt": true,
+          "hinweis": "tiefster Stand seit 11. November"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "An der Wall Street wurde umgeschichtet: Anleger verkauften Technologie- und Chipaktien und kauften Standardwerte, Gesundheits- und Versorgeraktien. Der Dow stieg den siebten Tag in Folge – die längste Serie seit Mai 2025. Der S&P 500 blieb praktisch unverändert, der Nasdaq fiel um 0,45 %.",
+        "Chipwerte standen unter Druck: Nvidia −3 %, Applied Materials −4 %, Intel −3 %, Astera Labs −8 %. Nvidia-Chef Huang hatte bei einer langen Befragung im Kongress zugegeben, dass manche Chips nach China gelangt sind. Marvell erholte sich nach einem Minus von 7 % vor Börsenstart und schloss leicht im Plus.",
+        "Weitere Bewegungen: MongoDB −19 %, Macy's −15 %, Ford −6,9 %, Alphabet −2,8 %. Gewinner waren u. a. GitLab +13 %, argenx +16 % (Studienerfolg) und Moderna +5,9 %. Rocket Companies (+3,4 %) kommt am Freitag in den S&P 500."
+      ]
+    },
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX setzte seine Erholung kräftig fort und schloss 0,95 % höher bei 25.801,24 Punkten – über der wichtigen 50-Tage-Linie. Airbus stieg um 6,4 % wegen Hoffnung auf gute Auslieferungszahlen im November. Daimler Truck gewann 3,2 % nach einer Kaufliste der Citigroup.",
+        "Schwächer waren Munich Re (−0,8 %) und Hannover Rück (−0,5 %) nach einer kritischen Studie von Goldman Sachs. Für heute erwartet dpa-AFX einen kaum veränderten Start."
+      ]
+    },
+    {
+      "titel": "Asien",
+      "text": [
+        "In Japan und Südkorea stiegen die Kurse kräftig, getragen von Chip- und KI-Werten wie SoftBank. Der Kospi legte rund 2,7 % zu, der Topix 1,7 %.",
+        "In China ging es leicht abwärts: Hang Seng −0,6 %, Shanghai −0,3 %, obwohl die Stimmung bei Chinas Dienstleistern besser war als erwartet."
+      ]
+    },
+    {
+      "titel": "Zinsen, Rohstoffe & Krypto",
+      "text": [
+        "Die Rendite 10-jähriger US-Anleihen stieg auf 5,08 %. Die Märkte rechnen zu rund 90 % mit einer Zinserhöhung um 0,25 Prozentpunkte am 9. Dezember. Der ADP-Arbeitsmarktbericht war mit +76.000 Stellen etwas schwächer als erwartet. Der Dollar ist so stark wie seit März 2025 nicht mehr, der Euro fiel auf rund 1,082 Dollar.",
+        "Öl bleibt teuer wegen Angriffen und Minen in der Straße von Hormus: Brent knapp 95 Dollar, WTI rund 86,60 Dollar. Gold und Silber stiegen gestern deutlich (Gold +1,4 %, Silber +3,5 %).",
+        "Bitcoin fiel heute früh auf rund 56.400 bis 58.700 Dollar (je nach Quelle). Der Krypto-Angst-Index steht bei 11 („extreme Angst“). Ethereum liegt bei rund 1.700 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Salesforce enttäuscht mit Ausblick – Snowflake überzeugt",
+      "text": [
+        "Salesforce hat im Quartal mehr verdient und umgesetzt als erwartet (Umsatz 11,63 Mrd. Dollar, +13 %). Der Ausblick für das nächste Quartal liegt aber unter den Erwartungen. Die Aktie fiel nachbörslich um rund 10 %.",
+        "Snowflake steigerte den Produktumsatz um 45 % auf 1,68 Mrd. Dollar und hob die Jahresprognose an. Dazu kommt eine größere Partnerschaft mit Microsoft. Die Aktie stieg nachbörslich um rund 8 %.",
+        "Ebenfalls nach Börsenschluss: C3.ai −18 % (Prognose zurückgezogen), Netskope +12 %, Five Below +7 %, American Eagle −10 %."
+      ],
+      "quellen": [
+        {
+          "name": "KuCoin News (Tide Research)",
+          "url": "https://www.kucoin.com/news/flash/us-markets-mixed-on-dec-2-dow-hits-7-day-high-nvda-falls-3-salesforce-plummets-10-after-hours"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/the-nightcap-december-2-2026"
+        },
+        {
+          "name": "techi.com",
+          "url": "https://www.techi.com/salesforce-snowflake-q3-results-after-hours-forecast-informatica-product-revenue/"
+        }
+      ]
+    },
+    {
+      "titel": "Nvidia unter Druck – Huang heute vor dem US-Senat",
+      "text": [
+        "Nvidia verlor 3 % und rund 119 Mrd. Dollar Börsenwert. Nvidia-Chef Jensen Huang wurde im Kongress lange befragt und räumte ein, dass einige Chips nach China gelangt sind. Ein Abgeordneter warf ihm vor, wegzuschauen.",
+        "Heute sagt Huang öffentlich vor dem Bankenausschuss des US-Senats aus. Das kann Chipwerte weltweit bewegen."
+      ],
+      "quellen": [
+        {
+          "name": "KuCoin News (Tide Research)",
+          "url": "https://www.kucoin.com/news/flash/us-markets-mixed-on-dec-2-dow-hits-7-day-high-nvda-falls-3-salesforce-plummets-10-after-hours"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+        }
+      ]
+    },
+    {
+      "titel": "DAX-Indexprüfung heute Abend – Rocket kommt in den S&P 500",
+      "text": [
+        "Heute um 22:05 Uhr gibt die Börse bekannt, welche Firmen in DAX, MDAX, SDAX und TecDAX auf- oder absteigen. Solche Änderungen können die betroffenen Aktien morgen stark bewegen.",
+        "In den USA wird Rocket Companies vor Börsenstart am Freitag in den S&P 500 aufgenommen und ersetzt Bio-Techne, das von Merck übernommen wird."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/boerse-heute-asien-fest-oel-steigt-den-dritten-tag-dax-umbau-am-abend-das-morgen"
+        },
+        {
+          "name": "finanzen.net Tagesvorschau",
+          "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-termine-am-3-dezember-2026-16099288"
+        },
+        {
+          "name": "KuCoin News (Tide Research)",
+          "url": "https://www.kucoin.com/news/flash/us-markets-mixed-on-dec-2-dow-hits-7-day-high-nvda-falls-3-salesforce-plummets-10-after-hours"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin fällt trotz ETF-Zuflüssen",
+      "text": [
+        "Die US-Bitcoin-ETFs haben am Dienstag erstmals nach zehn Tagen mit Abflüssen wieder Geld bekommen: rund 190 Mio. Dollar. In den zehn Tagen davor flossen rund 4,2 Mrd. Dollar ab – vor allem aus dem Fonds IBIT von Blackrock.",
+        "Trotzdem fiel Bitcoin unter 59.000 Dollar. Große Anleger („Wale“) sollen in einer Woche rund 40.000 Bitcoin verkauft haben. Zu Strategy (MicroStrategy), Metaplanet und Coinbase gab es keine neuen wichtigen Meldungen."
+      ],
+      "quellen": [
+        {
+          "name": "crypto.news",
+          "url": "https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/"
+        },
+        {
+          "name": "Bitfinex Alpha",
+          "url": "https://blog.bitfinex.com/bitfinex-alpha/bitcoins-range-holds-ahead-of-two-major-tests/"
+        }
+      ]
+    },
+    {
+      "titel": "US-Notenbank: Zinserhöhung gilt als sicher",
+      "text": [
+        "Der private Arbeitsmarktbericht ADP zeigte im November nur +76.000 neue Stellen (erwartet 80.000). Trotzdem rechnen die Märkte zu rund 90 % mit einer Zinserhöhung der US-Notenbank am 9. Dezember.",
+        "Die Rendite 10-jähriger US-Anleihen liegt den zweiten Tag über 5 %. Wichtig wird der offizielle Arbeitsmarktbericht am Freitag um 14:30 Uhr."
+      ],
+      "quellen": [
+        {
+          "name": "KuCoin News (Tide Research)",
+          "url": "https://www.kucoin.com/news/flash/us-markets-mixed-on-dec-2-dow-hits-7-day-high-nvda-falls-3-salesforce-plummets-10-after-hours"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "09:00",
+      "titel": "VDMA: Auftragseingang Maschinenbau (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie es der deutschen Industrie geht."
+    },
+    {
+      "tag": "",
+      "zeit": "09:55",
+      "titel": "Deutschland: Einkaufsmanager Dienste (endgültig)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Stimmung bei deutschen Dienstleistern; erste Schätzung 54,0."
+    },
+    {
+      "tag": "",
+      "zeit": "10:00",
+      "titel": "Eurozone: Einkaufsmanager Dienste (endgültig)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie es Europas Dienstleistern geht; erste Schätzung 51,2."
+    },
+    {
+      "tag": "",
+      "zeit": "11:00",
+      "titel": "Eurozone: Erzeugerpreise (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Hinweis auf kommende Inflation – erwartet +12,6 % zum Vorjahr."
+    },
+    {
+      "tag": "",
+      "zeit": "14:30",
+      "titel": "USA: Erstanträge Arbeitslosenhilfe",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wöchentlicher Blick auf den US-Arbeitsmarkt; erwartet ca. 195.000."
+    },
+    {
+      "tag": "",
+      "zeit": "16:00",
+      "titel": "USA: ISM-Index Dienstleister (November)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Wichtiger Stimmungswert für die größte Branche der USA; erwartet ca. 54,5."
+    },
+    {
+      "tag": "",
+      "zeit": "16:00",
+      "titel": "USA: Auftragseingang Industrie (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt die Nachfrage nach US-Industriegütern."
+    },
+    {
+      "tag": "",
+      "zeit": "tagsüber",
+      "titel": "Nvidia-Chef Huang vor dem US-Senat",
+      "art": "Politik",
+      "wichtig": true,
+      "warum": "Aussagen zu China-Exporten können Chipaktien stark bewegen."
+    },
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "Tesla: Hauptversammlung",
+      "art": "Unternehmen",
+      "warum": "Mögliche Aussagen zu Robotaxis, KI-Chips und Strategie."
+    },
+    {
+      "tag": "",
+      "zeit": "22:05",
+      "titel": "Deutsche Börse: Überprüfung von DAX, MDAX, SDAX, TecDAX",
+      "art": "Index-Änderungen",
+      "wichtig": true,
+      "warum": "Auf- und Absteiger können morgen stark schwanken."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Fr.",
+      "zeit": "vor US-Börsenstart",
+      "titel": "Rocket Companies wird in den S&P 500 aufgenommen",
+      "art": "Index-Änderungen",
+      "warum": "Ersetzt Bio-Techne; Indexfonds müssen umschichten."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "10:00",
+      "titel": "Bitcoin-Optionen: großer Verfall",
+      "art": "Krypto",
+      "warum": "Kann kurzfristig für Schwankungen beim Bitcoin sorgen (Abrechnung 09:00 Uhr)."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "14:30",
+      "titel": "USA: Arbeitsmarktbericht November",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Wichtigste Zahl der Woche – erwartet rund 86.000 bis 93.000 neue Stellen. Entscheidend für die Zinserhöhung am 9. Dezember."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "KuCoin News (Tide Research)",
+      "url": "https://www.kucoin.com/news/flash/us-markets-mixed-on-dec-2-dow-hits-7-day-high-nvda-falls-3-salesforce-plummets-10-after-hours"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+      "name": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/the-nightcap-december-2-2026"
+    },
+    {
+      "name": "StockTitan",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+    },
+    {
+      "name": "dpa-AFX via ARIVA.DE",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-setzt-erholung-12228284"
+    },
+    {
+      "name": "aktiencheck.de",
+      "url": "https://aktiencheck.de/artikel/boerse-heute-asien-fest-oel-steigt-den-dritten-tag-dax-umbau-am-abend-das-morgen"
+    },
+    {
+      "name": "finanzen.ch Morning Briefing",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/morning-briefing-deutschland-europa-1036819914"
+    },
+    {
+      "name": "finanzen.net Tagesvorschau",
+      "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-termine-am-3-dezember-2026-16099288"
+    },
+    {
+      "name": "The Library (Japan-Märkte)",
+      "url": "https://thelibraryestate.com/japan-markets-mid-afternoon-update-ai-and-chip-buying-push-nikkei-toward-a-1-8-gain-dec-3-2026/"
+    },
+    {
+      "name": "crypto.news",
+      "url": "https://crypto.news/why-bitcoin-price-down-today-etf-inflows-whale-selling/"
+    },
+    {
+      "name": "Bitfinex Alpha",
+      "url": "https://blog.bitfinex.com/bitfinex-alpha/bitcoins-range-holds-ahead-of-two-major-tests/"
+    },
+    {
+      "name": "FinScans",
+      "url": "https://finscans.com/news/2026/12/03/oil-prices-slip-to-8660-and-9472-amidst-strait-of-hormuz"
+    },
+    {
+      "name": "Goodreturns",
+      "url": "https://www.goodreturns.in/news/gold-silver-rate-today-3-12-2026-live-updates-spot-gold-silver-price-mcx-gold-24k-22k-18k-gold-rate-1551145.html"
+    },
+    {
+      "name": "techi.com",
+      "url": "https://www.techi.com/salesforce-snowflake-q3-results-after-hours-forecast-informatica-product-revenue/"
+    }
+  ]
+}
