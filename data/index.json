@@ -2,6 +2,11 @@
   "ausgaben": [
     {
       "datum": "2026-12-03",
+      "datei": "2026-12-03-abend.json",
+      "schlagzeile": "Bitcoin stürzt um über 10 % auf ein Zwei-Jahres-Tief – NSA warnt vor geknackter Verschlüsselung, Cybersicherheits-Aktien springen zweistellig, DAX kaum verändert bei 25.813"
+    },
+    {
+      "datum": "2026-12-03",
       "datei": "2026-12-03.json",
       "schlagzeile": "Salesforce stürzt nachbörslich um 10 % ab, Snowflake +8 % – Nvidia −3 %, Dow 7. Plus-Tag in Folge, DAX kaum verändert erwartet, heute Abend DAX-Indexprüfung"
     },

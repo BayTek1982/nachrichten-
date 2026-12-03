@@ -1,0 +1,133 @@
+{
+  "datum": "2026-12-03",
+  "typ": "abend",
+  "erstellt": "2026-12-03T20:25:00+01:00",
+  "schlagzeile": "Bitcoin stürzt um über 10 % auf ein Zwei-Jahres-Tief – NSA warnt vor geknackter Verschlüsselung, Cybersicherheits-Aktien springen zweistellig, DAX kaum verändert bei 25.813",
+  "kurz": [
+    "Der DAX hat seine Erholung nicht fortgesetzt und schloss fast unverändert bei 25.812,68 Punkten (+0,04 %). MDAX +0,4 %, Euro Stoxx 50 +0,2 %.",
+    "Bester DAX-Wert war Infineon (+4,7 %), dazu Daimler Truck (+3,5 %) dank sehr starker Lkw-Aufträge in Nordamerika. Verlierer: Deutsche Börse (−3,5 %), Deutsche Bank (−2,5 %) und Commerzbank (−1,5 %).",
+    "Das große Thema: Die US-Behörde NSA fordert einen schnellen Wechsel auf stärkere Verschlüsselung. Große KI- und Tech-Firmen unterstützen das. Anleger fürchten, dass KI die Sicherheit von Bitcoin & Co. schwächen könnte.",
+    "Bitcoin fiel zeitweise unter 51.000 Dollar – der tiefste Stand seit August 2024. Strategy (MicroStrategy) verlor rund 14 %, Coinbase rund 8 %.",
+    "Aktien von Cybersicherheits-Firmen wie Palo Alto, CrowdStrike, Cloudflare und Zscaler stiegen um 10 bis 16 %. In Deutschland sprang Secunet um gut 15 %.",
+    "Die Wall Street ist geteilt (Stand ca. 19:35 Uhr): Dow −0,3 %, S&P 500 −0,1 %, Nasdaq +0,1 %. Nvidia −1,6 %: Chef Jensen Huang räumte vor dem US-Senat ein, dass Chips nach China geschmuggelt wurden.",
+    "Die US-Wirtschaft zeigt sich stark: Der Dienstleister-Index ISM stieg auf 55,8 (erwartet 54,5), die Erstanträge auf Arbeitslosenhilfe fielen auf 181.000 – so wenig wie seit 1969 nicht mehr. Eine Zinserhöhung am 9. Dezember gilt als fast sicher.",
+    "Gold steigt um fast 3 % auf rund 3.780 Dollar, Silber um gut 3 %. Heute Abend um 22:05 Uhr kommen die Änderungen bei DAX, MDAX und SDAX, morgen um 14:30 Uhr der US-Arbeitsmarktbericht."
+  ],
+  "kennzahlen": [
+    { "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)", "werte": [
+      { "name": "DAX", "wert": "25.812,68", "veraenderung": 0.04, "hinweis": "Gewinne vom Vormittag fast ganz abgegeben" },
+      { "name": "MDAX", "wert": "30.435,73", "veraenderung": 0.41 },
+      { "name": "TecDAX", "wert": "3.973", "veraenderung": 0.6 },
+      { "name": "SDAX", "wert": "17.800", "veraenderung": 0.9, "hinweis": "Secunet +15,4 %" },
+      { "name": "Euro Stoxx 50", "wert": "6.221,01", "veraenderung": 0.17 },
+      { "name": "Infineon", "wert": "+4,7 %", "veraenderung": 4.7, "hinweis": "Technologiewerte gefragt" },
+      { "name": "Daimler Truck", "wert": "+3,5 %", "veraenderung": 3.5, "hinweis": "starke Lkw-Aufträge in Nordamerika" },
+      { "name": "Deutsche Börse", "wert": "−3,5 %", "veraenderung": -3.5, "hinweis": "schwächster DAX-Wert" },
+      { "name": "Deutsche Bank", "wert": "−2,5 %", "veraenderung": -2.5, "hinweis": "Sorge um Cyber-Risiken bei Banken" }
+    ]},
+    { "gruppe": "US-Börsen (Stand ca. 19:35 Uhr, Handel bis 22 Uhr)", "werte": [
+      { "name": "Dow Jones", "wert": "51.100,20", "veraenderung": -0.31, "hinweis": "Serie von 7 Plus-Tagen in Gefahr" },
+      { "name": "S&P 500", "wert": "7.393,67", "veraenderung": -0.10 },
+      { "name": "Nasdaq Composite", "wert": "24.710,12", "veraenderung": 0.09 },
+      { "name": "Nvidia", "wert": "149,34 $", "veraenderung": -1.57, "hinweis": "Huang vor dem US-Senat" },
+      { "name": "Palo Alto Networks", "wert": "ca. +15 %", "veraenderung": 15.0, "hinweis": "Cybersicherheit gefragt" },
+      { "name": "CrowdStrike", "wert": "ca. +12 %", "veraenderung": 12.0, "hinweis": "Stand Vormittag" },
+      { "name": "Salesforce", "wert": "ca. −9 %", "veraenderung": -9.0, "hinweis": "schwacher Ausblick" },
+      { "name": "Strategy (MicroStrategy)", "wert": "ca. −14 %", "veraenderung": -14.0, "hinweis": "52-Wochen-Tief, Bitcoin-Absturz" },
+      { "name": "Coinbase", "wert": "ca. −8 %", "veraenderung": -8.0 }
+    ]},
+    { "gruppe": "Rohstoffe & Krypto", "werte": [
+      { "name": "Öl Brent", "wert": "ca. 94,20 $", "veraenderung": -1.2, "hinweis": "Stand ca. 18 Uhr; Angriffe in der Straße von Hormus" },
+      { "name": "Öl WTI", "wert": "ca. 86–88 $", "veraenderung": null, "hinweis": "Quellen widersprüchlich" },
+      { "name": "Gold", "wert": "ca. 3.783 $", "veraenderung": 2.81, "hinweis": "Stand US-Mittag" },
+      { "name": "Silber", "wert": "ca. 46,00 $", "veraenderung": 3.66, "hinweis": "Stand ca. 15 Uhr" },
+      { "name": "Euro/Dollar", "wert": "1,0819", "veraenderung": -0.2, "hinweis": "Dollar nahe 21-Monats-Hoch" },
+      { "name": "Bitcoin", "wert": "ca. 51.950 $", "veraenderung": -12.45, "hinweis": "Stand ca. 19:35 Uhr; Tief bei 50.855 $" },
+      { "name": "Ethereum", "wert": "ca. 1.500 $", "veraenderung": null, "hinweis": "genauer Stand nicht verfügbar" }
+    ]},
+    { "gruppe": "Zinsen & VIX", "werte": [
+      { "name": "Rendite 10 J. USA", "wert": "5,08 %", "veraenderung": null, "umgekehrt": true, "hinweis": "weiter über 5 %" },
+      { "name": "VIX", "wert": "18,73", "veraenderung": 1.9, "umgekehrt": true, "hinweis": "Stand ca. 19:35 Uhr" }
+    ]}
+  ],
+  "maerkte": [
+    { "titel": "Deutschland & Europa", "text": [
+      "Der DAX startete freundlich, gab die Gewinne aber im Verlauf ab. Am Nachmittag stützten gute US-Daten, am Ende stand ein Mini-Plus von 0,04 % auf 25.812,68 Punkte. Viele Anleger warten auf den US-Arbeitsmarktbericht am Freitag und die US-Zinsentscheidung nächste Woche.",
+      "Gefragt waren Technologie- und Industriewerte: Infineon +4,7 %, Daimler Truck +3,5 % (fast dreimal so viele Aufträge für schwere Lkw in Nordamerika wie vor einem Jahr), Vonovia +1,2 %.",
+      "Banken litten unter der Sorge, dass KI-Angriffe auf Verschlüsselung auch Finanzgeschäfte treffen könnten: Deutsche Bank −2,5 %, Commerzbank −1,5 %. Bei der Commerzbank kommt dazu, dass UniCredit dem ganzen Vorstand das Vertrauen entziehen will. Deutsche Börse war mit −3,5 % Schlusslicht.",
+      "Unter den kleineren Werten sprang Secunet um 15,4 % (Cybersicherheit), Jenoptik stieg nach neuen Zielen für 2030 um 3,9 %, OHB um 4,3 % nach Berichten über Bundeswehr-Milliarden für den Weltraum."
+    ]},
+    { "titel": "USA", "text": [
+      "Die Wall Street ist geteilt (Stand ca. 19:35 Uhr): Dow −0,3 % auf 51.100, S&P 500 −0,1 %, Nasdaq +0,1 %. Große Tech-Werte wie Apple, Microsoft und Meta lagen am Mittag 1 bis 2 % im Minus.",
+      "Gewinner sind Cybersicherheits-Firmen: Palo Alto, CrowdStrike, Cloudflare, Zscaler und Fortinet stiegen zeitweise um mehr als 10 %. Anleger schichten von klassischer Software in Sicherheits-Software um.",
+      "Chipwerte: Nvidia verliert rund 1,6 % (zeitweise −3 %). AMD und Broadcom schwankten zwischen Plus und Minus. Salesforce fällt nach dem schwachen Ausblick um rund 9 %, C3.ai bricht nach gestrichenen Langfristzielen deutlich ein."
+    ]},
+    { "titel": "Krypto, Rohstoffe & Zinsen", "text": [
+      "Bitcoin erlebt einen der schwersten Tage des Jahres: zeitweise −13 % auf unter 51.000 Dollar, der tiefste Stand seit August 2024. Auch Ethereum, XRP und Solana fallen stark. Firmen mit viel Bitcoin wie Strategy (−14 %) und Coinbase (−8 %) werden mitgerissen.",
+      "Gold profitiert als sicherer Hafen und steigt um fast 3 % auf rund 3.780 Dollar, Silber um gut 3 % auf rund 46 Dollar. Öl Brent liegt bei rund 94 Dollar – die Lage in der Straße von Hormus bleibt angespannt.",
+      "Die Rendite 10-jähriger US-Anleihen bleibt bei rund 5,08 %. Der Euro kostet 1,082 Dollar, der Dollar ist so stark wie seit fast zwei Jahren nicht."
+    ]}
+  ],
+  "nachrichten": [
+    { "titel": "NSA-Warnung zur Verschlüsselung löst Krypto-Absturz aus", "text": [
+      "Die US-Behörde NSA hat Betreiber sensibler Systeme aufgefordert, „sofort“ auf neue, besonders sichere Verschlüsselung umzusteigen. KI-Firmen hätten von „jüngsten Entdeckungen“ berichtet. Amazon, Anthropic, Apple, Google, Microsoft, OpenAI und andere unterstützen die Warnung.",
+      "Anleger fürchten, dass die Technik hinter Bitcoin angreifbar werden könnte. Bitcoin fiel um über 10 % auf ein Zwei-Jahres-Tief, Aktien von Cybersicherheits-Firmen stiegen dagegen stark."
+    ], "quellen": [
+      { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html" },
+      { "name": "Euronews", "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography" },
+      { "name": "crypto.news", "url": "https://crypto.news/bitcoin-price-50000-selloff-december-3/" }
+    ]},
+    { "titel": "Strategy (MicroStrategy) auf 52-Wochen-Tief", "text": [
+      "Die Strategy-Aktie fiel um rund 14 % auf etwa 72 Dollar. Neben dem Bitcoin-Absturz belastet, dass Strategy Ende November aus dem MSCI-USA-Index entfernt wurde. JPMorgan schätzt mögliche Abflüsse aus Indexfonds auf bis zu 2,8 Mrd. Dollar.",
+      "Bei den Bitcoin-ETFs floss am Mittwoch erstmals seit zehn Tagen wieder Geld zu (rund 190 Mio. Dollar). Im November gab es dagegen Rekord-Abflüsse von 6,2 Mrd. Dollar."
+    ], "quellen": [
+      { "name": "Finexus", "url": "https://api.finexus.net/api/news/earnings/132370/html" },
+      { "name": "crypto.news", "url": "https://crypto.news/bitcoin-price-50000-selloff-december-3/" }
+    ]},
+    { "titel": "Nvidia-Chef Huang vor dem US-Senat", "text": [
+      "Jensen Huang räumte vor dem Bankenausschuss des Senats ein, dass Nvidia-Chips nach China geschmuggelt wurden. Nvidia habe aber nicht wissentlich an solche Kunden verkauft. Die Firma hat neue Kontrollstellen für Exporte geschaffen.",
+      "Die Nvidia-Aktie verlor zeitweise rund 3 % und lag am Abend etwa 1,6 % im Minus."
+    ], "quellen": [
+      { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html" }
+    ]},
+    { "titel": "Starke US-Daten: Zinserhöhung am 9. Dezember fast sicher", "text": [
+      "Der ISM-Index für US-Dienstleister stieg im November auf 55,8 Punkte (erwartet 54,5) – der höchste Wert seit Februar. Die Erstanträge auf Arbeitslosenhilfe fielen auf 181.000 (erwartet 195.000), so wenig wie seit 1969 nicht mehr. Die Industrieaufträge stiegen im Oktober um 1,0 % (erwartet +0,4 %).",
+      "Die Märkte sehen jetzt eine Wahrscheinlichkeit von rund 95 % für eine Zinserhöhung der US-Notenbank um 0,25 Prozentpunkte am 9. Dezember."
+    ], "quellen": [
+      { "name": "FatTail", "url": "https://fattail.ai/ism-services-pmi-november-2026-jobless-claims-dec-9-hike/" },
+      { "name": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-03/gold-surges-above-3750-silver-rallies-us-jobless-claims-fall-kitco-am" }
+    ]},
+    { "titel": "Europa: Erzeugerpreise höher, Commerzbank unter Druck", "text": [
+      "Die Erzeugerpreise in der Eurozone stiegen stärker als erwartet, die Einkaufsmanager-Werte aus Spanien und Italien waren schwächer als erwartet.",
+      "UniCredit bereitet bei der Commerzbank einen Antrag vor, dem gesamten Vorstand auf einer außerordentlichen Hauptversammlung das Vertrauen zu entziehen."
+    ], "quellen": [
+      { "name": "finanzen.net (dpa-AFX)", "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-erholung-stockt-cybersicherheit-im-fokus-16101045" },
+      { "name": "finanzen.at (Dow Jones)", "url": "https://www.finanzen.at/nachrichten/aktien/xetra-schluss-dax-konsolidiert-vortagesaufschlage-1036821979" }
+    ]}
+  ],
+  "termine": [
+    { "tag": "", "zeit": "22:00", "titel": "Ende des US-Handels", "art": "Börse", "warum": "Zeigt, ob der Dow seine Serie von sieben Plus-Tagen verliert." },
+    { "tag": "", "zeit": "nach 22:00", "titel": "DocuSign: Quartalszahlen", "art": "Unternehmen", "warum": "Nach dem Salesforce-Absturz ein weiterer Test für Software-Firmen (Telefonkonferenz 23:00 Uhr)." },
+    { "tag": "", "zeit": "22:00", "titel": "Tesla: Hauptversammlung in Austin", "art": "Unternehmen", "warum": "Berichte über Gespräche zu einer Fusion mit SpaceX – mögliche Aussagen dazu." },
+    { "tag": "", "zeit": "22:05", "titel": "Deutsche Börse: Überprüfung von DAX, MDAX, SDAX, TecDAX", "art": "Index-Änderungen", "wichtig": true, "warum": "Auf- und Absteiger können morgen stark schwanken." },
+    { "tag": "", "zeit": "Nacht", "titel": "Bitcoin und Krypto im Blick", "art": "Krypto", "wichtig": true, "warum": "Nach dem Absturz unter 51.000 Dollar bleibt die Lage nervös; Krypto handelt rund um die Uhr." },
+    { "tag": "", "zeit": "ganztags", "titel": "US-Notenbanker schweigen", "art": "Notenbank", "warum": "Vor dem Zinsentscheid am 9. Dezember gilt die Schweigephase – keine Reden." }
+  ],
+  "ausblick": [
+    { "tag": "Fr.", "zeit": "vor US-Börsenstart", "titel": "Rocket Companies kommt in den S&P 500", "art": "Index-Änderungen", "warum": "Ersetzt Bio-Techne; Indexfonds müssen umschichten." },
+    { "tag": "Fr.", "zeit": "09:00", "titel": "Großer Verfall von Bitcoin-Optionen", "art": "Krypto", "warum": "Kann nach dem Absturz für zusätzliche Schwankungen sorgen." },
+    { "tag": "Fr.", "zeit": "09:00", "titel": "Erster Handelstag nach der DAX-Indexprüfung", "art": "Index-Änderungen", "warum": "Auf- und Absteiger reagieren auf die Entscheidung vom Vorabend." },
+    { "tag": "Fr.", "zeit": "14:30", "titel": "USA: Arbeitsmarktbericht November", "art": "Wirtschaftsdaten", "wichtig": true, "warum": "Wichtigste Zahl der Woche – entscheidet mit über die Zinserhöhung am 9. Dezember." }
+  ],
+  "quellen": [
+    { "name": "finanzen.net – Aktien Frankfurt Schluss", "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-erholung-stockt-cybersicherheit-im-fokus-16101045" },
+    { "name": "finanzen.at – XETRA SCHLUSS", "url": "https://www.finanzen.at/nachrichten/aktien/xetra-schluss-dax-konsolidiert-vortagesaufschlage-1036821979" },
+    { "name": "Yahoo Finance – Live-Ticker", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html" },
+    { "name": "Yahoo Finance – Bitcoin", "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html" },
+    { "name": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/" },
+    { "name": "Kitco", "url": "https://www.kitco.com/news/article/2026-12-03/gold-surges-above-3750-silver-rallies-us-jobless-claims-fall-kitco-am" },
+    { "name": "FatTail", "url": "https://fattail.ai/ism-services-pmi-november-2026-jobless-claims-dec-9-hike/" },
+    { "name": "crypto.news", "url": "https://crypto.news/bitcoin-price-50000-selloff-december-3/" },
+    { "name": "DocuSign", "url": "https://www.docusign.com/company/news-center/docusign-to-announce-third-quarter-fiscal-2027-financial-results-on-december-3-2026" }
+  ]
+}
