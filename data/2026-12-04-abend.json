@@ -1,0 +1,137 @@
+{
+  "datum": "2026-12-04",
+  "typ": "abend",
+  "erstellt": "2026-12-04T20:25:00+01:00",
+  "schlagzeile": "KI-Ausverkauf an der Wall Street: Nvidia −9 %, Nasdaq −2 % – schwacher US-Arbeitsmarkt (−6.000 Stellen), DAX trotzdem +0,4 % auf 25.917",
+  "kurz": [
+    "Der DAX hat die Woche mit einem Plus beendet: Schluss bei 25.917,05 Punkten (+0,40 %). Auf Wochensicht sind es fast 2 % – die zweite Gewinnwoche in Folge. MDAX +0,36 %, der Euro Stoxx 50 fiel dagegen um 0,31 %.",
+    "Bester DAX-Wert war Rheinmetall (+4,6 %) nach einem Bundeswehr-Auftrag für Übungsmunition. Verlierer: Hochtief (−3,3 %), Siemens Energy (−2,5 %) und Infineon (−1,7 %).",
+    "Der US-Arbeitsmarktbericht war überraschend schwach: Im November gingen 6.000 Stellen verloren, erwartet waren rund 90.000 neue. Die Arbeitslosenquote sank aber auf 4,0 %. Das dämpft die Sorge vor vielen weiteren Zinserhöhungen.",
+    "An der Wall Street gibt es einen starken Ausverkauf bei KI- und Chipwerten (Stand 17:45 Uhr): Nasdaq −2,1 %, S&P 500 −1,2 %, Dow Jones nur −0,2 %.",
+    "Nvidia fiel um rund 9 %: Laut einem Bericht wird die Firma ihren Quartalsbericht an die Börsenaufsicht (10-Q) verspätet einreichen. Dazu kommt ein Bericht des Wall Street Journal, dass OpenAI seine Umsatzziele verfehlt.",
+    "Auch AMD (ca. −10 %), Broadcom (ca. −9 %), Oracle (ca. −8,5 %) und Micron (ca. −6 %) gaben deutlich nach. Der Chip-Index SOX fiel um 5,7 %.",
+    "Bitcoin bleibt unter Druck und fiel kurz auf rund 50.000 Dollar. Aus den Bitcoin-ETFs flossen am Donnerstag 716 Millionen Dollar ab. Metaplanet erwägt, bis zu 15 % seiner Bitcoins zu verkaufen.",
+    "Nächste Woche ist sehr wichtig: Am Mittwoch (9.12.) entscheidet die US-Notenbank Fed – eine Zinserhöhung gilt als fast sicher. Am Montag kommen deutsche Auftragseingänge und der Sentix-Index."
+  ],
+  "kennzahlen": [
+    { "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)", "werte": [
+      { "name": "DAX", "wert": "25.917,05", "veraenderung": 0.40, "hinweis": "Woche fast +2 %" },
+      { "name": "MDAX", "wert": "30.545,04", "veraenderung": 0.36 },
+      { "name": "TecDAX", "wert": "3.997", "veraenderung": 0.6 },
+      { "name": "SDAX", "wert": "17.899", "veraenderung": 0.6 },
+      { "name": "Euro Stoxx 50", "wert": "6.201,54", "veraenderung": -0.31 },
+      { "name": "Rheinmetall", "wert": "+4,6 %", "veraenderung": 4.6, "hinweis": "Bundeswehr-Auftrag" },
+      { "name": "Hochtief", "wert": "−3,3 %", "veraenderung": -3.3, "hinweis": "schwächster DAX-Wert" },
+      { "name": "Siemens Energy", "wert": "−2,5 %", "veraenderung": -2.5, "hinweis": "KI-Sorgen" },
+      { "name": "Infineon", "wert": "−1,7 %", "veraenderung": -1.7, "hinweis": "Deutsche Bank senkt Kursziele für Chipwerte" }
+    ]},
+    { "gruppe": "US-Börsen (Stand ca. 17:45 Uhr, Handel bis 22 Uhr)", "werte": [
+      { "name": "Dow Jones", "wert": "51.031,97", "veraenderung": -0.24 },
+      { "name": "S&P 500", "wert": "7.320,17", "veraenderung": -1.16 },
+      { "name": "Nasdaq Composite", "wert": "24.251,36", "veraenderung": -2.11 },
+      { "name": "Nvidia", "wert": "ca. −9 %", "veraenderung": -8.9, "hinweis": "Quartalsbericht verspätet" },
+      { "name": "AMD", "wert": "ca. −10 %", "veraenderung": -9.8, "hinweis": "Stand ca. 17 Uhr" },
+      { "name": "Broadcom", "wert": "ca. −9 %", "veraenderung": -8.9, "hinweis": "Stand ca. 17 Uhr" },
+      { "name": "Micron", "wert": "ca. −6 %", "veraenderung": -6.3, "hinweis": "Stand ca. 17 Uhr" },
+      { "name": "Oracle", "wert": "ca. −8,5 %", "veraenderung": -8.5, "hinweis": "Tief seit über 3 Jahren" },
+      { "name": "SentinelOne", "wert": "ca. +16 %", "veraenderung": 16.3, "hinweis": "starke Zahlen, Ausblick erhöht" }
+    ]},
+    { "gruppe": "Rohstoffe & Krypto", "werte": [
+      { "name": "Öl Brent", "wert": "ca. 92,10 $", "veraenderung": -0.9, "hinweis": "Stand Vormittag; Woche fast −5 %" },
+      { "name": "Öl WTI", "wert": "ca. 82,30 $", "veraenderung": -2.5, "hinweis": "Stand Nachmittag" },
+      { "name": "Gold", "wert": "ca. 3.765 $", "veraenderung": 0.8, "hinweis": "Stand ca. 17:30 Uhr; schwankend" },
+      { "name": "Silber", "wert": "ca. 45,36 $", "veraenderung": -1.2, "hinweis": "Stand ca. 15 Uhr" },
+      { "name": "Euro/Dollar", "wert": "1,0840", "veraenderung": 0.2, "hinweis": "Stand ca. 17:30 Uhr" },
+      { "name": "Bitcoin", "wert": "ca. 51.000 $", "veraenderung": -3.5, "hinweis": "Tagestief rund 50.000 $" },
+      { "name": "Ethereum", "wert": "ca. 1.550 $", "veraenderung": -5.4, "hinweis": "Stand Nachmittag" }
+    ]},
+    { "gruppe": "Zinsen & VIX", "werte": [
+      { "name": "Rendite 10 J. USA", "wert": "ca. 5,05 %", "veraenderung": null, "umgekehrt": true, "hinweis": "zwischen 5,04 und 5,08 %" },
+      { "name": "VIX", "wert": "19,59", "veraenderung": 6.13, "umgekehrt": true, "hinweis": "Angst-Barometer steigt" }
+    ]}
+  ],
+  "maerkte": [
+    { "titel": "Deutschland & Europa", "text": [
+      "Der DAX startete schwächer (Tief 25.683 Punkte), drehte aber ins Plus und schloss bei 25.917,05 Punkten (+0,40 %). Die schwachen US-Jobdaten nahmen den Anlegern etwas Zinsangst. Seit Jahresanfang liegt der DAX rund 5,8 % im Plus.",
+      "Rüstungswerte waren gefragt: Rheinmetall stieg um 4,6 %. Unter Druck standen Technik- und KI-Werte wie Siemens Energy und Infineon, weil die Deutsche Bank viele Kursziele für Chipwerte senkte. Im MDAX fielen Aixtron, Suss Microtec, Jenoptik und Siltronic um bis zu 4,7 %.",
+      "Außerhalb der großen Indizes sprang Singulus um 25 % – die Deutsche Bank sieht großes Potenzial wegen eines Auftrags von SpaceX für Solarzellen-Technik. Zalando fiel um 1,7 %, weil die Deutsche Bank ihre Kaufempfehlung strich."
+    ]},
+    { "titel": "USA", "text": [
+      "An der Wall Street werden KI- und Chipaktien massiv verkauft. Stand 17:45 Uhr: Nasdaq −2,11 % auf 24.251 Punkte, S&P 500 −1,16 %, Dow Jones nur −0,24 %, weil Gesundheits- und Konsumwerte stabil sind.",
+      "Nvidia fiel um rund 9 % und verlor damit über 280 Milliarden Dollar an Börsenwert. Ein Journalist berichtete, dass Nvidia seinen Quartalsbericht an die Börsenaufsicht verspätet einreichen wird. Dazu kommt Kritik von Abgeordneten nach der Senats-Anhörung von Chef Jensen Huang am Donnerstag.",
+      "Belastet hat auch ein Bericht des Wall Street Journal: OpenAI liege bei einem Jahresumsatz von rund 50 Milliarden Dollar und damit etwa 20 % unter dem eigenen Ziel; der Börsengang 2027 verzögere sich. Das trifft Firmen, die stark an KI-Ausgaben hängen: Oracle, CoreWeave, Nebius, AMD und Broadcom.",
+      "Gewinner gab es bei Software-Firmen mit guten Zahlen: SentinelOne (+16 %), Docusign (+17 %) und PagerDuty (+16 %) erhöhten ihre Ausblicke. Trotz des Minus heute steuern die großen US-Indizes auf die zweite Plus-Woche in Folge zu."
+    ]},
+    { "titel": "Rohstoffe, Krypto & Zinsen", "text": [
+      "Öl wird billiger: Brent rund 92 Dollar, WTI rund 82 Dollar. Grund sind höhere Lagerbestände in den USA. Auf Wochensicht verliert Brent fast 5 %, trotz neuer Spannungen in der Straße von Hormus.",
+      "Gold schwankt um 3.720 bis 3.780 Dollar, Silber gibt leicht nach (rund 45,40 Dollar). Der Euro steigt leicht auf 1,084 Dollar.",
+      "Bitcoin fiel in der Nacht kurz auf rund 50.000 Dollar und steht bei etwa 51.000 Dollar. Der Angst-Index für Krypto (Fear & Greed) steht bei extrem niedrigen 6 von 100. Ethereum notiert bei rund 1.550 Dollar.",
+      "Die Rendite der 10-jährigen US-Anleihen liegt weiter über 5 %. Der VIX steigt auf rund 19,6."
+    ]}
+  ],
+  "nachrichten": [
+    { "titel": "US-Arbeitsmarkt überraschend schwach", "text": [
+      "Im November gingen in den USA 6.000 Stellen verloren. Erwartet waren rund 86.000 bis 90.000 neue Jobs. Die Vormonate wurden zusammen um 78.000 nach unten korrigiert.",
+      "Die Arbeitslosenquote sank aber auf 4,0 % (erwartet 4,1 %). Die Löhne stiegen um 0,2 % zum Vormonat (erwartet 0,3 %), 3,0 % zum Vorjahr. Eine Zinserhöhung der Fed am 9. Dezember gilt trotzdem als fast sicher; Anleger rechnen aber mit weniger weiteren Erhöhungen 2027."
+    ], "quellen": [
+      { "name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html" },
+      { "name": "ad-hoc-news (dpa-AFX)", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-40-prozent-hoeher-us-jobdaten-daempfen-zinsangst/70642387" }
+    ]},
+    { "titel": "Nvidia: Quartalsbericht kommt offenbar zu spät", "text": [
+      "Nvidia wird laut einem Bericht des Nachrichtendienstes Semafor seinen Pflichtbericht (10-Q) an die US-Börsenaufsicht verspätet einreichen. Einen Grund nannte das Unternehmen bisher nicht.",
+      "Die Aktie fiel um rund 9 %. Viele Anleger sind verunsichert, weil Chef Jensen Huang schon am Donnerstag im US-Senat wegen Chip-Schmuggel nach China unter Druck stand."
+    ], "quellen": [
+      { "name": "Reuters (via Lufkin Daily News)", "url": "https://lufkindailynews.com/news_reuters/business/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters/article_c97cc8db-f421-59c4-9c62-cee0e1dd0853.html" },
+      { "name": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/12/04/there-is-no-situation-or-explanation-that-will-make-this-look-good-or-normal-says-futurums-daniel-newman-nvidia-just-tumbled-8-on-another-filing-delay/" }
+    ]},
+    { "titel": "OpenAI verfehlt laut WSJ seine Umsatzziele", "text": [
+      "Laut Wall Street Journal lag OpenAI Ende November bei einem Jahresumsatz von rund 50 Milliarden Dollar – seit zwei Monaten kaum Wachstum und etwa 20 % unter dem eigenen Quartalsziel. Der für 2027 geplante Börsengang verzögert sich.",
+      "Das löste neue Sorgen aus, ob sich die riesigen KI-Investitionen lohnen. Oracle fiel auf ein Mehr-als-Drei-Jahres-Tief. Anthropic, das im Dezember in den Nasdaq-100 aufgenommen wird, verlor rund 2,5 %."
+    ], "quellen": [
+      { "name": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/" },
+      { "name": "Stocktitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026" }
+    ]},
+    { "titel": "Krypto: Bitcoin-ETFs mit großen Abflüssen, Metaplanet erwägt Verkäufe", "text": [
+      "Aus den US-Bitcoin-ETFs flossen am Donnerstag 716 Millionen Dollar ab – der schlechteste Tag seit Mai. Allein der ETF von BlackRock (IBIT) verlor 420 Millionen. Aus den Ethereum-ETFs flossen 155 Millionen Dollar ab.",
+      "Die japanische Firma Metaplanet öffnet die Tür, bis zu 15 % ihrer Bitcoins zu verkaufen, und gibt ihr Ziel von 100.000 Bitcoin bis Jahresende auf. Strategy (MicroStrategy) hatte am Donnerstag 15,5 % verloren, Coinbase 9,9 %."
+    ], "quellen": [
+      { "name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147" },
+      { "name": "Admirals", "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-4-december-2026" }
+    ]},
+    { "titel": "Index-Änderungen im SDAX und MDAX", "text": [
+      "Gerresheimer und Adesso kehren in den SDAX zurück, Medios und Energiekontor steigen aus. Im MDAX ersetzt Befesa die Firma Suss Microtec. Die Änderungen gelten ab dem 21. Dezember."
+    ], "quellen": [
+      { "name": "ARIVA.DE (dpa-AFX)", "url": "https://www.ariva.de/news/wdh-roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231200" }
+    ]}
+  ],
+  "termine": [
+    { "tag": "", "zeit": "22:00", "titel": "Wall-Street-Schluss zum Wochenende", "art": "Börse", "wichtig": true, "warum": "Zeigt, ob sich Nvidia und die Chipwerte bis zum Schluss erholen oder weiter fallen." },
+    { "tag": "", "zeit": "22:00", "titel": "Keine wichtigen Quartalszahlen nach US-Börsenschluss", "art": "Unternehmen", "warum": "Heute Abend stehen keine großen Firmen mit Zahlen an." },
+    { "tag": "Sa./So.", "zeit": "", "titel": "Krypto-Handel läuft am Wochenende weiter", "art": "Krypto", "warum": "Bitcoin steht nahe der Marke von 50.000 Dollar – große Schwankungen sind möglich." },
+    { "tag": "Mo.", "zeit": "06:00", "titel": "Japan: Frühindikator (Oktober)", "art": "Wirtschaftsdaten", "warum": "Erster Hinweis auf die Stimmung in Asien zum Wochenstart." }
+  ],
+  "ausblick": [
+    { "tag": "Mo.", "zeit": "07:00", "titel": "TKMS und Stabilus: Jahreszahlen", "art": "Unternehmen", "warum": "TKMS (Marine-Schiffbau) ist ein Rüstungswert – nach dem Plus bei Rheinmetall im Fokus." },
+    { "tag": "Mo.", "zeit": "08:00", "titel": "Deutschland: Auftragseingang der Industrie (Oktober)", "art": "Wirtschaftsdaten", "wichtig": true, "warum": "Zeigt, ob sich die deutsche Industrie erholt." },
+    { "tag": "Mo.", "zeit": "10:30", "titel": "Sentix-Konjunkturindex (Dezember)", "art": "Wirtschaftsdaten", "warum": "Stimmung der Anleger in der Eurozone." },
+    { "tag": "Mo.", "zeit": "11:00", "titel": "Eurozone: Wirtschaftswachstum 3. Quartal (3. Schätzung)", "art": "Wirtschaftsdaten", "warum": "Bestätigt, wie stark Europas Wirtschaft gewachsen ist." },
+    { "tag": "Mo.", "zeit": "15:00", "titel": "Eli Lilly: Investorentag", "art": "Unternehmen", "warum": "Wichtiger Pharmawert, neue Ziele möglich." },
+    { "tag": "Mo.", "zeit": "17:45", "titel": "Airbus: Auslieferungen und Aufträge (November)", "art": "Unternehmen", "warum": "Zeigt, ob Airbus sein Jahresziel schafft." },
+    { "tag": "Mi.", "zeit": "20:00", "titel": "US-Notenbank Fed: Zinsentscheid", "art": "Notenbank", "wichtig": true, "warum": "Eine Zinserhöhung um 0,25 Prozentpunkte gilt als fast sicher – wichtig ist der Ausblick für 2027." },
+    { "tag": "Mi.", "zeit": "nach 22:00", "titel": "Broadcom: Quartalszahlen", "art": "Unternehmen", "wichtig": true, "warum": "Nach dem KI-Ausverkauf ein wichtiger Test für Chipwerte." },
+    { "tag": "Do.", "zeit": "14:30", "titel": "USA: Verbraucherpreise (November)", "art": "Wirtschaftsdaten", "wichtig": true, "warum": "Zeigt, wie stark die Inflation in den USA ist." }
+  ],
+  "quellen": [
+    { "name": "ARIVA.DE – Aktien Frankfurt Schluss", "url": "https://www.ariva.de/news/wdh-roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231200" },
+    { "name": "finanzen.at – Xetra-Schluss", "url": "https://www.finanzen.at/nachrichten/aktien/xetra-schluss-dax-legt-zum-wochenausklang-zu-schwacher-us-arbeitsmarktbericht-1036825517" },
+    { "name": "ad-hoc-news – DAX schließt 0,40 % höher", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-40-prozent-hoeher-us-jobdaten-daempfen-zinsangst/70642387" },
+    { "name": "Reuters – Wall St slides", "url": "https://lufkindailynews.com/news_reuters/business/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters/article_c97cc8db-f421-59c4-9c62-cee0e1dd0853.html" },
+    { "name": "Yahoo Finance – Live-Blog", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html" },
+    { "name": "Motley Fool – Midday", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/" },
+    { "name": "Stocktitan – Live", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026" },
+    { "name": "Kitco – Gold und Silber", "url": "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report" },
+    { "name": "Reuters – Ölpreise (via LB.ua)", "url": "https://en.lb.ua/news/2026/12/04/52758_reuters_oil_prices_extend_losses.html" },
+    { "name": "The Block – Bitcoin-ETFs", "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147" },
+    { "name": "finanzen.net – Termine am 7. Dezember", "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-termine-am-7-dezember-2026-16103194" }
+  ]
+}

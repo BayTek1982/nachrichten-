@@ -2,6 +2,11 @@
   "ausgaben": [
     {
       "datum": "2026-12-04",
+      "datei": "2026-12-04-abend.json",
+      "schlagzeile": "KI-Ausverkauf an der Wall Street: Nvidia −9 %, Nasdaq −2 % – schwacher US-Arbeitsmarkt (−6.000 Stellen), DAX trotzdem +0,4 % auf 25.917"
+    },
+    {
+      "datum": "2026-12-04",
       "datei": "2026-12-04.json",
       "schlagzeile": "Heute US-Arbeitsmarktbericht – Bitcoin auf Zwei-Jahres-Tief bei rund 51.600 $, Chip-Index SOX +3,9 %, Asien deutlich im Minus, DAX kaum verändert erwartet"
     },
