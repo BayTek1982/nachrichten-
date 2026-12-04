@@ -1,6 +1,11 @@
 {
   "ausgaben": [
     {
+      "datum": "2026-12-04",
+      "datei": "2026-12-04.json",
+      "schlagzeile": "Heute US-Arbeitsmarktbericht – Bitcoin auf Zwei-Jahres-Tief bei rund 51.600 $, Chip-Index SOX +3,9 %, Asien deutlich im Minus, DAX kaum verändert erwartet"
+    },
+    {
       "datum": "2026-12-03",
       "datei": "2026-12-03-abend.json",
       "schlagzeile": "Bitcoin stürzt um über 10 % auf ein Zwei-Jahres-Tief – NSA warnt vor geknackter Verschlüsselung, Cybersicherheits-Aktien springen zweistellig, DAX kaum verändert bei 25.813"

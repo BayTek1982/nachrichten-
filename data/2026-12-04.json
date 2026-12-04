@@ -1,0 +1,500 @@
+{
+  "datum": "2026-12-04",
+  "typ": "werktag",
+  "erstellt": "2026-12-04T07:50:00+01:00",
+  "schlagzeile": "Heute US-Arbeitsmarktbericht – Bitcoin auf Zwei-Jahres-Tief bei rund 51.600 $, Chip-Index SOX +3,9 %, Asien deutlich im Minus, DAX kaum verändert erwartet",
+  "kurz": [
+    "Die Wall Street schloss am Donnerstag gemischt: S&P 500 +0,06 % auf 7.405,98 Punkte, Nasdaq +0,34 % auf 24.773,02. Der Dow Jones fiel um 0,20 % auf 51.156,87 – seine Serie von sieben Plus-Tagen ist vorbei.",
+    "Chipwerte drehten stark ins Plus: Der Chip-Index SOX stieg um 3,9 % und liegt wieder über 10.000 Punkten. AMD +7,1 %, Micron +5,8 %. Nur Nvidia fiel um 0,8 %, weil Chef Jensen Huang vor dem US-Senat zugab, dass Chips nach China gelangt sein könnten.",
+    "Große Gewinner waren Cybersicherheits-Aktien (Palo Alto +14 %, CrowdStrike +13,5 %). Grund ist die Warnung von US-Behörden, dass KI und Quantencomputer manche Verschlüsselung gefährden könnten.",
+    "Diese Sorge trifft Krypto hart: Bitcoin fiel unter 51.000 Dollar und steht heute früh bei rund 51.600 Dollar – der tiefste Stand seit August 2024. Strategy (MicroStrategy) verlor 15,5 %, Coinbase 9,9 %.",
+    "Asien ist heute schwach: Nikkei −2,1 %, Kospi −3,1 %, Hongkong und Shanghai je −0,6 %. Der DAX schloss gestern fast unverändert bei 25.812,68 Punkten und wird heute kaum verändert erwartet (IG: 25.777).",
+    "Bei der DAX-Indexprüfung gab es keine Änderung im DAX – Lufthansa bleibt draußen. Befesa steigt in den MDAX auf, Süss Microtec muss in den SDAX.",
+    "Das wichtigste Ereignis heute: der US-Arbeitsmarktbericht um 14:30 Uhr. Erwartet werden rund 86.000 neue Stellen. Die Zahl entscheidet mit über die erwartete Zinserhöhung der US-Notenbank am 9. Dezember."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Donnerstag)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "51.156,87",
+          "veraenderung": -0.2,
+          "hinweis": "Serie von 7 Plus-Tagen beendet"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.405,98",
+          "veraenderung": 0.06
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.773,02",
+          "veraenderung": 0.34
+        },
+        {
+          "name": "Russell 2000",
+          "wert": "2.778,70",
+          "veraenderung": -0.09
+        },
+        {
+          "name": "Chip-Index SOX",
+          "wert": "10.002,29",
+          "veraenderung": 3.9,
+          "hinweis": "29 von 30 Werten im Plus"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "150,57 $",
+          "veraenderung": -0.8,
+          "hinweis": "zeitweise −3,7 %, Senats-Anhörung"
+        },
+        {
+          "name": "AMD",
+          "wert": "490,43 $",
+          "veraenderung": 7.1
+        },
+        {
+          "name": "Micron",
+          "wert": "761,10 $",
+          "veraenderung": 5.8,
+          "hinweis": "Kaufempfehlung von Goldman Sachs"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "ca. +1 %",
+          "veraenderung": 1.0
+        },
+        {
+          "name": "Palo Alto Networks",
+          "wert": "+14,2 %",
+          "veraenderung": 14.2,
+          "hinweis": "Cybersicherheit gefragt"
+        },
+        {
+          "name": "SentinelOne (nachbörslich)",
+          "wert": "ca. +14 %",
+          "veraenderung": 13.8,
+          "hinweis": "Prognose angehoben"
+        },
+        {
+          "name": "UiPath (nachbörslich)",
+          "wert": "ca. −12 %",
+          "veraenderung": -12.4,
+          "hinweis": "vorsichtiger Ausblick"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Do.)",
+          "wert": "25.812,68",
+          "veraenderung": 0.04,
+          "hinweis": "Infineon +4,7 %"
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "ca. 25.777",
+          "veraenderung": 0.1,
+          "hinweis": "IG-Indikation, kaum verändert erwartet"
+        },
+        {
+          "name": "MDAX (Schluss Do.)",
+          "wert": "30.435,73",
+          "veraenderung": 0.41
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "60.343,09",
+          "veraenderung": -2.1,
+          "hinweis": "Stand Nachmittag, SoftBank −7,8 %"
+        },
+        {
+          "name": "Kospi",
+          "wert": "5.348,38",
+          "veraenderung": -3.1
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.400,08",
+          "veraenderung": -0.6
+        },
+        {
+          "name": "Shanghai",
+          "wert": "3.641,17",
+          "veraenderung": -0.6
+        },
+        {
+          "name": "ASX 200 (Australien)",
+          "wert": "9.164,00",
+          "veraenderung": 0.5
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto (heute früh)",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "ca. 92,06 $",
+          "veraenderung": -1.0,
+          "hinweis": "Do. −2,5 %"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "ca. 83,56 $",
+          "veraenderung": -0.9,
+          "hinweis": "Do. −3,0 %"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.700 $",
+          "veraenderung": -1.0,
+          "hinweis": "Do. rund +2,4 %"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 44 $",
+          "veraenderung": -2.0
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0812",
+          "veraenderung": -0.06
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 51.600 $",
+          "veraenderung": -9.0,
+          "hinweis": "tiefster Stand seit Aug. 2024"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.600 $",
+          "veraenderung": -6.0,
+          "hinweis": "Veränderung geschätzt"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "Rendite 10 J. USA",
+          "wert": "5,08 %",
+          "veraenderung": 0.2,
+          "umgekehrt": true,
+          "hinweis": "3. Tag über 5 %"
+        },
+        {
+          "name": "Rendite 30 J. USA",
+          "wert": "5,42 %",
+          "veraenderung": 0.1,
+          "umgekehrt": true
+        },
+        {
+          "name": "VIX",
+          "wert": "ca. 18,5",
+          "veraenderung": 0.4,
+          "umgekehrt": true
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Ein Tag mit vielen Schwankungen: Der S&P 500 lag morgens 0,8 % im Minus, drehte dann ins Plus und schloss knapp höher. Der Nasdaq machte ein frühes Minus von 0,7 % wett. Der Dow beendete seine längste Gewinnserie seit Mai 2025.",
+        "Die US-Wirtschaft bleibt stark: Nur 181.000 Erstanträge auf Arbeitslosenhilfe (erwartet 195.000) und ein Dienstleister-Index ISM von 55,8. Das spricht für eine weitere Zinserhöhung am 9. Dezember.",
+        "Verlierer: C3.ai brach um 34 % ein, weil die Firma ihre Prognose zurückzog. DexCom fiel um 16 % wegen geplanter Änderungen bei der US-Krankenversicherung Medicare."
+      ]
+    },
+    {
+      "titel": "Chips und Technik",
+      "text": [
+        "Anleger kauften breit Chipwerte, aber nicht Nvidia: AMD +7,1 %, Micron +5,8 %, Marvell und Intel je rund +4 %, Broadcom rund +1 %. Nvidia schloss 0,8 % tiefer nach der Anhörung von Jensen Huang zu Chip-Exporten nach China.",
+        "Die Warnung vor Gefahren für Verschlüsselung trieb Sicherheits- und Quantenwerte: Palo Alto +14,2 %, Zscaler +14,3 %, CrowdStrike +13,5 %, Cloudflare +13,2 %, IBM +8,7 %, IonQ +20 %. Die Behörden betonten aber, es gebe keine sofortige, breite Bedrohung.",
+        "Nach Börsenschluss: SentinelOne steigt um rund 14 % und PagerDuty um rund 12 % dank höherer Prognosen. Guidewire und UiPath fallen jeweils um rund 12 %. F5 senkte seine Gewinnprognose."
+      ]
+    },
+    {
+      "titel": "Deutschland und Asien",
+      "text": [
+        "Der DAX trat gestern auf der Stelle (+0,04 % auf 25.812,68). Infineon gewann 4,7 %. Für heute wird ein ruhiger Start erwartet. Der DAX ist auf Kurs für die zweite Plus-Woche in Folge – Mitte November lag er noch bei 24.698 Punkten.",
+        "In Asien wurde heute verkauft: In Japan fiel der Nikkei um 2,1 %, SoftBank um fast 8 %. Grund war unter anderem ein Bericht, dass der Umsatz von OpenAI unter dem eigenen Ziel liegt. Auch Korea (−3,1 %) und Taiwan (−2,1 %) gaben nach. Nur Australien lag im Plus."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Krypto und Zinsen",
+      "text": [
+        "Öl wird billiger: Brent rund 92 Dollar, WTI rund 83,60 Dollar. Gold war gestern mit rund 3.770 Dollar stark gefragt und gibt heute früh auf rund 3.700 Dollar nach. Silber fällt auf rund 44 Dollar.",
+        "Bitcoin fiel innerhalb von 24 Stunden um rund 14 % und berührte 50.855 Dollar. Dabei wurden Wetten von 1,67 Milliarden Dollar zwangsweise aufgelöst. Ethereum liegt bei rund 1.600 Dollar.",
+        "Die Rendite 10-jähriger US-Anleihen liegt bei 5,08 %. Der Dollar ist stark: Der Euro kostet nur 1,0812 Dollar, der Yen ist mit über 160 je Dollar sehr schwach."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Bitcoin auf Zwei-Jahres-Tief – Strategy und Coinbase brechen ein",
+      "text": [
+        "Nach der Warnung von US-Behörden (NSA, CISA) vor Gefahren für Verschlüsselung durch KI und Quantencomputer fiel Bitcoin zeitweise auf 50.855 Dollar – über 58 % unter dem Rekord von Oktober 2025.",
+        "Strategy (MicroStrategy) verlor 15,5 %. Bitcoin liegt damit fast 30 % unter dem durchschnittlichen Kaufpreis der Firma. Coinbase fiel um 9,9 %, Circle um 9,5 %, der Bitcoin-ETF IBIT um 12 %.",
+        "Bei den US-Bitcoin-ETFs gab es zuletzt gemischte Ströme: Abflüsse am 30. November (−424 Mio. $) und 1. Dezember (−314 Mio. $), dann Zuflüsse am 2. Dezember (+190 Mio. $). Zu Metaplanet gab es keine neuen Meldungen."
+      ],
+      "quellen": [
+        {
+          "name": "NewsBTC – Bitcoin unter 51.000 $",
+          "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-quantum-leverage"
+        },
+        {
+          "name": "StockTitan – Börse am 3. Dezember",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
+        },
+        {
+          "name": "AP – Asien und Bitcoin",
+          "url": "https://www.news4jax.com/business/2026/12/04/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/"
+        }
+      ]
+    },
+    {
+      "titel": "DAX-Indexprüfung: keine Änderung im DAX, Befesa steigt in den MDAX auf",
+      "text": [
+        "Im DAX bleibt alles gleich – Lufthansa hat den Aufstieg erneut verpasst. Im Dezember gelten nur die strengen Schnell-Regeln.",
+        "Befesa steigt vom SDAX in den MDAX auf und ersetzt Süss Microtec. Im SDAX kommen Gerresheimer und Adesso zurück, Energiekontor und Medios müssen gehen. Gültig ab 21. Dezember."
+      ],
+      "quellen": [
+        {
+          "name": "Handelsblatt – Indexprüfung",
+          "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-befesa-verdraengt-suss-aus-dem-mdax-keine-aenderungen-im-dax/100274933.html"
+        },
+        {
+          "name": "it-boltwise – Befesa in den MDAX",
+          "url": "https://www.it-boltwise.de/befesa-ersetzt-suess-microtec-umstieg-von-sdax-nach-mdax-zum-21-dezember.html"
+        }
+      ]
+    },
+    {
+      "titel": "Chipwerte erholen sich – Nvidia bleibt unter Druck",
+      "text": [
+        "Der Chip-Index SOX sprang um 3,9 % auf 10.002 Punkte. AMD und Micron legten kräftig zu.",
+        "Nvidia-Chef Jensen Huang räumte vor dem US-Senat ein, dass Nvidia-Chips über Umwege nach China gelangt sein könnten. Die Aktie schloss 0,8 % tiefer."
+      ],
+      "quellen": [
+        {
+          "name": "BigGo Finance – Chipwerte",
+          "url": "https://finance.biggo.com/news/ad282b12-df20-453a-9a8e-aa82358cffa4"
+        },
+        {
+          "name": "TradingKey – SOX über 10.000",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262334017-chip-stocks-rally-sox-reclaims-10000-sandisk-and-anthropic-jump-tradingkey"
+        }
+      ]
+    },
+    {
+      "titel": "Starke US-Daten – Zinserhöhung nächste Woche erwartet",
+      "text": [
+        "Die Erstanträge auf Arbeitslosenhilfe fielen auf 181.000, den tiefsten Stand seit 57 Jahren. Der Dienstleister-Index ISM stieg auf 55,8.",
+        "Die Märkte rechnen damit, dass die US-Notenbank am 9. Dezember die Zinsen erhöht. Heute um 14:30 Uhr folgt der Arbeitsmarktbericht für November."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck – Börsentermine Freitag",
+          "url": "https://aktiencheck.de/artikel/boersentermine-am-freitag-us-jobdaten-oecd-ausblick-einzelhandel-der-dax-klebt"
+        },
+        {
+          "name": "Saxo – Asia Market Quick Take",
+          "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--4-december-2026-04122026"
+        },
+        {
+          "name": "Motley Fool – Börse am 3. Dezember",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+        }
+      ]
+    },
+    {
+      "titel": "Nachbörsliche Zahlen: SentinelOne und PagerDuty steigen, UiPath und Guidewire fallen",
+      "text": [
+        "SentinelOne meldete 22 % mehr Umsatz und hob die Jahresprognose an – Aktie nachbörslich rund +14 %. PagerDuty +12 %.",
+        "UiPath fällt um rund 12 % wegen eines vorsichtigen Ausblicks, Guidewire ebenfalls um rund 12 %. F5 senkte seine Gewinnprognose für das Geschäftsjahr."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan – Börse am 3. Dezember",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
+        },
+        {
+          "name": "Saxo – Asia Market Quick Take",
+          "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--4-december-2026-04122026"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "08:45",
+      "titel": "Frankreich: Industrieproduktion Oktober",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erwartet +0,2 % – zeigt, wie es der Industrie in Europa geht."
+    },
+    {
+      "tag": "",
+      "zeit": "09:00",
+      "titel": "Erster Handelstag nach der DAX-Indexprüfung",
+      "art": "Index-Änderungen",
+      "warum": "Befesa, Süss Microtec, Gerresheimer und Adesso dürften auf die Entscheidung reagieren."
+    },
+    {
+      "tag": "",
+      "zeit": "09:00",
+      "titel": "Großer Verfall von Bitcoin-Optionen",
+      "art": "Krypto",
+      "warum": "Kann nach dem Absturz für zusätzliche Schwankungen sorgen."
+    },
+    {
+      "tag": "",
+      "zeit": "11:00",
+      "titel": "Eurozone: Einzelhandelsumsätze Oktober",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erwartet +0,4 % nach −0,7 % – zeigt, ob die Verbraucher wieder mehr kaufen."
+    },
+    {
+      "tag": "",
+      "zeit": "11:00",
+      "titel": "OECD: Wirtschaftsausblick",
+      "art": "Konjunktur",
+      "warum": "Neue Wachstumsprognosen für die großen Länder."
+    },
+    {
+      "tag": "",
+      "zeit": "vor US-Börsenstart",
+      "titel": "Rocket Companies kommt in den S&P 500",
+      "art": "Index-Änderungen",
+      "warum": "Ersetzt Bio-Techne; Indexfonds müssen umschichten."
+    },
+    {
+      "tag": "",
+      "zeit": "14:30",
+      "titel": "USA: Arbeitsmarktbericht November",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Wichtigste Zahl der Woche: erwartet +86.000 Stellen, Arbeitslosenquote 4,1 %. Entscheidet mit über die Zinserhöhung am 9. Dezember."
+    },
+    {
+      "tag": "",
+      "zeit": "16:00",
+      "titel": "USA: Verbraucherstimmung Uni Michigan (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erwartet 52,5 – enthält auch die Inflationserwartungen der Verbraucher."
+    },
+    {
+      "tag": "",
+      "zeit": "16:30",
+      "titel": "Bundesbank-Präsident Nagel spricht",
+      "art": "Notenbank",
+      "warum": "Hinweise auf die EZB-Sitzung am 17. Dezember."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Sa./So.",
+      "zeit": "",
+      "titel": "Wochenende – kein Börsenhandel",
+      "art": "Hinweis",
+      "warum": "Nur Krypto wird gehandelt; Bitcoin kann am Wochenende stark schwanken."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "nach US-Börsenschluss",
+      "titel": "Quartalszahlen Toll Brothers",
+      "art": "Quartalszahlen",
+      "warum": "Großer US-Hausbauer – zeigt, wie die hohen Zinsen den Immobilienmarkt treffen."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "",
+      "titel": "Start in die Woche der US-Zinsentscheidung",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Mittwoch, 9. Dezember, 20:00 Uhr entscheidet die US-Notenbank; am selben Abend kommen Broadcom und Adobe mit Zahlen, Donnerstag die US-Inflation."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "AP/Yahoo Finance – US-Schluss",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html"
+    },
+    {
+      "name": "Motley Fool – Börse am 3. Dezember",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+    },
+    {
+      "name": "StockTitan – Börse am 3. Dezember",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
+    },
+    {
+      "name": "BigGo Finance – Chipwerte",
+      "url": "https://finance.biggo.com/news/ad282b12-df20-453a-9a8e-aa82358cffa4"
+    },
+    {
+      "name": "TradingKey – SOX über 10.000",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262334017-chip-stocks-rally-sox-reclaims-10000-sandisk-and-anthropic-jump-tradingkey"
+    },
+    {
+      "name": "AP – Asien und Bitcoin",
+      "url": "https://www.news4jax.com/business/2026/12/04/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/"
+    },
+    {
+      "name": "Saxo – Asia Market Quick Take",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--4-december-2026-04122026"
+    },
+    {
+      "name": "Japan-Markt Nachmittag",
+      "url": "https://thelibraryestate.com/japan-markets-mid-afternoon-update-nikkei-falls-2-1-as-ai-trade-unwinds-dec-4-2026/"
+    },
+    {
+      "name": "dpa-AFX/ariva – DAX-Flash",
+      "url": "https://www.ariva.de/news/dax-flash-wenig-bewegung-nach-weiterer-erholungswoche-12230234"
+    },
+    {
+      "name": "aktiencheck – Börsentermine Freitag",
+      "url": "https://aktiencheck.de/artikel/boersentermine-am-freitag-us-jobdaten-oecd-ausblick-einzelhandel-der-dax-klebt"
+    },
+    {
+      "name": "finanzen.net – Tagesvorschau 4. Dezember",
+      "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-freitag-4-dezember-16101720"
+    },
+    {
+      "name": "Handelsblatt – Indexprüfung",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/boerse-befesa-verdraengt-suss-aus-dem-mdax-keine-aenderungen-im-dax/100274933.html"
+    },
+    {
+      "name": "it-boltwise – Befesa in den MDAX",
+      "url": "https://www.it-boltwise.de/befesa-ersetzt-suess-microtec-umstieg-von-sdax-nach-mdax-zum-21-dezember.html"
+    },
+    {
+      "name": "NewsBTC – Bitcoin unter 51.000 $",
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-quantum-leverage"
+    },
+    {
+      "name": "FXStreet – Ethereum",
+      "url": "https://fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-eth-rebounds-above-1-600-after-quantum-fears-trigger-liquidations-202612040132"
+    },
+    {
+      "name": "Goodreturns – Gold und Silber",
+      "url": "https://www.goodreturns.in/news/gold-silver-rate-today-live-4-december-2026-comex-mcx-gold-price-silver-price-24k-22k-18k-gold-rates-1551391.html"
+    },
+    {
+      "name": "Wochenkalender 7.–11. Dezember",
+      "url": "https://jorgai.com/blog/stock-market-week-december-7-2026"
+    },
+    {
+      "name": "Earnings-Kalender 7. Dezember",
+      "url": "https://thewhispernumber.com/calendar?date=2026-12-07"
+    }
+  ]
+}
