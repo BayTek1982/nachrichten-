@@ -1,0 +1,386 @@
+{
+  "datum": "2026-12-05",
+  "typ": "wochenende",
+  "erstellt": "2026-12-05T08:45:00+01:00",
+  "schlagzeile": "Bitcoin stürzt unter 45.000 Dollar – Nvidia −7,8 % zieht die Wall Street nach unten, DAX mit zweiter Gewinnwoche; Mittwoch entscheidet die US-Notenbank",
+  "kurz": [
+    "Bitcoin ist in der Nacht auf Samstag kräftig gefallen: am Samstagmorgen rund 45.000 Dollar, in 24 Stunden etwa −13 %. So tief stand Bitcoin seit Anfang 2024 nicht mehr. Ethereum fiel auf rund 1.410 Dollar.",
+    "Auslöser ist vor allem eine Warnung der US-Sicherheitsbehörde NSA zu Verschlüsselung (Angst vor Quantencomputern), dazu Abflüsse aus Bitcoin-ETFs und Zwangsverkäufe: In 24 Stunden wurden laut CoinGlass rund 3,6 Mrd. Dollar an Wetten aufgelöst.",
+    "Metaplanet aus Japan gibt sein Ziel von 100.000 Bitcoin auf und darf jetzt bis zu 15 % seiner Bitcoin verkaufen.",
+    "An der Wall Street fiel am Freitag der Nasdaq um 2,4 %, der S&P 500 um 1,5 %. Nvidia verlor 7,8 %, weil der Quartalsbericht an die Börsenaufsicht verspätet kommt und ein Bericht über stockende Umsätze bei OpenAI Zweifel an KI-Investitionen weckte.",
+    "Über die ganze Woche blieben S&P 500 und Dow fast unverändert, der Nasdaq lag knapp im Plus.",
+    "Der DAX schloss bei 25.917 Punkten (+0,4 %) und gewann in der Woche knapp 1,9 % – die zweite Gewinnwoche in Folge.",
+    "Der US-Arbeitsmarkt war schwach (−6.000 Stellen). Trotzdem wird erwartet, dass die US-Notenbank am Mittwoch um 20 Uhr den Leitzins um 0,25 Punkte anhebt. Am Donnerstag folgen die US-Inflationsdaten."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Schluss Freitag (4.12.)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.761",
+          "veraenderung": -0.77,
+          "hinweis": "Woche: fast unverändert (ca. −0,0 %)"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.297,07",
+          "veraenderung": -1.47,
+          "hinweis": "Woche: fast unverändert (ca. −0,0 %)"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.187",
+          "veraenderung": -2.37,
+          "hinweis": "Woche: ca. +0,2 %"
+        },
+        {
+          "name": "DAX",
+          "wert": "25.917,05",
+          "veraenderung": 0.4,
+          "hinweis": "Woche: ca. +1,9 %, zweite Gewinnwoche"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "138,81 $",
+          "veraenderung": -7.81,
+          "hinweis": "Woche: ca. −7,8 %; Quartalsbericht verspätet"
+        },
+        {
+          "name": "AMD",
+          "wert": "451,14 $",
+          "veraenderung": -8.01
+        },
+        {
+          "name": "Broadcom",
+          "wert": "317,18 $",
+          "veraenderung": -7.82,
+          "hinweis": "Zahlen am Mittwoch"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Devisen (Freitag)",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "91,63 $",
+          "veraenderung": -1.41,
+          "hinweis": "Woche: ca. +1,6 %"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "83,15 $",
+          "veraenderung": -1.43,
+          "hinweis": "Woche: ca. +0,1 %"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.793 $",
+          "veraenderung": 1.63,
+          "hinweis": "Stand Freitagabend; Woche ca. +3,8 %"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 46,24 $",
+          "veraenderung": 0.95,
+          "hinweis": "Stand Freitagabend; Woche ca. +6 %"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "ca. 1,084",
+          "veraenderung": 0.2,
+          "hinweis": "Stand Freitag ca. 17:30 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Krypto (Samstagmorgen)",
+      "werte": [
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 45.000 $",
+          "veraenderung": -12.65,
+          "hinweis": "24 Std.; tiefster Stand seit Anfang 2024; Woche ca. −24 %"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.410 $",
+          "veraenderung": -9.38,
+          "hinweis": "24 Std."
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & Angst-Index (US)",
+      "werte": [
+        {
+          "name": "Rendite 10 J. USA",
+          "wert": "ca. 5,02 %",
+          "veraenderung": -1.0,
+          "umgekehrt": true,
+          "hinweis": "−5 Basispunkte am Freitag, Woche +9 Basispunkte"
+        },
+        {
+          "name": "VIX",
+          "wert": "21,7",
+          "veraenderung": 17.3,
+          "umgekehrt": true,
+          "hinweis": "Angst-Barometer steigt um 3,2 Punkte"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA: KI-Sorgen und schwacher Arbeitsmarkt",
+      "text": [
+        "Am Freitag fiel der S&P 500 um 1,47 % auf 7.297 Punkte, der Nasdaq um 2,37 % auf 24.187 und der Dow Jones um 0,77 % auf 50.761 Punkte. Damit hat der Freitag das Wochenplus fast ganz aufgezehrt: S&P 500 und Dow beenden die Woche nahezu unverändert, der Nasdaq mit rund +0,2 %.",
+        "Chipwerte waren die großen Verlierer: Nvidia −7,8 %, AMD −8,0 %, Broadcom −7,8 %. Oracle fiel unter 100 Dollar, so tief wie seit Mai 2023 nicht mehr. Grund: Nvidia könnte die Frist für den Quartalsbericht an die Börsenaufsicht SEC verpassen, und laut Wall Street Journal wächst der Umsatz von OpenAI nicht mehr (rund 50 Mrd. Dollar aufs Jahr gerechnet).",
+        "Der Arbeitsmarktbericht zeigte im November 6.000 Stellen weniger statt der erwarteten rund 86.000 neuen Stellen. Die Arbeitslosenquote fiel auf 4,0 %, aber nur, weil weniger Menschen Arbeit suchten. Das senkte die Angst vor einer großen Zinserhöhung. Eine Anhebung um 0,25 Punkte am Mittwoch gilt aber weiter als fast sicher."
+      ]
+    },
+    {
+      "titel": "Deutschland und Europa",
+      "text": [
+        "Der DAX hielt sich gut: Schluss bei 25.917 Punkten (+0,4 %), in der Woche knapp +1,9 %. Bis zur Marke von 26.000 Punkten fehlt nicht mehr viel.",
+        "Bester DAX-Wert war Rheinmetall (+4,6 %) nach einem Bundeswehr-Auftrag. Schwach waren Hochtief (−3,3 %), Siemens Energy (−2,5 %) und Infineon (−1,7 %). Im MDAX fielen Chipwerte wie Aixtron, Suss Microtec und Siltronic um bis zu 4,7 %. Der Euro Stoxx 50 gab 0,3 % nach."
+      ]
+    },
+    {
+      "titel": "Krypto: Ausverkauf am Wochenende",
+      "text": [
+        "Bitcoin fiel von rund 59.000 Dollar am Freitagmorgen auf rund 45.000 Dollar am Samstagmorgen. In einer Stunde wurden am Freitag rund 2,3 Mrd. Dollar an gehebelten Wetten zwangsweise aufgelöst. Der Angst-Index für Krypto (Fear & Greed) steht im Bereich „extreme Angst“.",
+        "Bitcoin-ETFs verloren am Donnerstag 716 Mio. Dollar – der größte Abfluss seit Mai. Im November flossen laut The Block rund 6,2 Mrd. Dollar ab, der schlechteste Monat seit dem Start der Fonds. Standard Chartered senkte sein Jahresziel für Bitcoin auf 60.000 Dollar.",
+        "Krypto-Aktien litten mit: Strategy (früher MicroStrategy) fiel am Donnerstag vorbörslich um rund 17 %, Coinbase um rund 14 %. Strategy war schon Anfang der Woche aus den MSCI-Indizes genommen worden."
+      ]
+    },
+    {
+      "titel": "Gold, Öl und Zinsen",
+      "text": [
+        "Gold stieg nach den schwachen Jobdaten wieder auf rund 3.793 Dollar (+1,6 %), Silber auf rund 46,24 Dollar. Am Morgen waren beide noch deutlich gefallen.",
+        "Öl wurde billiger: Brent 91,63 Dollar, WTI 83,15 Dollar (je −1,4 %), weil die USA so viel Öl fördern wie nie und die Lager steigen. Die zehnjährige US-Rendite fiel leicht auf rund 5,02 %."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Bitcoin fällt auf tiefsten Stand seit Anfang 2024",
+      "text": [
+        "Bitcoin stand am Samstagmorgen bei rund 45.000 Dollar, etwa 13 % weniger als 24 Stunden zuvor. Ethereum fiel auf rund 1.410 Dollar.",
+        "Als Auslöser gilt eine Warnung der US-Sicherheitsbehörde NSA: Behörden und Firmen sollen sofort auf stärkere Verschlüsselung umstellen. Händler fürchten, dass Quantencomputer eines Tages auch Bitcoin-Schlüssel knacken könnten. Analysten (z. B. StoneX) sprechen eher von einer „Übung als von einem Brand“. Dazu kamen hohe ETF-Abflüsse und Zwangsverkäufe von 3,6 Mrd. Dollar in 24 Stunden.",
+        "Für Montag wichtig: Wie reagieren Krypto-Aktien wie Strategy und Coinbase, wenn die Börsen wieder öffnen?"
+      ],
+      "quellen": [
+        {
+          "name": "Investing.com",
+          "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5020263"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/crypto-selloff-liquidates-billions-multiyear-lows"
+        },
+        {
+          "name": "cryptonews.net",
+          "url": "https://cryptonews.net/news/bitcoin/33848719/"
+        }
+      ]
+    },
+    {
+      "titel": "Metaplanet gibt Bitcoin-Ziel auf und darf verkaufen",
+      "text": [
+        "Die japanische Firma Metaplanet streicht ihr Ziel, bis Ende 2026 genau 100.000 Bitcoin zu besitzen. Sie hielt zuletzt rund 44.000 Bitcoin, gekauft im Schnitt für rund 96.600 Dollar – also mit hohem Buchverlust.",
+        "Neu ist: Metaplanet darf jetzt bis zu 15 % seiner Bitcoin verkaufen. Statt Bitcoin zu kaufen, will die Firma eigene Aktien zurückkaufen. Die Aktie fiel deutlich. Anleger fragen sich jetzt, ob auch Strategy irgendwann Bitcoin verkaufen muss – bisher gibt es dafür keine Ankündigung."
+      ],
+      "quellen": [
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/metaplanet-scraps-100000-btc-target/"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5020263"
+        }
+      ]
+    },
+    {
+      "titel": "Nvidia −7,8 %: verspäteter Bericht und OpenAI-Zweifel",
+      "text": [
+        "Nvidia schloss am Freitag bei 138,81 Dollar (−7,8 %). Die Firma könnte die Frist für ihren Quartalsbericht an die Börsenaufsicht verpassen. Gleichzeitig berichtete das Wall Street Journal, dass der Umsatz von OpenAI im Herbst kaum noch gewachsen ist.",
+        "Das traf alle KI-Werte: AMD −8,0 %, Broadcom −7,8 %, Oracle auf dem tiefsten Stand seit Mai 2023. Wichtig für Montag: ob Nvidia den Bericht nachreicht."
+      ],
+      "quellen": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/04/major-tech-stocks-tumble-amid-nvidia-filing-delay-and-poor-jobs-report/"
+        }
+      ]
+    },
+    {
+      "titel": "Index-Änderungen: Cheniere und Roivant kommen in den S&P 500",
+      "text": [
+        "S&P Dow Jones Indices hat am Freitag die Dezember-Umstellung bekannt gegeben: Cheniere Energy und Roivant Sciences kommen in den S&P 500. Alexandria Real Estate und Mosaic fliegen raus. Gültig ab Montag, 21. Dezember.",
+        "Ebenfalls am 21. Dezember soll laut Medienberichten Anthropic in den Nasdaq-100 aufgenommen werden. Aufnahmen führen oft zu Käufen durch Indexfonds."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan (Mitteilung S&P DJI)",
+          "url": "https://www.stocktitan.net/news/ARE/cheniere-energy-and-roivant-sciences-set-to-join-s-p-500-others-to-gwd8gtmwrtm5.html"
+        },
+        {
+          "name": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/boersenwoche-kw-50-fed-us-inflation-haushaltsfrist-und-rentenkabinett-welche"
+        }
+      ]
+    },
+    {
+      "titel": "US-Arbeitsmarkt schwach – Zinserhöhung trotzdem erwartet",
+      "text": [
+        "Im November gingen in den USA 6.000 Stellen verloren, erwartet waren rund 86.000 neue. Auch die Vormonate wurden nach unten korrigiert.",
+        "Die US-Notenbank Fed soll am Mittwoch trotzdem den Leitzins um 0,25 Punkte auf 4,00–4,25 % anheben, weil die Inflation zu hoch ist. Eine größere Anhebung um 0,5 Punkte gilt jetzt als sehr unwahrscheinlich."
+      ],
+      "quellen": [
+        {
+          "name": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+        },
+        {
+          "name": "Charles Schwab",
+          "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "Mo.",
+      "zeit": "07:00",
+      "titel": "Jahreszahlen TKMS",
+      "art": "Quartalszahlen",
+      "wichtig": false,
+      "warum": "Marine-Werft und Rüstungswert – Rüstungsaktien sind derzeit stark gefragt."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "08:00",
+      "titel": "Deutschland: Auftragseingang der Industrie (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": false,
+      "warum": "Zeigt, ob die deutsche Industrie wieder mehr Aufträge bekommt."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "08:00",
+      "titel": "Deutschland: Industrieproduktion (Oktober); Jahreszahlen Thyssenkrupp (07:00)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": false,
+      "warum": "Wie viel die deutsche Industrie tatsächlich produziert."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "nach US-Schluss",
+      "titel": "Quartalszahlen Lululemon und Synopsys (AutoZone vorbörslich)",
+      "art": "Quartalszahlen",
+      "wichtig": false,
+      "warum": "Synopsys ist ein wichtiger Zulieferer für Chip-Entwickler."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "20:00",
+      "titel": "US-Notenbank Fed: Zinsentscheid (Pressekonferenz 20:15)",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Erwartet wird eine Anhebung um 0,25 Punkte auf 4,00–4,25 %. Wichtig ist, ob die Fed weitere Erhöhungen andeutet."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "22:05",
+      "titel": "Quartalszahlen Adobe (22:05) und Broadcom (22:15)",
+      "art": "Quartalszahlen",
+      "wichtig": true,
+      "warum": "Broadcom ist ein großer KI-Chip-Hersteller – nach dem Ausverkauf ein wichtiger Test für die KI-Stimmung."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "08:00",
+      "titel": "Deutschland: Inflation November (endgültig)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": false,
+      "warum": "Erwartet werden 2,6 % nach 2,8 %."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "09:30",
+      "titel": "Schweizer Notenbank (SNB): Zinsentscheid",
+      "art": "Notenbank",
+      "wichtig": false,
+      "warum": "Wichtig für den Franken und europäische Zinsen."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "USA: Verbraucherpreise (Inflation) November und Erstanträge auf Arbeitslosenhilfe",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt, ob die Inflation nachlässt – entscheidend für weitere Zinsschritte der Fed."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "22:15",
+      "titel": "Quartalszahlen Costco; vorher Ciena (13:00) und Birkenstock (14:00)",
+      "art": "Quartalszahlen",
+      "wichtig": false,
+      "warum": "Costco zeigt, wie viel die US-Verbraucher ausgeben."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "ganztags",
+      "titel": "USA: Haushaltsfrist – droht ein teilweiser Regierungsstillstand?",
+      "art": "Politik",
+      "wichtig": false,
+      "warum": "Ohne Einigung droht ein Shutdown; im Gespräch ist eine Übergangslösung bis März."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Globicus – Märkte am 4.12.2026",
+      "url": "https://globicus.com/daily-markets-2026-12-04/"
+    },
+    {
+      "name": "aktiencheck.de – DAX Tagesbilanz",
+      "url": "https://aktiencheck.de/artikel/dax-tagesbilanz-2591705-punkte-und-zweite-gewinnwoche-jobschock-openai-zweifel"
+    },
+    {
+      "name": "ARIVA.DE – Aktien Frankfurt Schluss",
+      "url": "https://www.ariva.de/news/wdh-roundup-aktien-frankfurt-schluss-dax-trotzt-ki-sorgen-12231200"
+    },
+    {
+      "name": "The Motley Fool – Stock Market Today",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
+    },
+    {
+      "name": "Kitco – Gold und Silber",
+      "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+    },
+    {
+      "name": "The Library – Ölmarkt",
+      "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-for-a-second-day-as-swelling-u-s-supply-and-a-payrolls-miss-weigh-dec-4-2026/"
+    },
+    {
+      "name": "Investing.com – Bitcoin unter 45.000",
+      "url": "https://uk.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5020263"
+    },
+    {
+      "name": "finanznachrichten.de – Wochenvorschau (dpa-AFX)",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70309618-wochenvorschau-termine-bis-18-dezember-2026-016.htm"
+    },
+    {
+      "name": "StockTitan – S&P 500 Änderungen",
+      "url": "https://www.stocktitan.net/news/ARE/cheniere-energy-and-roivant-sciences-set-to-join-s-p-500-others-to-gwd8gtmwrtm5.html"
+    }
+  ]
+}
