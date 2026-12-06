@@ -1,0 +1,374 @@
+{
+  "datum": "2026-12-06",
+  "typ": "wochenende",
+  "erstellt": "2026-12-06T08:45:00+01:00",
+  "schlagzeile": "Bitcoin am Samstag kurz bei 40.833 Dollar – tiefster Stand seit Januar 2024; Strategy mit 27 Mrd. Dollar Buchverlust, Mittwoch entscheidet die US-Notenbank",
+  "kurz": [
+    "Bitcoin fiel am Samstag um 14:09 Uhr deutscher Zeit kurz auf 40.833 Dollar – so tief wie seit Januar 2024 nicht mehr. Am Sonntagmorgen steht Bitcoin bei rund 43.800 Dollar, in sieben Tagen etwa −26 %.",
+    "Ethereum steht bei rund 1.390 Dollar. Hauptgrund für den Ausverkauf ist die Angst, dass neue Technik (KI und Quantencomputer) die Verschlüsselung von Bitcoin gefährden könnte.",
+    "Aus US-Bitcoin-ETFs flossen in der Woche rund 1,8 Mrd. Dollar ab, aus Ethereum-ETFs rund 365 Mio. Dollar.",
+    "Die Aktie von Strategy (früher MicroStrategy) schloss am Freitag bei 64,40 Dollar (−9,2 %). Die Firma liegt mit ihren Bitcoin rund 27 Mrd. Dollar im Minus, hat aber keinen Verkauf angekündigt.",
+    "Wochenbilanz an den Börsen: S&P 500 und Dow fast unverändert, Nasdaq rund +0,2 %, DAX rund +1,9 % auf 25.917 Punkte. Nvidia verlor am Freitag 7,8 %.",
+    "Am Mittwoch um 20 Uhr entscheidet die US-Notenbank. Erwartet wird zu über 90 % eine Zinserhöhung um 0,25 Punkte. Am Donnerstag folgen die US-Inflationsdaten und Broadcom legt schon am Mittwochabend Zahlen vor."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Schluss Freitag (4.12.)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.761",
+          "veraenderung": -0.77,
+          "hinweis": "Woche: fast unverändert (ca. −0,0 %)"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.297,07",
+          "veraenderung": -1.47,
+          "hinweis": "Woche: fast unverändert (ca. −0,0 %)"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.187",
+          "veraenderung": -2.37,
+          "hinweis": "Woche: ca. +0,2 %"
+        },
+        {
+          "name": "DAX",
+          "wert": "25.917,05",
+          "veraenderung": 0.4,
+          "hinweis": "Woche: ca. +1,9 %, zweite Gewinnwoche"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "138,81 $",
+          "veraenderung": -7.81,
+          "hinweis": "Woche: ca. −7,8 %; Quartalsbericht verspätet"
+        },
+        {
+          "name": "AMD",
+          "wert": "451,14 $",
+          "veraenderung": -8.01
+        },
+        {
+          "name": "Broadcom",
+          "wert": "317,18 $",
+          "veraenderung": -7.82,
+          "hinweis": "Zahlen am Mittwoch"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Devisen (Freitag)",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "91,63 $",
+          "veraenderung": -1.41,
+          "hinweis": "Woche: ca. +1,6 %"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "83,15 $",
+          "veraenderung": -1.43,
+          "hinweis": "Woche: ca. +0,1 %"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.793 $",
+          "veraenderung": 1.63,
+          "hinweis": "Stand Freitagabend; Woche ca. +3,8 %"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 46,24 $",
+          "veraenderung": 0.95,
+          "hinweis": "Stand Freitagabend; Woche ca. +6 %"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "ca. 1,084",
+          "veraenderung": 0.2,
+          "hinweis": "Stand Freitag ca. 17:30 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Krypto (Sonntagmorgen)",
+      "werte": [
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 43.800 $",
+          "veraenderung": -1.9,
+          "hinweis": "24 Std.; Woche ca. −26 %; Samstag-Tief 40.833 $"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.390 $",
+          "veraenderung": -1.2,
+          "hinweis": "24 Std."
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & Angst-Index (US)",
+      "werte": [
+        {
+          "name": "Rendite 10 J. USA",
+          "wert": "ca. 5,02 %",
+          "veraenderung": -1.0,
+          "umgekehrt": true,
+          "hinweis": "−5 Basispunkte am Freitag, Woche +9 Basispunkte"
+        },
+        {
+          "name": "VIX",
+          "wert": "21,7",
+          "veraenderung": 17.3,
+          "umgekehrt": true,
+          "hinweis": "Angst-Barometer steigt um 3,2 Punkte"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Wochenrückblick USA",
+      "text": [
+        "Die Woche begann gut, der Dow Jones stieg sieben Tage in Folge. Am Freitag kam der Rückschlag: S&P 500 −1,5 % auf 7.297 Punkte, Nasdaq −2,4 % auf 24.187, Dow −0,8 % auf 50.761. Über die Woche blieben S&P 500 und Dow fast unverändert, der Nasdaq lag mit rund +0,2 % knapp im Plus.",
+        "Chipwerte fielen am Freitag stark: Nvidia −7,8 %, AMD −8,0 %, Broadcom −7,8 %. Nvidia reicht den Quartalsbericht an die Börsenaufsicht verspätet ein; laut CNBC wird ein früherer Vertriebschef wegen einer Beziehung zu einem Kunden untersucht. Dazu kamen Zweifel am Umsatzwachstum von OpenAI.",
+        "Der Arbeitsmarktbericht war schwach (−6.000 Stellen im November). Die Angst vor einer großen Zinserhöhung ging zurück, eine Anhebung um 0,25 Punkte am Mittwoch gilt aber als fast sicher."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX war stärker als die Wall Street: Schluss am Freitag bei 25.917 Punkten, in der Woche rund +1,9 % – die zweite Gewinnwoche in Folge. Die Marke von 26.000 Punkten ist nah.",
+        "Gewinner waren Rüstungswerte wie Rheinmetall, schwach waren Chipwerte wie Infineon und Aixtron."
+      ]
+    },
+    {
+      "titel": "Krypto: schwerste Woche seit Langem",
+      "text": [
+        "Bitcoin fiel von rund 59.000 Dollar am Freitagmorgen bis auf 40.833 Dollar am Samstag. Danach erholte er sich auf rund 43.800 Dollar. Laut Glassnode haben Anleger am Freitag Rekord-Verluste von rund 5 Mrd. Dollar realisiert. Vom Rekordhoch (rund 126.000 Dollar im Oktober 2025) ist Bitcoin etwa 65 % entfernt.",
+        "Auslöser war eine Erklärung von US-Behörden (darunter NSA) vom 2. Dezember zu Fortschritten beim Knacken von Verschlüsselung. Neun Bitcoin-Entwickler wollen bis Ende Januar 2027 Vorschläge für eine sichere Umstellung vorlegen.",
+        "Krypto-Aktien litten mit: Strategy verlor in der Woche rund 21 %, Coinbase am Freitag rund 6 %."
+      ]
+    },
+    {
+      "titel": "Gold, Öl, Euro",
+      "text": [
+        "Gold stieg in der Woche um rund 3,8 % auf etwa 3.793 Dollar, Silber um rund 6 % auf etwa 46 Dollar. Öl der Sorte Brent kostete zum Schluss 91,63 Dollar, WTI 83,15 Dollar. Der Euro stand bei rund 1,08 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Bitcoin kurz bei 40.833 Dollar – tiefster Stand seit Januar 2024",
+      "text": [
+        "Am Samstag um 14:09 Uhr deutscher Zeit fiel Bitcoin auf der Börse Binance auf 40.833 Dollar. Am Sonntagmorgen steht er bei rund 43.800 Dollar.",
+        "Gründe: Sorge um die Sicherheit der Bitcoin-Verschlüsselung, Zwangsverkäufe gehebelter Wetten und hohe ETF-Abflüsse. Standard Chartered senkte seine Prognose deutlich. Wichtig für Montag: Wie starten Krypto-Aktien in die Woche?"
+      ],
+      "quellen": [
+        {
+          "name": "Yahoo Finance (Cryptonews)",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-40-833-lowest-213530317.html"
+        },
+        {
+          "name": "FinanceFeeds",
+          "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin-ETFs: 1,8 Mrd. Dollar Abfluss in einer Woche",
+      "text": [
+        "Aus den US-Bitcoin-ETFs flossen vom 30.11. bis 4.12. rund 1,8 Mrd. Dollar ab, an vier von fünf Tagen. Rund 85 % davon kamen aus dem großen BlackRock-Fonds IBIT. Seit dem 17. November sind es zusammen rund 5,2 Mrd. Dollar.",
+        "Auch Ethereum-ETFs verloren an allen fünf Tagen Geld, zusammen rund 365 Mio. Dollar. Die neuen Zahlen für Montag kommen in der Nacht auf Dienstag."
+      ],
+      "quellen": [
+        {
+          "name": "KuCoin News (Farside-Daten)",
+          "url": "https://www.kucoin.com/news/flash/us-spot-bitcoin-etf-sees-1-8b-net-outflow-in-week-ethereum-etf-loses-364-7m"
+        }
+      ]
+    },
+    {
+      "titel": "Strategy: 27 Mrd. Dollar Buchverlust – kein Verkauf angekündigt",
+      "text": [
+        "Strategy besitzt rund 852.500 Bitcoin, im Schnitt für rund 75.400 Dollar gekauft. Beim aktuellen Kurs ist das ein Buchverlust von rund 27 Mrd. Dollar. Die Aktie schloss am Freitag bei 64,40 Dollar (−9,2 %).",
+        "Laut Bitcoinist hat die Firma rund 3,7 Mrd. Dollar Bargeld-Reserve für Zinsen und Dividenden, ein Zwangsverkauf von Bitcoin ist daher nicht nötig. Chef Michael Saylor nannte die Quantencomputer-Angst übertrieben. Am Montag kommt die neue Wochenmeldung zu den Bitcoin-Beständen. Metaplanet aus Japan hatte dagegen schon erlaubt, bis zu 15 % seiner Bitcoin zu verkaufen."
+      ],
+      "quellen": [
+        {
+          "name": "Bitcoinist",
+          "url": "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-saylor-calls-bitcoin-quantum-161600434.html"
+        }
+      ]
+    },
+    {
+      "titel": "Nvidia: verspäteter Bericht belastet",
+      "text": [
+        "Nvidia reicht den Quartalsbericht an die US-Börsenaufsicht später ein. Laut CNBC wird ein früherer Vertriebschef wegen einer Beziehung zu einem Kunden untersucht. Die Aktie fiel am Freitag um 7,8 % auf 138,81 Dollar und zog andere Chipwerte mit.",
+        "Für die neue Woche wichtig: neue Details von Nvidia und die Zahlen von Broadcom am Mittwochabend."
+      ],
+      "quellen": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
+        }
+      ]
+    },
+    {
+      "titel": "Index-Änderungen am 21. Dezember",
+      "text": [
+        "Cheniere Energy und Roivant Sciences kommen in den S&P 500, Alexandria Real Estate und Mosaic fliegen raus. Strategy war schon zuvor aus den MSCI-Indizes genommen worden. Indexfonds müssen solche Änderungen nachkaufen oder verkaufen."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan (Mitteilung S&P DJI)",
+          "url": "https://www.stocktitan.net/news/ARE/cheniere-energy-and-roivant-sciences-set-to-join-s-p-500-others-to-gwd8gtmwrtm5.html"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "Mo.",
+      "zeit": "ca. 14:00",
+      "titel": "Strategy: Wochenmeldung zu Bitcoin-Käufen",
+      "art": "Krypto",
+      "wichtig": false,
+      "warum": "Zeigt, ob Strategy trotz Kurssturz weiter kauft – oder nicht."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "07:00",
+      "titel": "Jahreszahlen TKMS",
+      "art": "Quartalszahlen",
+      "wichtig": false,
+      "warum": "Marine-Werft und Rüstungswert – Rüstungsaktien sind derzeit stark gefragt."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "08:00",
+      "titel": "Deutschland: Auftragseingang der Industrie (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": false,
+      "warum": "Zeigt, ob die deutsche Industrie wieder mehr Aufträge bekommt."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "08:00",
+      "titel": "Deutschland: Industrieproduktion (Oktober); Jahreszahlen Thyssenkrupp (07:00)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": false,
+      "warum": "Wie viel die deutsche Industrie tatsächlich produziert."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "nach US-Schluss",
+      "titel": "Quartalszahlen Lululemon und Synopsys (AutoZone vorbörslich)",
+      "art": "Quartalszahlen",
+      "wichtig": false,
+      "warum": "Synopsys ist ein wichtiger Zulieferer für Chip-Entwickler."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "20:00",
+      "titel": "US-Notenbank Fed: Zinsentscheid (Pressekonferenz 20:15)",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Erwartet wird eine Anhebung um 0,25 Punkte auf 4,00–4,25 %. Wichtig ist, ob die Fed weitere Erhöhungen andeutet."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "22:05",
+      "titel": "Quartalszahlen Adobe (22:05) und Broadcom (22:15)",
+      "art": "Quartalszahlen",
+      "wichtig": true,
+      "warum": "Broadcom ist ein großer KI-Chip-Hersteller – nach dem Ausverkauf ein wichtiger Test für die KI-Stimmung."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "08:00",
+      "titel": "Deutschland: Inflation November (endgültig)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": false,
+      "warum": "Erwartet werden 2,6 % nach 2,8 %."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "09:30",
+      "titel": "Schweizer Notenbank (SNB): Zinsentscheid",
+      "art": "Notenbank",
+      "wichtig": false,
+      "warum": "Wichtig für den Franken und europäische Zinsen."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "USA: Verbraucherpreise (Inflation) November und Erstanträge auf Arbeitslosenhilfe",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt, ob die Inflation nachlässt – entscheidend für weitere Zinsschritte der Fed."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "22:15",
+      "titel": "Quartalszahlen Costco; vorher Ciena (13:00) und Birkenstock (14:00)",
+      "art": "Quartalszahlen",
+      "wichtig": false,
+      "warum": "Costco zeigt, wie viel die US-Verbraucher ausgeben."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "ganztags",
+      "titel": "USA: Haushaltsfrist – droht ein teilweiser Regierungsstillstand?",
+      "art": "Politik",
+      "wichtig": false,
+      "warum": "Ohne Einigung droht ein Shutdown; im Gespräch ist eine Übergangslösung bis März."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Yahoo Finance – Bitcoin bei 40.833 $",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-40-833-lowest-213530317.html"
+    },
+    {
+      "name": "FinanceFeeds – Bitcoin am Sonntag",
+      "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/"
+    },
+    {
+      "name": "MarketAlleys Daily Brief 6.12.",
+      "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-06"
+    },
+    {
+      "name": "KuCoin News – ETF-Wochenflüsse",
+      "url": "https://www.kucoin.com/news/flash/us-spot-bitcoin-etf-sees-1-8b-net-outflow-in-week-ethereum-etf-loses-364-7m"
+    },
+    {
+      "name": "Bitcoinist – Strategy",
+      "url": "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock"
+    },
+    {
+      "name": "CNBC – Nvidia",
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+    },
+    {
+      "name": "aktiencheck.de – DAX Tagesbilanz",
+      "url": "https://aktiencheck.de/artikel/dax-tagesbilanz-2591705-punkte-und-zweite-gewinnwoche-jobschock-openai-zweifel"
+    },
+    {
+      "name": "finanznachrichten.de – Wochenvorschau (dpa-AFX)",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70309618-wochenvorschau-termine-bis-18-dezember-2026-016.htm"
+    }
+  ]
+}
