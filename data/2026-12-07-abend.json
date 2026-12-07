@@ -1,0 +1,393 @@
+{
+  "datum": "2026-12-07",
+  "typ": "abend",
+  "erstellt": "2026-12-07T20:35:00+01:00",
+  "schlagzeile": "DAX −0,45 % auf 25.799 – Nvidia-Skandal und Tesla-Absturz (−11 %) drücken die Nasdaq; schwache deutsche Industrieaufträge, Bitcoin erholt sich auf rund 47.500 Dollar",
+  "kurz": [
+    "Der DAX hat den Wochenstart im Minus beendet: Schluss bei 25.799,36 Punkten (−0,45 %). Der MDAX fiel um 0,50 % auf 30.393,63, der Euro Stoxx 50 um 0,21 %.",
+    "Gesucht waren sichere Werte: Münchener Rück (+2,0 %), Hannover Rück (+1,6 %), Scout24, E.ON und Allianz legten zu. Verlierer waren Infineon (−4,0 %), Siemens Energy (−3,3 %) und Rheinmetall (−2,8 %).",
+    "Schlechte Nachricht für die Industrie: Die Aufträge in Deutschland sanken im Oktober um 3,1 %. Erwartet war ein Plus von rund 1 %.",
+    "An der Wall Street fallen vor allem Technologie-Aktien (Stand ca. 18:45 Uhr): Nasdaq −1,7 %, S&P 500 −1,2 %, Dow Jones −0,7 %.",
+    "Nvidia verliert rund 6,5 %: Der Quartalsbericht kommt verspätet, die Firma meldet Schwächen bei internen Kontrollen. Tesla stürzt um fast 11 % ab, weil die Gespräche über eine Fusion mit SpaceX gescheitert sind.",
+    "Bitcoin hat sich vom Wochenend-Tief (rund 40.800 Dollar) erholt und steht bei etwa 47.500 Dollar. Aus den US-Bitcoin-ETFs flossen letzte Woche aber rund 1,8 Milliarden Dollar ab. Einen neuen Strategy-Kauf gab es heute laut den gefundenen Quellen nicht.",
+    "Am Mittwoch um 20 Uhr entscheidet die US-Notenbank. Die meisten Quellen erwarten eine Zinserhöhung um 0,25 Prozentpunkte. Heute Nacht entscheidet zuerst Australiens Notenbank."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.799,36",
+          "veraenderung": -0.45,
+          "hinweis": "Freitag an 26.000 gescheitert"
+        },
+        {
+          "name": "MDAX",
+          "wert": "30.393,63",
+          "veraenderung": -0.5
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "−0,21 %",
+          "veraenderung": -0.21
+        },
+        {
+          "name": "Münchener Rück",
+          "wert": "583,00 €",
+          "veraenderung": 2.03,
+          "hinweis": "bester DAX-Wert"
+        },
+        {
+          "name": "Hannover Rück",
+          "wert": "299,00 €",
+          "veraenderung": 1.56
+        },
+        {
+          "name": "Infineon",
+          "wert": "45,15 €",
+          "veraenderung": -4.0,
+          "hinweis": "schwächster DAX-Wert, Nvidia-Sog"
+        },
+        {
+          "name": "Siemens Energy",
+          "wert": "125,76 €",
+          "veraenderung": -3.29,
+          "hinweis": "Zweifel an KI-Investitionen"
+        },
+        {
+          "name": "Rheinmetall",
+          "wert": "778,00 €",
+          "veraenderung": -2.77,
+          "hinweis": "Gewinnmitnahmen"
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (Stand ca. 18:45 Uhr, Handel bis 22 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "ca. 50.406",
+          "veraenderung": -0.7
+        },
+        {
+          "name": "S&P 500",
+          "wert": "ca. 7.211",
+          "veraenderung": -1.2
+        },
+        {
+          "name": "Nasdaq",
+          "wert": "ca. 23.767",
+          "veraenderung": -1.7
+        },
+        {
+          "name": "Nvidia",
+          "wert": "129,86 $",
+          "veraenderung": -6.5,
+          "hinweis": "Quartalsbericht verspätet"
+        },
+        {
+          "name": "Tesla",
+          "wert": "366,47 $",
+          "veraenderung": -10.8,
+          "hinweis": "Fusion mit SpaceX geplatzt"
+        },
+        {
+          "name": "Micron",
+          "wert": "−9,1 %",
+          "veraenderung": -9.1,
+          "hinweis": "Stand Vormittag US-Zeit"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "−3,6 %",
+          "veraenderung": -3.6,
+          "hinweis": "Stand Vormittag US-Zeit"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "91,40 $",
+          "veraenderung": -0.25,
+          "hinweis": "Stand ca. 17:20 Uhr"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "82,84 $",
+          "veraenderung": -0.37,
+          "hinweis": "Stand ca. 17:10 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.781 $",
+          "veraenderung": -0.05,
+          "hinweis": "Stand ca. 17 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 45,05 $",
+          "veraenderung": -2.56,
+          "hinweis": "Wert ungefähr"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "ca. 1,088",
+          "veraenderung": 0.3,
+          "hinweis": "Dollar etwas schwächer, Wert ungefähr"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 47.500 $",
+          "veraenderung": 8.6,
+          "hinweis": "24 Std.; Wochenend-Tief ca. 40.800 $"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.480 $",
+          "veraenderung": 2.4,
+          "hinweis": "24 Std."
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "Rendite 10 J. USA",
+          "wert": "5,01 %",
+          "veraenderung": -0.2,
+          "umgekehrt": true,
+          "hinweis": "−1 Basispunkt, Stand ca. 17:15 Uhr"
+        },
+        {
+          "name": "VIX",
+          "wert": "23,63",
+          "veraenderung": 9.04,
+          "umgekehrt": true,
+          "hinweis": "Angst-Index steigt, Stand ca. 17:25 Uhr"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX konnte seinen Lauf vom Freitag nicht fortsetzen und schloss 0,45 % tiefer bei 25.799,36 Punkten. Am Freitag war er noch an der Marke von 26.000 Punkten gescheitert.",
+        "Anleger flüchteten in sichere Werte wie Versicherer, Versorger und Immobilien: Münchener Rück +2,0 %, Hannover Rück +1,6 %, E.ON +1,4 %, Allianz +1,1 %, Vonovia +1,1 %.",
+        "Verkauft wurden Werte, die vom KI-Boom und vom Bau von Rechenzentren leben: Infineon −4,0 %, Siemens Energy −3,3 %, Hochtief −1,7 %, RWE −1,3 %. Rüstungswerte wie Rheinmetall (−2,8 %), Renk und Hensoldt litten unter Gewinnmitnahmen; TKMS fiel im MDAX nach einem enttäuschenden Ausblick um 5,2 %.",
+        "Positiv: Stabilus sprang nach neuen Zielen um gut 14 %, Lanxess stieg im MDAX um rund 5 %."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "An der Wall Street ist die Stimmung bei Tech-Aktien erneut schlecht. Um ca. 18:45 Uhr deutscher Zeit lag die Nasdaq 1,7 % im Minus, der S&P 500 1,2 % und der Dow Jones 0,7 %.",
+        "Nvidia (−6,5 %) hat seinen Quartalsbericht verspätet und meldet Schwächen bei internen Kontrollen; dazu wird die Rolle von Chef Jensen Huang geprüft. Micron fiel am Vormittag um rund 9 %, Broadcom um 3,6 %.",
+        "Tesla bricht um fast 11 % ein: Die Fusionsgespräche mit SpaceX sind gescheitert, weil man sich nicht über den Preis einigen konnte.",
+        "Gewinner: Modexus (früher Modine) +37 % nach Berichten über ein mögliches Übernahmeangebot von Samsung, Shopify rund +7 %, Meta rund +4,6 %."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Krypto & Zinsen",
+      "text": [
+        "Öl wurde im Tagesverlauf etwas billiger (Brent 91,40 Dollar), Gold blieb fast unverändert bei rund 3.780 Dollar.",
+        "Bitcoin erholt sich nach dem Absturz am Wochenende und steht bei etwa 47.500 Dollar. Grund ist vor allem, dass viele riskante Wetten (Hebel-Positionen) aufgelöst wurden – weniger neue Käufe. Die Stimmung ist laut Angst-und-Gier-Index weiterhin extrem ängstlich.",
+        "Die Rendite 10-jähriger US-Anleihen liegt weiter bei rund 5 %. Der VIX ist auf 23,6 gestiegen – die Nervosität nimmt vor der Fed-Sitzung zu."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Nvidia: Quartalsbericht verspätet – Aktie fällt weiter",
+      "text": [
+        "Nvidia hat die Frist für seinen Quartalsbericht an die Börsenaufsicht verpasst und meldet Schwächen bei internen Kontrollen. Zusätzlich werden Lieferungen von Exportkontroll-Produkten in Taiwan überprüft. Die Aktie fiel nach −7,8 % am Freitag heute um weitere rund 6,5 %. Das zieht Chipwerte weltweit nach unten, auch Infineon in Deutschland."
+      ],
+      "quellen": [
+        {
+          "name": "The Company Chronicle: Nvidia und Tesla verlieren 390 Mrd. Dollar",
+          "url": "https://thecompanychronicle.com/story/nvidia-tesla-lose-390-billion-nasdaq-falls-1-7-percent-midday-december-7-2026"
+        },
+        {
+          "name": "AP / BNN Bloomberg: Tech-Werte erneut unter Druck",
+          "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/global-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/"
+        }
+      ]
+    },
+    {
+      "titel": "Tesla und SpaceX: Fusion geplatzt",
+      "text": [
+        "Tesla teilte vor Börsenbeginn mit, dass die Gespräche über einen Zusammenschluss mit SpaceX beendet sind – man konnte sich unter anderem nicht über die Bewertung einigen. Die Tesla-Aktie fällt um fast 11 %. Zusammen haben Nvidia und Tesla bis zum Mittag rund 390 Milliarden Dollar an Börsenwert verloren."
+      ],
+      "quellen": [
+        {
+          "name": "The Company Chronicle: Nvidia und Tesla verlieren 390 Mrd. Dollar",
+          "url": "https://thecompanychronicle.com/story/nvidia-tesla-lose-390-billion-nasdaq-falls-1-7-percent-midday-december-7-2026"
+        },
+        {
+          "name": "Motley Fool: Stock Market Today, Dec. 7",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+        }
+      ]
+    },
+    {
+      "titel": "Deutsche Industrie: Aufträge brechen ein",
+      "text": [
+        "Der Auftragseingang der deutschen Industrie sank im Oktober um 3,1 % zum Vormonat; ohne Großaufträge sogar um 5,9 %. Erwartet war ein Plus von etwa 1 %. Besonders schwach waren Elektroindustrie und Maschinenbau. Das belastete Siemens, Daimler Truck und andere Industriewerte."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck: DAX-Analyse des Tages",
+          "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-gewinner-verlierer-2026-12-07"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin erholt sich – ETFs verlieren aber weiter Geld",
+      "text": [
+        "Bitcoin ist vom Tief am Samstag (rund 40.800 Dollar) auf etwa 47.500 Dollar gestiegen. Aus den US-Bitcoin-ETFs flossen letzte Woche rund 1,8 Milliarden Dollar ab – einer der größten Wochen-Abflüsse überhaupt, am Freitag allein 536 Millionen. Eine Meldung über einen neuen Bitcoin-Kauf von Strategy gab es heute laut den gefundenen Quellen nicht."
+      ],
+      "quellen": [
+        {
+          "name": "CryptoTicker: Krypto-Markt 7.12.2026",
+          "url": "https://cryptoticker.io/en/crypto-market-december-7-2026/"
+        },
+        {
+          "name": "BitcoinWorld: Bitcoin erholt sich auf 47.700 Dollar",
+          "url": "https://bitcoinworld.co.in/bitcoin-rebounds-47k-derivatives-unwind-etf-outflows/"
+        }
+      ]
+    },
+    {
+      "titel": "Fed-Woche: Zinserhöhung erwartet",
+      "text": [
+        "Am Mittwoch um 20 Uhr entscheidet die US-Notenbank. Laut den meisten Quellen ist eine Erhöhung um 0,25 Prozentpunkte fast sicher und weitgehend eingepreist. Wichtig wird der Ausblick für 2027. In New York sanken die Inflationserwartungen der Verbraucher für ein Jahr auf 3,5 % (vorher 3,9 %)."
+      ],
+      "quellen": [
+        {
+          "name": "ARIVA.DE / dpa-AFX: Dax kann starken Lauf nicht fortsetzen",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-kann-starken-lauf-12233301"
+        },
+        {
+          "name": "STL.News: Stock Market Today 7.12.2026",
+          "url": "https://www.stl.news/stock-market-today-update-december-7-2026-1130-am-et/"
+        },
+        {
+          "name": "CryptoTicker: Krypto-Markt 7.12.2026",
+          "url": "https://cryptoticker.io/en/crypto-market-december-7-2026/"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "zeit": "22:00",
+      "titel": "US-Börsenschluss",
+      "art": "Märkte",
+      "warum": "Zeigt, ob sich Nvidia und Tesla bis zum Abend fangen."
+    },
+    {
+      "zeit": "nach 22:00",
+      "titel": "Toll Brothers: Quartals- und Jahreszahlen",
+      "art": "Quartalszahlen",
+      "wichtig": true,
+      "warum": "Großer US-Hausbauer – Hinweis, wie die hohen Zinsen den Immobilienmarkt bremsen. Telefonkonferenz Di. 14:30 Uhr."
+    },
+    {
+      "zeit": "04:30",
+      "titel": "Australien: Zinsentscheid der Notenbank (RBA)",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Erwartet wird ein unveränderter Leitzins von 4,85 %."
+    },
+    {
+      "zeit": "Nacht/Di. früh",
+      "titel": "China: Handelsbilanz (November)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erwartet rund 122 Mrd. Dollar Überschuss – zeigt, wie stark Chinas Exporte sind."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Di.",
+      "zeit": "08:00",
+      "titel": "Deutschland: Industrieproduktion (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Nach den schwachen Aufträgen heute zweiter wichtiger Wert zur Lage der Industrie; erwartet etwa +0,2 %."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "14:30",
+      "titel": "Toll Brothers: Telefonkonferenz zu den Zahlen",
+      "art": "Unternehmen",
+      "warum": "Ausblick für den US-Immobilienmarkt."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "ganztags",
+      "titel": "US-Notenbank Fed: Beginn der zweitägigen Sitzung",
+      "art": "Notenbank",
+      "warum": "Entscheidung am Mittwoch um 20 Uhr – vorher sind Anleger oft vorsichtig."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "20:00",
+      "titel": "Fed-Zinsentscheid (Pressekonferenz 20:30)",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Wichtigstes Ereignis der Woche; danach kommen Broadcom und Adobe mit Zahlen."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "ARIVA.DE / dpa-AFX: Dax kann starken Lauf nicht fortsetzen",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-kann-starken-lauf-12233301"
+    },
+    {
+      "name": "aktiencheck: DAX-Analyse des Tages",
+      "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-gewinner-verlierer-2026-12-07"
+    },
+    {
+      "name": "The Company Chronicle: Nvidia und Tesla verlieren 390 Mrd. Dollar",
+      "url": "https://thecompanychronicle.com/story/nvidia-tesla-lose-390-billion-nasdaq-falls-1-7-percent-midday-december-7-2026"
+    },
+    {
+      "name": "STL.News: Stock Market Today 7.12.2026",
+      "url": "https://www.stl.news/stock-market-today-update-december-7-2026-1130-am-et/"
+    },
+    {
+      "name": "Motley Fool: Stock Market Today, Dec. 7",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+    },
+    {
+      "name": "AP / BNN Bloomberg: Tech-Werte erneut unter Druck",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/global-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/"
+    },
+    {
+      "name": "CryptoTicker: Krypto-Markt 7.12.2026",
+      "url": "https://cryptoticker.io/en/crypto-market-december-7-2026/"
+    },
+    {
+      "name": "BitcoinWorld: Bitcoin erholt sich auf 47.700 Dollar",
+      "url": "https://bitcoinworld.co.in/bitcoin-rebounds-47k-derivatives-unwind-etf-outflows/"
+    },
+    {
+      "name": "MyChesCo: Toll Brothers Termin für Quartalszahlen",
+      "url": "https://www.mychesco.com/a/news/regional/toll-brothers-sets-december-7-release-for-quarterly-results/"
+    },
+    {
+      "name": "Trading Economics: Week Ahead – 7. Dezember",
+      "url": "https://tradingeconomics.com/articles/12042026175734.htm"
+    },
+    {
+      "name": "GO Markets: Asien-Kalender Dezember 2026",
+      "url": "https://gomarkets.com/en/articles/december-2026-apac-market-calendar-key-rba-boj-china-and-fed-dates-to-watch"
+    }
+  ]
+}
