@@ -1,0 +1,413 @@
+{
+  "datum": "2026-12-08",
+  "typ": "abend",
+  "erstellt": "2026-12-08T20:25:00+01:00",
+  "schlagzeile": "DAX −0,16 % auf 25.759 – Anleger warten auf die US-Notenbank; Wall Street stabilisiert sich nach zwei Verlusttagen, Thyssenkrupp und Dürr stürzen ab",
+  "kurz": [
+    "Der DAX hat leicht im Minus geschlossen: 25.758,99 Punkte (−0,16 %). Am Morgen war er noch fast bis 25.985 gestiegen. Der MDAX fiel um 0,86 %, der Euro Stoxx 50 um 0,23 %.",
+    "Viele Anleger halten sich zurück, weil morgen um 20 Uhr die US-Notenbank entscheidet. Erwartet wird eine Zinserhöhung um 0,25 Prozentpunkte.",
+    "Schlechte Daten aus der Industrie: Die deutsche Produktion sank im Oktober um 2,8 %, in der Autoindustrie sogar um 12,3 %.",
+    "Gewinner im DAX waren Infineon (+1,1 %) und SAP (+1,0 %). Verlierer waren Beiersdorf (−2,1 %), BMW (−1,6 %) und Mercedes (−1,4 %).",
+    "Im MDAX brach Thyssenkrupp um fast 11 % ein, im SDAX Dürr um über 16 % – beide wegen schwacher Prognosen.",
+    "Die Wall Street erholt sich etwas (Stand ca. 18:15 Uhr): Nasdaq +0,4 %, S&P 500 +0,2 %, Dow Jones +0,2 %. Microsoft steigt um 2,5 %, Tesla fällt weiter (−3,3 %).",
+    "Bitcoin bleibt bei rund 47.500 Dollar, die Stimmung am Kryptomarkt ist aber sehr ängstlich. Öl (Brent) kostet knapp 90 Dollar, Gold rund 3.800 Dollar."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.758,99",
+          "veraenderung": -0.16,
+          "hinweis": "Tageshoch 25.984,54"
+        },
+        {
+          "name": "MDAX",
+          "wert": "30.131,96",
+          "veraenderung": -0.86
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "−0,23 %",
+          "veraenderung": -0.23
+        },
+        {
+          "name": "Infineon",
+          "wert": "45,91 €",
+          "veraenderung": 1.1,
+          "hinweis": "bester DAX-Wert"
+        },
+        {
+          "name": "SAP",
+          "wert": "191,11 €",
+          "veraenderung": 1.0
+        },
+        {
+          "name": "Beiersdorf",
+          "wert": "81,07 €",
+          "veraenderung": -2.1,
+          "hinweis": "schwächster DAX-Wert"
+        },
+        {
+          "name": "BMW",
+          "wert": "56,73 €",
+          "veraenderung": -1.6
+        },
+        {
+          "name": "Thyssenkrupp (MDAX)",
+          "wert": "fast −11 %",
+          "veraenderung": -10.9
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (Stand ca. 18:15 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "ca. 50.540",
+          "veraenderung": 0.2
+        },
+        {
+          "name": "S&P 500",
+          "wert": "ca. 7.237",
+          "veraenderung": 0.2
+        },
+        {
+          "name": "Nasdaq",
+          "wert": "ca. 23.920",
+          "veraenderung": 0.4
+        },
+        {
+          "name": "Nvidia",
+          "wert": "−0,6 %",
+          "veraenderung": -0.6,
+          "hinweis": "gestern −5,7 %"
+        },
+        {
+          "name": "AMD",
+          "wert": "−2,8 %",
+          "veraenderung": -2.8
+        },
+        {
+          "name": "Broadcom",
+          "wert": "−1,3 %",
+          "veraenderung": -1.3,
+          "hinweis": "Zahlen am Mittwoch"
+        },
+        {
+          "name": "Microsoft",
+          "wert": "+2,5 %",
+          "veraenderung": 2.5
+        },
+        {
+          "name": "Tesla",
+          "wert": "−3,3 %",
+          "veraenderung": -3.3,
+          "hinweis": "gestern −10,4 %"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "89,82 $",
+          "veraenderung": -0.1,
+          "hinweis": "ca. 18:45 Uhr"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "81,53 $",
+          "veraenderung": -0.1,
+          "hinweis": "ca. 17:40 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.798 $",
+          "veraenderung": 0.35,
+          "hinweis": "Februar-Kontrakt, ca. 17:40 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 45–46 $",
+          "veraenderung": 0,
+          "hinweis": "nahe 3-Wochen-Hoch, keine genaue Prozentzahl"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,087",
+          "veraenderung": 0,
+          "hinweis": "Stand am Morgen"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 47.440 $",
+          "veraenderung": 2.07,
+          "hinweis": "14:30 Uhr, zum Vortag"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.444 $",
+          "veraenderung": -1.8,
+          "hinweis": "24 Std., Stand früh"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "4,98 %",
+          "veraenderung": -0.6,
+          "umgekehrt": true,
+          "hinweis": "von 5,01 %"
+        },
+        {
+          "name": "US-Rendite 2 J.",
+          "wert": "4,79 %",
+          "veraenderung": 0,
+          "umgekehrt": true
+        },
+        {
+          "name": "VIX",
+          "wert": "22,61",
+          "veraenderung": -2.79,
+          "umgekehrt": true,
+          "hinweis": "vor US-Handelsstart"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX startete freundlich, gab die Gewinne aber im Laufe des Tages ab. Der Handel war ruhig, die Umsätze dünn. Vor der Zinsentscheidung in den USA wollen viele Anleger nichts riskieren. Dazu kommen Zweifel, ob sich die riesigen Ausgaben für Künstliche Intelligenz lohnen.",
+        "Infineon erholte sich nach dem Minus vom Montag und bestätigte sein Umsatzziel von rund 20 Milliarden Euro. Autowerte litten: Die Bank of America senkte die Kursziele für BMW und Mercedes, dazu kamen die schwachen Produktionsdaten. Beiersdorf fiel wegen schwacher Nivea-Umsätze.",
+        "In der zweiten und dritten Reihe gab es große Verluste: Thyssenkrupp (fast −11 %), Dürr (über −16 %, tiefster Stand seit 14 Jahren) und Schott Pharma (über −13 %) enttäuschten mit ihren Prognosen."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Nach zwei schwachen Tagen versucht die Wall Street eine Erholung. Gegen 18:15 Uhr lagen alle drei großen Indizes leicht im Plus, die meisten Aktien im S&P 500 aber im Minus. Der Handel geht noch bis 22 Uhr.",
+        "Nvidia bleibt unter Druck (−0,6 %), weil der Quartalsbericht verspätet kommt. Die verlängerte Frist endet am Mittwoch um 23:30 Uhr deutscher Zeit. AMD verliert 2,8 %, Broadcom 1,3 %. Micron war zu Handelsbeginn rund 2 % im Plus. Microsoft (+2,5 %) und Apple (+0,7 %) stützen den Markt."
+      ]
+    },
+    {
+      "titel": "Zinsen, Rohstoffe & Krypto",
+      "text": [
+        "Die Rendite der 10-jährigen US-Anleihen sank leicht auf 4,98 %. Öl bleibt nach Angriffen auf Tanker im Golf teuer: Brent knapp 90 Dollar. Gold steigt leicht auf rund 3.800 Dollar.",
+        "Bitcoin hält sich bei rund 47.500 Dollar, liegt aber gut 37 % unter dem Stand von vor einem Monat. Der Angst-Index für Krypto steht bei 7 von 100 (extreme Angst). Aus den US-Bitcoin-ETFs flossen letzte Woche rund 1,8 Milliarden Dollar ab; Zahlen für heute gibt es erst morgen früh. Zu Strategy und Metaplanet gab es heute keine neuen Meldungen in den gefundenen Quellen."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "US-Notenbank: Zinserhöhung erwartet",
+      "text": [
+        "Die US-Notenbank hat heute ihre letzte Sitzung des Jahres begonnen. Die Entscheidung kommt morgen um 20 Uhr. Laut Markt-Daten rechnen rund 95 % mit einer Zinserhöhung um 0,25 Prozentpunkte, weil die Inflation deutlich über dem Ziel von 2 % liegt. Präsident Trump fordert dagegen öffentlich eine Zinssenkung."
+      ],
+      "quellen": [
+        {
+          "name": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/08/wall-street-opens-higher-ending-two-day-sell-off/"
+        },
+        {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/articles/12042026175734.htm"
+        }
+      ]
+    },
+    {
+      "titel": "Deutsche Industrie schwächelt weiter",
+      "text": [
+        "Die Produktion in Deutschland sank im Oktober um 2,8 % zum Vormonat. Besonders schwach war die Autoindustrie mit −12,3 %, der Maschinenbau legte dagegen um 2,5 % zu. Schon gestern waren die Aufträge um 3,1 % gefallen."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-infineon-sap-beiersdorf-bmw-2026-12-08"
+        }
+      ]
+    },
+    {
+      "titel": "Thyssenkrupp, Dürr und Schott Pharma brechen ein",
+      "text": [
+        "Thyssenkrupp verlor fast 11 %, weil der Ausblick auf das neue Geschäftsjahr enttäuschte – obwohl das alte Jahr besser lief als erwartet. Dürr senkte seine Ziele und fiel um über 16 %. Schott Pharma verlor über 13 % wegen vorsichtiger Ziele für 2027."
+      ],
+      "quellen": [
+        {
+          "name": "dpa-AFX via ARIVA.DE",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-schwaechelt-vor-12234772"
+        }
+      ]
+    },
+    {
+      "titel": "Nvidia und Tesla weiter im Fokus",
+      "text": [
+        "Nvidia hat seinen Quartalsbericht verschoben und steht wegen Fragen zu Chef Jensen Huang unter Beobachtung. Tesla fiel nach dem Ende der Fusionsgespräche mit SpaceX gestern um 10,4 % und heute um weitere 3,3 %."
+      ],
+      "quellen": [
+        {
+          "name": "AP via BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/08/wall-street-opens-higher-ending-two-day-sell-off/"
+        },
+        {
+          "name": "Charles Schwab",
+          "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+        }
+      ]
+    },
+    {
+      "titel": "US-Handelsdefizit wächst",
+      "text": [
+        "Das US-Handelsdefizit stieg im Oktober auf 120,3 Milliarden Dollar (vorher rund 105 Milliarden). Außerdem fiel die Stimmung kleiner US-Firmen (NFIB) auf den tiefsten Stand seit zwei Jahren. Am Freitag droht in den USA ein Stillstand der Regierung, weil das Geld ausläuft."
+      ],
+      "quellen": [
+        {
+          "name": "Charles Schwab",
+          "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+        },
+        {
+          "name": "StockHub",
+          "url": "https://stockhub.kr/en/insights/macro-weekly-20261207"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "ca. 22:05",
+      "titel": "Quartalszahlen Lululemon",
+      "art": "Unternehmen",
+      "wichtig": true,
+      "warum": "Erwartet: 1,01 $ Gewinn je Aktie, 2,31 Mrd. $ Umsatz. Test, ob die Nachfrage in Nordamerika zurückkommt."
+    },
+    {
+      "tag": "",
+      "zeit": "ca. 22:05",
+      "titel": "Quartalszahlen Synopsys",
+      "art": "Unternehmen",
+      "wichtig": true,
+      "warum": "Erwartet: 4,12 $ je Aktie, 2,56 Mrd. $ Umsatz. Wichtig für die Stimmung bei KI-Chips."
+    },
+    {
+      "tag": "",
+      "zeit": "ca. 22:05",
+      "titel": "Quartalszahlen GameStop",
+      "art": "Unternehmen",
+      "warum": "Erwartet: 0,29 $ je Aktie, 771,6 Mio. $ Umsatz."
+    },
+    {
+      "tag": "",
+      "zeit": "ca. 22:05",
+      "titel": "Quartalszahlen AeroVironment und Casey's",
+      "art": "Unternehmen",
+      "warum": "AeroVironment (Militär-Drohnen) erwartet: 0,42 $ je Aktie, rund 510 Mio. $ Umsatz."
+    },
+    {
+      "tag": "",
+      "zeit": "00:00",
+      "titel": "Südkorea: Wirtschaftswachstum 3. Quartal",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für Chipwerte wie Samsung und SK Hynix."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mi.",
+      "zeit": "20:00",
+      "titel": "Zinsentscheidung der US-Notenbank (Fed)",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Erwartet: Zinserhöhung um 0,25 Prozentpunkte – plus neue Prognosen. Das wichtigste Ereignis der Woche."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "20:30",
+      "titel": "Pressekonferenz des Fed-Chefs",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Hinweise, ob 2027 weitere Zinserhöhungen kommen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "ca. 22:15",
+      "titel": "Quartalszahlen Broadcom und Adobe",
+      "art": "Unternehmen",
+      "wichtig": true,
+      "warum": "Broadcom ist ein wichtiger Gradmesser für KI-Chips."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "23:30",
+      "titel": "Frist für Nvidias Quartalsbericht",
+      "art": "Unternehmen",
+      "wichtig": true,
+      "warum": "Kommt der Bericht wieder nicht, könnte das Chipwerte belasten."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "US-Inflation November",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erwartet: 3,7 % (Kernrate 2,9 %)."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "dpa-AFX via ARIVA.DE",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-schwaechelt-vor-12234772"
+    },
+    {
+      "name": "aktiencheck.de",
+      "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-infineon-sap-beiersdorf-bmw-2026-12-08"
+    },
+    {
+      "name": "ad-hoc-news.de",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-16-prozent-tiefer-vor-us-zinsentscheidung/70658223"
+    },
+    {
+      "name": "AP via BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/08/wall-street-opens-higher-ending-two-day-sell-off/"
+    },
+    {
+      "name": "Canadian Press via BNN Bloomberg",
+      "url": "https://bnnbloomberg.ca/markets/2026/12/08/canadian-and-us-stock-markets-down-in-late-morning-trading"
+    },
+    {
+      "name": "Charles Schwab",
+      "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
+      "name": "Fortune",
+      "url": "https://fortune.com/article/price-of-bitcoin-12-08-2026/"
+    },
+    {
+      "name": "CryptoTicker",
+      "url": "https://cryptoticker.io/en/crypto-market-december-8-2026/"
+    },
+    {
+      "name": "ANC Trading",
+      "url": "https://ancstockinvestments.com/blog/2026/12/08/gold-eurusd-bitcoin-analysis-today-8-december-2026-daily-market-outlook/"
+    },
+    {
+      "name": "TipRanks",
+      "url": "https://www.tipranks.com/news/these-are-the-stocks-reporting-earnings-today-december-8-2026"
+    },
+    {
+      "name": "StockHub",
+      "url": "https://stockhub.kr/en/insights/macro-weekly-20261207"
+    },
+    {
+      "name": "Trading Economics",
+      "url": "https://tradingeconomics.com/articles/12042026175734.htm"
+    }
+  ]
+}
