@@ -1,0 +1,448 @@
+{
+  "datum": "2026-12-08",
+  "typ": "werktag",
+  "erstellt": "2026-12-08T07:50:00+01:00",
+  "schlagzeile": "DAX vorbörslich leicht im Plus (rund 25.940) – Nvidia erholt sich nachbörslich, Nasdaq gestern −1,5 %; morgen um 20 Uhr entscheidet die US-Notenbank",
+  "kurz": [
+    "Die Wall Street hat gestern schwach geschlossen: Dow Jones −0,67 %, S&P 500 −1,02 %, Nasdaq −1,49 %. Chipwerte fielen stark, der Halbleiter-Index verlor fast 4 %.",
+    "Nvidia sank um 5,7 %, weil der Quartalsbericht verspätet kommt und die Firma Schwächen bei internen Kontrollen gemeldet hat. Nachbörslich erholte sich die Aktie um rund 2 %.",
+    "Tesla stürzte um 10,4 % ab, weil die Gespräche über einen Zusammenschluss mit SpaceX beendet wurden.",
+    "Der DAX schloss gestern bei 25.799 Punkten (−0,45 %). Heute früh wird er etwa 0,5 % höher bei rund 25.940 Punkten erwartet.",
+    "In Asien war das Bild gemischt: Japan leicht im Minus, Hongkong und Südkorea im Plus. Australiens Notenbank ließ den Leitzins bei 4,85 %.",
+    "Bitcoin erholt sich weiter auf rund 47.400 Dollar, die Stimmung am Kryptomarkt bleibt aber sehr ängstlich. Coinbase stieg gestern um 7,9 %.",
+    "Heute um 8 Uhr kommt die deutsche Industrieproduktion, um 7 Uhr legte Thyssenkrupp Jahreszahlen vor. Morgen um 20 Uhr entscheidet die US-Notenbank – erwartet wird eine Zinserhöhung um 0,25 Prozentpunkte."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Montag)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.420,61",
+          "veraenderung": -0.67
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.222,54",
+          "veraenderung": -1.02
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "23.826,04",
+          "veraenderung": -1.49
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "26.454",
+          "veraenderung": -1.6
+        },
+        {
+          "name": "Nvidia",
+          "wert": "130,87 $",
+          "veraenderung": -5.72,
+          "hinweis": "nachbörslich rund +2 %"
+        },
+        {
+          "name": "Micron",
+          "wert": "678,12 $",
+          "veraenderung": -6.73
+        },
+        {
+          "name": "Tesla",
+          "wert": "368,12 $",
+          "veraenderung": -10.36,
+          "hinweis": "Fusion mit SpaceX geplatzt"
+        },
+        {
+          "name": "Coinbase",
+          "wert": "98,55 $",
+          "veraenderung": 7.92
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Mo.)",
+          "wert": "25.799,36",
+          "veraenderung": -0.45
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "ca. 25.940",
+          "veraenderung": 0.5,
+          "hinweis": "Broker IG, ca. 7:15 Uhr"
+        },
+        {
+          "name": "MDAX (Schluss Mo.)",
+          "wert": "30.393,63",
+          "veraenderung": -0.5
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "−0,4 %",
+          "veraenderung": -0.4
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "+0,6 %",
+          "veraenderung": 0.6
+        },
+        {
+          "name": "Kospi",
+          "wert": "+1,0 %",
+          "veraenderung": 1.0,
+          "hinweis": "nach schwachem Start"
+        },
+        {
+          "name": "ASX 200",
+          "wert": "−0,1 %",
+          "veraenderung": -0.1
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "ca. 89,60 $",
+          "veraenderung": -0.3,
+          "hinweis": "Angaben der Quellen uneinheitlich"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "unter 82 $",
+          "veraenderung": -1.9
+        },
+        {
+          "name": "Gold",
+          "wert": "3.764 $",
+          "veraenderung": -0.69
+        },
+        {
+          "name": "Silber",
+          "wert": "45,14 $",
+          "veraenderung": -3.36,
+          "hinweis": "Stand Montag 14:15 Uhr"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0865",
+          "veraenderung": 0.4
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 47.400 $",
+          "veraenderung": 2.13
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.443 $",
+          "veraenderung": 0.76
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 Jahre",
+          "wert": "ca. 5,03 %",
+          "veraenderung": null,
+          "umgekehrt": true
+        },
+        {
+          "name": "VIX (Angstbarometer)",
+          "wert": "23,45",
+          "veraenderung": 8.21,
+          "umgekehrt": true
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Technologiewerte zogen die Wall Street nach unten. Der Halbleiter-Index fiel um 3,96 %, nachdem er schon am Freitag 6,4 % verloren hatte. Micron verlor 6,7 %, auch AMD gab deutlich nach.",
+        "Nvidia war der größte Belastungsfaktor im S&P 500 (−5,7 %). Der Konzern hat seinen Quartalsbericht verschoben und Schwächen bei internen Kontrollen gemeldet. Tesla fiel um 10,4 %, weil die Gespräche über eine Fusion mit SpaceX gescheitert sind.",
+        "Gewinner waren unter anderem Coinbase (+7,9 %) und Meta (+4,0 %). Das Angstbarometer VIX stieg um gut 8 % auf 23,45."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX beendete gestern eine Serie von vier Gewinntagen mit −0,45 % auf 25.799 Punkte. Er liegt etwa 4,5 % unter seinem Jahreshoch von 27.002 Punkten.",
+        "Heute früh taxiert Broker IG den DAX rund 0,5 % höher bei etwa 25.940 Punkten. Grund: Die US-Terminkontrakte erholen sich, und Nvidia stabilisiert sich nachbörslich. Wichtig bleibt die Marke von 26.000 Punkten."
+      ]
+    },
+    {
+      "titel": "Asien",
+      "text": [
+        "In Japan gab der Nikkei um 0,4 % nach, der Topix um 0,6 %. Hongkong (+0,6 %) und Südkorea (+1 %) legten zu, Shanghai kaum verändert.",
+        "Australiens Notenbank (RBA) ließ den Leitzins wie erwartet bei 4,85 % und will die Bedingungen noch eine Weile straff halten."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen, Krypto",
+      "text": [
+        "Öl wurde billiger: WTI fiel um rund 1,9 % auf unter 82 Dollar. Gold sank auf etwa 3.764 Dollar, Silber auf rund 45 Dollar. Der Euro stieg um 0,4 % auf etwa 1,0865 Dollar.",
+        "Bitcoin erholt sich weiter und steht bei rund 47.400 Dollar, Ethereum bei etwa 1.440 Dollar. Der Angst-und-Gier-Index liegt aber mit 7 bei „extremer Angst“."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Nvidia: Quartalsbericht verspätet, Schwächen bei Kontrollen",
+      "text": [
+        "Nvidia hat die Frist für seinen Quartalsbericht verpasst und Schwächen im internen Kontrollsystem gemeldet. Die Aktie fiel um 5,7 % und hat in einem Monat fast 28 % verloren.",
+        "Nachbörslich erholte sich die Aktie um rund 2 %. Einen festen Termin für den Bericht gibt es laut Quellen noch nicht."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan – Börsentag 7.12.",
+          "url": "https://stocktitan.net/articles/stock-market-today-live-december-7-2026"
+        },
+        {
+          "name": "ARIVA/dpa-AFX – DAX-Flash 8.12.",
+          "url": "https://www.ariva.de/news/dax-flash-dax-hoeher-erwartet-positive-vorgaben-aus-12233685"
+        },
+        {
+          "name": "Morgenbriefing 8.12. (Kursübersicht)",
+          "url": "https://github.com/nuowdnio/morgenbriefing/issues/34"
+        }
+      ]
+    },
+    {
+      "titel": "Tesla und SpaceX: Fusionsgespräche beendet",
+      "text": [
+        "Tesla und SpaceX haben ihre Gespräche über einen Zusammenschluss beendet. Die Ausschüsse konnten sich nicht auf Bedingungen einigen, unter anderem bei der Bewertung. Die Tesla-Aktie fiel um 10,4 %."
+      ],
+      "quellen": [
+        {
+          "name": "The Library – US-Schlussbericht 7.12.",
+          "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/"
+        },
+        {
+          "name": "StockTitan – Börsentag 7.12.",
+          "url": "https://stocktitan.net/articles/stock-market-today-live-december-7-2026"
+        }
+      ]
+    },
+    {
+      "titel": "US-Notenbank: Zinserhöhung morgen erwartet",
+      "text": [
+        "Die Fed entscheidet am Mittwoch um 20 Uhr deutscher Zeit. Laut Reuters-Umfrage erwarten die meisten Ökonomen eine Erhöhung um 0,25 Prozentpunkte auf 4,00 bis 4,25 %. An Wettbörsen liegt die Wahrscheinlichkeit bei rund 95–97 %.",
+        "Die Rendite der 10-jährigen US-Anleihen liegt mit rund 5 % auf hohem Niveau."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck – DAX vor dem Fed-Entscheid",
+          "url": "https://aktiencheck.de/artikel/dax-analyse-vor-fed-zinsentscheid-9-dezember-2026"
+        },
+        {
+          "name": "Saxo – Asia Market Quick Take 8.12.",
+          "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-08-december-2026-08122026"
+        },
+        {
+          "name": "Rio Times – Gold und Silber 7.12.",
+          "url": "https://www.riotimesonline.com/gold-silver-precious-metals-monday-december-7-2026/"
+        }
+      ]
+    },
+    {
+      "titel": "Krypto-Firmen: Strategy kauft weiter, Metaplanet bremst",
+      "text": [
+        "Strategy (früher MicroStrategy) hat letzte Woche weitere 500 Bitcoin zu je rund 48.270 Dollar gekauft und hält nun etwa 853.000 Bitcoin. Einen Verkauf gab es laut den Quellen nicht.",
+        "Metaplanet hat letzte Woche keine Bitcoin gekauft, das Ziel von 100.000 Bitcoin aufgegeben und erlaubt sich, bis zu rund 15 % seiner Bestände zu verkaufen.",
+        "Hintergrund: MSCI hat Strategy und Metaplanet zum 30. November aus seinen weltweiten Indizes gestrichen. Aus den US-Bitcoin-ETFs flossen im November rund 6,2 Milliarden Dollar ab."
+      ],
+      "quellen": [
+        {
+          "name": "ChainCatcher – Strategy kauft 500 BTC",
+          "url": "https://www.chaincatcher.com/en/article/2311003"
+        },
+        {
+          "name": "KuCoin – Krypto-Marktbericht 8.12.",
+          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026"
+        },
+        {
+          "name": "FinScans – MSCI streicht Strategy und Metaplanet",
+          "url": "https://finscans.com/news/2026/12/05/bitcoin-etfs-see-record-62b-outflows-as-msci-drops-strategy"
+        }
+      ]
+    },
+    {
+      "titel": "Nach US-Börsenschluss: Toll Brothers und Cogent fallen",
+      "text": [
+        "Der Hausbauer Toll Brothers verlor nachbörslich fast 10 %, weil die Aufträge zurückgingen. Cogent Biosciences stürzte um rund 31 % ab, weil die US-Arzneimittelbehörde zusätzliche Auflagen verlangt. USANA stieg um fast 25 %."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan – Börsentag 7.12.",
+          "url": "https://stocktitan.net/articles/stock-market-today-live-december-7-2026"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "07:00",
+      "titel": "Thyssenkrupp – Jahreszahlen (10:00 Bilanz-Pressekonferenz)",
+      "art": "Quartalszahlen",
+      "wichtig": true,
+      "warum": "Wichtiger Industriekonzern, Ausblick auf Stahl und Umbau des Konzerns."
+    },
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "Deutschland: Industrieproduktion Oktober",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Nach dem Einbruch der Aufträge (−3,1 %) zeigt sie, wie schwach die Industrie wirklich ist."
+    },
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "British American Tobacco – Umsatz",
+      "art": "Unternehmen",
+      "warum": "Großer Konsumwert in Europa."
+    },
+    {
+      "tag": "",
+      "zeit": "14:15",
+      "titel": "USA: ADP-Beschäftigung",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Hinweis auf den US-Arbeitsmarkt einen Tag vor dem Fed-Entscheid."
+    },
+    {
+      "tag": "",
+      "zeit": "14:30",
+      "titel": "USA: Handelsbilanz, Produktivität und Lohnstückkosten",
+      "art": "Wirtschaftsdaten",
+      "warum": "Lohnstückkosten sind wichtig für die Inflation."
+    },
+    {
+      "tag": "",
+      "zeit": "19:00",
+      "titel": "USA: Auktion 10-jähriger Staatsanleihen (39 Mrd. $)",
+      "art": "Anleihen",
+      "warum": "Schwache Nachfrage könnte die Renditen weiter steigen lassen."
+    },
+    {
+      "tag": "",
+      "zeit": "nach US-Schluss",
+      "titel": "Quartalszahlen: Lululemon, Synopsys, AutoZone, Casey's, SailPoint",
+      "art": "Quartalszahlen",
+      "wichtig": true,
+      "warum": "Synopsys ist ein wichtiger Zulieferer für Chipdesign, Lululemon zeigt die Lage im Konsum."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mi.",
+      "zeit": "02:30",
+      "titel": "China: Verbraucher- und Erzeugerpreise",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie stark Chinas Wirtschaft ist."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "08:00",
+      "titel": "TUI – Jahreszahlen; deutsche Handelsbilanz",
+      "art": "Unternehmen / Wirtschaftsdaten",
+      "warum": "Reiselust und Exportlage in Deutschland."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "15:45",
+      "titel": "Kanada: Zinsentscheid",
+      "art": "Notenbank",
+      "warum": "Einstimmung auf die US-Notenbank am Abend."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "20:00",
+      "titel": "US-Notenbank (Fed): Zinsentscheid, 20:30 Pressekonferenz",
+      "art": "Notenbank",
+      "warum": "Wichtigster Termin der Woche – erwartet wird eine Zinserhöhung um 0,25 Prozentpunkte."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "22:05 / 22:15",
+      "titel": "Adobe und Broadcom – Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Broadcom ist ein großer KI-Chipwert und wichtig für die Stimmung bei Chipaktien."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Saxo – Asia Market Quick Take 8.12.",
+      "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-08-december-2026-08122026"
+    },
+    {
+      "name": "The Library – US-Schlussbericht 7.12.",
+      "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/"
+    },
+    {
+      "name": "StockTitan – Börsentag 7.12.",
+      "url": "https://stocktitan.net/articles/stock-market-today-live-december-7-2026"
+    },
+    {
+      "name": "ARIVA/dpa-AFX – DAX-Flash 8.12.",
+      "url": "https://www.ariva.de/news/dax-flash-dax-hoeher-erwartet-positive-vorgaben-aus-12233685"
+    },
+    {
+      "name": "aktiencheck – DAX vor dem Fed-Entscheid",
+      "url": "https://aktiencheck.de/artikel/dax-analyse-vor-fed-zinsentscheid-9-dezember-2026"
+    },
+    {
+      "name": "aktiencheck – Börsentermine der Woche",
+      "url": "https://aktiencheck.de/artikel/boersentermine-woche-7-bis-11-dezember-2026-fed-inflation-thyssenkrupp-tui"
+    },
+    {
+      "name": "GazeWire – Asien gemischt, RBA hält Zinsen",
+      "url": "https://gazewire.com/economy/capital-markets/asian-markets-mixed-amid-ai-selloff-rba-holds-rates-steady"
+    },
+    {
+      "name": "ActionForex – RBA hält bei 4,85 %",
+      "url": "https://www.actionforex.com/live-comments/663407-rba-holds-at-4-85-signals-restrictive-policy-for-longer-despite-economic-weakness/"
+    },
+    {
+      "name": "ad-hoc-news – VIX schließt bei 23,45",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-at-23-45-up-8-21-prozent-as-tech-sell-off-deepens/70655856"
+    },
+    {
+      "name": "Fortune – Silberpreis 7.12.",
+      "url": "https://fortune.com/article/current-price-of-silver-12-7-2026/"
+    },
+    {
+      "name": "Rio Times – Gold und Silber 7.12.",
+      "url": "https://www.riotimesonline.com/gold-silver-precious-metals-monday-december-7-2026/"
+    },
+    {
+      "name": "KuCoin – Krypto-Marktbericht 8.12.",
+      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026"
+    },
+    {
+      "name": "ChainCatcher – Strategy kauft 500 BTC",
+      "url": "https://www.chaincatcher.com/en/article/2311003"
+    },
+    {
+      "name": "FinScans – MSCI streicht Strategy und Metaplanet",
+      "url": "https://finscans.com/news/2026/12/05/bitcoin-etfs-see-record-62b-outflows-as-msci-drops-strategy"
+    },
+    {
+      "name": "Morgenbriefing 8.12. (Kursübersicht)",
+      "url": "https://github.com/nuowdnio/morgenbriefing/issues/34"
+    },
+    {
+      "name": "finanzen.at – Tagesvorschau 8.12.",
+      "url": "https://www.finanzen.at/nachrichten/aktien/tagesvorschau-termine-am-8-dezember-2026-1036829479"
+    }
+  ]
+}
