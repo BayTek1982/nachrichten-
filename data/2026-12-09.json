@@ -1,0 +1,477 @@
+{
+  "datum": "2026-12-09",
+  "typ": "werktag",
+  "erstellt": "2026-12-09T07:50:00+01:00",
+  "schlagzeile": "Heute um 20 Uhr entscheidet die US-Notenbank – DAX vorbörslich leicht im Plus (rund 25.860), Wall Street erholt sich gestern, Asien schwach",
+  "kurz": [
+    "Die Wall Street hat gestern im Plus geschlossen: Dow Jones +0,63 %, S&P 500 +0,48 %, Nasdaq +0,84 %. Vor allem Software- und Cybersicherheits-Aktien stiegen.",
+    "Der DAX schloss gestern bei 25.759 Punkten (−0,16 %). Heute früh wird er rund 0,4 % höher bei etwa 25.860 Punkten erwartet.",
+    "In Asien fielen die Börsen: Japan −1,1 %, Südkorea −1,0 %, Hongkong −0,8 %. Chipwerte wie Tokyo Electron und SK Hynix gaben deutlich nach.",
+    "Heute um 20 Uhr entscheidet die US-Notenbank (Fed). Fast alle erwarten eine Zinserhöhung um 0,25 Prozentpunkte auf 4,00 bis 4,25 %.",
+    "Um 22:15 Uhr legt Broadcom Zahlen vor – wichtig für die Stimmung bei KI-Chips. Außerdem läuft heute die Frist für Nvidias Quartalsbericht ab.",
+    "Bitcoin steht bei rund 47.600 Dollar und ist kaum verändert, Ethereum fällt um rund 2 % auf etwa 1.420 Dollar.",
+    "Öl (Brent) kostet rund 90,80 Dollar, Gold knapp 3.770 Dollar. Die Rendite 10-jähriger US-Anleihen liegt bei etwa 5,02 %."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Dienstag)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.738,80",
+          "veraenderung": 0.63,
+          "hinweis": "beendet drei Verlusttage"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.257,08",
+          "veraenderung": 0.48
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.026,11",
+          "veraenderung": 0.84
+        },
+        {
+          "name": "Russell 2000",
+          "wert": "2.716,49",
+          "veraenderung": -0.32
+        },
+        {
+          "name": "Tesla",
+          "wert": "ca. 364,70 $",
+          "veraenderung": -0.9,
+          "hinweis": "nach −10 % am Montag"
+        },
+        {
+          "name": "SailPoint",
+          "wert": "ca. +11 %",
+          "veraenderung": 11.0,
+          "hinweis": "Prognose angehoben"
+        },
+        {
+          "name": "Okta",
+          "wert": "ca. +10 %",
+          "veraenderung": 10.0
+        },
+        {
+          "name": "Cogent Biosciences",
+          "wert": "ca. −32 %",
+          "veraenderung": -32.0,
+          "hinweis": "Verzögerung bei US-Zulassung"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Di.)",
+          "wert": "25.758,99",
+          "veraenderung": -0.16
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "ca. 25.864",
+          "veraenderung": 0.4,
+          "hinweis": "Broker IG, ca. 7:20 Uhr"
+        },
+        {
+          "name": "MDAX (Schluss Di.)",
+          "wert": "30.131,96",
+          "veraenderung": -0.86
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "59.313,58",
+          "veraenderung": -1.1,
+          "hinweis": "Stand früher Handel"
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.381,52",
+          "veraenderung": -0.8
+        },
+        {
+          "name": "Shanghai",
+          "wert": "3.624,75",
+          "veraenderung": -0.5
+        },
+        {
+          "name": "Kospi",
+          "wert": "5.273,30",
+          "veraenderung": -1.0
+        },
+        {
+          "name": "ASX 200",
+          "wert": "9.115,30",
+          "veraenderung": -0.2
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "ca. 90,80 $",
+          "veraenderung": 0.1,
+          "hinweis": "Angaben der Quellen leicht uneinheitlich"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "ca. 82,30 $",
+          "veraenderung": 0.0
+        },
+        {
+          "name": "Gold",
+          "wert": "knapp 3.770 $",
+          "veraenderung": null,
+          "hinweis": "Stand früh (Saxo)"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 45 $",
+          "veraenderung": null,
+          "hinweis": "Stand früh (Saxo)"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0865",
+          "veraenderung": 0.0
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 47.600 $",
+          "veraenderung": 0.05,
+          "hinweis": "24 Stunden"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.420 $",
+          "veraenderung": -2.07,
+          "hinweis": "24 Stunden"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 Jahre",
+          "wert": "ca. 5,02 %",
+          "veraenderung": null,
+          "hinweis": "Vortag 5,01 %",
+          "umgekehrt": true
+        },
+        {
+          "name": "US-Rendite 2 Jahre",
+          "wert": "ca. 4,83 %",
+          "veraenderung": null,
+          "umgekehrt": true
+        },
+        {
+          "name": "VIX (Angstbarometer)",
+          "wert": "21,73",
+          "veraenderung": -6.58,
+          "umgekehrt": true
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Nach zwei Verlusttagen hat sich die Wall Street erholt. Der Dow Jones stieg um 0,63 %, der S&P 500 um 0,48 % und die Nasdaq um 0,84 %. Kleinere Firmen (Russell 2000) gaben leicht nach.",
+        "Software- und Cybersicherheitswerte führten: SailPoint stieg nach einer höheren Gewinnprognose um rund 11 %, Okta um etwa 10 %, CrowdStrike um rund 6 % und Palo Alto Networks um fast 5 %. Amazon legte um 1,7 % zu.",
+        "Bei Chipwerten blieb die Lage angespannt. Nvidia steht unter Druck: Die US-Justiz hat Anklage wegen nach China umgeleiteter Nvidia-Grafikchips erhoben, Chef Jensen Huang muss am Donnerstag vor einem Ausschuss des Kongresses erscheinen. Tesla fiel um weitere 0,9 %.",
+        "Verlierer: Cogent Biosciences brach um rund 32 % ein, Toll Brothers fiel nach schwachen Zahlen und Ausblick. Das Angstbarometer VIX sank um 6,6 % auf 21,73."
+      ]
+    },
+    {
+      "titel": "Nach US-Börsenschluss",
+      "text": [
+        "Synopsys, ein wichtiger Anbieter von Software für Chipdesign, hat laut Investing.com die Erwartungen übertroffen; die Aktie stieg nachbörslich. Genaue Zahlen zur Kursbewegung lagen bei Redaktionsschluss nicht verlässlich vor.",
+        "Auch Lululemon, AutoZone und AeroVironment haben Zahlen vorgelegt; die Kursreaktionen waren in den gelesenen Quellen nicht sicher zu finden."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX schloss gestern mit −0,16 % bei 25.758,99 Punkten. Am Morgen war er fast bis 25.985 gestiegen, die Marke von 26.000 blieb wieder außer Reichweite. Der MDAX verlor 0,86 %.",
+        "Thyssenkrupp brach um fast 11 % ein, Dürr (SDAX) um über 16 %, Schott Pharma um über 13 % – alle wegen schwacher Prognosen.",
+        "Heute früh taxiert Broker IG den DAX rund 0,4 % höher bei etwa 25.864 Punkten. Bremsen könnten schwache Vorgaben aus Asien und leicht negative US-Terminkontrakte."
+      ]
+    },
+    {
+      "titel": "Asien",
+      "text": [
+        "Die Börsen in Asien fielen trotz der Erholung an der Wall Street. Der Nikkei verlor 1,1 % (Tokyo Electron −8,3 %, Kioxia −6,3 %), der Kospi 1,0 % (SK Hynix −3 %, Samsung −2,6 %), Taiwan 1,4 %.",
+        "Hongkong gab um 0,8 % nach, Shanghai um 0,5 %. Chinas Verbraucherpreise stiegen im November um 0,6 % zum Vorjahr – wie erwartet."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen, Krypto",
+      "text": [
+        "Öl ist kaum verändert: Brent um 90,80 Dollar, WTI um 82,30 Dollar. Die US-Lagerbestände sind laut Branchenverband API stärker gestiegen als erwartet. Gold liegt knapp unter 3.770 Dollar, Silber um 45 Dollar.",
+        "Der Euro steht unverändert bei 1,0865 Dollar. Die Rendite 10-jähriger US-Anleihen liegt bei rund 5,02 %.",
+        "Bitcoin pendelt bei rund 47.600 Dollar, Ethereum fiel um rund 2 % auf etwa 1.420 Dollar. Der gesamte Kryptomarkt verlor knapp 1 %."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "US-Notenbank: Zinserhöhung heute Abend erwartet",
+      "text": [
+        "Die Fed entscheidet heute um 20 Uhr deutscher Zeit, um 20:30 Uhr spricht Fed-Chef Kevin Warsh. Erwartet wird fast sicher eine Erhöhung um 0,25 Prozentpunkte auf 4,00 bis 4,25 %.",
+        "Laut Saxo rechnen die Märkte zu rund 72 % mit einer weiteren Erhöhung im Januar. Wichtig sind deshalb die neuen Prognosen und die Worte von Warsh."
+      ],
+      "quellen": [
+        {
+          "name": "Saxo – Asia Market Quick Take 9.12.",
+          "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--09-december-2026-09122026"
+        },
+        {
+          "name": "ARIVA/dpa-AFX – DAX-Flash 9.12.",
+          "url": "https://www.ariva.de/news/dax-flash-dax-vor-robustem-auftakt-fed-und-broadcom-im-12235140"
+        },
+        {
+          "name": "Tedpillows – Krypto-Marktbericht 8.12.",
+          "url": "https://tedpillows.substack.com/p/crypto-and-finance-market-report-54a"
+        }
+      ]
+    },
+    {
+      "titel": "Nvidia: Frist für Quartalsbericht läuft ab, Anklage wegen China-Chips",
+      "text": [
+        "Heute endet die Frist, bis zu der Nvidia seinen verschobenen Quartalsbericht bei der US-Börsenaufsicht einreichen muss. Das sorgt laut dpa-AFX für Unruhe bei KI-Werten.",
+        "Die US-Justiz hat Anklage wegen nach China umgeleiteter Nvidia-Chips erhoben. Nvidia-Chef Jensen Huang soll am Donnerstag vor einem Ausschuss des Kongresses aussagen."
+      ],
+      "quellen": [
+        {
+          "name": "ARIVA/dpa-AFX – DAX-Flash 9.12.",
+          "url": "https://www.ariva.de/news/dax-flash-dax-vor-robustem-auftakt-fed-und-broadcom-im-12235140"
+        },
+        {
+          "name": "Vista Partners – US-Tagesbericht 8.12.",
+          "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+        }
+      ]
+    },
+    {
+      "titel": "Krypto-Firmen: Strategy deutlich unter Einstandspreis, Metaplanet darf verkaufen",
+      "text": [
+        "Strategy (früher MicroStrategy) hält rund 853.000 Bitcoin zu einem Durchschnittspreis von etwa 75.400 Dollar – der aktuelle Kurs liegt rund 37 % darunter. Die Aktie wird mit Abschlag zum Wert der Bitcoin gehandelt (mNAV etwa 0,73).",
+        "Metaplanet hat sein Ziel für 2027 aufgegeben und darf bis zu 15 % seiner rund 44.000 Bitcoin verkaufen. MSCI hat Strategy und Metaplanet zum 30. November aus seinen Indizes gestrichen.",
+        "US-Bitcoin-ETFs: Am Montag flossen erstmals seit dem 2. Dezember wieder 214 Millionen Dollar zu (vor allem Fidelity). In den fünf Handelstagen davor flossen aber rund 1,16 Milliarden Dollar ab. Coinbase stieg am Montag um 7,9 %."
+      ],
+      "quellen": [
+        {
+          "name": "Tedpillows – Krypto-Marktbericht 8.12.",
+          "url": "https://tedpillows.substack.com/p/crypto-and-finance-market-report-54a"
+        },
+        {
+          "name": "KuCoin/TechFlow – Bitcoin-Firmen mit Abschlag",
+          "url": "https://www.kucoin.com/news/flash/bitcoin-holding-firms-face-deep-discounts-as-market-logic-shifts"
+        }
+      ]
+    },
+    {
+      "titel": "Deutsche Firmen: VW, Porsche, TUI, Renk, Hornbach",
+      "text": [
+        "VW und Porsche passen ihre Prognosen an, die VW-Aktie liegt vorbörslich tiefer. TUI erwartet nach einem schwierigen Jahr wieder bessere Geschäfte.",
+        "Renk steigt nach dem Kapitalmarkttag, Hornbach hebt seine Jahresprognose an. Schaeffler fällt, weil der Konzern Löhne und Arbeitszeit senken will."
+      ],
+      "quellen": [
+        {
+          "name": "finanzen.net – Heute im Fokus 9.12.",
+          "url": "https://finanzen.net/nachricht/aktien/heute-im-fokus-09-12-2026-16109016"
+        },
+        {
+          "name": "finanzen.net – TUI erwartet bessere Geschäfte",
+          "url": "https://www.finanzen.net/nachricht/aktien/tui-erwartet-nach-schwierigem-jahr-wieder-bessere-geschaefte-16109060"
+        }
+      ]
+    },
+    {
+      "titel": "Software-Aktien gefragt, Tesla schwächer",
+      "text": [
+        "Gestern führten Software- und Cybersicherheits-Aktien die Erholung an: SailPoint (+11 %) hob die Prognose an, auch Okta, CrowdStrike und Palo Alto stiegen kräftig.",
+        "Tesla fiel nach dem Ende der Fusionsgespräche mit SpaceX um weitere 0,9 %. Johnson & Johnson gab einen Ausblick für 2027 unter den Erwartungen."
+      ],
+      "quellen": [
+        {
+          "name": "Vista Partners – US-Tagesbericht 8.12.",
+          "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "TUI – Jahreszahlen; Deutschland: Handelsbilanz Oktober",
+      "art": "Unternehmen / Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Reiselust der Kunden und Lage im deutschen Export."
+    },
+    {
+      "tag": "",
+      "zeit": "09:30",
+      "titel": "EU-Gericht: Urteil zu Metas Datennutzung für Werbung",
+      "art": "Politik",
+      "warum": "Kann das Werbegeschäft großer US-Techfirmen in Europa betreffen."
+    },
+    {
+      "tag": "",
+      "zeit": "vor US-Start",
+      "titel": "Quartalszahlen Chewy und Campbell's",
+      "art": "Quartalszahlen",
+      "warum": "Hinweise auf die Kauflust der US-Verbraucher."
+    },
+    {
+      "tag": "",
+      "zeit": "15:45",
+      "titel": "Kanada: Zinsentscheid",
+      "art": "Notenbank",
+      "warum": "Einstimmung auf die US-Notenbank am Abend."
+    },
+    {
+      "tag": "",
+      "zeit": "16:00",
+      "titel": "USA: Verkäufe bestehender Häuser November",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie stark die hohen Zinsen den Immobilienmarkt bremsen."
+    },
+    {
+      "tag": "",
+      "zeit": "16:30",
+      "titel": "USA: Öllagerbestände (EIA)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für den Ölpreis."
+    },
+    {
+      "tag": "",
+      "zeit": "20:00",
+      "titel": "US-Notenbank (Fed): Zinsentscheid, 20:30 Pressekonferenz",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Wichtigster Termin der Woche – erwartet wird eine Zinserhöhung um 0,25 Prozentpunkte, dazu neue Prognosen."
+    },
+    {
+      "tag": "",
+      "zeit": "22:05 / 22:15",
+      "titel": "Adobe und Broadcom – Quartalszahlen",
+      "art": "Quartalszahlen",
+      "wichtig": true,
+      "warum": "Broadcom ist ein großer KI-Chipwert und wichtig für die Stimmung bei Chipaktien."
+    },
+    {
+      "tag": "",
+      "zeit": "im Lauf des Tages",
+      "titel": "Frist für Nvidias Quartalsbericht",
+      "art": "Unternehmen",
+      "wichtig": true,
+      "warum": "Kommt der Bericht nicht, könnte das Chipwerte weiter belasten."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Do.",
+      "zeit": "vor US-Start",
+      "titel": "Quartalszahlen Ciena und Birkenstock",
+      "art": "Quartalszahlen",
+      "warum": "Ciena liefert Netzwerktechnik für KI-Rechenzentren."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "USA: Verbraucherpreise November",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt, ob die Inflation nachlässt – wichtig für weitere Zinsschritte der Fed."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "",
+      "titel": "Nvidia-Chef Huang vor Ausschuss des US-Kongresses",
+      "art": "Politik",
+      "warum": "Es geht um den Verdacht, dass KI-Chips nach China geschmuggelt wurden."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "nach US-Schluss",
+      "titel": "Costco – Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Großer Händler, zeigt die Lage beim US-Konsum."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Vista Partners – US-Tagesbericht 8.12.",
+      "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+    },
+    {
+      "name": "ARIVA/dpa-AFX – Aktien Frankfurt Schluss 8.12.",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-schwaechelt-vor-12234772"
+    },
+    {
+      "name": "aktiencheck – DAX-Tagesbilanz 8.12.",
+      "url": "https://aktiencheck.de/artikel/dax-tagesbilanz-2575899-punkte-vor-der-fed-hsbc-nennt-25029-als-schwelle-zum"
+    },
+    {
+      "name": "ARIVA/dpa-AFX – DAX-Flash 9.12.",
+      "url": "https://www.ariva.de/news/dax-flash-dax-vor-robustem-auftakt-fed-und-broadcom-im-12235140"
+    },
+    {
+      "name": "finanzen.net – Heute im Fokus 9.12.",
+      "url": "https://finanzen.net/nachricht/aktien/heute-im-fokus-09-12-2026-16109016"
+    },
+    {
+      "name": "finanzen.net – TUI erwartet bessere Geschäfte",
+      "url": "https://www.finanzen.net/nachricht/aktien/tui-erwartet-nach-schwierigem-jahr-wieder-bessere-geschaefte-16109060"
+    },
+    {
+      "name": "ARIVA/dpa-AFX – Tagesvorschau 9.12.",
+      "url": "https://www.ariva.de/news/tagesvorschau-termine-am-9-dezember-2026-12235085"
+    },
+    {
+      "name": "AP – Asiens Börsen 9.12.",
+      "url": "https://www.clickorlando.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+    },
+    {
+      "name": "Saxo – Asia Market Quick Take 9.12.",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--09-december-2026-09122026"
+    },
+    {
+      "name": "HDFC Sky – Ölpreis 9.12.",
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+    },
+    {
+      "name": "CoinCodex – Kryptomarkt 9.12.",
+      "url": "https://coincodex.com/article/96671/daily-market-update-for-december-09-2026"
+    },
+    {
+      "name": "Tedpillows – Krypto-Marktbericht 8.12.",
+      "url": "https://tedpillows.substack.com/p/crypto-and-finance-market-report-54a"
+    },
+    {
+      "name": "KuCoin/TechFlow – Bitcoin-Firmen mit Abschlag",
+      "url": "https://www.kucoin.com/news/flash/bitcoin-holding-firms-face-deep-discounts-as-market-logic-shifts"
+    },
+    {
+      "name": "StockTitan – Quartalszahlen-Kalender KW 50",
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+    },
+    {
+      "name": "Investing.com – Synopsys übertrifft Prognosen",
+      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-synopsys-tops-q4-2026-forecasts-shares-jump-after-hours-93CH-5075008"
+    },
+    {
+      "name": "ThriveInMarkets – Termin US-Inflation",
+      "url": "https://thriveinmarkets.com/de/calendar/dates/cpi-2026/"
+    }
+  ]
+}
