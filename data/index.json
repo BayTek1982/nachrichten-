@@ -2,6 +2,11 @@
   "ausgaben": [
     {
       "datum": "2026-12-09",
+      "datei": "2026-12-09-abend.json",
+      "schlagzeile": "US-Notenbank erhöht den Leitzins auf 4,00–4,25 % – DAX vorher +0,84 % auf 25.975, Bitcoin wieder über 50.000 Dollar"
+    },
+    {
+      "datum": "2026-12-09",
       "datei": "2026-12-09.json",
       "schlagzeile": "Heute um 20 Uhr entscheidet die US-Notenbank – DAX vorbörslich leicht im Plus (rund 25.860), Wall Street erholt sich gestern, Asien schwach"
     },

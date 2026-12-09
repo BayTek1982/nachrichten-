@@ -1,0 +1,454 @@
+{
+  "datum": "2026-12-09",
+  "typ": "abend",
+  "erstellt": "2026-12-09T20:12:00+01:00",
+  "schlagzeile": "US-Notenbank erhöht den Leitzins auf 4,00–4,25 % – DAX vorher +0,84 % auf 25.975, Bitcoin wieder über 50.000 Dollar",
+  "kurz": [
+    "Die US-Notenbank (Fed) hat um 20 Uhr den Leitzins um 0,25 Prozentpunkte erhöht. Er liegt jetzt bei 4,00 bis 4,25 %. Das hatten fast alle erwartet.",
+    "Die Fed rechnet für Ende 2027 mit höheren Zinsen als bisher gedacht. Präsident Trump hatte dagegen niedrigere Zinsen gefordert.",
+    "Der DAX schloss vorher deutlich im Plus: 25.975,26 Punkte (+0,84 %). Kurz vor Schluss lag er sogar über 26.000 Punkten. Der MDAX stieg um 1,63 %, der Euro Stoxx 50 um 0,59 %.",
+    "Gewinner im DAX waren MTU (+4,3 %), Airbus (+2,5 %) und Rheinmetall (+2,4 %). Verlierer waren Symrise (−1,8 %) und Beiersdorf (−1,3 %). Im MDAX sprang TUI um über 9 %.",
+    "Die Wall Street wartete vor dem Fed-Entscheid ab (Stand ca. 19 Uhr): Dow −0,2 %, S&P 500 −0,3 %, Nasdaq −0,2 %. Micron stieg um rund 8 %, Nvidia lag am Nachmittag im Plus.",
+    "Bitcoin ist kräftig gestiegen und steht wieder über 50.000 Dollar. Gründe: Geld fließt zurück in Bitcoin-ETFs, und viele Wetten auf fallende Kurse wurden aufgelöst.",
+    "Heute Nacht wichtig: Um 20:30 Uhr spricht Fed-Chef Warsh, gegen 22:15 Uhr legt Broadcom Zahlen vor. Morgen um 14:30 Uhr kommen die US-Verbraucherpreise."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.975,26",
+          "veraenderung": 0.84,
+          "hinweis": "Tageshoch 26.072,25"
+        },
+        {
+          "name": "MDAX",
+          "wert": "30.622,29",
+          "veraenderung": 1.63
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "6.210,30",
+          "veraenderung": 0.59
+        },
+        {
+          "name": "MTU Aero Engines",
+          "wert": "352,30 €",
+          "veraenderung": 4.29,
+          "hinweis": "bester DAX-Wert"
+        },
+        {
+          "name": "Airbus",
+          "wert": "201,75 €",
+          "veraenderung": 2.52
+        },
+        {
+          "name": "Rheinmetall",
+          "wert": "789,60 €",
+          "veraenderung": 2.41
+        },
+        {
+          "name": "Symrise",
+          "wert": "97,38 €",
+          "veraenderung": -1.83,
+          "hinweis": "schwächster DAX-Wert"
+        },
+        {
+          "name": "Beiersdorf",
+          "wert": "80,36 €",
+          "veraenderung": -1.25
+        },
+        {
+          "name": "TUI (MDAX)",
+          "wert": "+9,3 %",
+          "veraenderung": 9.3,
+          "hinweis": "hohe Dividende"
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (Stand ca. 19 Uhr, vor dem Fed-Entscheid)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.623,75",
+          "veraenderung": -0.23
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.237,54",
+          "veraenderung": -0.27
+        },
+        {
+          "name": "Nasdaq",
+          "wert": "23.978,04",
+          "veraenderung": -0.2
+        },
+        {
+          "name": "Nvidia",
+          "wert": "+2,5 %",
+          "veraenderung": 2.5,
+          "hinweis": "Stand 17 Uhr; Frist für Quartalsbericht heute"
+        },
+        {
+          "name": "Micron",
+          "wert": "ca. +8 %",
+          "veraenderung": 8.0,
+          "hinweis": "Stand ca. 16 Uhr"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "+1 %",
+          "veraenderung": 1.0,
+          "hinweis": "Zahlen heute gegen 22:15 Uhr"
+        },
+        {
+          "name": "Coinbase",
+          "wert": "106,08 $",
+          "veraenderung": 7.5,
+          "hinweis": "kurz nach US-Start"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "90,33 $",
+          "veraenderung": -0.5,
+          "hinweis": "ca. 17 Uhr"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "82,44 $",
+          "veraenderung": 0.18,
+          "hinweis": "ca. 17:30 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.809 $",
+          "veraenderung": 0.32,
+          "hinweis": "ca. 17:30 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 45,40 $",
+          "veraenderung": 0,
+          "hinweis": "Stand mittags, keine genaue Prozentzahl"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0892",
+          "veraenderung": 0,
+          "hinweis": "Nachmittag, kaum verändert"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 50.200–50.700 $",
+          "veraenderung": 7.4,
+          "hinweis": "ca. 15:30–17:30 Uhr, 24 Std."
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.510 $",
+          "veraenderung": 6.5,
+          "hinweis": "24 Std."
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "4,96 %",
+          "veraenderung": -0.82,
+          "umgekehrt": true,
+          "hinweis": "ca. 19 Uhr, vorher 5,01 %"
+        },
+        {
+          "name": "Bundesanleihe 10 J.",
+          "wert": "3,19 %",
+          "veraenderung": 0,
+          "umgekehrt": true,
+          "hinweis": "Nachmittag"
+        },
+        {
+          "name": "VIX",
+          "wert": "21,25",
+          "veraenderung": -2.66,
+          "umgekehrt": true,
+          "hinweis": "ca. 17:30 Uhr"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX legte zu und kletterte zeitweise über 26.000 Punkte. In der Schlussauktion fiel er knapp darunter zurück. 27 von 40 DAX-Werten stiegen.",
+        "Gefragt waren Luftfahrt- und Rüstungswerte: MTU, Airbus und Rheinmetall. Auch Banken wie Commerzbank (+1,6 %) und Deutsche Bank (+1,6 %) stiegen, weil höhere Zinsen ihnen helfen. Volkswagen gewann 1,6 % nach einer neuen Prognose.",
+        "Verloren haben eher vorsichtige Werte wie Symrise, Beiersdorf (Herabstufung durch Bernstein) und RWE.",
+        "Außerhalb des DAX: TUI +9,3 % wegen einer überraschend hohen Dividende. Ströer +7 % wegen eines Übernahmeangebots von zwei Finanzinvestoren. Douglas −8,9 % wegen eines schwachen Ausblicks. ElringKlinger −15,6 %, nachdem sich die Firma sofort vom Chef getrennt hat."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street bewegte sich vor dem Fed-Entscheid kaum. Gegen 19 Uhr lagen alle drei großen Indizes leicht im Minus.",
+        "Chipwerte waren stark: Micron stieg um rund 8 %, weil eine Sperre für Aktienrückkäufe ausgelaufen ist. Nvidia lag am Nachmittag 2,5 % im Plus. Heute läuft die Frist für Nvidias verspäteten Quartalsbericht ab.",
+        "Große Bewegungen nach Zahlen: Chewy +29 %, AeroVironment +31 %, Synopsys +7 %. Petco fiel um rund 20 %, Lululemon zeitweise fast 9 %."
+      ]
+    },
+    {
+      "titel": "Krypto, Rohstoffe & Zinsen",
+      "text": [
+        "Bitcoin stieg um rund 7 % und steht wieder über 50.000 Dollar. Ethereum gewann rund 6,5 % auf etwa 1.510 Dollar. Die Stimmung am Kryptomarkt ist trotzdem noch sehr ängstlich.",
+        "Öl wurde etwas billiger: Die US-Öllager sind laut Branchendaten stärker gestiegen als erwartet. Gold stieg leicht auf rund 3.809 Dollar.",
+        "Die Rendite 10-jähriger US-Anleihen fiel leicht auf knapp 4,96 %."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "US-Notenbank erhöht den Leitzins auf 4,00–4,25 %",
+      "text": [
+        "Die Fed hat den Leitzins um 0,25 Prozentpunkte erhöht – auf den höchsten Stand seit September 2025. Sie sagt: Die Inflation ist weiter zu hoch.",
+        "Für Ende 2027 erwarten die Notenbanker jetzt einen höheren Zins als im September. Die Inflation soll 2027 auf etwa 2,4 % sinken.",
+        "Präsident Trump hatte die Fed öffentlich aufgefordert, die Zinsen zu senken. Um 20:30 Uhr erklärt Fed-Chef Kevin Warsh die Entscheidung."
+      ],
+      "quellen": [
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/business/economy/2026/12/09/federal-reserve-rate-decision/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+        }
+      ]
+    },
+    {
+      "titel": "Auch Kanada erhöht die Zinsen",
+      "text": [
+        "Die Bank of Canada hat ihren Leitzins um 0,25 Prozentpunkte auf 2,75 % erhöht. Es ist die zweite Erhöhung in Folge."
+      ],
+      "quellen": [
+        {
+          "name": "Bank of Canada",
+          "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin über 50.000 Dollar – Geld fließt zurück in ETFs",
+      "text": [
+        "In US-Bitcoin-ETFs flossen am Dienstag 418 Mio. Dollar – so viel wie seit dem 21. Oktober nicht mehr. Vorher gab es große Abflüsse.",
+        "Viele Wetten auf fallende Kurse wurden aufgelöst. Coinbase stieg um 7,5 %. Strategy (MicroStrategy) hat 853.000 Bitcoin, die im Schnitt 75.409 Dollar gekostet haben – rund ein Drittel über dem heutigen Kurs.",
+        "Zur Erinnerung: MSCI hat Strategy und Metaplanet im November aus seinen Indizes genommen."
+      ],
+      "quellen": [
+        {
+          "name": "TradingNews",
+          "url": "https://www.tradingnews.com/news/bitcoin-btc-usd-holds-50177-into-fed-hike-close-above-51000-opens-53200-usd-target"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+        },
+        {
+          "name": "The Block",
+          "url": "https://theblock.co/news/markets/2026-11-11-strategy-metaplanet-lose-msci-index-membership-november-reshuffle-438437"
+        }
+      ]
+    },
+    {
+      "titel": "Schwache Daten: US-Hausverkäufe und deutsche Exporte",
+      "text": [
+        "In den USA wurden im November nur 3,49 Mio. bestehende Häuser verkauft (Jahresrate). Erwartet waren rund 3,65 Mio. Das ist der tiefste Stand seit Juli 2010.",
+        "Die deutschen Exporte fielen im Oktober um 2,1 % zum Vormonat – stärker als erwartet."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+        },
+        {
+          "name": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-mtu-airbus-rheinmetall-symrise-2026-12-09"
+        }
+      ]
+    },
+    {
+      "titel": "Nvidia: Frist für den Quartalsbericht läuft heute ab",
+      "text": [
+        "Nvidia hat seinen Quartalsbericht verspätet. Grund sind eine interne Untersuchung und Schwächen bei den internen Kontrollen. Heute endet die Nachfrist.",
+        "Ob der Bericht eingereicht wurde, war bis zum Abend nicht bekannt. Verpasst Nvidia die Frist, droht eine Mahnung der Börse Nasdaq."
+      ],
+      "quellen": [
+        {
+          "name": "Motley Fool / Yahoo",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-supposed-submit-10-q-174154098.html"
+        },
+        {
+          "name": "NeoTeo",
+          "url": "https://www.neoteo.com/en/nvidia-10-q-filing-delay-another-postponement-reported-as-possible-not-decided"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "20:30",
+      "titel": "Pressekonferenz von Fed-Chef Kevin Warsh",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Hinweise, ob im Januar die nächste Zinserhöhung kommt."
+    },
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "Wall Street: Handelsschluss",
+      "art": "Börse",
+      "warum": "Zeigt, wie die Anleger den Fed-Entscheid bewerten."
+    },
+    {
+      "tag": "",
+      "zeit": "ca. 22:05",
+      "titel": "Adobe – Quartalszahlen",
+      "art": "Unternehmen",
+      "warum": "Wichtig für Software-Aktien."
+    },
+    {
+      "tag": "",
+      "zeit": "ca. 22:15",
+      "titel": "Broadcom – Quartalszahlen",
+      "art": "Unternehmen",
+      "wichtig": true,
+      "warum": "Erwartet: Umsatz rund 34,8–34,9 Mrd. Dollar. Entscheidend für die Stimmung bei KI-Chips."
+    },
+    {
+      "tag": "",
+      "zeit": "bis Mitternacht (US-Zeit)",
+      "titel": "Nvidia: Frist für Quartalsbericht",
+      "art": "Unternehmen",
+      "wichtig": true,
+      "warum": "Eine Verspätung könnte die Aktie belasten."
+    },
+    {
+      "tag": "",
+      "zeit": "nach US-Schluss",
+      "titel": "Vail Resorts – Quartalszahlen",
+      "art": "Unternehmen",
+      "warum": "Kleinerer Termin."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "USA: Verbraucherpreise November",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erwartet: 3,7 % Inflation, Kern 2,9 %. Wichtig für die nächsten Zinsschritte."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "ganztägig",
+      "titel": "Treffen der EU-Finanzminister (Ecofin)",
+      "art": "Politik",
+      "warum": "Themen für Europa und den Euro."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "",
+      "titel": "Munich Re: Gewinnziel 2027",
+      "art": "Unternehmen",
+      "warum": "Wichtig für Versicherungswerte im DAX."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "",
+      "titel": "Siemens Energy: Geschäftsbericht",
+      "art": "Unternehmen",
+      "warum": "Einer der größten DAX-Werte."
+    },
+    {
+      "tag": "Do. 17.12.",
+      "zeit": "",
+      "titel": "EZB-Zinsentscheid (nächste Woche)",
+      "art": "Notenbank",
+      "warum": "Wirft schon jetzt seinen Schatten voraus."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "ariva.de (dpa-AFX)",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-vor-us-zinsentscheid-12236213"
+    },
+    {
+      "name": "aktiencheck.de",
+      "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-mtu-airbus-rheinmetall-symrise-2026-12-09"
+    },
+    {
+      "name": "ad-hoc-news.de",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-mittwoch-0-84-prozent-hoeher-vor-fed-entscheid/70660935"
+    },
+    {
+      "name": "Yahoo Finance – Börse live",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+    },
+    {
+      "name": "Yahoo Finance – Fed live",
+      "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+    },
+    {
+      "name": "StockTitan",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+    },
+    {
+      "name": "Charles Schwab",
+      "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
+      "name": "AP / ABC Columbia",
+      "url": "https://www.abccolumbia.com/2026/12/09/us-stocks-drift-as-the-countdown-ticks-toward-the-federal-reserves-announcement-on-interest-rates/"
+    },
+    {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/business/economy/2026/12/09/federal-reserve-rate-decision/"
+    },
+    {
+      "name": "Bank of Canada",
+      "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/"
+    },
+    {
+      "name": "TradingNews",
+      "url": "https://www.tradingnews.com/news/bitcoin-btc-usd-holds-50177-into-fed-hike-close-above-51000-opens-53200-usd-target"
+    },
+    {
+      "name": "economies.com",
+      "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
+    },
+    {
+      "name": "HDFC Sky",
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+    },
+    {
+      "name": "Zacks / Yahoo",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-broadcom-cpi-18-hours-143000841.html"
+    },
+    {
+      "name": "LBBW Termine",
+      "url": "https://www.lbbw.de/artikel/maerkte-verstehen/termine-dezember-2026_antz7oxdg2_d.html"
+    }
+  ]
+}
