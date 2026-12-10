@@ -1,0 +1,442 @@
+{
+  "datum": "2026-12-10",
+  "typ": "werktag",
+  "erstellt": "2026-12-10T07:49:00+01:00",
+  "schlagzeile": "Nach der Fed-Zinserhöhung: DAX vorbörslich −0,3 % (rund 25.900) – heute um 14:30 Uhr kommen die US-Verbraucherpreise",
+  "kurz": [
+    "Die US-Notenbank hat gestern Abend den Leitzins auf 4,00 bis 4,25 % erhöht. Für 2027 plant sie mindestens zwei weitere Erhöhungen.",
+    "Die Wall Street schloss trotzdem fast unverändert: S&P 500 7.258 Punkte, Dow 50.735, Nasdaq +0,2 %. Nach dem Entscheid fiel der S&P zwischenzeitlich um 1,4 %, erholte sich dann aber.",
+    "Micron sprang um 11 % nach oben, weil die Firma deutlich mehr eigene Aktien zurückkaufen will. Nvidia stieg um 2,3 %.",
+    "Broadcom legte nach Börsenschluss starke Zahlen vor und hob die KI-Prognose an – die Aktie stieg nachbörslich leicht.",
+    "Die US-Terminkontrakte liegen heute früh im Minus (Nasdaq rund −1 %). Asien stieg dagegen, vor allem Südkorea (+2 %) und Japan (+0,9 %).",
+    "Der DAX wird rund 0,3 % schwächer bei etwa 25.900 Punkten erwartet. Gestern schloss er bei 25.975 Punkten.",
+    "Bitcoin steht bei rund 49.000 Dollar, nach einem kräftigen Anstieg gestern. Heute um 14:30 Uhr kommen die wichtigen US-Inflationsdaten."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Mittwoch)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.735,17",
+          "veraenderung": -0.01
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.258,07",
+          "veraenderung": 0.01,
+          "hinweis": "zwischenzeitlich −1,4 %"
+        },
+        {
+          "name": "Nasdaq",
+          "wert": "24.063,38",
+          "veraenderung": 0.16
+        },
+        {
+          "name": "Russell 2000",
+          "wert": "2.734,85",
+          "veraenderung": 0.68
+        },
+        {
+          "name": "Micron",
+          "wert": "739,08 $",
+          "veraenderung": 11.13,
+          "hinweis": "Aktienrückkauf über 35 Mrd. $"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "132,82 $",
+          "veraenderung": 2.28,
+          "hinweis": "nachbörslich ca. −0,5 %"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "+1,7 %",
+          "veraenderung": 1.69,
+          "hinweis": "nachbörslich ca. +1,6 bis +2,7 %"
+        },
+        {
+          "name": "Nasdaq-Future",
+          "wert": "26.598,50",
+          "veraenderung": -1.06,
+          "hinweis": "heute früh"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss gestern)",
+          "wert": "25.975,26",
+          "veraenderung": 0.84
+        },
+        {
+          "name": "DAX vorbörslich (IG)",
+          "wert": "25.902",
+          "veraenderung": -0.3,
+          "hinweis": "ca. 7 Uhr"
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "59.874,40",
+          "veraenderung": 0.9
+        },
+        {
+          "name": "Kospi",
+          "wert": "5.365,20",
+          "veraenderung": 2.0
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.439,60",
+          "veraenderung": 0.0
+        },
+        {
+          "name": "Shanghai",
+          "wert": "3.673,08",
+          "veraenderung": 1.1
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "89,73 $",
+          "veraenderung": 0.0,
+          "hinweis": "kaum verändert"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "81,91 $",
+          "veraenderung": -0.1
+        },
+        {
+          "name": "Gold",
+          "wert": "3.803,50 $",
+          "veraenderung": 0.04,
+          "hinweis": "gestern Hoch bei 3.854 $"
+        },
+        {
+          "name": "Silber",
+          "wert": "knapp unter 45 $",
+          "veraenderung": 0,
+          "hinweis": "keine genaue Prozentzahl"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0880",
+          "veraenderung": -0.12
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "48.941 $",
+          "veraenderung": -2.1,
+          "hinweis": "heute früh; gestern +6 %"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "1.481 $",
+          "veraenderung": -1.5,
+          "hinweis": "heute früh"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "4,94 %",
+          "veraenderung": -1.34,
+          "umgekehrt": true
+        },
+        {
+          "name": "US-Leitzins",
+          "wert": "4,00–4,25 %",
+          "veraenderung": 0,
+          "umgekehrt": true,
+          "hinweis": "+0,25 Prozentpunkte"
+        },
+        {
+          "name": "VIX",
+          "wert": "20,57",
+          "veraenderung": -5.78,
+          "umgekehrt": true
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street schloss nach einem wilden Tag fast unverändert. Direkt nach dem Fed-Entscheid fiel der S&P 500 um bis zu 1,4 %, danach holte er die Verluste wieder auf.",
+        "Chipwerte waren stark: Micron +11 %, Nvidia +2,3 %, Broadcom +1,7 % vor den Zahlen. Microsoft fiel um rund 4 %. Krypto-Aktien wie Coinbase (ca. +9 %) und Strategy (ca. +8 %) stiegen kräftig.",
+        "Heute früh liegen die US-Terminkontrakte im Minus: Nasdaq rund −1 %, S&P 500 rund −0,6 %. Anleger sorgen sich wegen der angekündigten weiteren Zinserhöhungen."
+      ]
+    },
+    {
+      "titel": "Asien über Nacht",
+      "text": [
+        "Die Börsen in Asien stiegen überwiegend. Die gute Prognose von Broadcom half den Chipwerten. Kospi in Südkorea +2 %, Nikkei in Japan +0,9 %, Shanghai +1,1 %, Taiwan +0,8 %. Hongkong blieb unverändert.",
+        "Der Yen bleibt schwach (rund 161 Yen pro Dollar). Die japanische Notenbank soll im Dezember die Zinsen erhöhen."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX schloss gestern bei 25.975,26 Punkten (+0,84 %) und lag zeitweise über 26.000 Punkten. Heute wird ein Start etwa 0,3 % tiefer bei rund 25.900 Punkten erwartet.",
+        "Grund sind die schwachen US-Vorgaben: Fed-Chef Warsh hat weitere Zinserhöhungen in Aussicht gestellt."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Krypto & Zinsen",
+      "text": [
+        "Öl ist kaum verändert: Brent rund 89,70 Dollar, WTI rund 81,90 Dollar. Gold liegt bei rund 3.800 Dollar, nachdem es gestern bis 3.854 Dollar gestiegen war.",
+        "Bitcoin stieg gestern um rund 6 % auf über 50.000 Dollar und gibt heute früh etwas nach (rund 48.900 Dollar). Die Stimmung am Kryptomarkt ist aber weiter sehr ängstlich.",
+        "Die Rendite der 10-jährigen US-Anleihen fiel auf 4,94 %. Das Angstbarometer VIX sank auf 20,57."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "US-Notenbank erhöht den Leitzins – und plant weitere Schritte",
+      "text": [
+        "Die Fed hat den Leitzins einstimmig um 0,25 Prozentpunkte auf 4,00 bis 4,25 % erhöht. Es ist die zweite Erhöhung in diesem Jahr.",
+        "Die Notenbanker rechnen für 2027 mit mindestens zwei weiteren Erhöhungen. Fed-Chef Warsh sagte, die Inflation sei noch zu hoch. An den Terminmärkten wird eine weitere Erhöhung im Januar inzwischen als wahrscheinlich gesehen (rund 75 %)."
+      ],
+      "quellen": [
+        {
+          "name": "Vista Partners – Marktbericht 9.12.2026",
+          "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+        },
+        {
+          "name": "Eurasia Business News – Fed erhöht auf 4,00–4,25 %",
+          "url": "https://eurasiabusinessnews.com/2026/12/09/stock-market-today-december-9-2026-fed-raises-rates-to-4-00-4-25-and-stocks-slip-as-warsh-speaks/"
+        },
+        {
+          "name": "Reuters/Business Standard – Asiens Börsen nach Fed",
+          "url": "https://business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html"
+        }
+      ]
+    },
+    {
+      "titel": "Broadcom hebt KI-Prognose an",
+      "text": [
+        "Broadcom hat nach US-Börsenschluss Zahlen vorgelegt. Der Umsatz lag bei rund 35,4 Mrd. Dollar, fast doppelt so viel wie vor einem Jahr. Die Prognose fürs nächste Quartal liegt über den Erwartungen.",
+        "Für das Geschäftsjahr 2027 erwartet Broadcom nun 125 Mrd. Dollar Umsatz mit KI-Chips (vorher 115 Mrd.). Die Aktie stieg nachbörslich leicht."
+      ],
+      "quellen": [
+        {
+          "name": "FXStreet – Asien nach Broadcom-Prognose",
+          "url": "https://www.fxstreet.com/news/asian-stock-markets-capitalize-on-broadcoms-upgraded-guidance-ignore-hawkish-fed-policy-202612100404"
+        },
+        {
+          "name": "KuCoin – Crypto Daily Market Report 10.12.2026",
+          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-10-2026"
+        },
+        {
+          "name": "Reuters/Business Standard – Asiens Börsen nach Fed",
+          "url": "https://business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html"
+        }
+      ]
+    },
+    {
+      "titel": "Nvidia reicht verspäteten Quartalsbericht ein",
+      "text": [
+        "Nvidia hat den verspäteten Quartalsbericht eingereicht. Darin stehen Ermittlungen von Behörden, eine Vorladung einer Grand Jury, Klagen von Aktionären und mögliche Strafen wegen Exportregeln.",
+        "Im regulären Handel stieg die Aktie um 2,3 %, nachbörslich gab sie rund 0,5 % nach."
+      ],
+      "quellen": [
+        {
+          "name": "Reuters/Business Standard – Asiens Börsen nach Fed",
+          "url": "https://business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html"
+        },
+        {
+          "name": "AFP/Yahoo – Asian stocks lifted after latest hike",
+          "url": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-lifted-fed-rate-023304729.html"
+        },
+        {
+          "name": "AP – Asian stocks climb after the Fed hikes rates",
+          "url": "https://www.wdbo.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/"
+        }
+      ]
+    },
+    {
+      "titel": "Micron +11 %, Chewy +27 %, Lululemon nachbörslich schwach",
+      "text": [
+        "Micron darf nach Ablauf einer Sperre aus dem CHIPS-Förderprogramm wieder mehr eigene Aktien kaufen und hat das Rückkaufprogramm auf über 35 Mrd. Dollar erhöht. Die Aktie stieg um 11 %.",
+        "Chewy sprang nach guten Zahlen und einem größeren Aktienrückkauf um rund 27 %. Lululemon fiel nachbörslich um rund 6 %, weil Umsatz und Jahresprognose schwach waren."
+      ],
+      "quellen": [
+        {
+          "name": "Vista Partners – Marktbericht 9.12.2026",
+          "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+        }
+      ]
+    },
+    {
+      "titel": "Krypto: Bitcoin-Erholung, Geld fließt in ETFs",
+      "text": [
+        "Bitcoin stieg gestern um rund 6 % und lag zeitweise über 51.000 Dollar, nachdem er vorher unter 47.000 Dollar gefallen war. Heute früh steht er bei rund 48.900 Dollar.",
+        "In die US-Bitcoin-ETFs flossen am 8. Dezember netto rund 418 Mio. Dollar. Krypto-Aktien wie Strategy (ca. +8 %) und Coinbase (ca. +9 %) stiegen kräftig. Coinbase gehört zu 83 Firmen, die Pläne gegen Gefahren durch Quantencomputer veröffentlichen wollen."
+      ],
+      "quellen": [
+        {
+          "name": "Vista Partners – Marktbericht 9.12.2026",
+          "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+        },
+        {
+          "name": "TFTC – Bitcoin-ETF-Flüsse Dezember 2026",
+          "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+        },
+        {
+          "name": "KuCoin – Crypto Daily Market Report 10.12.2026",
+          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-10-2026"
+        },
+        {
+          "name": "Analytics Insight – Krypto-Preise heute",
+          "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-global-market-cap-climbs-to-usd-186-trillion-as-bitcoin-gains-61"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "09:30",
+      "titel": "Schweizer Notenbank: Zinsentscheid",
+      "art": "Notenbank",
+      "warum": "Erwartet wird, dass der Zins bei 0 % bleibt."
+    },
+    {
+      "tag": "",
+      "zeit": "14:30",
+      "titel": "US-Verbraucherpreise November",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erwartet: 3,7 % Inflation. Fällt sie höher aus, wird eine weitere Fed-Zinserhöhung im Januar wahrscheinlicher."
+    },
+    {
+      "tag": "",
+      "zeit": "14:30",
+      "titel": "US-Erstanträge auf Arbeitslosenhilfe",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erwartet: 193.000. Zeigt, wie stabil der Arbeitsmarkt ist."
+    },
+    {
+      "tag": "",
+      "zeit": "vor US-Start",
+      "titel": "Ciena: Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Netzwerktechnik für KI-Rechenzentren."
+    },
+    {
+      "tag": "",
+      "zeit": "19:00",
+      "titel": "Auktion 30-jähriger US-Anleihen",
+      "art": "Anleihen",
+      "warum": "Schwache Nachfrage könnte die Zinsen steigen lassen."
+    },
+    {
+      "tag": "",
+      "zeit": "nach US-Schluss",
+      "titel": "Costco: Quartalszahlen",
+      "art": "Quartalszahlen",
+      "wichtig": true,
+      "warum": "Zeigt, wie viel die US-Verbraucher ausgeben. Erwartet: 4,90 $ Gewinn je Aktie."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Fr.",
+      "zeit": "08:00",
+      "titel": "Großbritannien: Wirtschaftsleistung Oktober",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie es der britischen Wirtschaft geht."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "15:40",
+      "titel": "Reden von Fed-Vertretern Barkin und Goolsbee",
+      "art": "Notenbank",
+      "warum": "Erste Hinweise nach der Zinserhöhung."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "20:00",
+      "titel": "Reden von Fed-Gouverneuren Waller und Cook",
+      "art": "Notenbank",
+      "warum": "Hinweise auf weitere Zinserhöhungen im Januar."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "24:00",
+      "titel": "Frist für den US-Haushalt",
+      "art": "Politik",
+      "wichtig": true,
+      "warum": "Ohne Einigung droht ab Samstag ein teilweiser Stillstand der US-Regierung."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "AP – How major US stock indexes fared 12/9/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+    },
+    {
+      "name": "Vista Partners – Marktbericht 9.12.2026",
+      "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/"
+    },
+    {
+      "name": "Eurasia Business News – Fed erhöht auf 4,00–4,25 %",
+      "url": "https://eurasiabusinessnews.com/2026/12/09/stock-market-today-december-9-2026-fed-raises-rates-to-4-00-4-25-and-stocks-slip-as-warsh-speaks/"
+    },
+    {
+      "name": "AP – Asian stocks climb after the Fed hikes rates",
+      "url": "https://www.wdbo.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/"
+    },
+    {
+      "name": "Reuters/Business Standard – Asiens Börsen nach Fed",
+      "url": "https://business-standard.com/markets/news/asian-stocks-rise-as-fed-hikes-rates-nvidia-and-broadcom-lift-sentiment-126121000034_1.html"
+    },
+    {
+      "name": "AFP/Yahoo – Asian stocks lifted after latest hike",
+      "url": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-lifted-fed-rate-023304729.html"
+    },
+    {
+      "name": "FXStreet – Asien nach Broadcom-Prognose",
+      "url": "https://www.fxstreet.com/news/asian-stock-markets-capitalize-on-broadcoms-upgraded-guidance-ignore-hawkish-fed-policy-202612100404"
+    },
+    {
+      "name": "dpa-AFX/onvista – DAX-FLASH 10.12.2026",
+      "url": "https://www.onvista.de/news/2026/12-10-dax-flash-verluste-wegen-zinssorgen-im-sog-der-us-indikationen-0-10-26589801"
+    },
+    {
+      "name": "KuCoin – Crypto Daily Market Report 10.12.2026",
+      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-10-2026"
+    },
+    {
+      "name": "Analytics Insight – Krypto-Preise heute",
+      "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-global-market-cap-climbs-to-usd-186-trillion-as-bitcoin-gains-61"
+    },
+    {
+      "name": "TFTC – Bitcoin-ETF-Flüsse Dezember 2026",
+      "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+    },
+    {
+      "name": "Yahoo/Investing.com – Termine der Woche 8.–11.12.",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-decision-cpi-key-economic-212327801.html"
+    },
+    {
+      "name": "Gotrade – Wochenausblick 7.12.2026",
+      "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-07/"
+    },
+    {
+      "name": "Financial Frontier – Week Ahead",
+      "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-06"
+    }
+  ]
+}
