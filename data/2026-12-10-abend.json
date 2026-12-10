@@ -1,0 +1,498 @@
+{
+  "datum": "2026-12-10",
+  "typ": "abend",
+  "erstellt": "2026-12-10T20:06:00+01:00",
+  "schlagzeile": "Schwarzer Donnerstag: DAX −1,43 % auf 25.605, Wall Street über 2,5 % im Minus – Zins- und KI-Sorgen, Bitcoin unter 48.000 Dollar",
+  "kurz": [
+    "Heute war ein schlechter Tag an den Börsen. Der DAX verlor 370 Punkte (−1,43 %) und schloss bei 25.605,05 Punkten. Der MDAX fiel um 0,99 %, der Euro Stoxx 50 um 1,44 %.",
+    "Grund 1: Zinsen. Die US-Notenbank hatte gestern den Leitzins erhöht und für 2027 weitere Erhöhungen angekündigt. Die US-Inflation lag heute im November bei 3,7 % – wie erwartet, aber weiter fast doppelt so hoch wie das Ziel.",
+    "Grund 2: KI-Sorgen. Nvidia steht unter Druck (verspäteter Quartalsbericht, Anhörung von Chef Jensen Huang im Kongress). Außerdem stoppte die Firma Nscale den Bau eines großen KI-Rechenzentrums in den USA.",
+    "Im DAX fielen SAP und Brenntag (je −3,4 %) am stärksten. Schwache Prognosen von Adobe belasteten Software-Aktien. Gewinner war Rheinmetall (+3,1 %).",
+    "Die Wall Street fällt deutlich (Stand ca. 19:45 Uhr): Dow Jones −2,8 % (unter 50.000 Punkten), S&P 500 −2,6 %, Nasdaq −2,7 %. Nvidia verliert rund 5 %, AMD 5,5 %. Broadcom steigt dagegen nach starken Zahlen um rund 3 %.",
+    "Der Angstindex VIX springt um über 20 % auf rund 25. Gold, Silber und Bitcoin fallen ebenfalls. Bitcoin steht unter 48.000 Dollar.",
+    "Heute Abend: Gegen 22:15 Uhr legt Costco Zahlen vor. Morgen sprechen am Abend die Fed-Mitglieder Waller und Cook, und in den USA läuft die Frist für den Übergangshaushalt ab."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.605,05",
+          "veraenderung": -1.43,
+          "hinweis": "−370 Punkte, Tagestief ca. 25.595"
+        },
+        {
+          "name": "MDAX",
+          "wert": "30.319,86",
+          "veraenderung": -0.99
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "6.120,96",
+          "veraenderung": -1.44
+        },
+        {
+          "name": "Rheinmetall",
+          "wert": "814,00 €",
+          "veraenderung": 3.1,
+          "hinweis": "bester DAX-Wert"
+        },
+        {
+          "name": "Commerzbank",
+          "wert": "31,67 €",
+          "veraenderung": 0.9
+        },
+        {
+          "name": "Munich Re",
+          "wert": "587,80 €",
+          "veraenderung": 0.5,
+          "hinweis": "Gewinnziel 2027 über Erwartung"
+        },
+        {
+          "name": "SAP",
+          "wert": "186,60 €",
+          "veraenderung": -3.4,
+          "hinweis": "schwächster DAX-Wert, Adobe-Prognose"
+        },
+        {
+          "name": "Brenntag",
+          "wert": "54,86 €",
+          "veraenderung": -3.4
+        },
+        {
+          "name": "Fresenius",
+          "wert": "50,88 €",
+          "veraenderung": -3.2
+        },
+        {
+          "name": "adidas",
+          "wert": "164,95 €",
+          "veraenderung": -3.0
+        },
+        {
+          "name": "Siemens Energy",
+          "wert": "125,34 €",
+          "veraenderung": -2.6,
+          "hinweis": "mittags noch +1,7 %"
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (Stand ca. 19:45 Uhr, Handel läuft bis 22 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "49.322",
+          "veraenderung": -2.8,
+          "hinweis": "−1.413 Punkte, unter 50.000"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.072",
+          "veraenderung": -2.6,
+          "hinweis": "nahe einer Korrektur (−10 % vom Rekord)"
+        },
+        {
+          "name": "Nasdaq",
+          "wert": "23.415",
+          "veraenderung": -2.7
+        },
+        {
+          "name": "Russell 2000",
+          "wert": "2.671,81",
+          "veraenderung": -2.31,
+          "hinweis": "ca. 19:25 Uhr"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "126,26 $",
+          "veraenderung": -4.9,
+          "hinweis": "Anhörung im Kongress, verspäteter Bericht"
+        },
+        {
+          "name": "AMD",
+          "wert": "−5,5 %",
+          "veraenderung": -5.5
+        },
+        {
+          "name": "Micron",
+          "wert": "−2,2 %",
+          "veraenderung": -2.2,
+          "hinweis": "gestern +11 %"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "+2,8 %",
+          "veraenderung": 2.8,
+          "hinweis": "starke Zahlen, KI-Umsatz +245 %"
+        },
+        {
+          "name": "Caterpillar",
+          "wert": "−7,4 %",
+          "veraenderung": -7.4,
+          "hinweis": "Rechenzentrums-Zulieferer unter Druck"
+        },
+        {
+          "name": "Strategy (MSTR)",
+          "wert": "−7,3 %",
+          "veraenderung": -7.3,
+          "hinweis": "ca. 18 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "89,44 $",
+          "veraenderung": -0.29,
+          "hinweis": "ca. 10 Uhr"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "81,67 $",
+          "veraenderung": -0.4,
+          "hinweis": "ca. 10 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.770 $",
+          "veraenderung": -1.7,
+          "hinweis": "ca. 11 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "45,31 $",
+          "veraenderung": -3.6,
+          "hinweis": "ca. 11 Uhr"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "unter 1,08",
+          "veraenderung": -0.8,
+          "hinweis": "Nachmittag, Dollar so stark wie seit März 2025 nicht"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 47.500–47.600 $",
+          "veraenderung": -5.3,
+          "hinweis": "ca. 18–19 Uhr, 24 Std."
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.470 $",
+          "veraenderung": -2.4,
+          "hinweis": "ca. 18 Uhr, 24 Std."
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & Angst-Index (ca. 19:25 Uhr)",
+      "werte": [
+        {
+          "name": "US-Rendite 10 Jahre",
+          "wert": "4,93 %",
+          "veraenderung": -0.24,
+          "hinweis": "kurz nach den Inflationsdaten 4,99 %",
+          "umgekehrt": true
+        },
+        {
+          "name": "VIX",
+          "wert": "25,23",
+          "veraenderung": 21.67,
+          "hinweis": "Angst-Index",
+          "umgekehrt": true
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX startete schon schwächer und weitete die Verluste am Nachmittag aus, als die Wall Street deutlich fiel. Am Ende stand ein Minus von 1,43 % auf 25.605,05 Punkte. Nur 6 DAX-Werte stiegen, 34 fielen.",
+        "SAP (−3,4 %) litt unter der schwachen Jahresprognose von Adobe – viele fürchten, dass KI Software-Firmen Geschäft wegnimmt. Brenntag, BASF und adidas fielen wegen Konjunktur- und Zinssorgen. Siemens Energy drehte von +1,7 % am Mittag auf −2,6 %.",
+        "Rheinmetall (+3,1 %) war gefragt als sicherer Hafen im Rüstungsbereich. Munich Re stieg leicht, weil das Gewinnziel für 2027 (6,4 Mrd. €) über den Erwartungen lag. Siemens kauft die Software-Firma PSCAD für rund 431 Mio. €. Für Qiagen liegt ein Übernahmeangebot von EQT (46,50 € je Aktie) vor."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street erlebt einen schweren Tag. Der Dow Jones fiel erstmals seit dem 23. November unter 50.000 Punkte. Der S&P 500 ist nahe an einer Korrektur, also 10 % unter seinem Rekord.",
+        "Chipwerte und KI-Aktien fallen besonders: Nvidia rund −5 %, AMD −5,5 %. Nvidia ist laut Berichten in drei Monaten um rund 40 % gefallen. Broadcom steigt dagegen nach starken Zahlen. Caterpillar (−7,4 %) fällt, weil Firmen, die an KI-Rechenzentren verdienen, unter Druck sind.",
+        "Adobe fiel schon vorbörslich um gut 6 %, weil die Ziele für das nächste Geschäftsjahr schwach waren."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Krypto & Zinsen",
+      "text": [
+        "Gold fiel um rund 1,7 %, Silber um 3,6 %. Der starke Dollar und die Aussicht auf höhere Zinsen belasten. Öl gab leicht nach, Brent liegt knapp unter 90 Dollar.",
+        "Bitcoin fiel unter 48.000 Dollar (rund −5 %), der Stimmungsindex zeigt 'extreme Angst'. In den Tagen davor flossen aber wieder 809 Mio. Dollar in Bitcoin-ETFs (Mo.–Mi.). Strategy (MicroStrategy) verlor rund 7 %.",
+        "Die 10-jährige US-Rendite stieg nach den Inflationsdaten kurz auf 4,99 % und liegt jetzt bei rund 4,93 %. Der VIX stieg auf über 25."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "US-Inflation bleibt bei 3,7 %",
+      "text": [
+        "Die US-Verbraucherpreise stiegen im November um 3,7 % gegenüber dem Vorjahr – genau wie erwartet. Die Kernrate (ohne Energie und Lebensmittel) lag bei 2,9 %. Benzin wurde billiger, Mieten und Lebensmittel teurer.",
+        "Die Händler rechnen jetzt mit rund 80 % Wahrscheinlichkeit mit einer weiteren Zinserhöhung im Januar."
+      ],
+      "quellen": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+        },
+        {
+          "name": "FinanceFeeds",
+          "url": "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
+        },
+        {
+          "name": "BNN Bloomberg (AP)",
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/us-markets-subdued-after-fed-signals-more-aggressive-stance-on-rates/"
+        }
+      ]
+    },
+    {
+      "titel": "Nvidia unter Druck – Chef Huang erneut vor dem Kongress",
+      "text": [
+        "Nvidia-Chef Jensen Huang muss heute zum dritten Mal vor US-Abgeordneten aussagen, diesmal in einer geheimen Sitzung des Geheimdienstausschusses (ab 20 Uhr deutscher Zeit). Es geht um die Frage, ob KI-Chips nach China gelangten.",
+        "Nvidia hatte seinen Quartalsbericht verspätet eingereicht und darin neue Risiken genannt. Zudem warnte Nvidia vor möglichen hohen Strafen wegen Lieferungen nach Taiwan."
+      ],
+      "quellen": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+        },
+        {
+          "name": "BNN Bloomberg (AP)",
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/us-markets-subdued-after-fed-signals-more-aggressive-stance-on-rates/"
+        },
+        {
+          "name": "dpa-AFX via ARIVA.DE",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-12237770"
+        }
+      ]
+    },
+    {
+      "titel": "Nscale stoppt KI-Rechenzentrum – Sorge um KI-Ausgaben",
+      "text": [
+        "Die Firma Nscale hat den Bau eines großen Rechenzentrums in West Virginia gestoppt, das für Anthropic gedacht war. Ihr Börsengang wird laut Medien verschoben.",
+        "Das verstärkte Zweifel, ob sich die riesigen KI-Investitionen lohnen. Betroffen waren Zulieferer wie Caterpillar und in Deutschland Siemens Energy."
+      ],
+      "quellen": [
+        {
+          "name": "FinanceFeeds",
+          "url": "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
+        },
+        {
+          "name": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-rheinmetall-sap-brenntag-fresenius-2026-12-10"
+        },
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/10/bitcoin-price-today-etfs-add-809m-in-three-days-as-btc-slides-after-fed/"
+        }
+      ]
+    },
+    {
+      "titel": "Adobe enttäuscht – Software-Aktien fallen, auch SAP",
+      "text": [
+        "Adobe erwartet für das nächste Geschäftsjahr nur 27,9 bis 28,1 Mrd. Dollar Umsatz, Analysten hatten rund 29 Mrd. erwartet. Die Aktie fiel vorbörslich um gut 6 %.",
+        "In Europa zog das Software-Werte nach unten, SAP verlor 3,4 %. Broadcom dagegen überzeugte mit starkem KI-Geschäft."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-rheinmetall-sap-brenntag-fresenius-2026-12-10"
+        },
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin unter 48.000 Dollar – Strategy verliert 7 %",
+      "text": [
+        "Bitcoin fiel nach der Fed-Zinserhöhung und dem Tech-Ausverkauf unter 48.000 Dollar. Von Montag bis Mittwoch waren noch 809 Mio. Dollar in US-Bitcoin-ETFs geflossen; die Zahl für heute kommt erst nach US-Börsenschluss.",
+        "Strategy-Chef Saylor sagte, der Markt überreagiere auf Sorgen wegen Quantencomputern. Strategy hält laut Bericht 853.000 Bitcoin. Die Aktie fiel trotzdem um rund 7 %."
+      ],
+      "quellen": [
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/news/2026/12/10/bitcoin-price-today-etfs-add-809m-in-three-days-as-btc-slides-after-fed/"
+        },
+        {
+          "name": "The Block",
+          "url": "https://theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "20:00",
+      "titel": "Nvidia-Chef Huang: geheime Anhörung im US-Kongress",
+      "art": "Politik",
+      "wichtig": true,
+      "warum": "Neue Nachrichten zu Nvidia können die Chipwerte morgen bewegen."
+    },
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "Schluss an der Wall Street",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Zeigt, ob sich die Kurse bis zum Abend erholen oder weiter fallen."
+    },
+    {
+      "tag": "",
+      "zeit": "ca. 22:15",
+      "titel": "Costco Quartalszahlen",
+      "art": "Unternehmen",
+      "wichtig": true,
+      "warum": "Erwartet: 4,95 $ Gewinn je Aktie. Zeigt, wie viel die US-Verbraucher ausgeben."
+    },
+    {
+      "tag": "",
+      "zeit": "nach 22:00",
+      "titel": "Zahlen von RH, Planet Labs, Stitch Fix",
+      "art": "Unternehmen",
+      "warum": "Kleinere Werte, wichtig für Konsum und Raumfahrt."
+    },
+    {
+      "tag": "",
+      "zeit": "nach 22:00",
+      "titel": "Bitcoin-ETF-Zuflüsse für Donnerstag",
+      "art": "Krypto",
+      "warum": "Zeigt, ob große Anleger trotz des Kursrutsches kaufen oder verkaufen."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Fr.",
+      "zeit": "07:00",
+      "titel": "Fraport Verkehrszahlen November",
+      "art": "Unternehmen",
+      "warum": "Hinweis auf Reiselust."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "08:00",
+      "titel": "Großbritannien: BIP, Industrie, Handelsbilanz (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erwartet: BIP +0,1 % zum Vormonat."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "08:45",
+      "titel": "Frankreich: Verbraucherpreise November (endgültig)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Inflation in der Eurozone."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "13:15",
+      "titel": "Treffen der EU-Finanzminister",
+      "art": "Politik",
+      "warum": "Pressekonferenz am Mittag."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "20:00",
+      "titel": "Fed-Gouverneur Waller spricht",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Hinweise auf weitere Zinserhöhungen."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "20:15",
+      "titel": "Fed-Gouverneurin Cook spricht",
+      "art": "Notenbank",
+      "warum": "Weitere Stimme zur Zinspolitik."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "",
+      "titel": "USA: Übergangshaushalt läuft aus – Shutdown droht",
+      "art": "Politik",
+      "wichtig": true,
+      "warum": "Ohne Einigung könnten US-Behörden schließen; das kann die Börsen verunsichern."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "",
+      "titel": "IEA-Ölmarktbericht",
+      "art": "Rohstoffe",
+      "warum": "Neue Einschätzung zu Angebot und Nachfrage beim Öl."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "dpa-AFX via ARIVA.DE",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-12237770"
+    },
+    {
+      "name": "aktiencheck.de",
+      "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-rheinmetall-sap-brenntag-fresenius-2026-12-10"
+    },
+    {
+      "name": "ad-hoc-news.de",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-1-43-prozent-tiefer-wegen-zins-und-ki-sorgen/70663701"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+    },
+    {
+      "name": "FinanceFeeds",
+      "url": "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
+    },
+    {
+      "name": "BNN Bloomberg (AP)",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/us-markets-subdued-after-fed-signals-more-aggressive-stance-on-rates/"
+    },
+    {
+      "name": "StockTitan",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+    },
+    {
+      "name": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/update-dow-down-1400-points-sp-500-near-correction-december-10-2026"
+    },
+    {
+      "name": "Invezz",
+      "url": "https://invezz.com/news/2026/12/10/bitcoin-price-today-etfs-add-809m-in-three-days-as-btc-slides-after-fed/"
+    },
+    {
+      "name": "The Block",
+      "url": "https://theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239"
+    },
+    {
+      "name": "Profile News",
+      "url": "https://www.profilenews.com/en/gold-and-oil-prices-today-december-10-2026/"
+    },
+    {
+      "name": "Earnings Whispers",
+      "url": "https://www.earningswhispers.com/calendar/20261210/3"
+    },
+    {
+      "name": "TipRanks",
+      "url": "https://www.tipranks.com/news/these-are-the-stocks-reporting-earnings-today-december-10-2026"
+    },
+    {
+      "name": "finanzen.net Tagesvorschau",
+      "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-termine-am-11-dezember-2026-16112511"
+    },
+    {
+      "name": "Dow Jones via finanznachrichten.de",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70356660-tagesvorschau-freitag-11-dezember-vorlaeufige-fassung-015.htm"
+    }
+  ]
+}

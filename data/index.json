@@ -2,6 +2,11 @@
   "ausgaben": [
     {
       "datum": "2026-12-10",
+      "datei": "2026-12-10-abend.json",
+      "schlagzeile": "Schwarzer Donnerstag: DAX −1,43 % auf 25.605, Wall Street über 2,5 % im Minus – Zins- und KI-Sorgen, Bitcoin unter 48.000 Dollar"
+    },
+    {
+      "datum": "2026-12-10",
       "datei": "2026-12-10.json",
       "schlagzeile": "Nach der Fed-Zinserhöhung: DAX vorbörslich −0,3 % (rund 25.900) – heute um 14:30 Uhr kommen die US-Verbraucherpreise"
     },
