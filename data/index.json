@@ -1,6 +1,11 @@
 {
   "ausgaben": [
     {
+      "datum": "2026-12-11",
+      "datei": "2026-12-11.json",
+      "schlagzeile": "Ausverkauf geht weiter: Wall Street gestern rund −3 %, Asien bricht ein (Kospi −4,3 %) – DAX vorbörslich −1,4 % bei rund 25.260, heute droht ein US-Shutdown"
+    },
+    {
       "datum": "2026-12-10",
       "datei": "2026-12-10-abend.json",
       "schlagzeile": "Schwarzer Donnerstag: DAX −1,43 % auf 25.605, Wall Street über 2,5 % im Minus – Zins- und KI-Sorgen, Bitcoin unter 48.000 Dollar"

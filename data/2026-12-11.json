@@ -1,0 +1,484 @@
+{
+  "datum": "2026-12-11",
+  "typ": "werktag",
+  "erstellt": "2026-12-11T07:55:00+01:00",
+  "schlagzeile": "Ausverkauf geht weiter: Wall Street gestern rund −3 %, Asien bricht ein (Kospi −4,3 %) – DAX vorbörslich −1,4 % bei rund 25.260, heute droht ein US-Shutdown",
+  "kurz": [
+    "Die Wall Street hatte gestern ihren schwersten Tag seit Langem: Dow Jones −3,1 %, S&P 500 −2,9 %, Nasdaq −3,0 %. Fast 95 % aller Aktien im S&P 500 fielen.",
+    "Grund sind Zinsangst und Sorgen um die Finanzierung von KI-Rechenzentren. Die US-Notenbank hat am Mittwoch die Zinsen erhöht und zwei weitere Erhöhungen für 2027 angedeutet.",
+    "Der S&P 500 liegt jetzt rund 9,9 % unter seinem Rekord – fast eine sogenannte Korrektur (−10 %). Der Angst-Index VIX stieg um gut 26 % auf 26,23.",
+    "In Asien ging es heute früh stark abwärts: Nikkei −3 %, Kospi −4,3 %, Taiwan −5,1 %.",
+    "Der DAX hatte gestern 1,43 % auf 25.605 Punkte verloren. Heute früh wird er rund 1,4 % tiefer bei etwa 25.260 Punkten erwartet.",
+    "Bitcoin fiel auf rund 46.500 Dollar; die Bitcoin-ETFs hatten wieder leichte Abflüsse. Öl wurde deutlich billiger (Brent rund 87 Dollar).",
+    "Heute läuft in den USA die Finanzierung der Regierung aus. Ohne Einigung im Kongress könnten ab Samstag Behörden schließen. Am Abend sprechen zwei Fed-Mitglieder."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Donnerstag)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "49.148,59",
+          "veraenderung": -3.13,
+          "hinweis": "−1.587 Punkte"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.046,57",
+          "veraenderung": -2.91,
+          "hinweis": "rund 9,9 % unter dem Rekord"
+        },
+        {
+          "name": "Nasdaq",
+          "wert": "23.334,34",
+          "veraenderung": -3.03
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "25.980,12",
+          "veraenderung": -3.25
+        },
+        {
+          "name": "Russell 2000",
+          "wert": "2.653,03",
+          "veraenderung": -2.99
+        },
+        {
+          "name": "Nvidia",
+          "wert": "−5,5 %",
+          "veraenderung": -5.5,
+          "hinweis": "Ermittlungen, Anhörung von Chef Huang"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "+1,9 %",
+          "veraenderung": 1.92,
+          "hinweis": "starke Quartalszahlen"
+        },
+        {
+          "name": "Caterpillar",
+          "wert": "über −6 %",
+          "veraenderung": -6.0,
+          "hinweis": "Zulieferer für gestopptes Rechenzentrum"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Do.)",
+          "wert": "25.605,05",
+          "veraenderung": -1.43,
+          "hinweis": "−370 Punkte"
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "ca. 25.257",
+          "veraenderung": -1.4,
+          "hinweis": "IG, ca. 7:25 Uhr"
+        },
+        {
+          "name": "MDAX (Schluss Do.)",
+          "wert": "30.319,86",
+          "veraenderung": -0.99
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "58.020",
+          "veraenderung": -3.0
+        },
+        {
+          "name": "Kospi (Südkorea)",
+          "wert": "5.121",
+          "veraenderung": -4.3,
+          "hinweis": "SK Hynix über −7 %"
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.163",
+          "veraenderung": -1.2
+        },
+        {
+          "name": "Shanghai",
+          "wert": "3.615",
+          "veraenderung": -1.0
+        },
+        {
+          "name": "Taiex (Taiwan)",
+          "wert": "−5,1 %",
+          "veraenderung": -5.1
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "87,25 $",
+          "veraenderung": -3.25,
+          "hinweis": "Freitag früh"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "79,11 $",
+          "veraenderung": -3.42,
+          "hinweis": "Freitag früh"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.656 $",
+          "veraenderung": -0.7,
+          "hinweis": "Freitag früh; gestern schon −1,5 %"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 45 $",
+          "veraenderung": -3.6,
+          "hinweis": "Donnerstag, nach dem Fed-Entscheid"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0774",
+          "veraenderung": 0.18
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 46.500 $",
+          "veraenderung": -4.1,
+          "hinweis": "24 Std."
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.458 $",
+          "veraenderung": -1.8,
+          "hinweis": "24 Std."
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 Jahre",
+          "wert": "4,93 %",
+          "veraenderung": -0.16,
+          "umgekehrt": true
+        },
+        {
+          "name": "VIX",
+          "wert": "26,23",
+          "veraenderung": 26.5,
+          "hinweis": "Angst-Index",
+          "umgekehrt": true
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Ein schwarzer Donnerstag an der Wall Street: Der Dow Jones verlor 1.587 Punkte (−3,1 %), S&P 500 und Nasdaq je rund 3 %. Apple, Alphabet und Nvidia verloren jeweils mehr als 100 Milliarden Dollar an Börsenwert.",
+        "Auslöser: Die US-Inflation blieb im November bei 3,7 %. Zusammen mit der Zinserhöhung vom Mittwoch und dem Hinweis auf zwei weitere Erhöhungen 2027 wuchs die Zinsangst. An den Terminmärkten wird für Januar mit rund 80 % Wahrscheinlichkeit die nächste Erhöhung erwartet.",
+        "Chipwerte litten besonders: Nvidia fiel um 5,5 %. Der Netzwerk-Ausrüster Ciena brach um 11,6 % ein. Broadcom stieg dagegen nach starken Zahlen um rund 2 %. Die US-Terminkontrakte liegen auch heute früh im Minus."
+      ]
+    },
+    {
+      "titel": "Asien",
+      "text": [
+        "Asien folgte der Wall Street nach unten. In Südkorea fiel der Kospi um 4,3 %, der Handel wurde kurz gebremst. SK Hynix verlor über 7 %, Samsung rund 5 %.",
+        "In Japan fiel der Nikkei um rund 3 %, in Taiwan der Taiex um über 5 %. Hongkong und Shanghai gaben rund 1 % nach. Der Yen bleibt schwach (rund 161,6 je Dollar)."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX schloss gestern 1,43 % tiefer bei 25.605 Punkten. Schwächster Wert war SAP (−3,4 %), Rheinmetall stieg dagegen um gut 3 %.",
+        "Heute früh wird der DAX bei rund 25.260 Punkten erwartet (−1,4 %). Damit droht ein Wochenverlust von etwa 2,5 %."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen und Krypto",
+      "text": [
+        "Öl wurde deutlich billiger: Brent rund 87 Dollar, WTI rund 79 Dollar. Gold fiel auf rund 3.656 Dollar, Silber gestern auf rund 45 Dollar.",
+        "Der Euro steht bei rund 1,077 Dollar. Der Dollar ist so stark wie seit März 2025 nicht mehr.",
+        "Bitcoin fiel am Donnerstag um rund 7 % auf etwa 46.900 Dollar und liegt heute früh bei rund 46.500 Dollar. Ethereum steht bei rund 1.460 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Zinsangst: Fed will weiter erhöhen",
+      "text": [
+        "Die US-Notenbank hat den Leitzins am Mittwoch auf 4,00–4,25 % angehoben. Fed-Chef Kevin Warsh deutete zwei weitere Erhöhungen im neuen Jahr an.",
+        "Die Inflation lag im November bei 3,7 %. Das zeigt: Die Preise steigen weiter zu stark. Höhere Zinsen belasten vor allem teure Technologie-Aktien."
+      ],
+      "quellen": [
+        {
+          "name": "Vista Partners – Marktbericht 10.12.2026",
+          "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+        },
+        {
+          "name": "dpa-AFX – Aktien Frankfurt Schluss 10.12.",
+          "url": "https://de.investing.com/news/economy-news/aktien-frankfurt-schluss-zins-und-kisorgen-belasten-den-dax-schwer-3807573"
+        }
+      ]
+    },
+    {
+      "titel": "Sorge um KI-Ausgaben – Nvidia unter Druck",
+      "text": [
+        "Die Firma Nscale hat den Bau eines großen KI-Rechenzentrums in West Virginia gebremst, bis die Finanzierung steht. Caterpillar, das dort Strom liefern sollte, fiel um über 6 %. Auch die Absicherung von Oracle-Schulden gegen Ausfall wurde teurer.",
+        "Nvidia hat seinen verspäteten Quartalsbericht eingereicht. Darin stehen Ermittlungen von Börsenaufsicht SEC und Justizministerium. Chef Jensen Huang sprach vor einem Kongress-Ausschuss von einem „ernsten persönlichen Fehler“."
+      ],
+      "quellen": [
+        {
+          "name": "Vista Partners – Marktbericht 10.12.2026",
+          "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+        },
+        {
+          "name": "dpa-AFX – Aktien Frankfurt Schluss 10.12.",
+          "url": "https://de.investing.com/news/economy-news/aktien-frankfurt-schluss-zins-und-kisorgen-belasten-den-dax-schwer-3807573"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin fällt – Druck auf Krypto-Firmen",
+      "text": [
+        "Bitcoin fiel am Donnerstag um rund 7 % auf etwa 46.900 Dollar. Die US-Bitcoin-ETFs hatten am 10. Dezember Abflüsse von rund 41 Mio. Dollar – die ersten nach drei Tagen mit Zuflüssen. Bei Fidelity (FBTC) flossen 41 Mio. Dollar ab, bei BlackRock (IBIT) kamen 41 Mio. Dollar dazu.",
+        "Strategy (MicroStrategy) hält nach einem Kauf von 500 Bitcoin jetzt 853.000 Bitcoin; der Durchschnittspreis liegt bei rund 75.400 Dollar – also deutlich über dem aktuellen Kurs. Metaplanet hat sein Ziel von 100.000 Bitcoin bis Ende 2026 aufgegeben und erlaubt sich, bis zu rund 15 % seiner Bitcoin zu verkaufen.",
+        "GameStop fiel nachbörslich um rund 14 %, nachdem die Firma den Verkauf von bis zu 600 Mio. neuen Aktien beantragt hat. Zu MSCI-Indexänderungen gab es in den letzten 24 Stunden keine neuen Meldungen."
+      ],
+      "quellen": [
+        {
+          "name": "KuCoin/SoSoValue – Bitcoin-ETF-Abflüsse 10.12.",
+          "url": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-record-41-05m-net-outflow-on-dec-10-first-outflow-after-3-days-of-inflows"
+        },
+        {
+          "name": "Krypto-Nachtbericht 10.12.2026",
+          "url": "https://thelibraryestate.com/cryptocurrency-markets-overnight-report-bitcoin-closes-down-about-7-at-46920-erasing-the-fed-day-gain-as-the-first-dec-10-etf-cut-shows-an-outflow-dec-10-2026/"
+        },
+        {
+          "name": "KuCoin – Strategy kauft 500 BTC, Metaplanet",
+          "url": "https://www.kucoin.com/news/flash/strategy-buys-500-btc-metaplanet-allows-15-btc-sale-as-dat-companies-face-pressure"
+        },
+        {
+          "name": "Forbes – Bitcoin-Treasury-Firmen unter Druck",
+          "url": "https://www.forbes.com/sites/murtuza-merchant/2026/12/09/bitcoin-treasury-companies-are-cracking-who-dumps-coins-next/"
+        },
+        {
+          "name": "investingLive – Asia catches Wall Street's perfect storm",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+        }
+      ]
+    },
+    {
+      "titel": "Firmen-Nachrichten nach US-Börsenschluss",
+      "text": [
+        "Costco hat mit seinen Quartalszahlen die Erwartungen übertroffen, der Umsatz stieg um 12,7 %. Ein Teil des Gewinns kam aber aus Einmaleffekten.",
+        "Bristol Myers Squibb kauft Halia Therapeutics für 1,8 Mrd. Dollar. Tesla und SpaceX haben ihre Fusionsgespräche beendet. Skydance stieg nach einer Partnerschaft mit James Camerons Firma Lightstorm um rund 8 %."
+      ],
+      "quellen": [
+        {
+          "name": "investingLive – Asia catches Wall Street's perfect storm",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+        },
+        {
+          "name": "Vista Partners – Marktbericht 10.12.2026",
+          "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+        }
+      ]
+    },
+    {
+      "titel": "USA: Heute droht ein Regierungs-Shutdown",
+      "text": [
+        "Die Finanzierung der US-Regierung läuft heute (Freitag) aus. Bis zuletzt gab es keine Einigung; im Senat wurde eine Abstimmung verschoben. Streitpunkt ist vor allem Geld für Militäreinsätze gegen den Iran.",
+        "Ohne Einigung könnten ab Samstag US-Behörden schließen. Das kann die Börsen zusätzlich verunsichern."
+      ],
+      "quellen": [
+        {
+          "name": "gov.house – Finanzierungsfrist 11. Dezember",
+          "url": "https://gov.house/budget-taxes/december-11-funding-deadline-shutdown/"
+        },
+        {
+          "name": "Dow Jones – Tagesvorschau Freitag, 11. Dezember",
+          "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-freitag-11-dezember-16113097"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "07:00",
+      "titel": "Fraport: Verkehrszahlen November",
+      "art": "Unternehmen",
+      "warum": "Zeigt, wie viel gereist wird."
+    },
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "Deutschland: Firmenpleiten (September)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie es der deutschen Wirtschaft geht."
+    },
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "Großbritannien: BIP, Industrie und Handelsbilanz (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erwartet: BIP +0,1 % zum Vormonat. Wichtig vor dem Zinsentscheid der Bank of England nächste Woche."
+    },
+    {
+      "tag": "",
+      "zeit": "11:15",
+      "titel": "EZB-Direktor Cipollone zum digitalen Euro",
+      "art": "Notenbank",
+      "warum": "Hinweise zu Plänen der EZB."
+    },
+    {
+      "tag": "",
+      "zeit": "",
+      "titel": "Treffen der EU-Finanzminister (Ecofin)",
+      "art": "Politik",
+      "warum": "Themen der europäischen Wirtschafts- und Haushaltspolitik."
+    },
+    {
+      "tag": "",
+      "zeit": "",
+      "titel": "IEA-Ölmarktbericht",
+      "art": "Rohstoffe",
+      "warum": "Neue Einschätzung zu Angebot und Nachfrage beim Öl."
+    },
+    {
+      "tag": "",
+      "zeit": "",
+      "titel": "USA: Frist gegen Regierungs-Shutdown läuft aus",
+      "art": "Politik",
+      "wichtig": true,
+      "warum": "Ohne Einigung schließen ab Samstag Teile der US-Behörden – Unsicherheit für die Börsen."
+    },
+    {
+      "tag": "",
+      "zeit": "20:00",
+      "titel": "Fed-Gouverneur Waller spricht",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Anleger suchen Hinweise auf weitere Zinserhöhungen."
+    },
+    {
+      "tag": "",
+      "zeit": "20:15",
+      "titel": "Fed-Gouverneurin Cook spricht",
+      "art": "Notenbank",
+      "warum": "Weitere Stimme zur Zinspolitik."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mo.",
+      "zeit": "",
+      "titel": "Folgen des US-Haushaltsstreits",
+      "art": "Politik",
+      "warum": "Falls es zum Shutdown kommt, zeigt sich am Montag, wie stark er die Märkte belastet."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "",
+      "titel": "Anthropic: Rund 303 Mio. Aktien werden frei handelbar",
+      "art": "Unternehmen",
+      "warum": "Etwa 21 % der frei handelbaren Aktien dürfen ab dem 15. Dezember verkauft werden – das kann Druck auf den Kurs bringen."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "13:00",
+      "titel": "Bank of England: Zinsentscheid",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Wichtig für Pfund und europäische Märkte."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:15",
+      "titel": "EZB: Zinsentscheid",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Wichtig für Euro, Zinsen und den DAX."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "",
+      "titel": "Bank of Japan: Zinsentscheid",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Eine Zinserhöhung wird erwartet; wichtig für den Yen und die Weltbörsen."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "AP – How major US stock indexes fared 12/10/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+    },
+    {
+      "name": "Vista Partners – Marktbericht 10.12.2026",
+      "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+    },
+    {
+      "name": "AP – Asian shares tumble following a wipeout on Wall Street",
+      "url": "https://www.wsbtv.com/news/business/asian-shares-sink/ZNHAXU7HK42QBJYPM4Z3XWY4QQ/"
+    },
+    {
+      "name": "investingLive – Asia catches Wall Street's perfect storm",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+    },
+    {
+      "name": "dpa-AFX – Aktien Frankfurt Schluss 10.12.",
+      "url": "https://de.investing.com/news/economy-news/aktien-frankfurt-schluss-zins-und-kisorgen-belasten-den-dax-schwer-3807573"
+    },
+    {
+      "name": "dpa-AFX – Börsentag auf einen Blick 11.12.",
+      "url": "https://www.finanzen.net/nachricht/aktien/dpa-afx-boersentag-auf-einen-blick-dax-bleibt-unter-druck-16113273"
+    },
+    {
+      "name": "dpa-AFX – DAX-Flash 11.12.",
+      "url": "https://www.ariva.de/news/dax-flash-weitere-verluste-wegen-zinsangst-12238120"
+    },
+    {
+      "name": "Dow Jones – Tagesvorschau Freitag, 11. Dezember",
+      "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-freitag-11-dezember-16113097"
+    },
+    {
+      "name": "KuCoin/SoSoValue – Bitcoin-ETF-Abflüsse 10.12.",
+      "url": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-record-41-05m-net-outflow-on-dec-10-first-outflow-after-3-days-of-inflows"
+    },
+    {
+      "name": "Krypto-Nachtbericht 10.12.2026",
+      "url": "https://thelibraryestate.com/cryptocurrency-markets-overnight-report-bitcoin-closes-down-about-7-at-46920-erasing-the-fed-day-gain-as-the-first-dec-10-etf-cut-shows-an-outflow-dec-10-2026/"
+    },
+    {
+      "name": "Motley Fool – Crypto Market Today, Dec. 10",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/"
+    },
+    {
+      "name": "Forbes – Bitcoin-Treasury-Firmen unter Druck",
+      "url": "https://www.forbes.com/sites/murtuza-merchant/2026/12/09/bitcoin-treasury-companies-are-cracking-who-dumps-coins-next/"
+    },
+    {
+      "name": "KuCoin – Strategy kauft 500 BTC, Metaplanet",
+      "url": "https://www.kucoin.com/news/flash/strategy-buys-500-btc-metaplanet-allows-15-btc-sale-as-dat-companies-face-pressure"
+    },
+    {
+      "name": "gov.house – Finanzierungsfrist 11. Dezember",
+      "url": "https://gov.house/budget-taxes/december-11-funding-deadline-shutdown/"
+    },
+    {
+      "name": "Thrive in Markets – Kalender Woche 14.12.",
+      "url": "https://thriveinmarkets.com/de/calendar/2026-12-14/"
+    },
+    {
+      "name": "Trading Economics – Silber",
+      "url": "https://tradingeconomics.com/commodity/silver/news/608663"
+    }
+  ]
+}
