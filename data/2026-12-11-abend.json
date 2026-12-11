@@ -1,0 +1,414 @@
+{
+  "datum": "2026-12-11",
+  "typ": "abend",
+  "erstellt": "2026-12-11T20:15:00+01:00",
+  "schlagzeile": "DAX bremst die Talfahrt: −1,13 % auf 25.315 und −2,3 % in der Woche – Wall Street erholt sich, Öl stürzt um über 5 %, Bitcoin unter 47.000 Dollar",
+  "kurz": [
+    "Der DAX hat heute wieder verloren, aber weniger als gestern. Er schloss bei 25.315,60 Punkten (−1,13 %). Zwischendurch fiel er sogar unter 25.000 Punkte (Tagestief 24.890).",
+    "Auf die ganze Woche gesehen verlor der DAX rund 2,3 %. Der MDAX blieb fast unverändert (+0,03 %), der Euro Stoxx 50 fiel um 0,74 %.",
+    "Die Gründe sind dieselben wie gestern: Angst vor weiter steigenden Zinsen und Zweifel am KI-Boom. Banken, Versicherer, Versorger und Siemens fielen. Größter Verlierer war die Deutsche Börse (−2,8 %).",
+    "Gute Nachricht: Der Ölpreis ist stark gefallen (Brent rund 83–85 Dollar, über −5 %), weil man auf Entspannung im Nahen Osten hofft. Davon profitierten BMW (+2,8 %), MTU und Fluggesellschaften.",
+    "Die Wall Street erholt sich nach dem schweren Donnerstag (Stand ca. 19:00 Uhr): Dow Jones +0,4 %, S&P 500 +0,8 %, Nasdaq +1,3 %. Broadcom und Micron steigen um rund 7–8 %.",
+    "Der Angstindex VIX sinkt um gut 11 % auf rund 23. Bitcoin bleibt schwach und steht bei rund 46.700–47.000 Dollar.",
+    "Heute um Mitternacht (US-Zeit, bei uns Samstag 6 Uhr) endet die Frist für den US-Haushalt. Laut Berichten hat der Senat einem Übergangshaushalt bis März zugestimmt – ein Shutdown wäre damit wohl abgewendet."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.315,60",
+          "veraenderung": -1.13,
+          "hinweis": "−289 Punkte, Tagestief 24.890,77; Woche ca. −2,3 %"
+        },
+        {
+          "name": "MDAX",
+          "wert": "30.329,56",
+          "veraenderung": 0.03
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "6.075,43",
+          "veraenderung": -0.74
+        },
+        {
+          "name": "BMW",
+          "wert": "57,40 €",
+          "veraenderung": 2.83,
+          "hinweis": "bester DAX-Wert, billigeres Öl"
+        },
+        {
+          "name": "Symrise",
+          "wert": "98,84 €",
+          "veraenderung": 2.42,
+          "hinweis": "Kaufempfehlung Jefferies"
+        },
+        {
+          "name": "MTU Aero Engines",
+          "wert": "360,40 €",
+          "veraenderung": 2.04,
+          "hinweis": "billigeres Kerosin"
+        },
+        {
+          "name": "Deutsche Börse",
+          "wert": "308,40 €",
+          "veraenderung": -2.77,
+          "hinweis": "schwächster DAX-Wert, Abstufung Kepler Cheuvreux"
+        },
+        {
+          "name": "DHL Group",
+          "wert": "58,06 €",
+          "veraenderung": -2.65
+        },
+        {
+          "name": "BASF",
+          "wert": "49,28 €",
+          "veraenderung": -2.64,
+          "hinweis": "Bericht über Stellenabbau in Berlin"
+        },
+        {
+          "name": "SAP",
+          "wert": "183,12 €",
+          "veraenderung": -1.86
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (aktuell, Stand ca. 19:00 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "49.336",
+          "veraenderung": 0.38
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.106",
+          "veraenderung": 0.84
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "23.643",
+          "veraenderung": 1.32
+        },
+        {
+          "name": "Broadcom",
+          "wert": "348,89 $",
+          "veraenderung": 8.13,
+          "hinweis": "Stand 17:34 Uhr, starke KI-Zahlen"
+        },
+        {
+          "name": "Micron",
+          "wert": "762,16 $",
+          "veraenderung": 7.38,
+          "hinweis": "Stand 17:34 Uhr, neuer Auto-Speicherchip"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "nahe 52-Wochen-Tief",
+          "veraenderung": 1.65,
+          "hinweis": "leichte Erholung nach −5,5 % am Donnerstag"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "ca. 83 $",
+          "veraenderung": -5.0,
+          "hinweis": "tiefster Stand seit August"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "77,33 $",
+          "veraenderung": -5.59,
+          "hinweis": "Stand ca. 19:00 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.740 $",
+          "veraenderung": -0.15,
+          "hinweis": "Stand ca. 19:00 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 44,6 $",
+          "veraenderung": -5.06,
+          "hinweis": "letzter gefundener Stand vom 10.12., für heute kein Wert gefunden"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0832",
+          "veraenderung": 0.64,
+          "hinweis": "Stand am Morgen (US-Zeit)"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "46.975 $",
+          "veraenderung": -0.88,
+          "hinweis": "Stand ca. 19:00 Uhr; seit gestern Morgen ca. −3 %"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.450 $",
+          "veraenderung": -1.4,
+          "hinweis": "Stand ca. 14 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "Rendite US 10 Jahre",
+          "wert": "ca. 4,88 %",
+          "veraenderung": -1.1,
+          "umgekehrt": true
+        },
+        {
+          "name": "VIX (Angstindex)",
+          "wert": "23,20",
+          "veraenderung": -11.55,
+          "umgekehrt": true,
+          "hinweis": "Stand ca. 19:00 Uhr"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX schloss bei 25.315,60 Punkten (−1,13 %). Am Nachmittag rutschte er kurz unter 25.000 Punkte und unter die 200-Tage-Linie, erholte sich dann aber etwas, als die Wall Street freundlich startete. Vom Rekordhoch Mitte November (knapp über 27.000) ist der DAX jetzt rund 6 % entfernt.",
+        "Verlierer waren vor allem Finanzwerte (Deutsche Börse, Deutsche Bank, Allianz), Versorger (RWE, E.ON) und KI-nahe Werte (Siemens, SAP, Siemens Energy). Bei BASF belastete ein Bericht der Gewerkschaft IG BCE, dass in Berlin mindestens 2.000 Stellen wegfallen sollen.",
+        "Gewinner waren Autos (BMW, VW, Mercedes) und Firmen, die vom billigeren Öl profitieren (MTU, Heidelberg Materials)."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Nach dem schlechtesten Tag seit Langem am Donnerstag (S&P 500 −2,9 %, Dow −3,1 %) erholen sich die US-Börsen heute. Stand ca. 19:00 Uhr: Dow +0,4 %, S&P 500 +0,8 %, Nasdaq +1,3 %. Für die ganze Woche liegen aber alle drei Indizes im Minus.",
+        "Chipwerte erholen sich: Broadcom (+8 %) nach starken KI-Umsätzen, Micron (+7 %). Nvidia steigt nur leicht und liegt nahe dem tiefsten Stand seit Mai 2025 – Sorgen sind Ermittlungen zu Chip-Exporten nach China und Finanzierungsrisiken.",
+        "Fluggesellschaften springen wegen des billigen Öls um 7–15 %. Ölfirmen wie Exxon und Chevron fallen um rund 5 %. Acht der zehn größten US-Banken sind inzwischen über 20 % von ihren Hochs entfernt.",
+        "Fed-Mitglied Austan Goolsbee sagte heute, die Notenbank müsse die Zinsen eventuell stärker erhöhen, falls die Inflation schlimmer wird."
+      ]
+    },
+    {
+      "titel": "Rohstoffe & Krypto",
+      "text": [
+        "Öl ist heute der große Verlierer: Brent fiel auf rund 83–85 Dollar, WTI auf rund 77 Dollar (je über −5 %, tiefster Stand seit August). Grund ist die Hoffnung auf Entspannung im Nahen Osten (Regierungswechsel in Israel, Abstimmung im US-Kongress zur Begrenzung des Iran-Kriegs).",
+        "Gold liegt fast unverändert bei rund 3.740 Dollar. Bitcoin fiel in der Nacht unter 47.000 Dollar und bleibt dort. Die Bitcoin-ETFs hatten am Donnerstag Abflüsse von rund 41 Mio. Dollar – nach drei Tagen mit Zuflüssen."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Ölpreis stürzt um über 5 %",
+      "text": [
+        "Brent fiel unter 85 Dollar, WTI auf rund 77 Dollar – der tiefste Stand seit August. Händler hoffen auf weniger Spannungen im Nahen Osten. Billigeres Öl hilft Fluggesellschaften und Autoherstellern und kann die Inflation dämpfen."
+      ],
+      "quellen": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+        },
+        {
+          "name": "aktiencheck",
+          "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-bmw-symrise-deutsche-boerse-dhl-2026-12-11"
+        }
+      ]
+    },
+    {
+      "titel": "US-Haushalt: Shutdown wohl abgewendet",
+      "text": [
+        "Die Frist für den US-Haushalt endet heute um Mitternacht (US-Zeit). Das Repräsentantenhaus hatte schon am Mittwoch einen Übergangshaushalt bis 19. März 2027 beschlossen. Laut einer Schlagzeile hat der Senat heute mit 85 zu 14 Stimmen zugestimmt; die genauen Details waren bei Redaktionsschluss noch nicht bestätigt."
+      ],
+      "quellen": [
+        {
+          "name": "SCMP / Reuters",
+          "url": "https://scmp.com/news/world/united-states-canada/article/3377493/us-house-votes-avert-shutdown-senate-struggles-align-strategy"
+        },
+        {
+          "name": "US News America",
+          "url": "https://usnewsamerica.com/nasdaq-leads-friday-stock-rebound-as-chip-shares-recover-and-airlines-rise-on-cheaper-oil/"
+        }
+      ]
+    },
+    {
+      "titel": "Zinsangst bleibt – Fed-Mitglied warnt",
+      "text": [
+        "Nach der Zinserhöhung am Mittwoch und der hohen Inflation (3,7 % im November) bleibt die Angst vor weiteren Erhöhungen. Fed-Mitglied Goolsbee nannte die Inflation bei Dienstleistungen heute 'grenzwertig beunruhigend'. Heute wurden keine wichtigen US-Wirtschaftsdaten veröffentlicht."
+      ],
+      "quellen": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+        }
+      ]
+    },
+    {
+      "titel": "Chips erholen sich: Broadcom und Micron stark",
+      "text": [
+        "Broadcom steigt nach starken KI-Umsätzen (KI-Chip-Umsatz 22,3 Mrd. Dollar im Quartal) um rund 8 %. Micron gewinnt rund 7 % mit einem neuen Speicherchip für Autos. Nvidia bleibt wegen Ermittlungen zu Chip-Exporten unter Druck."
+      ],
+      "quellen": [
+        {
+          "name": "The Library (Marktbericht)",
+          "url": "https://thelibraryestate.com/united-states-markets-midday-update-indexes-rebound-as-chips-and-airlines-rally-and-energy-sinks-on-oils-slide-dec-11-2026/"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://benzinga.com/trading-ideas/movers/26/12/64069216/whats-going-on-with-nvidia-stock-friday-9"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin unter 47.000 Dollar – Krypto-Firmen unter Druck",
+      "text": [
+        "Bitcoin fiel in der Nacht unter 47.000 Dollar. Die Bitcoin-ETFs hatten am Donnerstag rund 41 Mio. Dollar Abflüsse. Strategy kaufte zuletzt nur noch 500 Bitcoin und sitzt auf hohen Buchverlusten; Metaplanet hat sein Ziel von 100.000 Bitcoin aufgegeben und prüft sogar Verkäufe. Coinbase gewann einen Rechtsstreit im US-Bundesstaat Washington zum Staking."
+      ],
+      "quellen": [
+        {
+          "name": "crypto.news",
+          "url": "https://crypto.news/bitcoin-price-prediction-cpi-etf-outflows-42k"
+        },
+        {
+          "name": "Coinpaper",
+          "url": "https://coinpaper.com/40233/bitcoin-et-fs-snap-inflow-streak-as-btc-price-crashes-below-47-000"
+        },
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn"
+        },
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "US-Börsenschluss",
+      "art": "Börse",
+      "wichtig": false,
+      "warum": "Zeigt, ob die Erholung nach dem schweren Donnerstag bis zum Wochenende hält."
+    },
+    {
+      "tag": "Sa.",
+      "zeit": "06:00",
+      "titel": "Frist für den US-Haushalt (Mitternacht US-Zeit)",
+      "art": "Politik",
+      "wichtig": true,
+      "warum": "Ohne Gesetz käme es zum Shutdown. Laut Berichten hat der Senat zugestimmt – es fehlt nur noch die Unterschrift des Präsidenten."
+    },
+    {
+      "tag": "",
+      "zeit": "Nacht",
+      "titel": "Keine wichtigen Quartalszahlen oder Asien-Daten gefunden",
+      "art": "Info",
+      "wichtig": false,
+      "warum": "Heute Abend und am Wochenende stehen keine großen Termine an."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mo.",
+      "zeit": "ganztägig",
+      "titel": "Ruhiger Wochenstart – keine großen Termine gefunden",
+      "art": "Info",
+      "warum": "Der Blick richtet sich auf die Notenbank-Woche mit EZB, Bank of England und Bank of Japan."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "11:00",
+      "titel": "ZEW-Konjunkturerwartungen und US-Erzeugerpreise",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigen Stimmung in Deutschland und Inflationsdruck in den USA."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "vormittags",
+      "titel": "Einkaufsmanagerindizes Eurozone",
+      "art": "Wirtschaftsdaten",
+      "warum": "Frühes Signal für die Konjunktur in Europa."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:15",
+      "titel": "EZB-Zinsentscheid (13:00 Bank of England)",
+      "art": "Notenbank",
+      "warum": "Erwartet wird eine Zinserhöhung von 2,50 auf 2,75 %."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "morgens",
+      "titel": "Zinsentscheid Bank of Japan, GfK-Konsumklima (Do.)",
+      "art": "Notenbank",
+      "warum": "Japans Zinsen beeinflussen weltweit die Geldströme."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "ariva / dpa-AFX: Dax bremst die Talfahrt",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-12239006"
+    },
+    {
+      "name": "aktiencheck: DAX-Analyse des Tages",
+      "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-bmw-symrise-deutsche-boerse-dhl-2026-12-11"
+    },
+    {
+      "name": "Yahoo Finance Live",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+    },
+    {
+      "name": "Motley Fool Midday",
+      "url": "https://fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/"
+    },
+    {
+      "name": "AP via BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
+    },
+    {
+      "name": "The Library: US Midday Update",
+      "url": "https://thelibraryestate.com/united-states-markets-midday-update-indexes-rebound-as-chips-and-airlines-rally-and-energy-sinks-on-oils-slide-dec-11-2026/"
+    },
+    {
+      "name": "US News America",
+      "url": "https://usnewsamerica.com/nasdaq-leads-friday-stock-rebound-as-chip-shares-recover-and-airlines-rise-on-cheaper-oil/"
+    },
+    {
+      "name": "crypto.news",
+      "url": "https://crypto.news/bitcoin-price-prediction-cpi-etf-outflows-42k"
+    },
+    {
+      "name": "Coinpaper",
+      "url": "https://coinpaper.com/40233/bitcoin-et-fs-snap-inflow-streak-as-btc-price-crashes-below-47-000"
+    },
+    {
+      "name": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn"
+    },
+    {
+      "name": "SCMP / Reuters",
+      "url": "https://scmp.com/news/world/united-states-canada/article/3377493/us-house-votes-avert-shutdown-senate-struggles-align-strategy"
+    },
+    {
+      "name": "Deutsche Börse Wochenausblick",
+      "url": "https://live.deutsche-boerse.com/nachrichten/wochenausblick-ki-sorgen-und-die-naechste-zinserhoehung"
+    },
+    {
+      "name": "Thrive Kalender",
+      "url": "https://thriveinmarkets.com/de/calendar/2026-12-14/"
+    },
+    {
+      "name": "Trading Economics Silber",
+      "url": "https://tradingeconomics.com/commodity/silver/news/606034"
+    }
+  ]
+}

@@ -2,6 +2,11 @@
   "ausgaben": [
     {
       "datum": "2026-12-11",
+      "datei": "2026-12-11-abend.json",
+      "schlagzeile": "DAX bremst die Talfahrt: −1,13 % auf 25.315 und −2,3 % in der Woche – Wall Street erholt sich, Öl stürzt um über 5 %, Bitcoin unter 47.000 Dollar"
+    },
+    {
+      "datum": "2026-12-11",
       "datei": "2026-12-11.json",
       "schlagzeile": "Ausverkauf geht weiter: Wall Street gestern rund −3 %, Asien bricht ein (Kospi −4,3 %) – DAX vorbörslich −1,4 % bei rund 25.260, heute droht ein US-Shutdown"
     },
