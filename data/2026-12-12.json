@@ -1,0 +1,166 @@
+{
+  "datum": "2026-12-12",
+  "typ": "wochenende",
+  "erstellt": "2026-12-12T08:45:00+01:00",
+  "schlagzeile": "Schwache Börsenwoche: S&P 500 −3,2 %, Dow −3,5 %, DAX −2,3 % – Anthropic kommt in den Nasdaq-100, Bitcoin erholt sich auf rund 47.600 Dollar",
+  "kurz": [
+    "Die Börsen hatten eine schlechte Woche. Der S&P 500 verlor rund 3,2 %, der Dow Jones rund 3,5 %, der Nasdaq rund 2,5 % und der DAX rund 2,3 %.",
+    "Gründe: Die US-Notenbank hat am Mittwoch die Zinsen um 0,25 Punkte erhöht und für 2027 zwei weitere Erhöhungen angedeutet. Dazu kamen Sorgen, dass viele KI-Firmen zu viel mit Schulden finanziert sind.",
+    "Am Freitag gab es eine kleine Erholung: Chipwerte stiegen stark (Broadcom +8,7 %, Micron +6,6 %). Der S&P 500 liegt aber 9,6 % unter seinem Rekord – fast in einer Korrektur (−10 %).",
+    "Der Ölpreis fiel am Freitag um rund 6 % auf den tiefsten Stand seit August (Brent 84,77 Dollar). Grund: weniger Angst vor einem Krieg mit dem Iran.",
+    "Index-Änderungen ab Montag, 21. Dezember: Anthropic, General Motors, Hilton, Kimberly-Clark und Medline kommen in den Nasdaq-100; CoreWeave, Alnylam, DexCom, Microchip und Old Dominion fliegen raus. In den S&P 500 kommen Cheniere Energy und Roivant.",
+    "Bitcoin steht am Samstagmorgen bei rund 47.600 Dollar (+1,4 % in 24 Stunden), Ethereum bei rund 1.460 Dollar. Die Strategy-Aktie hat in einem Monat rund 49 % verloren.",
+    "Nächste Woche ist Notenbank-Woche: Am Donnerstag entscheiden EZB (erwartet: Zinserhöhung auf 2,75 %) und Bank of England, am Freitag die Bank of Japan. Am Donnerstagabend kommen Zahlen von Micron und Nike, am Montagabend von Oracle."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Schluss Freitag (11.12.)",
+      "werte": [
+        { "name": "Dow Jones", "wert": "48.993,88", "veraenderung": -0.31, "hinweis": "Woche: ca. −3,5 %" },
+        { "name": "S&P 500", "wert": "7.066,17", "veraenderung": 0.28, "hinweis": "Woche: ca. −3,2 %; 9,6 % unter dem Rekord" },
+        { "name": "Nasdaq Composite", "wert": "23.587,96", "veraenderung": 1.09, "hinweis": "Woche: ca. −2,5 %" },
+        { "name": "DAX", "wert": "25.315,60", "veraenderung": -1.13, "hinweis": "Woche: ca. −2,3 %; kurz unter 25.000 Punkten" },
+        { "name": "Chip-Index (SOX)", "wert": "9.167,84", "veraenderung": 4.24, "hinweis": "Woche: ca. −2,1 %" },
+        { "name": "Nvidia", "wert": "127,53 $", "veraenderung": 1.6, "hinweis": "nahe Jahrestief" },
+        { "name": "Broadcom", "wert": "350,80 $", "veraenderung": 8.7, "hinweis": "starke KI-Zahlen" },
+        { "name": "Micron", "wert": "+6,6 %", "veraenderung": 6.6, "hinweis": "Zahlen am Donnerstag" }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Devisen (Freitag)",
+      "werte": [
+        { "name": "Öl Brent", "wert": "84,77 $", "veraenderung": -6.0, "hinweis": "tiefster Stand seit August" },
+        { "name": "Öl WTI", "wert": "77,20 $", "veraenderung": -5.75, "hinweis": "Woche: ca. −7,2 %" },
+        { "name": "Gold", "wert": "3.720,60 $", "veraenderung": -0.04, "hinweis": "Woche: ca. −1 %" },
+        { "name": "Silber", "wert": "43,29 $", "veraenderung": -1.39, "hinweis": "Woche: ca. −5,2 %" },
+        { "name": "Euro/Dollar", "wert": "ca. 1,08", "veraenderung": 0.6, "hinweis": "über 1,08 nach 20-Monats-Tief bei 1,075" }
+      ]
+    },
+    {
+      "gruppe": "Krypto (Samstagmorgen)",
+      "werte": [
+        { "name": "Bitcoin", "wert": "ca. 47.600 $", "veraenderung": 1.4, "hinweis": "24 Std.; seit Jahresbeginn ca. −46 %" },
+        { "name": "Ethereum", "wert": "ca. 1.460 $", "veraenderung": 0.79, "hinweis": "24 Std." },
+        { "name": "Strategy (MSTR)", "wert": "ca. 61,70 $", "veraenderung": -4.0, "hinweis": "Stand Freitagmittag (US); 1 Monat ca. −49 %" },
+        { "name": "Coinbase", "wert": "ca. 98,70 $", "veraenderung": -3.0, "hinweis": "Stand Freitag (US); 1 Monat ca. −25 %" }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & Angst-Index (US)",
+      "werte": [
+        { "name": "Rendite 10 J. USA", "wert": "4,88 %", "veraenderung": -0.9, "umgekehrt": true, "hinweis": "−4,6 Basispunkte am Freitag" },
+        { "name": "VIX", "wert": "23,25", "veraenderung": -11.36, "umgekehrt": true, "hinweis": "Donnerstag noch 26,23" }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Wochenrückblick USA",
+      "text": [
+        "Die Woche war schwer: Der Dow Jones verlor rund 3,5 % auf 48.994 Punkte, der S&P 500 rund 3,2 % auf 7.066 Punkte und der Nasdaq rund 2,5 % auf 23.588 Punkte. Am Donnerstag gab es den breitesten Ausverkauf des Jahres, der Dow fiel an einem Tag um fast 1.600 Punkte.",
+        "Am Mittwoch hob die US-Notenbank (Fed) den Leitzins um 0,25 Punkte auf 4,00–4,25 % an und deutete zwei weitere Erhöhungen für 2027 an. Die Inflation liegt bei 3,7 %.",
+        "Dazu kam die Sorge um die Finanzierung von KI-Rechenzentren: Ein Bauprojekt in West Virginia wurde gestoppt, und Nvidia warnte, dass Geldprobleme bei kleineren KI-Cloud-Firmen den Ausbau bremsen könnten.",
+        "Am Freitag erholten sich Chipwerte: Broadcom +8,7 %, Micron +6,6 %, der Chip-Index SOX +4,2 %. Meta stieg um rund 5 %. Der Angstindex VIX fiel von 26,2 auf 23,3."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX schloss am Freitag bei 25.315,60 Punkten (−1,13 %), in der Woche rund −2,3 %. Zwischendurch fiel er unter 25.000 Punkte, hielt aber seine 200-Tage-Linie. Seit Jahresbeginn liegt er noch rund 3 % im Plus.",
+        "Bester DAX-Wert am Freitag war BMW (+2,8 %) dank des billigeren Öls, schwächster die Deutsche Börse (−2,8 %)."
+      ]
+    },
+    {
+      "titel": "Rohstoffe",
+      "text": [
+        "Öl fiel am Freitag um rund 6 %: Brent auf 84,77 Dollar, WTI auf 77,20 Dollar (Woche ca. −7 %). Grund: Das US-Repräsentantenhaus stimmte für Grenzen bei einem Iran-Krieg, und in Israel wurde Netanjahu als Regierungschef abgewählt. Das senkte die Kriegsangst.",
+        "Gold blieb bei rund 3.720 Dollar (Woche ca. −1 %), Silber fiel in der Woche um gut 5 % auf rund 43,30 Dollar."
+      ]
+    },
+    {
+      "titel": "Krypto",
+      "text": [
+        "Bitcoin hat sich vom Tief bei rund 40.800 Dollar erholt und steht bei rund 47.600 Dollar. Die Stimmung ist trotzdem sehr ängstlich (Angst-Gier-Index bei 4–5 von 100).",
+        "US-Bitcoin-ETFs hatten in der Woche unterm Strich rund 571 Mio. Dollar Zuflüsse, am Freitag aber 197 Mio. Dollar Abflüsse."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Anthropic kommt in den Nasdaq-100 – CoreWeave fliegt raus",
+      "text": [
+        "Nasdaq hat am Freitag die jährliche Neuordnung des Nasdaq-100 bekannt gegeben. Neu dabei ab Montag, 21. Dezember: Anthropic, General Motors, Hilton, Kimberly-Clark und Medline.",
+        "Raus müssen Alnylam, CoreWeave, DexCom, Microchip Technology und Old Dominion. Anthropic kommt über eine Schnellregel für neue Börsenfirmen in den Index. Indexfonds müssen die Aktien bis Freitag, 18. Dezember, umschichten."
+      ],
+      "quellen": [
+        { "name": "Quiver Quant (Nasdaq-Mitteilung)", "url": "https://www.quiverquant.com/news/Nasdaq+Announces+2026+Nasdaq-100+Index+Reconstitution;+Anthropic,+General+Motors,+Hilton,+Kimberly-Clark+and+Medline+to+Join+Index" },
+        { "name": "BigGo Finance", "url": "https://finance.biggo.com/news/5b4618da-2f9f-4a4b-8961-a992800f657f" }
+      ]
+    },
+    {
+      "titel": "S&P 500: Cheniere Energy und Roivant kommen neu dazu",
+      "text": [
+        "Ebenfalls ab 21. Dezember sind Cheniere Energy (Flüssiggas) und Roivant Sciences im S&P 500. Dafür wechseln Alexandria Real Estate und Mosaic in den kleineren S&P SmallCap 600."
+      ],
+      "quellen": [
+        { "name": "StockTitan", "url": "https://www.stocktitan.net/articles/sp-500-rebalance-december-2026-stocks-added-removed" }
+      ]
+    },
+    {
+      "titel": "Strategy und Metaplanet unter Druck",
+      "text": [
+        "Die Strategy-Aktie (früher MicroStrategy) hat in einem Monat rund 49 % verloren und lag am Freitag bei rund 61–62 Dollar. Die Firma hält rund 852.500 Bitcoin und hat zuletzt noch etwas zugekauft. Einen Verkauf hat sie nicht angekündigt.",
+        "Metaplanet aus Japan erlaubt sich jetzt, bis zu 15 % seiner Bitcoin zu verkaufen, und hat sein Ziel von 100.000 Bitcoin bis Ende 2026 aufgegeben. Ein Verkauf ist laut Firma aber noch nicht beschlossen."
+      ],
+      "quellen": [
+        { "name": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/12/11/michael-saylors-strategy-slides-4-even-as-the-stock-market-rebounds-leaving-mstr-down-49-in-a-month-after-a-fed-rate-hike-rattled-crypto-stocks" },
+        { "name": "Benzinga", "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/63869544/will-strategy-sell-bitcoin-monday-metaplanet-says-it-may-offload-15-of-its-holdings" }
+      ]
+    },
+    {
+      "titel": "Bitcoin erholt sich – ETF-Zuflüsse in der Woche",
+      "text": [
+        "Bitcoin ist vom Tief bei rund 40.800 Dollar um fast 17 % gestiegen und steht bei rund 47.600 Dollar. In der Woche flossen unterm Strich rund 571 Mio. Dollar in US-Bitcoin-ETFs, am Freitag aber 197 Mio. Dollar wieder ab."
+      ],
+      "quellen": [
+        { "name": "The Coin Republic", "url": "https://www.thecoinrepublic.com/2026/12/12/bitcoin-price-rebounds-as-buyers-return-is-the-41k-bottom-in/" },
+        { "name": "UkrMedia", "url": "https://ukrmedia.news/en/economics/crypto-prices-december-12-bitcoin-fed/" }
+      ]
+    },
+    {
+      "titel": "Ölpreis fällt auf tiefsten Stand seit August",
+      "text": [
+        "Brent fiel am Freitag um 6 % auf 84,77 Dollar. Gründe: Das US-Repräsentantenhaus stimmte knapp dafür, einen Iran-Krieg ohne Zustimmung des Kongresses zu begrenzen, und Netanjahu wurde als israelischer Regierungschef abgewählt. Billigeres Öl hilft Autobauern und Fluggesellschaften."
+      ],
+      "quellen": [
+        { "name": "The Library (Futures-Bericht)", "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-about-6-lower-lowest-since-august-as-iran-war-vote-and-israel-leadership-change-strip-out-the-risk-premium-dec-11-2026/" }
+      ]
+    }
+  ],
+  "termine": [
+    { "tag": "Mo.", "zeit": "22:05", "titel": "Oracle Quartalszahlen", "art": "Quartalszahlen", "wichtig": true, "warum": "Oracle baut riesige KI-Rechenzentren – wichtig für die Frage, ob der KI-Boom bezahlbar bleibt." },
+    { "tag": "Di.", "zeit": "11:00", "titel": "ZEW-Konjunkturerwartungen Deutschland", "art": "Wirtschaftsdaten", "warum": "Zeigt, wie Finanzprofis die deutsche Wirtschaft sehen (zuletzt 35,6 Punkte)." },
+    { "tag": "Di.", "zeit": "14:30", "titel": "US-Erzeugerpreise November", "art": "Wirtschaftsdaten", "warum": "Hinweis auf künftige Inflation – wichtig für weitere Zinserhöhungen der Fed." },
+    { "tag": "Mi.", "zeit": "09:30", "titel": "Einkaufsmanagerindizes Deutschland/Eurozone (10:00)", "art": "Wirtschaftsdaten", "warum": "Frühes Signal, wie gut die Wirtschaft im Dezember läuft." },
+    { "tag": "Mi.", "zeit": "14:30", "titel": "US-Einzelhandelsumsatz November", "art": "Wirtschaftsdaten", "wichtig": true, "warum": "Zeigt, ob die Amerikaner trotz hoher Zinsen weiter einkaufen." },
+    { "tag": "Do.", "zeit": "10:00", "titel": "Ifo-Geschäftsklima Dezember", "art": "Wirtschaftsdaten", "warum": "Wichtigster Stimmungswert der deutschen Firmen (zuletzt 90,6)." },
+    { "tag": "Do.", "zeit": "13:00", "titel": "Zinsentscheid Bank of England", "art": "Notenbank", "warum": "Erwartet wird: Zins bleibt bei 4,00 %." },
+    { "tag": "Do.", "zeit": "14:15", "titel": "EZB-Zinsentscheid (14:45 Pressekonferenz)", "art": "Notenbank", "wichtig": true, "warum": "Erwartet wird eine Erhöhung von 2,50 auf 2,75 %. Wichtig ist auch der Ausblick für 2027." },
+    { "tag": "Do.", "zeit": "22:00", "titel": "Micron Quartalszahlen (22:15 Nike)", "art": "Quartalszahlen", "wichtig": true, "warum": "Micron ist ein großer KI-Speicherchip-Hersteller – bewegt die ganzen Chipwerte." },
+    { "tag": "Fr.", "zeit": "nachts", "titel": "Zinsentscheid Bank of Japan", "art": "Notenbank", "warum": "Erwartet wird eine Erhöhung von 1,25 auf 1,50 % – beeinflusst weltweit die Geldströme." },
+    { "tag": "Fr.", "zeit": "08:00", "titel": "GfK-Konsumklima und deutsche Erzeugerpreise", "art": "Wirtschaftsdaten", "warum": "Zeigen Kauflaune der Verbraucher und Preisdruck in Deutschland." },
+    { "tag": "Fr.", "zeit": "ganztägig", "titel": "Großer Verfalltermin (Hexensabbat)", "art": "Börse", "warum": "Viele Optionen und Futures laufen aus; dazu Umschichtungen für Nasdaq-100 und S&P 500 – oft starke Kursschwankungen." }
+  ],
+  "quellen": [
+    { "name": "Yahoo Finance (AP): US-Indizes am Freitag", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html" },
+    { "name": "The Company Chronicle: Börsenschluss 11.12.", "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026" },
+    { "name": "Vista Partners: Wochenrückblick", "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/" },
+    { "name": "finanzen.net: DAX-Schluss", "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-16114598" },
+    { "name": "aktiencheck: DAX-Wochenbilanz", "url": "https://aktiencheck.de/artikel/dax-wochenbilanz-minus-23-prozent-200-tage-linie-gehalten-was-entscheidet-in-der" },
+    { "name": "Kitco: Gold und Silber", "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat" },
+    { "name": "PMI: Edelmetall-Wochenrückblick", "url": "https://blog.pmi.ky/2026/12/11/the-precious-metals-week-in-review-december-11th-2026/" },
+    { "name": "finanzen.net: Wochenvorschau 51. KW", "url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-14-bis-20-dezember-51-kw-16113937" },
+    { "name": "Investing.com: DAX-Termine bis 18. Dezember", "url": "https://de.investing.com/news/stock-market-news/ezb-ifo-micron-die-wichtigsten-daxtermine-bis-18-dezember-3808270" },
+    { "name": "aktiencheck: Wochenausblick KW 51", "url": "https://aktiencheck.de/artikel/wochenausblick-kw-51-ezb-boe-boj-zew-ifo-oracle-und-micron-welche-termine" }
+  ]
+}
