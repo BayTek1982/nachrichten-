@@ -1,6 +1,11 @@
 {
   "ausgaben": [
     {
+      "datum": "2026-12-13",
+      "datei": "2026-12-13.json",
+      "schlagzeile": "Wochenrückblick: S&P 500 −3,2 %, DAX −2,3 % nach Zinserhöhung der Fed – Bitcoin erholt sich am Wochenende auf über 48.000 Dollar, nächste Woche EZB und Micron"
+    },
+    {
       "datum": "2026-12-12",
       "datei": "2026-12-12.json",
       "schlagzeile": "Schwache Börsenwoche: S&P 500 −3,2 %, Dow −3,5 %, DAX −2,3 % – Anthropic kommt in den Nasdaq-100, Bitcoin erholt sich auf rund 47.600 Dollar"
