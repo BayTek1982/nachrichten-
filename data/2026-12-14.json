@@ -1,0 +1,403 @@
+{
+  "datum": "2026-12-14",
+  "typ": "werktag",
+  "erstellt": "2026-12-14T07:55:00+01:00",
+  "schlagzeile": "Leichte Erholung nach schwacher Woche: Asien im Plus (Nikkei +2,1 %), US-Futures +0,5 %, DAX vorbörslich −0,2 % bei rund 25.264 – heute Abend Oracle-Zahlen",
+  "kurz": [
+    "Nach einer schwachen Woche beginnt die neue Woche ruhiger. Die Wall Street hatte am Freitag gemischt geschlossen: S&P 500 +0,3 %, Nasdaq +1,1 %, Dow Jones −0,3 %.",
+    "In Asien ging es heute früh nach oben: Nikkei +2,1 %, Kospi +1,9 %. In Japan war die Stimmung der Firmen (Tankan-Umfrage) besser als vorher.",
+    "Die US-Terminkontrakte steigen leicht um 0,4 bis 0,5 %.",
+    "Der DAX hatte am Freitag 1,1 % auf 25.316 Punkte verloren. Heute früh wird er etwa 0,2 % tiefer bei rund 25.264 Punkten erwartet.",
+    "Öl wird wieder etwas teurer (Brent rund 85,5 Dollar, +0,8 %), weil die Huthi-Rebellen am Samstag Angriffe auf Ziele in Saudi-Arabien gemeldet haben.",
+    "Bitcoin hatte die erste Plus-Woche seit zehn Wochen, fällt heute früh aber wieder um rund 2,4 % auf etwa 47.300 Dollar.",
+    "Heute um 22:05 Uhr legt Oracle Zahlen vor – ein wichtiger Test für das KI-Geschäft. Diese Woche folgen EZB-Zinsentscheid (Donnerstag), Micron (Donnerstagabend) und ein großer Verfallstag (Freitag)."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Freitag)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "48.993,88",
+          "veraenderung": -0.31
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.066,17",
+          "veraenderung": 0.28,
+          "hinweis": "Woche ca. −3,2 %; rund 10 % unter dem Rekord"
+        },
+        {
+          "name": "Nasdaq",
+          "wert": "23.587,96",
+          "veraenderung": 1.09
+        },
+        {
+          "name": "Broadcom",
+          "wert": "+8,7 %",
+          "veraenderung": 8.7,
+          "hinweis": "größter Antrieb im S&P 500"
+        },
+        {
+          "name": "Micron",
+          "wert": "+6,6 %",
+          "veraenderung": 6.6,
+          "hinweis": "Zahlen am Donnerstag"
+        },
+        {
+          "name": "United Airlines",
+          "wert": "+10,8 %",
+          "veraenderung": 10.8,
+          "hinweis": "Hoffnung auf billigeres Kerosin"
+        },
+        {
+          "name": "S&P-500-Future",
+          "wert": "+0,5 %",
+          "veraenderung": 0.5,
+          "hinweis": "Montag früh"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Fr.)",
+          "wert": "25.315,60",
+          "veraenderung": -1.13,
+          "hinweis": "Tagestief 24.890"
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "ca. 25.264",
+          "veraenderung": -0.2,
+          "hinweis": "IG, ca. 6:56 Uhr"
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "58.771,65",
+          "veraenderung": 2.1
+        },
+        {
+          "name": "Kospi (Südkorea)",
+          "wert": "5.160,50",
+          "veraenderung": 1.9
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.312,22",
+          "veraenderung": 0.4
+        },
+        {
+          "name": "Shanghai",
+          "wert": "+0,1 %",
+          "veraenderung": 0.1
+        },
+        {
+          "name": "Taiex (Taiwan)",
+          "wert": "+1,2 %",
+          "veraenderung": 1.2
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "85,50 $",
+          "veraenderung": 0.8,
+          "hinweis": "Montag früh; Woche zuvor über −7 %"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "77,70 $",
+          "veraenderung": 0.7,
+          "hinweis": "Montag früh"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.743 $",
+          "veraenderung": 1.3,
+          "hinweis": "Stand Freitag"
+        },
+        {
+          "name": "Silber",
+          "wert": "44,01 $",
+          "veraenderung": 0.0,
+          "hinweis": "Stand Freitag/Wochenende"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0780",
+          "veraenderung": -0.02
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 47.300 $",
+          "veraenderung": -2.4,
+          "hinweis": "Montag früh; Wochenschluss 47.587 $"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.471 $",
+          "veraenderung": -0.1
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 Jahre",
+          "wert": "4,90 %",
+          "veraenderung": 0.0,
+          "umgekehrt": true,
+          "hinweis": "2 Jahre: 4,77 %"
+        },
+        {
+          "name": "VIX",
+          "wert": "23,25",
+          "veraenderung": -11.36,
+          "umgekehrt": true,
+          "hinweis": "Schluss Freitag"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Am Freitag beruhigte sich die Wall Street etwas. Der S&P 500 stieg um 0,3 % auf 7.066 Punkte, die Nasdaq um 1,1 %. Der Dow Jones verlor 0,3 %. Über die ganze Woche fiel der S&P 500 aber um rund 3,2 % und liegt jetzt etwa 10 % unter seinem Rekord vom Oktober.",
+        "Chipwerte erholten sich deutlich: Broadcom +8,7 % nach starken KI-Zahlen, Micron +6,6 %. Fluggesellschaften stiegen stark (United +10,8 %, American +9,3 %), weil Öl billiger wurde.",
+        "Heute früh zeigen die US-Terminkontrakte leicht nach oben (+0,4 bis +0,5 %)."
+      ]
+    },
+    {
+      "titel": "Asien",
+      "text": [
+        "Asiens Börsen starteten freundlich in die Woche. Der Nikkei stieg um 2,1 % auf 58.772 Punkte, nachdem er am Freitag 3,8 % verloren hatte. Die Tankan-Umfrage der japanischen Notenbank zeigte bessere Stimmung bei großen Industriefirmen (27 nach 24 Punkten).",
+        "Kospi +1,9 %, Taiwan +1,2 %, Hang Seng +0,4 %, Shanghai fast unverändert. Australien leicht im Minus (−0,1 %)."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX verlor am Freitag 1,1 % auf 25.316 Punkte und rutschte zwischendurch bis auf 24.890 Punkte. Zum Schluss lag er wieder über 25.000 Punkten.",
+        "Heute früh wird ein kleiner Verlust von etwa 0,2 % auf rund 25.264 Punkte erwartet. Der DAX-Future stand gegen 6 Uhr bei 25.273 Punkten. Die Angst vor weiter steigenden Zinsen bleibt das Hauptthema."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl wird nach dem starken Rückgang der Vorwoche wieder etwas teurer: Brent +0,8 % auf rund 85,50 Dollar, WTI +0,7 % auf rund 77,70 Dollar. Grund sind neue Huthi-Angriffe auf Ziele in Saudi-Arabien.",
+        "Gold kostet rund 3.743 Dollar, Silber rund 44 Dollar. Der Euro steht bei etwa 1,078 Dollar. Die 10-jährige US-Rendite liegt bei rund 4,90 %.",
+        "Bitcoin beendete die Woche bei 47.587 Dollar – die erste Plus-Woche nach neun Minus-Wochen. Heute früh fällt er aber wieder auf rund 47.300 Dollar (−2,4 %). Ethereum steht bei etwa 1.471 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Oracle legt heute Abend Zahlen vor",
+      "text": [
+        "Oracle meldet um 22:05 Uhr deutscher Zeit seine Zahlen für das zweite Geschäftsquartal. Im Blick stehen das Cloud-Geschäft, die Nachfrage nach KI-Rechenleistung, der Bau neuer Rechenzentren und die hohen Investitionen.",
+        "Weil sich die Börse zuletzt große Sorgen um die Finanzierung von KI-Rechenzentren gemacht hat, können die Zahlen die Stimmung bei Tech- und Chipwerten stark bewegen."
+      ],
+      "quellen": [
+        {
+          "name": "TradingKey – Wochenvorschau 14.–18.12.",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262346788-week-ahead-us-nov-ppi-micron-oracle-earnings-triple-witching-tradingkey"
+        },
+        {
+          "name": "finanzen.at – Tagesvorschau Montag, 14. Dezember",
+          "url": "https://www.finanzen.at/nachrichten/aktien/tagesvorschau-montag-14-dezember-1036839164"
+        }
+      ]
+    },
+    {
+      "titel": "Index-Änderungen: Anthropic in den Nasdaq-100, zwei Neue im S&P 500",
+      "text": [
+        "Ab Montag, 21. Dezember, gehört Anthropic zum Nasdaq-100. Gleichzeitig kommen Cheniere Energy (LNG) und Roivant (ROIV) in den S&P 500.",
+        "Die Umstellung der Indexfonds passiert vor allem am Freitag. Dann ist auch großer Verfallstag (\"Hexensabbat\") – das kann zu starken Kursschwankungen führen."
+      ],
+      "quellen": [
+        {
+          "name": "TradingKey – Wochenvorschau 14.–18.12.",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262346788-week-ahead-us-nov-ppi-micron-oracle-earnings-triple-witching-tradingkey"
+        }
+      ]
+    },
+    {
+      "titel": "Zinswoche in Europa und Japan",
+      "text": [
+        "Am Donnerstag entscheiden die EZB und die Bank of England über die Zinsen. Erwartet wird jeweils eine Erhöhung um 0,25 Prozentpunkte. Am Freitag folgt die Bank of Japan, auch hier wird eine Erhöhung erwartet.",
+        "Die US-Notenbank hat die Zinsen am vergangenen Mittwoch erhöht; am Markt wird schon mit einem weiteren Schritt im Januar gerechnet."
+      ],
+      "quellen": [
+        {
+          "name": "Saxo – Asia Market Quick Take 14.12.2026",
+          "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        },
+        {
+          "name": "TradingKey – Wochenvorschau 14.–18.12.",
+          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262346788-week-ahead-us-nov-ppi-micron-oracle-earnings-triple-witching-tradingkey"
+        }
+      ]
+    },
+    {
+      "titel": "Nahost: Huthi melden Angriffe auf Saudi-Arabien – Öl steigt",
+      "text": [
+        "Die Huthi-Rebellen aus dem Jemen meldeten für Samstag fünf Angriffe, unter anderem auf den Hafen von Dschidda und eine Pumpstation der Ost-West-Ölleitung. Saudi-Arabien äußerte sich zunächst nicht.",
+        "Im US-Repräsentantenhaus ging knapp ein Beschluss durch, der den Iran-Krieg begrenzen soll. In den USA hat Präsident Trump zudem ein Übergangsgesetz unterschrieben, das die meisten Behörden bis 19. März finanziert – ein Shutdown ist damit vorerst abgewendet."
+      ],
+      "quellen": [
+        {
+          "name": "HDFC Sky – Ölpreis 14.12.2026",
+          "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-14-2026-brent-rises-0-8percent-to-85-5-after-four-month-low-houthi-attacks-stoke-supply-concerns"
+        },
+        {
+          "name": "Saxo – Asia Market Quick Take 14.12.2026",
+          "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+        }
+      ]
+    },
+    {
+      "titel": "Krypto: Bitcoin-ETFs wieder mit Zuflüssen, Strategy kauft weiter",
+      "text": [
+        "Die US-Bitcoin-ETFs hatten in der vergangenen Woche netto rund 571 Millionen Dollar Zuflüsse – die erste Plus-Woche nach sechs Minus-Wochen. Am Donnerstag und Freitag flossen aber zusammen rund 238 Millionen Dollar ab. Im Dezember liegen die Abflüsse bisher bei rund 805 Millionen Dollar.",
+        "Strategy (früher MicroStrategy) hatte zuletzt (Meldung vom 7. Dezember) 500 Bitcoin zu je rund 48.270 Dollar gekauft und besitzt nun 853.000 Bitcoin. Der Durchschnittspreis liegt bei rund 75.400 Dollar – also deutlich über dem aktuellen Kurs. Eine neue Kauf-Meldung kommt meist montags; bis heute früh lag noch keine vor."
+      ],
+      "quellen": [
+        {
+          "name": "CryptoTicker – Bitcoin-ETF-Flüsse",
+          "url": "https://cryptoticker.io/en/bitcoin-price-prediction-etf-outflow-weekend-48000/"
+        },
+        {
+          "name": "The Library – Krypto-Nachtbericht 14.12.",
+          "url": "https://thelibraryestate.com/cryptocurrency-markets-overnight-report-bitcoin-slips-in-early-monday-trading-after-the-weekly-close-ended-its-nine-week-losing-streak-dec-13-2026/"
+        },
+        {
+          "name": "KuCoin News – Strategy kauft 500 BTC",
+          "url": "https://www.kucoin.com/news/flash/microstrategy-buys-500-btc-at-48-270-lowest-since-2024"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "07:00",
+      "titel": "Ceconomy (MediaMarkt/Saturn): Jahreszahlen",
+      "art": "Unternehmen",
+      "warum": "Zeigt, wie viel Elektronik gekauft wird; Pressekonferenz um 10 Uhr."
+    },
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "Rio Tinto: Investoren-Update",
+      "art": "Unternehmen",
+      "warum": "Großer Rohstoffkonzern – wichtig für Metallpreise und Bergbauwerte."
+    },
+    {
+      "tag": "",
+      "zeit": "",
+      "titel": "Ifo-Institut: Konjunkturprognose für Deutschland",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie es mit der deutschen Wirtschaft im nächsten Jahr weitergehen soll."
+    },
+    {
+      "tag": "",
+      "zeit": "",
+      "titel": "G20-Gipfel in den USA (bis Dienstag)",
+      "art": "Politik",
+      "warum": "Treffen der großen Wirtschaftsmächte – Aussagen zu Handel und Konflikten können Märkte bewegen."
+    },
+    {
+      "tag": "",
+      "zeit": "22:05",
+      "titel": "Oracle: Quartalszahlen (nach US-Börsenschluss)",
+      "art": "Unternehmen",
+      "wichtig": true,
+      "warum": "Wichtiger Test für das KI- und Cloud-Geschäft – bewegt Tech- und Chipwerte."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Di.",
+      "zeit": "11:05",
+      "titel": "ZEW-Konjunkturerwartungen Dezember",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Stimmung der Finanzprofis zu Deutschland – wichtig für den DAX."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "14:30",
+      "titel": "US-Erzeugerpreise (PPI) November",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt den Preisdruck in den USA – wichtig für die nächsten Zinsschritte der Fed."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "14:30",
+      "titel": "Empire-State-Index Dezember (New York)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erstes Stimmungsbild der US-Industrie im Dezember."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "",
+      "titel": "Ende des G20-Gipfels",
+      "art": "Politik",
+      "warum": "Mögliche gemeinsame Erklärung zu Handel und Konflikten."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "AP – Asiens Börsen legen zu (14.12.)",
+      "url": "https://www.clickondetroit.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+    },
+    {
+      "name": "Saxo – Asia Market Quick Take 14.12.2026",
+      "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+    },
+    {
+      "name": "dpa-AFX/ARIVA – DAX-Flash 14.12.2026",
+      "url": "https://www.ariva.de/news/dax-flash-geringe-verluste-erwartet-12239914"
+    },
+    {
+      "name": "finanzen.at – DAX-Futures im Frühhandel",
+      "url": "https://www.finanzen.at/nachrichten/aktien/eurex-dax-futures-im-fruehhandel-mit-leichten-abgaben-1036839161"
+    },
+    {
+      "name": "finanzen.at – Tagesvorschau Montag, 14. Dezember",
+      "url": "https://www.finanzen.at/nachrichten/aktien/tagesvorschau-montag-14-dezember-1036839164"
+    },
+    {
+      "name": "HDFC Sky – Ölpreis 14.12.2026",
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-14-2026-brent-rises-0-8percent-to-85-5-after-four-month-low-houthi-attacks-stoke-supply-concerns"
+    },
+    {
+      "name": "The Library – Krypto-Nachtbericht 14.12.",
+      "url": "https://thelibraryestate.com/cryptocurrency-markets-overnight-report-bitcoin-slips-in-early-monday-trading-after-the-weekly-close-ended-its-nine-week-losing-streak-dec-13-2026/"
+    },
+    {
+      "name": "CryptoTicker – Bitcoin-ETF-Flüsse",
+      "url": "https://cryptoticker.io/en/bitcoin-price-prediction-etf-outflow-weekend-48000/"
+    },
+    {
+      "name": "KuCoin News – Strategy kauft 500 BTC",
+      "url": "https://www.kucoin.com/news/flash/microstrategy-buys-500-btc-at-48-270-lowest-since-2024"
+    },
+    {
+      "name": "TradingKey – Wochenvorschau 14.–18.12.",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262346788-week-ahead-us-nov-ppi-micron-oracle-earnings-triple-witching-tradingkey"
+    },
+    {
+      "name": "ZEW – Veröffentlichungstermine 2026/2027",
+      "url": "https://www.zew.de/fileadmin/FTP/div/ZEW-Konjunkturerwartungen_Termine2026_2027.pdf"
+    }
+  ]
+}
