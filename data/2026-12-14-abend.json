@@ -1,0 +1,441 @@
+{
+  "datum": "2026-12-14",
+  "typ": "abend",
+  "erstellt": "2026-12-14T20:05:00+01:00",
+  "schlagzeile": "DAX knapp im Plus (+0,17 % auf 25.358) dank Bayer und Autowerten – Puma stürzt um 14,5 %, Wall Street dreht ins Minus, heute Abend Oracle-Zahlen",
+  "kurz": [
+    "Der DAX hat sich heute nur wenig erholt. Er schloss bei 25.358,32 Punkten (+0,17 %). Der MDAX fiel um 0,34 %, der Euro Stoxx 50 blieb praktisch unverändert.",
+    "Bester DAX-Wert war Bayer (+4,8 %): Ein Konkurrenzmittel von Bristol Myers Squibb und Johnson & Johnson ist in einer wichtigen Studie gescheitert. Das hilft Bayers eigenem Mittel.",
+    "Auch Autowerte stiegen deutlich (VW +3,1 %, BMW +2,7 %), weil die Bank Barclays ihre Meinung zur Autobranche verbessert hat.",
+    "Großer Verlierer war Puma (MDAX, −14,5 %) nach einer Gewinnwarnung. Im DAX fiel MTU am stärksten (−4,2 %).",
+    "Die Wall Street startete im Plus, drehte dann aber ins Minus (Stand ca. 18:45 Uhr): Dow Jones −0,7 %, S&P 500 −0,6 %, Nasdaq −0,5 %. Oracle steigt vor seinen Zahlen um rund 3–5 %, Nvidia fällt.",
+    "Gold wird billiger (rund 3.685 Dollar, −1,6 %), Öl etwas teurer (Brent rund 85,70 Dollar) nach Huthi-Angriffen auf Saudi-Arabien. Der Dollar ist so stark wie seit Frühjahr 2025 nicht mehr.",
+    "Bitcoin fällt um gut 2 % auf rund 46.700 Dollar. Strategy (MicroStrategy) hat 500 weitere Bitcoin gekauft.",
+    "Heute um 22:05 Uhr kommen die Zahlen von Oracle – ein wichtiger Test für den KI-Boom. Diese Woche entscheiden außerdem EZB, Bank of England (Donnerstag) und Bank of Japan (Freitag) über die Zinsen."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.358,32",
+          "veraenderung": 0.17,
+          "hinweis": "+42,72 Punkte; Tagesspanne 25.274 bis 25.471"
+        },
+        {
+          "name": "MDAX",
+          "wert": "30.225,60",
+          "veraenderung": -0.34,
+          "hinweis": "belastet durch Puma"
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "praktisch unverändert",
+          "veraenderung": null,
+          "hinweis": "genauer Schlusswert nicht gefunden"
+        },
+        {
+          "name": "Bayer",
+          "wert": "55,94 €",
+          "veraenderung": 4.84,
+          "hinweis": "bester DAX-Wert, Konkurrenzstudie gescheitert"
+        },
+        {
+          "name": "Volkswagen Vz.",
+          "wert": "66,44 €",
+          "veraenderung": 3.14,
+          "hinweis": "Barclays wieder positiv für Autos"
+        },
+        {
+          "name": "BMW",
+          "wert": "58,94 €",
+          "veraenderung": 2.68,
+          "hinweis": "Barclays hebt Einstufung an"
+        },
+        {
+          "name": "Commerzbank",
+          "wert": "32,09 €",
+          "veraenderung": 2.52,
+          "hinweis": "UBS positiv"
+        },
+        {
+          "name": "MTU Aero Engines",
+          "wert": "345,40 €",
+          "veraenderung": -4.16,
+          "hinweis": "schwächster DAX-Wert, Bericht über mögliche Übernahme bei Melrose"
+        },
+        {
+          "name": "Heidelberg Materials",
+          "wert": "182,00 €",
+          "veraenderung": -2.93
+        },
+        {
+          "name": "Zalando",
+          "wert": "27,59 €",
+          "veraenderung": -2.23
+        },
+        {
+          "name": "Puma (MDAX)",
+          "wert": "unter 20 €",
+          "veraenderung": -14.5,
+          "hinweis": "Gewinnwarnung"
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (aktuell, Stand ca. 18:45 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "48.668",
+          "veraenderung": -0.66
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.024",
+          "veraenderung": -0.6,
+          "hinweis": "am Morgen noch +0,6 %"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "23.470",
+          "veraenderung": -0.5,
+          "hinweis": "am Morgen noch +1 %"
+        },
+        {
+          "name": "Oracle",
+          "wert": "100,19 $",
+          "veraenderung": 3.1,
+          "hinweis": "Stand 18:38 Uhr, Zahlen heute 22:05 Uhr"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "125,50 $",
+          "veraenderung": -1.6,
+          "hinweis": "Stand 18:38 Uhr, Sorgen um KI-Finanzierung"
+        },
+        {
+          "name": "Micron",
+          "wert": "771,44 $",
+          "veraenderung": 1.94,
+          "hinweis": "Stand 18:38 Uhr, Zahlen am Donnerstag"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "353,85 $",
+          "veraenderung": 0.87,
+          "hinweis": "Stand 18:38 Uhr"
+        },
+        {
+          "name": "AMD",
+          "wert": "–",
+          "veraenderung": 3.5,
+          "hinweis": "Stand ca. 16:10 Uhr"
+        },
+        {
+          "name": "Bristol Myers Squibb",
+          "wert": "–",
+          "veraenderung": -8.7,
+          "hinweis": "Studie gescheitert, schwächster S&P-500-Wert"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "ca. 85,70 $",
+          "veraenderung": 1.0,
+          "hinweis": "ca.-Wert; nach Huthi-Angriffen auf Saudi-Arabien"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "78,03 $",
+          "veraenderung": 1.08,
+          "hinweis": "Stand ca. 18:45 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.685 $",
+          "veraenderung": -1.56,
+          "hinweis": "Future, Stand ca. 18:45 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 42,70 $",
+          "veraenderung": -1.5,
+          "hinweis": "ca.-Wert (−1 bis −2 %)"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "ca. 1,075",
+          "veraenderung": null,
+          "hinweis": "Dollar so stark wie seit Frühjahr 2025 nicht"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "46.767 $",
+          "veraenderung": -2.52,
+          "hinweis": "Stand ca. 18:45 Uhr"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.448 $",
+          "veraenderung": -2.0,
+          "hinweis": "Stand ca. 14 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "Rendite US 10 Jahre",
+          "wert": "4,85 %",
+          "veraenderung": -0.7,
+          "hinweis": "Stand ca. 18:45 Uhr",
+          "umgekehrt": true
+        },
+        {
+          "name": "VIX (Angstindex)",
+          "wert": "24,53",
+          "veraenderung": 5.5,
+          "hinweis": "Stand ca. 18:45 Uhr",
+          "umgekehrt": true
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX schloss bei 25.358,32 Punkten (+0,17 %). Er schwankte zwischen 25.274 und 25.471 Punkten. Viele Anleger warten auf die Zinsentscheidungen von EZB, Bank of England und Bank of Japan Ende der Woche. 24 DAX-Werte stiegen, 16 fielen.",
+        "Gewinner: Bayer (+4,8 %), weil das Konkurrenzmittel Milvexian in einer großen Studie sein Ziel verfehlt hat. VW (+3,1 %), BMW (+2,7 %) und Mercedes (+1,8 %) profitierten davon, dass Barclays wieder positiver auf die Autobranche schaut. Commerzbank stieg nach einer Kaufempfehlung von UBS um 2,5 %.",
+        "Verlierer: MTU fiel um 4,2 % nach einem Bericht, dass MTU sich für Teile des britischen Konzerns Melrose interessieren könnte. Heidelberg Materials (−2,9 %) und Zalando (−2,2 %) gaben ebenfalls nach. E.ON und Hannover Rück fielen nach Abstufungen durch UBS. Rheinmetall verlor 1,2 % wegen Berichten über mögliche Waffenruhen in der Ukraine.",
+        "Im MDAX brach Puma um 14,5 % ein. Der Sportartikelhersteller hatte am Freitagabend gewarnt, dass der Verlust 2026 größer wird als erwartet."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street startete freundlich: Am Morgen (US-Zeit) lag der Nasdaq rund 1 % im Plus. Bis zum Mittag drehten aber alle großen Indizes ins Minus. Stand ca. 18:45 Uhr deutscher Zeit: Dow Jones −0,7 %, S&P 500 −0,6 %, Nasdaq −0,5 %. Die US-Börse ist heute normal bis 22 Uhr geöffnet.",
+        "Oracle steigt vor den Zahlen am Abend (zeitweise +5,5 %), obwohl die Aktie dieses Jahr rund die Hälfte verloren hat. Nvidia fällt um 1,6 % – es gibt Sorgen, wie der teure Ausbau von KI-Rechenzentren bezahlt wird. AMD (+3,5 %) und Micron (+1,9 %) liegen im Plus.",
+        "Bristol Myers Squibb fällt um fast 9 % wegen der gescheiterten Studie. Chipotle verliert rund 8 %.",
+        "Fed-Mitglied Alberto Musalem sagte, er sehe noch einige weitere Zinserhöhungen. Die Rendite 10-jähriger US-Anleihen sinkt leicht auf rund 4,85 %. Der Angstindex VIX steigt auf rund 24,5."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl wird wieder etwas teurer (Brent rund 85,70 Dollar, WTI rund 78 Dollar), nachdem es am Freitag um rund 6 % gefallen war. Grund sind Angriffe der Huthi-Rebellen auf Ziele in Saudi-Arabien.",
+        "Gold (−1,6 % auf rund 3.685 Dollar) und Silber (rund 42,70 Dollar) werden billiger, weil der Dollar stark ist. Der Euro kostet nur noch rund 1,075 Dollar.",
+        "Bitcoin fällt auf rund 46.700 Dollar (−2,5 %), Ethereum auf rund 1.448 Dollar (−2 %). In der vergangenen Woche flossen erstmals seit sechs Wochen wieder Gelder in die Bitcoin-ETFs (rund 570 Mio. Dollar)."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Bayer springt nach gescheiterter Konkurrenzstudie",
+      "text": [
+        "Das Blutgerinnungs-Mittel Milvexian von Bristol Myers Squibb und Johnson & Johnson hat in einer großen Studie (Phase 3) sein Hauptziel verfehlt. Bayer arbeitet an einem ähnlichen Mittel (Asundexian) – die Bayer-Aktie stieg um 4,8 %, Bristol Myers fiel in New York um fast 9 %."
+      ],
+      "quellen": [
+        {
+          "name": "ariva / dpa-AFX",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-12240903"
+        },
+        {
+          "name": "TheStreet",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-14"
+        }
+      ]
+    },
+    {
+      "titel": "Puma: Gewinnwarnung – Aktie −14,5 %",
+      "text": [
+        "Puma rechnet 2026 mit einem höheren Verlust als bisher gedacht. Ein Lizenzpartner in den USA und Kanada zahlt nicht, Puma muss rund 30 Mio. Euro abschreiben. Die Aktie fiel erstmals seit März unter 20 Euro."
+      ],
+      "quellen": [
+        {
+          "name": "onvista",
+          "url": "https://www.onvista.de/news/2026/12-14-dax-schliesst-knapp-im-plus-puma-aktie-stuerzt-ein-41121301-19-26592000"
+        },
+        {
+          "name": "ariva / dpa-AFX",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-12240903"
+        }
+      ]
+    },
+    {
+      "titel": "Strategy kauft 500 Bitcoin",
+      "text": [
+        "Strategy (früher MicroStrategy) hat vom 7. bis 13. Dezember 500 Bitcoin für 23,8 Mio. Dollar gekauft (Durchschnitt 47.590 Dollar). Die Firma besitzt jetzt 853.500 Bitcoin, im Schnitt für 75.392 Dollar gekauft. Den größten Teil des frisch eingenommenen Geldes nutzte sie aber, um eigene Vorzugsaktien zurückzukaufen."
+      ],
+      "quellen": [
+        {
+          "name": "The Company Chronicle",
+          "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026"
+        },
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
+        }
+      ]
+    },
+    {
+      "titel": "Fed-Mitglied rechnet mit weiteren Zinserhöhungen",
+      "text": [
+        "Alberto Musalem (Fed St. Louis) sagte im Fernsehsender CNBC, er sehe noch einige weitere Zinserhöhungen. Die Kerninflation liege nahe 3,5 %. Die Fed hatte den Leitzins letzte Woche auf 4,00–4,25 % angehoben. Wichtige US-Wirtschaftsdaten gab es heute nicht."
+      ],
+      "quellen": [
+        {
+          "name": "TheStreet",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-14"
+        }
+      ]
+    },
+    {
+      "titel": "Ifo: Mehr Wachstum, aber auch mehr Inflation",
+      "text": [
+        "Das Ifo-Institut erwartet für Deutschland 2027 ein Wachstum von 1,1 % und eine Inflation von 3,3 %. Die hohe Inflation spricht eher für weiter steigende Zinsen. Gleichzeitig läuft der G20-Gipfel in Miami, wo Trump und Xi aufeinandertreffen."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck",
+          "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-14"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "bis 22:00",
+      "titel": "US-Börsen handeln weiter",
+      "art": "Märkte",
+      "warum": "Ob die Wall Street ihr Minus bis zum Schluss hält, zeigt die Stimmung vor den Oracle-Zahlen."
+    },
+    {
+      "tag": "",
+      "zeit": "22:05",
+      "titel": "Oracle: Quartalszahlen",
+      "art": "Unternehmen",
+      "wichtig": true,
+      "warum": "Wichtigster KI-Test des Tages. Erwartet: Gewinn je Aktie 1,89 Dollar, Umsatz 21,3 Mrd. Dollar. Kann Nvidia, Chipwerte und morgen auch SAP & Co. bewegen."
+    },
+    {
+      "tag": "",
+      "zeit": "ganztägig",
+      "titel": "G20-Gipfel in Miami (bis Dienstag)",
+      "art": "Politik",
+      "warum": "Treffen von Trump und Xi – Aussagen zum Handel können Märkte bewegen."
+    },
+    {
+      "tag": "",
+      "zeit": "03:00",
+      "titel": "China: Einzelhandel und Industrieproduktion (November)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt, wie stark Chinas Wirtschaft ist – wichtig für Autos, Rohstoffe und Luxuswerte."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Di.",
+      "zeit": "08:00",
+      "titel": "Großbritannien: Arbeitsmarktdaten; Deutschland: Großhandelspreise",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig vor der Zinsentscheidung der Bank of England am Donnerstag."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "11:00",
+      "titel": "ZEW-Konjunkturerwartungen (Dezember) und Industrieproduktion Eurozone",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt, wie Finanzexperten die deutsche Wirtschaft sehen."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "12:45",
+      "titel": "Pfizer: Ausblick 2027",
+      "art": "Unternehmen",
+      "warum": "Großer Pharmakonzern – wichtig für Pharmawerte."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "13:30",
+      "titel": "VW: Tarifverhandlungen (2. Runde)",
+      "art": "Unternehmen",
+      "warum": "Kann die VW-Aktie bewegen."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "14:30",
+      "titel": "USA: Erzeugerpreise und Empire-State-Index",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erzeugerpreise zeigen den Inflationsdruck – wichtig für weitere Zinserhöhungen der Fed."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "ganztägig",
+      "titel": "Anthropic: erste Haltefristen nach Börsengang laufen aus; EU-Parlament stimmt über Lockerung des Verbrenner-Aus ab",
+      "art": "Unternehmen / Politik",
+      "warum": "Mögliche Verkäufe bei Anthropic; die Abstimmung ist wichtig für Autowerte."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "ariva / dpa-AFX: Dax nur wenig erholt vor Zinsentscheidungen",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-12240903"
+    },
+    {
+      "name": "onvista: Dax schließt knapp im Plus, Puma stürzt ein",
+      "url": "https://www.onvista.de/news/2026/12-14-dax-schliesst-knapp-im-plus-puma-aktie-stuerzt-ein-41121301-19-26592000"
+    },
+    {
+      "name": "ad-hoc-news: DAX schließt 0,17 % höher",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-montag-0-17-prozent-hoeher-vor-zinsentscheidungen/70671976"
+    },
+    {
+      "name": "aktiencheck: DAX-Analyse des Tages",
+      "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-14"
+    },
+    {
+      "name": "TheStreet Pro: Stock Market Today",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-14"
+    },
+    {
+      "name": "Yahoo Finance / Motley Fool: Midday",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-14-173425426.html"
+    },
+    {
+      "name": "Eastern Herald: S&P 500 Today",
+      "url": "https://easternherald.com/market/sp-500-today-december-14-2026/"
+    },
+    {
+      "name": "Around Prague: Stock Market Today",
+      "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-edges-up-91-points-nasdaq-gains-1-as-oracle-rallies"
+    },
+    {
+      "name": "CoinDesk: Bitcoin unter 47.000 Dollar",
+      "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
+    },
+    {
+      "name": "The Company Chronicle: Krypto-Preise",
+      "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026"
+    },
+    {
+      "name": "finanzen.at / dpa-AFX: Termine am 15. Dezember",
+      "url": "https://www.finanzen.at/nachrichten/aktien/tagesvorschau-termine-am-15-dezember-2026-1036841052"
+    },
+    {
+      "name": "aktiencheck: Wochenausblick KW 51",
+      "url": "https://aktiencheck.de/artikel/wochenausblick-kw-51-ezb-boe-boj-zew-ifo-oracle-und-micron-welche-termine"
+    }
+  ]
+}
