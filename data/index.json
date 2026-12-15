@@ -2,6 +2,11 @@
   "ausgaben": [
     {
       "datum": "2026-12-15",
+      "datei": "2026-12-15-abend.json",
+      "schlagzeile": "DAX fällt um 0,85 % auf 25.142 nach schwachem ZEW – Heidelberg Materials −7 %, Dow Jones −1,2 %, Oracle +11 %, Bitcoin unter 45.000 Dollar"
+    },
+    {
+      "datum": "2026-12-15",
       "datei": "2026-12-15.json",
       "schlagzeile": "KI-Sorgen drücken die Börsen: Wall Street −1,2 %, Asien tief im Minus (Kospi −4,3 %), DAX vorbörslich −0,4 % bei 25.249 – Oracle mit starken Zahlen, Bitcoin fällt auf rund 44.300 Dollar"
     },

@@ -1,0 +1,429 @@
+{
+  "datum": "2026-12-15",
+  "typ": "abend",
+  "erstellt": "2026-12-15T20:05:00+01:00",
+  "schlagzeile": "DAX fällt um 0,85 % auf 25.142 nach schwachem ZEW – Heidelberg Materials −7 %, Dow Jones −1,2 %, Oracle +11 %, Bitcoin unter 45.000 Dollar",
+  "kurz": [
+    "Der DAX hat heute 0,85 % verloren und schloss bei 25.141,77 Punkten. Der MDAX fiel um 0,5 %, der Euro Stoxx 50 sogar um 1,1 %.",
+    "Grund war vor allem der ZEW-Index: Die Erwartungen der Finanzexperten für Deutschland sanken auf 24,0 Punkte (erwartet: 31,0). Das ist deutlich schlechter als gedacht.",
+    "Größter DAX-Verlierer war Heidelberg Materials (−7,1 %) nach einem vorsichtigen Ausblick. Auch Zalando, Deutsche Bank, adidas und Siemens fielen um rund 3 bis 4 %.",
+    "Rheinmetall stieg dagegen um 4,1 %, weil die Bank Morgan Stanley positiv bleibt. BMW gewann 1,9 %, nachdem das EU-Parlament für eine Lockerung des Verbrenner-Aus gestimmt hat.",
+    "An der Wall Street (Stand ca. 19:15 Uhr) fällt der Dow Jones um 1,2 %, der S&P 500 um 0,6 %, der Nasdaq liegt bei null. Oracle steigt nach starken Zahlen um rund 11 %, Nvidia fällt auf ein neues Jahrestief.",
+    "Die US-Erzeugerpreise (Kernrate +0,4 % statt +0,2 %) waren höher als erwartet. Darum rechnen viele Anleger mit einer weiteren Zinserhöhung der US-Notenbank im Januar (ca. 85 %).",
+    "Gold (+1 %) und vor allem Silber (+3,6 %) steigen, Öl wird billiger (Brent −1,9 %). Bitcoin fällt unter 45.000 Dollar, aus den Bitcoin-ETFs fließt weiter Geld ab.",
+    "Morgen früh kommen Stimmungsdaten (Einkaufsmanagerindizes) aus Europa und um 14:30 Uhr die US-Einzelhandelsumsätze."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.141,77",
+          "veraenderung": -0.85,
+          "hinweis": "−216,55 Punkte; nur 9 von 40 Werten im Plus"
+        },
+        {
+          "name": "MDAX",
+          "wert": "30.073,19",
+          "veraenderung": -0.5
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "6.008,30",
+          "veraenderung": -1.1
+        },
+        {
+          "name": "Rheinmetall",
+          "wert": "834,30 €",
+          "veraenderung": 4.11,
+          "hinweis": "bester DAX-Wert"
+        },
+        {
+          "name": "BMW",
+          "wert": "60,08 €",
+          "veraenderung": 1.93
+        },
+        {
+          "name": "Heidelberg Materials",
+          "wert": "169,05 €",
+          "veraenderung": -7.12,
+          "hinweis": "schwächster DAX-Wert"
+        },
+        {
+          "name": "Zalando",
+          "wert": "26,50 €",
+          "veraenderung": -3.95
+        },
+        {
+          "name": "Deutsche Bank",
+          "wert": "28,49 €",
+          "veraenderung": -3.46
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (aktuell, Stand ca. 19:15 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "47.922,73",
+          "veraenderung": -1.19,
+          "hinweis": "auf dem Weg zum tiefsten Schluss seit April"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "6.943,82",
+          "veraenderung": -0.58
+        },
+        {
+          "name": "Nasdaq",
+          "wert": "23.305,38",
+          "veraenderung": -0.01
+        },
+        {
+          "name": "Oracle",
+          "wert": "ca. 109,60 $",
+          "veraenderung": 11.0,
+          "hinweis": "starke Quartalszahlen"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "knapp über 120 $",
+          "veraenderung": -2.0,
+          "hinweis": "neues Jahrestief (Stand Vormittag US-Zeit)"
+        },
+        {
+          "name": "Coinbase",
+          "wert": "–",
+          "veraenderung": -5.1,
+          "hinweis": "Stand ca. 19:00 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "82,92 $",
+          "veraenderung": -1.86,
+          "hinweis": "Stand 18:12 Uhr"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "75,37 $",
+          "veraenderung": -2.5,
+          "hinweis": "Stand 18:12 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.703 $",
+          "veraenderung": 1.05,
+          "hinweis": "Stand 18:12 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "43,01 $",
+          "veraenderung": 3.59,
+          "hinweis": "Stand 18:12 Uhr"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0767",
+          "veraenderung": 0.22,
+          "hinweis": "Stand am Abend; nahe 21-Monats-Tief"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 44.800 $",
+          "veraenderung": -1.9,
+          "hinweis": "Stand ca. 18:20 Uhr; zeitweise 43.641 $"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.400 $",
+          "veraenderung": -3.2,
+          "hinweis": "Stand Nachmittag"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "Rendite 10-j. US-Anleihe",
+          "wert": "4,84 %",
+          "veraenderung": -0.45,
+          "umgekehrt": true,
+          "hinweis": "Stand ca. 18:30 Uhr; −2 Basispunkte"
+        },
+        {
+          "name": "VIX (Angstbarometer)",
+          "wert": "25,13",
+          "veraenderung": 2.11,
+          "umgekehrt": true,
+          "hinweis": "Stand ca. 18:30 Uhr"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX eröffnete bei 25.321 Punkten und rutschte im Verlauf bis auf 25.079 Punkte ab. Am Ende stand ein Minus von 0,85 % auf 25.141,77 Punkte. Seit Jahresbeginn liegt der DAX noch rund 2,7 % im Plus, vom Rekord im November (27.002 Punkte) ist er aber weit entfernt.",
+        "Belastet haben der schwache ZEW-Index und die Vorsicht kurz vor dem Jahresende. Heidelberg Materials brach nach einem vorsichtigen Ausblick und fehlender EU-Einigung beim Emissionshandel um 7,1 % ein. Zalando und adidas litten weiter unter der Gewinnwarnung von Puma. Banken wie die Deutsche Bank (−3,5 %) waren schwach.",
+        "Gewinner waren Rheinmetall (+4,1 %), BMW (+1,9 %) und Bayer (+1,0 %). Der Euro Stoxx 50 fiel stärker als der DAX (−1,1 % auf 6.008 Punkte), auch der britische FTSE 100 gab deutlich nach."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street ist uneinheitlich: Der Dow Jones fällt um 1,2 %, Banken und Finanzwerte sind schwach. Der S&P 500 liegt laut TheStreet rund 10,7 % unter seinem Rekord, also in einer sogenannten Korrektur.",
+        "Oracle springt nach starken Quartalszahlen (Umsatz 22,1 Mrd. Dollar, +38 %; Cloud-Geschäft besser als erwartet) um rund 11 % und ist bester Wert im S&P 500. Nvidia fiel dagegen auf ein neues Jahrestief knapp über 120 Dollar – Sorgen um Exporte nach China und höhere Zinsen belasten. Broadcom lag am Vormittag leicht im Plus.",
+        "Coinbase (−5,1 %) und Robinhood (−3,8 %) fallen mit dem Bitcoin. Cloudflare steigt nach einer großen KI-Partnerschaft um rund 9 %, Pfizer fällt nach einem schwachen Ausblick für 2027 um gut 4 %."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Gold (+1 % auf rund 3.703 Dollar) und Silber (+3,6 % auf rund 43 Dollar) sind gefragt. Öl wird billiger: Brent fällt auf rund 83 Dollar, WTI auf rund 75 Dollar.",
+        "Der Euro liegt bei rund 1,077 Dollar und damit nahe dem tiefsten Stand seit 21 Monaten, weil in den USA mit stärkeren Zinserhöhungen gerechnet wird als in Europa.",
+        "Bitcoin fiel zeitweise auf 43.641 Dollar und liegt am Abend bei rund 44.800 Dollar. Der Angst-Index für Kryptowährungen steht bei 5 von 100 (extreme Angst). Ethereum notiert bei rund 1.400 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "ZEW-Index: Stimmung der Experten deutlich schlechter",
+      "text": [
+        "Die ZEW-Konjunkturerwartungen für Deutschland sanken im Dezember auf 24,0 Punkte (erwartet: 31,0; Vormonat: 35,6). Auch die Lage wird schlechter bewertet (−38,1 Punkte, erwartet −36,0). Für die Eurozone fielen die Erwartungen auf 21,6 Punkte.",
+        "Das war heute der wichtigste Grund für die Verluste an den europäischen Börsen."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck: DAX Check am Abend",
+          "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-bmw-und-bayer-vorn-heidelberg-materials-zalando"
+        },
+        {
+          "name": "ad-hoc-news: DAX-Schluss",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-85-prozent-tiefer-wegen-zew-schwaeche/70675661"
+        }
+      ]
+    },
+    {
+      "titel": "US-Erzeugerpreise: Kernrate höher als erwartet",
+      "text": [
+        "Die Preise der Hersteller in den USA sanken im November insgesamt um 0,1 % (erwartet: −0,2 %), vor allem wegen billigerem Benzin. Ohne Energie und Lebensmittel stiegen sie aber um 0,4 % (erwartet: +0,2 %).",
+        "Danach stieg die Wahrscheinlichkeit für eine weitere Zinserhöhung der US-Notenbank im Januar auf rund 85 %. Der Empire-State-Index aus New York lag mit 15,9 Punkten über der Prognose."
+      ],
+      "quellen": [
+        {
+          "name": "TheStreet: Stock Market Today",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
+        },
+        {
+          "name": "Nacionale: Wall Street",
+          "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low"
+        },
+        {
+          "name": "aktiencheck: DAX Check am Abend",
+          "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-bmw-und-bayer-vorn-heidelberg-materials-zalando"
+        }
+      ]
+    },
+    {
+      "titel": "Oracle überzeugt mit starken Zahlen",
+      "text": [
+        "Oracle meldete einen Quartalsumsatz von 22,1 Mrd. Dollar (+38 %) und einen Gewinn je Aktie von 2,04 Dollar (erwartet: 1,89). Das Cloud-Geschäft wuchs stärker als erwartet, dazu kamen 42 Mrd. Dollar an neuen Aufträgen, u. a. mit Google und Meta.",
+        "Die Aktie stieg um rund 11 %. Gleichzeitig plant Oracle sehr hohe Investitionen, und der freie Geldfluss ist deutlich negativ – das bleibt ein Risiko."
+      ],
+      "quellen": [
+        {
+          "name": "TechFlow: Oracle-Zahlen",
+          "url": "https://www.techflowpost.com/en-US/article/36181/us-stocks-dec-15-indexes-fall-over-1pct-nvidia-18-month-low-oracle-beats"
+        },
+        {
+          "name": "Yahoo Finance: Midday",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-15-171817553.html"
+        },
+        {
+          "name": "TheStreet: Stock Market Today",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin unter Druck – ETF-Abflüsse und Strategy",
+      "text": [
+        "Aus den US-Bitcoin-ETFs flossen am Montag rund 293 Mio. Dollar ab, der dritte Tag in Folge mit Abflüssen (zusammen 532 Mio. Dollar). Am meisten verloren die Fonds von BlackRock (IBIT) und Fidelity (FBTC). Auch aus Ether-ETFs flossen 46 Mio. Dollar ab.",
+        "Strategy (früher MicroStrategy) hat sein Programm zum Rückkauf von Vorzugsaktien auf 5 Mrd. Dollar erhöht. Zu Metaplanet gab es heute keine wichtigen Meldungen. Zu Index-Änderungen (MSCI, S&P 500, Nasdaq-100, DAX) wurde heute nichts Neues gemeldet."
+      ],
+      "quellen": [
+        {
+          "name": "Bitcoin.com: ETF-Abflüsse",
+          "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-lose-293m-erasing-over-half-last-weeks-inflows"
+        },
+        {
+          "name": "The Crypto Desk",
+          "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-15-december"
+        }
+      ]
+    },
+    {
+      "titel": "EU-Parlament lockert Verbrenner-Aus",
+      "text": [
+        "Das EU-Parlament hat dafür gestimmt, das Verbrenner-Aus ab 2035 zu lockern (CO2 −95 % statt −100 %). Die EU-Staaten müssen noch zustimmen.",
+        "Autowerte wie BMW (+1,9 %) profitierten davon."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck: DAX Check am Abend",
+          "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-bmw-und-bayer-vorn-heidelberg-materials-zalando"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "US-Börsenschluss und Quartalszahlen von Nordson",
+      "art": "Unternehmen",
+      "warum": "Nordson ist der einzige bekanntere Wert mit Zahlen heute Abend; großer Einfluss auf den Markt ist nicht zu erwarten."
+    },
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "US-Kapitalflüsse (TIC-Daten)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie viel Geld aus dem Ausland in US-Anleihen fließt."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "00:50",
+      "titel": "Japan: Handelsbilanz und Maschinenaufträge",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für den Yen, der nahe einem Vier-Monats-Tief steht – am Freitag entscheidet die Bank of Japan über die Zinsen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "01:30",
+      "titel": "Japan: Einkaufsmanagerindizes (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erster Stimmungstest der Unternehmen in Asien für Dezember."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mi.",
+      "zeit": "07:00",
+      "titel": "Thyssenkrupp Nucera: Jahreszahlen",
+      "art": "Unternehmen",
+      "warum": "Wasserstoff-Tochter von Thyssenkrupp."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "08:00",
+      "titel": "Großbritannien: Verbraucherpreise November",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für den Zinsentscheid der Bank of England am Donnerstag."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "09:30",
+      "titel": "Deutschland: Einkaufsmanagerindizes Dezember",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Nach dem schwachen ZEW zeigt sich, wie die Unternehmen selbst die Lage sehen. Um 10:00 Uhr folgt die Eurozone."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "09:30",
+      "titel": "Schweden: Zinsentscheid der Notenbank",
+      "art": "Notenbank",
+      "warum": "Einer von mehreren Zinsentscheiden in dieser Woche."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:30",
+      "titel": "USA: Einzelhandelsumsätze November",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt, wie stark die US-Verbraucher noch einkaufen – wichtig für die Zinserwartungen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "15:15",
+      "titel": "USA: Industrieproduktion November",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt die Lage der US-Industrie."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "15:45",
+      "titel": "USA: Einkaufsmanagerindizes Dezember",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erste Stimmungsdaten der US-Wirtschaft für Dezember."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "16:30",
+      "titel": "USA: Öl-Lagerbestände (EIA)",
+      "art": "Rohstoffe",
+      "warum": "Bewegt den Ölpreis."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "ad-hoc-news: DAX-Schluss",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-85-prozent-tiefer-wegen-zew-schwaeche/70675661"
+    },
+    {
+      "name": "aktiencheck: DAX Check am Abend",
+      "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-bmw-und-bayer-vorn-heidelberg-materials-zalando"
+    },
+    {
+      "name": "ad-hoc-news: Euro Stoxx 50",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-schliesst-1-10-prozent-tiefer-wegen-zew-sorgen/70675658"
+    },
+    {
+      "name": "ad-hoc-news: MDAX",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/mdax-schliesst-am-dienstag-0-50-prozent-tiefer-wegen-zew-sorgen/70675640"
+    },
+    {
+      "name": "Nacionale: Wall Street",
+      "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low"
+    },
+    {
+      "name": "TheStreet: Stock Market Today",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
+    },
+    {
+      "name": "Yahoo Finance: Midday",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-15-171817553.html"
+    },
+    {
+      "name": "TechFlow: Oracle-Zahlen",
+      "url": "https://www.techflowpost.com/en-US/article/36181/us-stocks-dec-15-indexes-fall-over-1pct-nvidia-18-month-low-oracle-beats"
+    },
+    {
+      "name": "wallstreet-online: Rohstoffe",
+      "url": "https://www.wallstreet-online.de/nachricht/21843906-rohstoffpreise-ueberblick-goldpreis-silberpreis-oelpreis-aktuell-rohstoffe-15-12-2026"
+    },
+    {
+      "name": "Bitcoin.com: ETF-Abflüsse",
+      "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-lose-293m-erasing-over-half-last-weeks-inflows"
+    },
+    {
+      "name": "The Crypto Desk",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-tuesday-15-december"
+    },
+    {
+      "name": "dpa-AFX Wochenvorschau (Deutsche Börse)",
+      "url": "https://live.deutsche-boerse.com/nachrichten/WOCHENVORSCHAU-Termine-bis-18-Dezember-2026-b155fae3-af24-4330-be6a-c8527762f2cd"
+    }
+  ]
+}
