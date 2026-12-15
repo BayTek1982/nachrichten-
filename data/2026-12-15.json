@@ -1,0 +1,529 @@
+{
+  "datum": "2026-12-15",
+  "typ": "werktag",
+  "erstellt": "2026-12-15T07:55:00+01:00",
+  "schlagzeile": "KI-Sorgen drücken die Börsen: Wall Street −1,2 %, Asien tief im Minus (Kospi −4,3 %), DAX vorbörslich −0,4 % bei 25.249 – Oracle mit starken Zahlen, Bitcoin fällt auf rund 44.300 Dollar",
+  "kurz": [
+    "Die Wall Street hat gestern deutlich verloren: S&P 500 −1,2 %, Nasdaq −1,2 %, Dow Jones −1,0 %. Am Morgen lagen die Kurse noch fast 1 % im Plus, dann drehten sie ins Minus.",
+    "Der S&P 500 liegt jetzt 10,7 % unter seinem Rekord – das nennt man eine Korrektur. Chipwerte fielen stark: Nvidia −3 %, AMD −3 %, Intel rund −5 %. Auch Banken verloren deutlich.",
+    "In Asien ging es heute früh klar nach unten: Kospi −4,3 % (unter 5.000 Punkte), Taiwan −2,5 %, Nikkei −1,1 %, Hang Seng −1,2 %.",
+    "Der DAX schloss gestern leicht im Plus bei 25.358 Punkten (+0,17 %). Heute früh wird er rund 0,4 % tiefer bei etwa 25.249 Punkten erwartet.",
+    "Oracle hat nach US-Börsenschluss gute Zahlen gemeldet: Umsatz +38 %, Cloud-Infrastruktur +146 %. Die Aktie stieg nachbörslich leicht. Die US-Terminkontrakte zeigen leicht nach oben.",
+    "Bitcoin fällt weiter auf rund 44.300 Dollar (−3,1 %), Ethereum auf rund 1.390 Dollar. Gold und vor allem Silber gaben gestern deutlich nach.",
+    "Heute wichtig: ZEW-Konjunkturerwartungen (11 Uhr) und die US-Erzeugerpreise (14:30 Uhr). Am Donnerstag entscheidet die EZB über die Zinsen."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Montag)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "48.499,55",
+          "veraenderung": -1.01
+        },
+        {
+          "name": "S&P 500",
+          "wert": "6.984,58",
+          "veraenderung": -1.15,
+          "hinweis": "10,7 % unter dem Rekord – wieder in der Korrektur"
+        },
+        {
+          "name": "Nasdaq",
+          "wert": "23.308,75",
+          "veraenderung": -1.18
+        },
+        {
+          "name": "Nvidia",
+          "wert": "−3,1 %",
+          "veraenderung": -3.1,
+          "hinweis": "tiefster Stand seit Mai 2025"
+        },
+        {
+          "name": "AMD",
+          "wert": "−3 %",
+          "veraenderung": -3.0
+        },
+        {
+          "name": "Intel",
+          "wert": "ca. −5 %",
+          "veraenderung": -5.0
+        },
+        {
+          "name": "Micron",
+          "wert": "−2,3 %",
+          "veraenderung": -2.26,
+          "hinweis": "morgens noch +5,7 %; Zahlen am Donnerstag"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "leicht im Minus",
+          "veraenderung": -0.8,
+          "hinweis": "zeitweise +4,4 %"
+        },
+        {
+          "name": "Oracle",
+          "wert": "+1,5 %",
+          "veraenderung": 1.46,
+          "hinweis": "nachbörslich leicht höher nach Zahlen"
+        },
+        {
+          "name": "JPMorgan",
+          "wert": "−2,9 %",
+          "veraenderung": -2.91,
+          "hinweis": "Banken unter Druck"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Mo.)",
+          "wert": "25.358,32",
+          "veraenderung": 0.17,
+          "hinweis": "Spanne 25.274–25.471"
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "ca. 25.249",
+          "veraenderung": -0.4,
+          "hinweis": "CMC, ca. 7:15 Uhr"
+        },
+        {
+          "name": "MDAX (Schluss Mo.)",
+          "wert": "30.225,60",
+          "veraenderung": -0.34
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "58.061,26",
+          "veraenderung": -1.1
+        },
+        {
+          "name": "Kospi (Südkorea)",
+          "wert": "4.911,69",
+          "veraenderung": -4.3
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.058,13",
+          "veraenderung": -1.2
+        },
+        {
+          "name": "Shanghai",
+          "wert": "3.626,04",
+          "veraenderung": -0.2
+        },
+        {
+          "name": "Taiex (Taiwan)",
+          "wert": "−2,5 %",
+          "veraenderung": -2.5
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "85,10 $",
+          "veraenderung": 0.38,
+          "hinweis": "Dienstag früh"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "77,94 $",
+          "veraenderung": 0.54,
+          "hinweis": "Dienstag früh"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.665 $",
+          "veraenderung": -1.8,
+          "hinweis": "Stand Montag"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 41,93 $",
+          "veraenderung": -4.3,
+          "hinweis": "Stand Montag"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0728",
+          "veraenderung": -0.15
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 44.263 $",
+          "veraenderung": -3.13,
+          "hinweis": "Dienstag früh (Bitstamp)"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.391 $",
+          "veraenderung": -4.9,
+          "hinweis": "Dienstag früh"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 Jahre",
+          "wert": "4,85 %",
+          "veraenderung": -0.62,
+          "hinweis": "Freitag 4,88 %; 2 Jahre 4,72 %",
+          "umgekehrt": true
+        },
+        {
+          "name": "VIX",
+          "wert": "24,61",
+          "veraenderung": 5.85,
+          "hinweis": "Schluss Montag",
+          "umgekehrt": true
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street startete gestern freundlich – der S&P 500 lag zeitweise fast 1 % im Plus. Dann kippte die Stimmung, und die Börsen schlossen nahe dem Tagestief: S&P 500 −1,2 % auf 6.985 Punkte, Nasdaq −1,2 %, Dow Jones −1,0 % (−494 Punkte). Der S&P 500 liegt nun 10,7 % unter seinem Rekord vom Oktober.",
+        "Chipwerte fielen erneut: Nvidia −3,1 % auf den tiefsten Stand seit Mai 2025, AMD −3 %, Intel, Texas Instruments und Qualcomm jeweils rund −5 %. Bei Nvidia belasten laufende Untersuchungen zu Exportgeschäften und Unsicherheit um die Zukunft von Chef Jensen Huang. Micron und Broadcom gaben ihre Gewinne vom Morgen wieder ab.",
+        "Banken verloren deutlich (JPMorgan −2,9 %, Bank of America −2,4 %). Grund ist die Sorge, dass höhere Zinsen die Wirtschaft bremsen. Neun von elf Branchen fielen; nur Versorger stiegen (+0,8 %).",
+        "Bristol Myers Squibb fiel um 8,4 %, weil eine wichtige Studie zu einem Gerinnungsmittel scheiterte. Nachbörslich stiegen die US-Indexfonds leicht (S&P-500-Fonds +0,4 %)."
+      ]
+    },
+    {
+      "titel": "Asien",
+      "text": [
+        "Asiens Börsen folgten der Wall Street nach unten. Am stärksten traf es die Chip-Länder: Kospi in Südkorea −4,3 % auf 4.912 Punkte, Taiwan −2,5 %.",
+        "Nikkei −1,1 % auf 58.061 Punkte, Hang Seng −1,2 %, Shanghai −0,2 %, Australien −0,3 %. Neue Daten aus China zu Industrie und Einzelhandel kamen um 3 Uhr."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX schloss gestern 0,17 % höher bei 25.358 Punkten. Gewinner waren Bayer (+4,8 %), weil ein Konkurrenzmittel von Bristol Myers Squibb in einer Studie scheiterte, sowie VW (+3,1 %) und BMW (+2,7 %) nach einer besseren Einschätzung der Bank Barclays.",
+        "Größter Verlierer war Puma mit −14,5 % nach einer erneuten Gewinnwarnung (Zahlungsprobleme eines Lizenzpartners in Nordamerika). Auch MTU (−4,2 %) und Heidelberg Materials (−2,9 %) gaben nach. Der MDAX fiel um 0,34 %.",
+        "Heute früh taxiert der Broker CMC den DAX rund 0,4 % tiefer bei 25.249 Punkten. Gründe sind die schwache Wall Street, Verluste in Asien und Zweifel an den KI-Investitionen. Die Oracle-Zahlen könnten Softwarewerten wie SAP helfen."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl ist heute früh etwas teurer: Brent rund 85,10 Dollar, WTI rund 77,94 Dollar. Gold fiel gestern um 1,8 % auf rund 3.665 Dollar, Silber sogar um 4,3 % auf rund 41,93 Dollar.",
+        "Der Euro steht bei 1,0728 Dollar. Die 10-jährige US-Rendite sank leicht auf 4,85 %. Das Angstbarometer VIX stieg auf 24,61.",
+        "Bitcoin fällt weiter auf rund 44.300 Dollar (−3,1 %) und hat seit Anfang Dezember fast ein Viertel verloren. Ethereum steht bei rund 1.390 Dollar (−4,9 %). Die Stimmung am Kryptomarkt gilt als „extreme Angst“."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Oracle: Starke Zahlen, aber hohe Ausgaben",
+      "text": [
+        "Oracle meldete für das letzte Quartal einen Umsatz von 22,1 Milliarden Dollar (+38 %) – mehr als erwartet. Das Geschäft mit Cloud-Infrastruktur wuchs um 146 % auf 10,0 Milliarden Dollar. Die Auftragsbestände liegen bei 638 Milliarden Dollar.",
+        "Gleichzeitig gibt Oracle sehr viel Geld für neue Rechenzentren aus: Der freie Geldfluss lag bei minus 24,4 Milliarden Dollar. Die Prognose für die Investitionen im Jahr (90 bis 95 Milliarden Dollar) blieb gleich. Die Aktie stieg nachbörslich leicht; die Meldungen dazu schwanken zwischen +0,6 % und +3 %."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan – Börsentag 14.12. und nachbörslich",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+        },
+        {
+          "name": "The Company Chronicle – S&P 500 wieder in Korrektur, Oracle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+        },
+        {
+          "name": "Saxo – Asia Market Quick Take",
+          "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-15-december-2026-15122026"
+        }
+      ]
+    },
+    {
+      "titel": "Chip-Ausverkauf: S&P 500 wieder in der Korrektur",
+      "text": [
+        "Die Sorge um die hohen Ausgaben für Künstliche Intelligenz belastet weiter. Nvidia hat seit dem Rekord Anfang Oktober fast die Hälfte an Wert verloren. Der Chip-Fonds SOXX fiel gestern um mehr als 3 %.",
+        "Der S&P 500 schloss 10,7 % unter seinem Rekord – zum ersten Mal seit dem 20. November wieder in einer Korrektur. Dazu kommt die Angst vor weiteren Zinserhöhungen der US-Notenbank."
+      ],
+      "quellen": [
+        {
+          "name": "Investopedia/Yahoo – Chipwerte unter Druck",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-133813134.html"
+        },
+        {
+          "name": "The Company Chronicle – S&P 500 wieder in Korrektur, Oracle",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+        },
+        {
+          "name": "HDFC Sky – Globale Märkte 15.12.",
+          "url": "https://hdfcsky.com/news/global-markets-today-december-15-2026-asia-slides-as-ai-fears-persist-wall-street-sinks-1percent-oil-near-four-month-lows-india-seen-opening-higher"
+        }
+      ]
+    },
+    {
+      "titel": "Index-Änderungen: Neue Firmen im Nasdaq-100 – Sperrfrist bei Anthropic endet",
+      "text": [
+        "Ab Montag, 21. Dezember, kommen Anthropic, General Motors, Hilton, Kimberly-Clark und Medline in den Nasdaq-100. Die Umstellung der Indexfonds läuft vor allem am großen Verfallstag am Freitag.",
+        "Ab heute dürfen bei Anthropic bis zu 303 Millionen Aktien von frühen Anteilseignern verkauft werden (Ende der Sperrfrist). Das kann die Aktie bewegen. Die Anthropic-Aktie stieg gestern um rund 1 %."
+      ],
+      "quellen": [
+        {
+          "name": "AP – Asiens Börsen fallen (15.12.)",
+          "url": "https://www.wsls.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+        },
+        {
+          "name": "Investopedia/Yahoo – Chipwerte unter Druck",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-133813134.html"
+        }
+      ]
+    },
+    {
+      "titel": "Krypto: Strategy kauft weiter, Bitcoin unter Druck",
+      "text": [
+        "Strategy (früher MicroStrategy) hat in der vergangenen Woche wieder 500 Bitcoin gekauft, für rund 23,8 Millionen Dollar (je rund 47.590 Dollar). Die Firma besitzt nun 853.500 Bitcoin zu einem Durchschnittspreis von rund 75.400 Dollar – deutlich über dem aktuellen Kurs. Die Aktie notiert bei rund 60 Dollar, etwa 60 % tiefer als zu Jahresbeginn.",
+        "Die US-Bitcoin-ETFs hatten letzte Woche netto rund 571 Millionen Dollar Zuflüsse, am Freitag aber 197 Millionen Dollar Abflüsse. Zahlen für Montag lagen noch nicht vor. Gute Nachricht für Coinbase: Ein Richter im Bundesstaat Washington entschied, dass das Staking-Angebot kein Wertpapier ist. Zu Metaplanet gab es keine neuen Meldungen."
+      ],
+      "quellen": [
+        {
+          "name": "GuruFocus – Strategy kauft 500 Bitcoin",
+          "url": "https://www.gurufocus.com/news/9255198/strategy-mstr-adds-500-bitcoin-holdings-reach-853500-btc"
+        },
+        {
+          "name": "Cryptotimes – Strategy und MSTR-Aktie",
+          "url": "https://www.cryptotimes.io/2026/12/14/strategy-keeps-buying-bitcoin-while-its-stock-mstr-hits-rock-bottom/"
+        },
+        {
+          "name": "CoinMarketCap – Krypto-Nachrichten 14.12.",
+          "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-14-2026"
+        },
+        {
+          "name": "CoinGabbar – Krypto 15.12.",
+          "url": "https://www.coingabbar.com/en/crypto-news-dec-15-market-dip-security-and-regulation-updates"
+        }
+      ]
+    },
+    {
+      "titel": "Zinswoche und Politik",
+      "text": [
+        "Am Donnerstag entscheidet die EZB (14:15 Uhr), am Freitag die Bank of Japan. Bei beiden wird eine Zinserhöhung erwartet; auch die Bank of England soll diese Woche erhöhen. Heute stimmt das Europaparlament über den künftigen EZB-Präsidenten Hernández de Cos ab.",
+        "Die USA haben ein Zwischen-Handelsabkommen mit Indien unterzeichnet. Der G20-Gipfel bei Miami endet heute; am späten Abend ist ein Abendessen von Präsident Trump mit Chinas Präsident Xi Jinping geplant."
+      ],
+      "quellen": [
+        {
+          "name": "Saxo – Asia Market Quick Take",
+          "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-15-december-2026-15122026"
+        },
+        {
+          "name": "Dow Jones/finanznachrichten – Tagesvorschau 15.12.",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70386225-tagesvorschau-dienstag-15-dezember-015.htm"
+        },
+        {
+          "name": "HDFC Sky – Globale Märkte 15.12.",
+          "url": "https://hdfcsky.com/news/global-markets-today-december-15-2026-asia-slides-as-ai-fears-persist-wall-street-sinks-1percent-oil-near-four-month-lows-india-seen-opening-higher"
+        },
+        {
+          "name": "AP – Asiens Börsen fallen (15.12.)",
+          "url": "https://www.wsls.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "Deutschland: Großhandelspreise November",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie stark die Preise auf Großhandelsebene steigen."
+    },
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "Großbritannien: Arbeitsmarktdaten",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für den Zinsentscheid der Bank of England am Donnerstag."
+    },
+    {
+      "tag": "",
+      "zeit": "11:00",
+      "titel": "ZEW-Konjunkturerwartungen Dezember",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Stimmung der Finanzprofis zu Deutschland (Prognose 31,5 nach 35,6) – wichtig für den DAX."
+    },
+    {
+      "tag": "",
+      "zeit": "11:00",
+      "titel": "Eurozone: Industrieproduktion Oktober",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie es der Industrie in Europa geht (Prognose −0,4 % zum Vormonat)."
+    },
+    {
+      "tag": "",
+      "zeit": "11:30",
+      "titel": "Europaparlament: Abstimmung über neuen EZB-Präsidenten",
+      "art": "Politik",
+      "warum": "Hernández de Cos soll die EZB künftig führen."
+    },
+    {
+      "tag": "",
+      "zeit": "12:45",
+      "titel": "Pfizer: Ausblick 2027",
+      "art": "Unternehmen",
+      "warum": "Großer Pharmakonzern – wichtig für Pharmawerte."
+    },
+    {
+      "tag": "",
+      "zeit": "13:00",
+      "titel": "BP: Strategie-Update",
+      "art": "Unternehmen",
+      "warum": "Pläne des Ölkonzerns – wichtig für Energiewerte."
+    },
+    {
+      "tag": "",
+      "zeit": "13:30",
+      "titel": "VW: Tarifverhandlungen mit IG Metall",
+      "art": "Unternehmen",
+      "warum": "Ergebnis kann die Kosten bei Volkswagen beeinflussen."
+    },
+    {
+      "tag": "",
+      "zeit": "14:30",
+      "titel": "US-Erzeugerpreise (PPI) November",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt den Preisdruck in den USA (Prognose −0,1 % zum Vormonat) – wichtig für weitere Zinsschritte der Fed."
+    },
+    {
+      "tag": "",
+      "zeit": "14:30",
+      "titel": "Empire-State-Index Dezember",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erstes Stimmungsbild der US-Industrie im Dezember (Prognose 10,0)."
+    },
+    {
+      "tag": "",
+      "zeit": "23:30",
+      "titel": "Abendessen Trump mit Xi Jinping",
+      "art": "Politik",
+      "warum": "Aussagen zu Handel und Zöllen können Märkte bewegen."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mi.",
+      "zeit": "08:00",
+      "titel": "Großbritannien: Inflation November",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für die Bank of England am Donnerstag."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "09:30",
+      "titel": "Deutschland: Einkaufsmanagerindizes Dezember",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erste Stimmungswerte aus Industrie und Dienstleistung im Dezember (Eurozone um 10 Uhr)."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:30",
+      "titel": "US-Einzelhandelsumsätze November",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt, wie viel die US-Verbraucher ausgeben – wichtig für Konjunktur und Zinsen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "15:15",
+      "titel": "US-Industrieproduktion November",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zustand der US-Industrie."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "07:00",
+      "titel": "Thyssenkrupp Nucera: Jahreszahlen",
+      "art": "Unternehmen",
+      "warum": "Wasserstoff-Spezialist aus dem MDAX-Umfeld."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "AP/Yahoo – US-Indizes am Montag",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+    },
+    {
+      "name": "The Company Chronicle – S&P 500 wieder in Korrektur, Oracle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+    },
+    {
+      "name": "StockTitan – Börsentag 14.12. und nachbörslich",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+    },
+    {
+      "name": "Investopedia/Yahoo – Chipwerte unter Druck",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-133813134.html"
+    },
+    {
+      "name": "AP – Asiens Börsen fallen (15.12.)",
+      "url": "https://www.wsls.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+    },
+    {
+      "name": "Saxo – Asia Market Quick Take",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-15-december-2026-15122026"
+    },
+    {
+      "name": "HDFC Sky – Globale Märkte 15.12.",
+      "url": "https://hdfcsky.com/news/global-markets-today-december-15-2026-asia-slides-as-ai-fears-persist-wall-street-sinks-1percent-oil-near-four-month-lows-india-seen-opening-higher"
+    },
+    {
+      "name": "dpa-AFX/ARIVA – Aktien Frankfurt Schluss 14.12.",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-12240903"
+    },
+    {
+      "name": "ad-hoc-news – DAX schließt 0,17 % höher",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-montag-0-17-prozent-hoeher-vor-zinsentscheidungen/70671976"
+    },
+    {
+      "name": "dpa-AFX/ARIVA – DAX-Flash 15.12.",
+      "url": "https://www.ariva.de/news/dax-flash-weitere-verluste-im-schwachen-globalen-umfeld-12241326"
+    },
+    {
+      "name": "dpa-AFX/ARIVA – Börsentag auf einen Blick 15.12.",
+      "url": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-verluste-erwartet-12241333"
+    },
+    {
+      "name": "Dow Jones/finanznachrichten – Tagesvorschau 15.12.",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70386225-tagesvorschau-dienstag-15-dezember-015.htm"
+    },
+    {
+      "name": "dpa-AFX/ARIVA – Termine am 15. Dezember",
+      "url": "https://www.ariva.de/news/tagesvorschau-termine-am-15-dezember-2026-12241279"
+    },
+    {
+      "name": "Deutsche Börse – Wochenvorschau bis 18.12.",
+      "url": "https://live.deutsche-boerse.com/nachrichten/WOCHENVORSCHAU-Termine-bis-18-Dezember-2026-b155fae3-af24-4330-be6a-c8527762f2cd"
+    },
+    {
+      "name": "CoinMarketCap – Krypto-Nachrichten 14.12.",
+      "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-14-2026"
+    },
+    {
+      "name": "CoinGabbar – Krypto 15.12.",
+      "url": "https://www.coingabbar.com/en/crypto-news-dec-15-market-dip-security-and-regulation-updates"
+    },
+    {
+      "name": "GuruFocus – Strategy kauft 500 Bitcoin",
+      "url": "https://www.gurufocus.com/news/9255198/strategy-mstr-adds-500-bitcoin-holdings-reach-853500-btc"
+    },
+    {
+      "name": "Cryptotimes – Strategy und MSTR-Aktie",
+      "url": "https://www.cryptotimes.io/2026/12/14/strategy-keeps-buying-bitcoin-while-its-stock-mstr-hits-rock-bottom/"
+    }
+  ]
+}
