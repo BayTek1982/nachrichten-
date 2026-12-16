@@ -2,6 +2,11 @@
   "ausgaben": [
     {
       "datum": "2026-12-16",
+      "datei": "2026-12-16-abend.json",
+      "schlagzeile": "DAX fällt um 1,27 % unter 25.000 Punkte – schwache Stimmungsdaten, Rheinmetall −5 %. Wall Street erholt sich, Micron +5 %. Bitcoin fällt auf rund 43.000 Dollar. Morgen EZB-Zinsentscheid"
+    },
+    {
+      "datum": "2026-12-16",
       "datei": "2026-12-16.json",
       "schlagzeile": "Dow Jones fällt um 1,6 % und liegt im Jahr wieder im Minus – Nvidia −3,6 %, Oracle +9,5 %. DAX vorbörslich rund −0,5 % bei 25.020, Bitcoin um 45.000 Dollar"
     },

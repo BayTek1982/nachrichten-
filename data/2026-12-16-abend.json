@@ -1,0 +1,412 @@
+{
+  "datum": "2026-12-16",
+  "typ": "abend",
+  "erstellt": "2026-12-16T20:30:00+01:00",
+  "schlagzeile": "DAX fällt um 1,27 % unter 25.000 Punkte – schwache Stimmungsdaten, Rheinmetall −5 %. Wall Street erholt sich, Micron +5 %. Bitcoin fällt auf rund 43.000 Dollar. Morgen EZB-Zinsentscheid",
+  "kurz": [
+    "Der DAX hat heute 1,27 % verloren und schloss bei 24.823,37 Punkten – zum ersten Mal seit längerer Zeit unter 25.000 Punkten. Der MDAX fiel um knapp 1 %, der Euro Stoxx 50 um rund 1,1 %.",
+    "Grund waren schwache Stimmungsdaten: Die Einkaufsmanagerindizes für Deutschland und die Eurozone waren deutlich schlechter als erwartet, für die Eurozone ist es ein Sechsmonatstief. Dazu kommen Sorgen vor höheren Zinsen – morgen entscheidet die EZB.",
+    "Größter DAX-Verlierer war Rheinmetall (−5,2 %) nach Gewinnmitnahmen und Hoffnung auf Frieden in der Ukraine. Auch VW, Siemens, Daimler Truck und Bayer fielen um rund 2,5 bis 3 %. Nur 5 DAX-Werte stiegen, vorne Infineon (+1,2 %).",
+    "An der Wall Street (Stand ca. 18:35 Uhr) erholen sich die Kurse nach zwei Verlusttagen: Dow Jones +0,3 %, S&P 500 +0,6 %, Nasdaq +0,6 %. Chipwerte sind gefragt: Micron +5 % nach einem Großauftrag von Apple, AMD +5 %.",
+    "Die US-Einzelhandelsumsätze blieben im November gleich (wie erwartet). Ohne Benzin und Autos stiegen sie aber stärker als gedacht. Die Industrieproduktion sank leicht.",
+    "Öl wird teurer (Brent +3,3 %) wegen Angriffen auf Schiffe im Golf. Gold (−2,2 %) und Silber fallen, der Dollar ist stark: Der Euro sinkt auf rund 1,067 Dollar.",
+    "Bitcoin fällt auf rund 43.000 Dollar (−3 %), aus den Bitcoin-ETFs fließt weiter Geld ab. Strategy und Metaplanet haben große Mengen Bitcoin verschoben – ob sie verkaufen, ist unklar.",
+    "Morgen ist ein großer Tag: Um 14:15 Uhr entscheidet die EZB über die Zinsen, viele erwarten eine Erhöhung. Nach US-Börsenschluss kommen Zahlen von Micron und Nike."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "24.823,37",
+          "veraenderung": -1.27,
+          "hinweis": "−318,40 Punkte; unter 25.000 und unter der 200-Tage-Linie"
+        },
+        {
+          "name": "MDAX",
+          "wert": "29.778,89",
+          "veraenderung": -0.98
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "5.943",
+          "veraenderung": -1.1,
+          "hinweis": "ca.-Wert"
+        },
+        {
+          "name": "Infineon",
+          "wert": "45,19 €",
+          "veraenderung": 1.2,
+          "hinweis": "bester DAX-Wert"
+        },
+        {
+          "name": "Rheinmetall",
+          "wert": "790,80 €",
+          "veraenderung": -5.21,
+          "hinweis": "schwächster DAX-Wert"
+        },
+        {
+          "name": "Volkswagen Vz.",
+          "wert": "64,62 €",
+          "veraenderung": -3.03
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (aktuell, Stand ca. 18:35 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "47.841,39",
+          "veraenderung": 0.3
+        },
+        {
+          "name": "S&P 500",
+          "wert": "6.934,29",
+          "veraenderung": 0.6
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "23.245,75",
+          "veraenderung": 0.6
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "26.003,02",
+          "veraenderung": 1.1
+        },
+        {
+          "name": "Micron",
+          "wert": "–",
+          "veraenderung": 5.4,
+          "hinweis": "Apple-Auftrag über 8,5 Mrd. Dollar"
+        },
+        {
+          "name": "AMD",
+          "wert": "–",
+          "veraenderung": 5.2
+        },
+        {
+          "name": "Nvidia",
+          "wert": "–",
+          "veraenderung": 0.5
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto (Stand ca. 18:30 Uhr)",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "85,91 $",
+          "veraenderung": 3.3
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "78,14 $",
+          "veraenderung": 2.7
+        },
+        {
+          "name": "Gold",
+          "wert": "3.624,73 $",
+          "veraenderung": -2.2
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 41,70 $",
+          "veraenderung": -2.9,
+          "hinweis": "Stand ca. 16:30 Uhr"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0672",
+          "veraenderung": -0.8
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 43.250 $",
+          "veraenderung": -3.2,
+          "hinweis": "24 Stunden, Stand Nachmittag"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.333 $",
+          "veraenderung": -4.2,
+          "hinweis": "24 Stunden, Stand Nachmittag"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 Jahre",
+          "wert": "4,89 %",
+          "veraenderung": 1.0,
+          "umgekehrt": true,
+          "hinweis": "+5 Basispunkte, Stand 18:35 Uhr"
+        },
+        {
+          "name": "VIX (Angstbarometer)",
+          "wert": "25,24",
+          "veraenderung": -0.6,
+          "umgekehrt": true,
+          "hinweis": "Stand ca. 16:30 Uhr; Vortag ca. 25,40"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX ist heute deutlich gefallen und schloss mit 24.823 Punkten (−1,27 %) unter der wichtigen Marke von 25.000 Punkten. Er rutschte auch unter die 200-Tage-Linie, die viele Anleger als Trend-Signal beachten. Vom Jahresplus (im November noch über 10 %) bleiben nur noch rund 1,4 %.",
+        "Auslöser waren schwache Einkaufsmanagerindizes: In Deutschland lag die Industrie bei 52,1 Punkten (erwartet 54,8), die Dienstleister bei 52,3 (erwartet 54,5). Für die Eurozone fiel der Gesamtwert auf 51,3 (erwartet 52,0) – ein Sechsmonatstief. Dazu kommen Zinssorgen vor der EZB-Sitzung morgen und Zweifel, ob sich die hohen KI-Investitionen lohnen.",
+        "Verlierer: Rheinmetall −5,2 % (Gewinnmitnahmen nach +4 % am Vortag, Ukraine-Friedensspekulationen; der Haushaltsausschuss gab zwar 17 Rüstungsprojekte über 22,7 Mrd. € frei, ein Weltraumpaket aber nicht). VW −3,0 %, Siemens −2,6 %, Daimler Truck −2,6 %, Bayer −2,5 %. Auch SAP, BMW, MTU und Beiersdorf fielen um rund 2,5 %.",
+        "Gewinner: Infineon +1,2 % – Chipwerte waren gefragt, weil es Zeichen für mehr Zusammenarbeit zwischen den USA und China bei Chip-Exporten gibt (STMicro +5,7 %). Außerdem leicht im Plus: adidas, Hannover Rück, Qiagen und Siemens Energy."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street erholt sich nach zwei schwachen Tagen (am Dienstag fiel der Dow Jones um 1,6 % und lag im Jahr wieder im Minus). Gegen 18:35 Uhr steht der Dow bei 47.841 Punkten (+0,3 %), der S&P 500 bei 6.934 (+0,6 %) und der Nasdaq bei 23.246 (+0,6 %). Die Börse ist noch bis 22 Uhr geöffnet.",
+        "Chipwerte führen die Erholung an: Micron steigt um rund 5 %, weil Apple für 8,5 Mrd. Dollar Speicherchips bestellt. AMD gewinnt ebenfalls rund 5 %, Broadcom lag am Vormittag gut 3 % im Plus. Nvidia steigt nur leicht (+0,5 %): Einerseits soll Trump China mehr Chip-Exporte zugesagt haben, andererseits gibt es Berichte über Ermittlungen gegen Chef Jensen Huang.",
+        "Jabil springt nach starken Zahlen und besserem Ausblick um rund 14 %. Gleichzeitig bleibt die Angst vor weiteren Zinserhöhungen der US-Notenbank: New-York-Fed-Chef John Williams sagte, 2027 könnten weitere Erhöhungen nötig sein. Die Rendite 10-jähriger US-Anleihen steigt auf 4,89 %."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl wird deutlich teurer: Brent kostet rund 85,90 Dollar (+3,3 %), WTI rund 78,10 Dollar (+2,7 %). Gründe sind Angriffe auf Schiffe im Golf und überraschend gesunkene US-Ölvorräte.",
+        "Gold fällt um rund 2 % auf etwa 3.625 Dollar, Silber auf rund 41,70 Dollar. Der Dollar ist so stark wie seit rund 21 Monaten nicht – der Euro fällt nach den schwachen Stimmungsdaten auf etwa 1,067 Dollar.",
+        "Bitcoin fällt auf rund 43.250 Dollar (−3,2 % in 24 Stunden), Ethereum auf rund 1.330 Dollar. Aus den US-Bitcoin-ETFs flossen am Dienstag rund 250 Mio. Dollar ab – der vierte Abfluss-Tag in Folge."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Schwache Stimmungsdaten in Europa drücken den DAX",
+      "text": [
+        "Die Einkaufsmanagerindizes (Umfragen unter Firmen) für Deutschland und die Eurozone waren im Dezember deutlich schlechter als erwartet. In der Eurozone ist es der schwächste Wert seit sechs Monaten. Schon am Dienstag war der ZEW-Index enttäuschend. Das zeigt: Die Wirtschaft verliert an Schwung – gleichzeitig könnten die Zinsen steigen."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck.de: DAX Check am Abend",
+          "url": "https://aktiencheck.de/artikel/dax-check-am-abend-infineon-adidas-hannover-rueck-vorn-rheinmetall-vw-siemens"
+        },
+        {
+          "name": "dpa-AFX via ARIVA.DE: Dax rutscht weiter ab",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-12243885"
+        }
+      ]
+    },
+    {
+      "titel": "US-Einzelhandel: Gesamt gleich, Kern stärker als erwartet",
+      "text": [
+        "Die US-Einzelhandelsumsätze blieben im November unverändert (0,0 %, erwartet 0,0 %). Weil Benzin billiger wurde, sanken die Umsätze der Tankstellen. Ohne Autos und Benzin stiegen die Umsätze aber um 0,7 % (Kontrollgruppe: +0,7 % statt erwartet +0,4 %). Die US-Industrieproduktion sank um 0,1 % (erwartet: 0,0 %). Starke Konsumdaten sprechen eher für weitere Zinserhöhungen."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck.de: US-Einzelhandel November",
+          "url": "https://aktiencheck.de/artikel/us-einzelhandel-november-2026-ergebnis"
+        },
+        {
+          "name": "dpa-AFX via finanzen.at: US-Einzelhandelsumsätze stagnieren",
+          "url": "https://www.finanzen.at/nachrichten/aktien/usa-einzelhandelsumsatze-stagnieren-wie-erwartet-1036844023"
+        }
+      ]
+    },
+    {
+      "titel": "Micron: Großauftrag von Apple",
+      "text": [
+        "Apple will für 8,5 Mrd. Dollar Speicherchips bei Micron kaufen. Die Aktie steigt um rund 5 %. Micron legt morgen (Donnerstag) nach US-Börsenschluss seine Quartalszahlen vor. Auch andere Chipwerte wie AMD und Broadcom erholen sich."
+      ],
+      "quellen": [
+        {
+          "name": "Dow Jones via finanzen.at: Märkte USA – Micron mit Apple-Auftrag gesucht",
+          "url": "https://www.finanzen.at/nachrichten/aktien/maerkte-usa-freundlich-micron-mit-apple-auftrag-gesucht-1036844601"
+        },
+        {
+          "name": "Motley Fool: Stock Market Midday, Dec. 16",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/"
+        }
+      ]
+    },
+    {
+      "titel": "Strategy und Metaplanet verschieben Bitcoin – Sorge vor Verkäufen",
+      "text": [
+        "Mit Strategy (früher MicroStrategy) verbundene Konten haben heute rund 26.967 Bitcoin (ca. 1,18 Mrd. Dollar) bewegt. Einen Verkauf hat die Firma nicht gemeldet. Metaplanet hat in rund einem Tag etwa 8.410 Bitcoin zu Coinbase Prime geschickt; die Firma hatte Anfang Dezember erlaubt, bis zu 15 % ihrer Bitcoin zu verkaufen. Aus US-Bitcoin-ETFs flossen am Dienstag rund 250 Mio. Dollar ab."
+      ],
+      "quellen": [
+        {
+          "name": "BeInCrypto: Strategy bewegt 1,18 Mrd. Dollar in Bitcoin",
+          "url": "https://beincrypto.com/strategy-moves-bitcoin-26-billion-loss/"
+        },
+        {
+          "name": "BeInCrypto: Metaplanet bewegt Bitcoin zu Coinbase Prime",
+          "url": "https://beincrypto.com/metaplanet-moves-52-percent-bitcoin-coinbase-prime/"
+        },
+        {
+          "name": "ZEITBLATT: The Crypto Day on December 16, 2026",
+          "url": "https://zeitblatt.com/bitcoin-at-43252-usd-and-a-market-at-1-641-trillion-usd-the-crypto-day-on-december-16-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Zinsangst vor der EZB und Fed-Warnung",
+      "text": [
+        "Morgen um 14:15 Uhr entscheidet die EZB. Laut einer Reuters-Umfrage erwarten Ökonomen eine Erhöhung des Einlagenzinses von 2,50 % auf 2,75 %. Auch die Bank of England (morgen) und die Bank of Japan (Freitag) könnten die Zinsen erhöhen. In den USA warnte New-York-Fed-Chef John Williams, 2027 könnten weitere Erhöhungen nötig sein."
+      ],
+      "quellen": [
+        {
+          "name": "ms-aktuell: DAX fällt vor dem EZB-Zinsentscheid",
+          "url": "https://ms-aktuell.de/welt/dax-25000-punkte-16-12-2026/"
+        },
+        {
+          "name": "Around Prague: Stock Market Today",
+          "url": "https://aroundprague.cz/en/news/us/stock-market-today-nasdaq-rises-1-and-s-p-500-gains-0-5-as-dow-slips-66-points"
+        },
+        {
+          "name": "Nexo: Markets Today December 16",
+          "url": "https://nexo.com/blog/markets-today-december-16"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "US-Börsenschluss",
+      "art": "Börse",
+      "warum": "Danach steht fest, ob die Erholung an der Wall Street bis zum Ende hält."
+    },
+    {
+      "tag": "",
+      "zeit": "nach 22:00",
+      "titel": "Lennar – Quartalszahlen",
+      "art": "Quartalszahlen",
+      "wichtig": true,
+      "warum": "Großer US-Hausbauer. Zeigt, wie stark die hohen Zinsen den Immobilienmarkt bremsen."
+    },
+    {
+      "tag": "",
+      "zeit": "abends",
+      "titel": "EU-Gipfel in Brüssel",
+      "art": "Politik",
+      "warum": "Themen wie Ukraine und Verteidigung können Rüstungswerte wie Rheinmetall bewegen."
+    },
+    {
+      "tag": "",
+      "zeit": "Nacht",
+      "titel": "Asiens Börsen vor dem Zins-Marathon",
+      "art": "Börse",
+      "warum": "Anleger in Japan schauen auf die Bank of Japan, die am Freitag entscheidet."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Do.",
+      "zeit": "10:00",
+      "titel": "ifo-Geschäftsklima Dezember",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtigster Stimmungsindex für Deutschland. Erwartet werden 91,0 Punkte nach 90,6."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "13:00",
+      "titel": "Bank of England – Zinsentscheid",
+      "art": "Notenbank",
+      "warum": "Eine Zinserhöhung wird erwartet."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:15",
+      "titel": "EZB – Zinsentscheid (Pressekonferenz 14:45 Uhr)",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Erwartet wird eine Erhöhung des Einlagenzinses von 2,50 % auf 2,75 %. Das bewegt DAX und Euro stark."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "US-Erstanträge auf Arbeitslosenhilfe",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie stabil der US-Arbeitsmarkt ist."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "nach 22:00",
+      "titel": "Micron und Nike – Quartalszahlen",
+      "art": "Quartalszahlen",
+      "wichtig": true,
+      "warum": "Micron ist ein wichtiger KI-Chipwert, Nike zeigt, wie gut sich Konsumgüter verkaufen."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "Nacht/Vormittag",
+      "titel": "Bank of Japan – Zinsentscheid; großer Verfallstag",
+      "art": "Notenbank",
+      "warum": "Mögliche Zinserhöhung in Japan; am Freitag laufen viele Terminkontrakte und Optionen aus – das kann für Schwankungen sorgen."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "dpa-AFX via ARIVA.DE: Dax rutscht weiter ab",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-12243885"
+    },
+    {
+      "name": "aktiencheck.de: DAX Check am Abend",
+      "url": "https://aktiencheck.de/artikel/dax-check-am-abend-infineon-adidas-hannover-rueck-vorn-rheinmetall-vw-siemens"
+    },
+    {
+      "name": "ms-aktuell: DAX fällt vor dem EZB-Zinsentscheid",
+      "url": "https://ms-aktuell.de/welt/dax-25000-punkte-16-12-2026/"
+    },
+    {
+      "name": "Dow Jones via finanzen.at: Märkte USA – Micron mit Apple-Auftrag gesucht",
+      "url": "https://www.finanzen.at/nachrichten/aktien/maerkte-usa-freundlich-micron-mit-apple-auftrag-gesucht-1036844601"
+    },
+    {
+      "name": "aktiencheck.de: US-Einzelhandel November",
+      "url": "https://aktiencheck.de/artikel/us-einzelhandel-november-2026-ergebnis"
+    },
+    {
+      "name": "dpa-AFX via finanzen.at: US-Einzelhandelsumsätze stagnieren",
+      "url": "https://www.finanzen.at/nachrichten/aktien/usa-einzelhandelsumsatze-stagnieren-wie-erwartet-1036844023"
+    },
+    {
+      "name": "aktiencheck.de: Börsentermine heute",
+      "url": "https://aktiencheck.de/artikel/boersentermine-heute-2026-12-16"
+    },
+    {
+      "name": "Around Prague: Stock Market Today",
+      "url": "https://aroundprague.cz/en/news/us/stock-market-today-nasdaq-rises-1-and-s-p-500-gains-0-5-as-dow-slips-66-points"
+    },
+    {
+      "name": "Motley Fool: Stock Market Midday, Dec. 16",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/"
+    },
+    {
+      "name": "ZEITBLATT: The Crypto Day on December 16, 2026",
+      "url": "https://zeitblatt.com/bitcoin-at-43252-usd-and-a-market-at-1-641-trillion-usd-the-crypto-day-on-december-16-2026"
+    },
+    {
+      "name": "BeInCrypto: Strategy bewegt 1,18 Mrd. Dollar in Bitcoin",
+      "url": "https://beincrypto.com/strategy-moves-bitcoin-26-billion-loss/"
+    },
+    {
+      "name": "BeInCrypto: Metaplanet bewegt Bitcoin zu Coinbase Prime",
+      "url": "https://beincrypto.com/metaplanet-moves-52-percent-bitcoin-coinbase-prime/"
+    },
+    {
+      "name": "Nexo: Markets Today December 16",
+      "url": "https://nexo.com/blog/markets-today-december-16"
+    },
+    {
+      "name": "Yahoo Finance: Stock market today (Live)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+    }
+  ]
+}
