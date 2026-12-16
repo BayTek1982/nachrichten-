@@ -1,0 +1,469 @@
+{
+  "datum": "2026-12-16",
+  "typ": "werktag",
+  "erstellt": "2026-12-16T07:49:57+01:00",
+  "schlagzeile": "Dow Jones fällt um 1,6 % und liegt im Jahr wieder im Minus – Nvidia −3,6 %, Oracle +9,5 %. DAX vorbörslich rund −0,5 % bei 25.020, Bitcoin um 45.000 Dollar",
+  "kurz": [
+    "Die Wall Street hat gestern erneut verloren: Dow Jones −1,6 % (−786 Punkte), S&P 500 −1,3 %, Nasdaq −0,9 %. Dow und Nasdaq liegen damit für das Jahr 2026 wieder im Minus.",
+    "Grund sind Sorgen um die Gewinne mit Künstlicher Intelligenz und um höhere Zinsen. Die US-Erzeugerpreise ohne Energie und Lebensmittel stiegen stärker als erwartet (+0,4 %).",
+    "Nvidia fiel um 3,6 % auf ein neues Jahrestief. Oracle stieg dagegen um rund 9,5 % nach guten Quartalszahlen.",
+    "In Asien war das Bild heute früh gemischt: Nikkei −1,3 %, Hang Seng −0,9 %, aber Kospi +0,6 % und Taiwan +1,5 %.",
+    "Der DAX schloss gestern bei 25.142 Punkten (−0,85 %). Heute früh wird er rund 0,5 % tiefer bei etwa 25.020 Punkten erwartet – die Marke von 25.000 Punkten wackelt.",
+    "Bitcoin liegt bei rund 45.000 Dollar, nachdem er in der Nacht kurz unter 43.700 Dollar gefallen war. Aus den US-Bitcoin-ETFs flossen am Montag rund 289 Millionen Dollar ab.",
+    "Heute wichtig: Einkaufsmanagerindizes aus Europa (ab 9:30 Uhr) und die US-Einzelhandelsumsätze (14:30 Uhr). Morgen entscheiden EZB und Bank of England über die Zinsen, abends kommen Micron-Zahlen."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Dienstag)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "47.713,51",
+          "veraenderung": -1.62,
+          "hinweis": "im Jahr 2026 wieder im Minus (−0,7 %)"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "6.893,46",
+          "veraenderung": -1.3
+        },
+        {
+          "name": "Nasdaq",
+          "wert": "23.106,43",
+          "veraenderung": -0.87,
+          "hinweis": "fast 16 % unter dem Rekord vom Oktober"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "−3,6 %",
+          "veraenderung": -3.56,
+          "hinweis": "neues Jahrestief, im Jahr rund −36 %"
+        },
+        {
+          "name": "Oracle",
+          "wert": "+9,5 %",
+          "veraenderung": 9.53,
+          "hinweis": "nach starken Quartalszahlen"
+        },
+        {
+          "name": "American Express",
+          "wert": "−3,5 %",
+          "veraenderung": -3.5
+        },
+        {
+          "name": "Chevron",
+          "wert": "−2,8 %",
+          "veraenderung": -2.8
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Di.)",
+          "wert": "25.141,77",
+          "veraenderung": -0.85
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "ca. 25.019",
+          "veraenderung": -0.5,
+          "hinweis": "IG, ca. 7 Uhr; DAX-Future 25.017"
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "57.419,19",
+          "veraenderung": -1.3
+        },
+        {
+          "name": "Kospi (Südkorea)",
+          "wert": "5.039,02",
+          "veraenderung": 0.6,
+          "hinweis": "SK Hynix +2,2 %"
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "21.929,58",
+          "veraenderung": -0.9
+        },
+        {
+          "name": "Shanghai",
+          "wert": "3.634,16",
+          "veraenderung": 0.2
+        },
+        {
+          "name": "Taiex (Taiwan)",
+          "wert": "+1,5 %",
+          "veraenderung": 1.5
+        },
+        {
+          "name": "ASX 200 (Australien)",
+          "wert": "8.689,90",
+          "veraenderung": -1.7
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "82,19 $",
+          "veraenderung": 0.5,
+          "hinweis": "Mittwoch früh; Dienstag −1,9 % auf 4-Monats-Tief"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "76,39 $",
+          "veraenderung": 0.4,
+          "hinweis": "Mittwoch früh"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.680 $",
+          "veraenderung": -0.4,
+          "hinweis": "Mittwoch früh"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 42 $",
+          "veraenderung": -1.4,
+          "hinweis": "Mittwoch früh; Dienstag 42,60 $"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0747",
+          "veraenderung": -0.14
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 45.000 $",
+          "veraenderung": -2.2,
+          "hinweis": "Nachttief 43.629 $"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.400 $",
+          "veraenderung": 0.0,
+          "hinweis": "Tief am Dienstag 1.365 $"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 Jahre",
+          "wert": "4,84 %",
+          "veraenderung": -0.41,
+          "hinweis": "2 Jahre 4,69 %",
+          "umgekehrt": true
+        },
+        {
+          "name": "VIX",
+          "wert": "25,32",
+          "veraenderung": 2.89,
+          "hinweis": "Schluss Dienstag",
+          "umgekehrt": true
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street fiel gestern den zweiten Tag in Folge: Dow Jones −1,6 % auf 47.714 Punkte (−786 Punkte), S&P 500 −1,3 % auf 6.893 Punkte, Nasdaq −0,9 %. Der Dow Jones und die Nasdaq haben damit alle Gewinne des Jahres 2026 wieder verloren.",
+        "Belastet haben Sorgen, ob sich die riesigen Ausgaben für Künstliche Intelligenz lohnen, und die Angst vor weiteren Zinserhöhungen. Die US-Erzeugerpreise sanken zwar insgesamt um 0,1 %, ohne Energie und Lebensmittel stiegen sie aber um 0,4 % – erwartet waren 0,2 %. An den Terminmärkten gilt eine weitere Zinserhöhung der US-Notenbank im Januar als sehr wahrscheinlich (rund 83 %).",
+        "Nvidia fiel um 3,6 % auf ein neues Jahrestief und zog den Dow mit nach unten. Auch Apple und Microsoft verloren. Oracle stieg dagegen um rund 9,5 % nach starken Zahlen vom Montagabend. Der Angstindex VIX stieg auf 25,3."
+      ]
+    },
+    {
+      "titel": "Asien",
+      "text": [
+        "In Asien war es heute früh gemischt. Der Nikkei in Tokio fiel um 1,3 % (Kioxia −4,6 %), Hongkong verlor 0,9 % und Australien 1,7 %. Südkorea (+0,6 %) und Taiwan (+1,5 %) erholten sich dagegen etwas nach den starken Verlusten vom Vortag."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX schloss gestern 0,85 % tiefer bei 25.142 Punkten. Heute früh wird er rund 0,5 % tiefer bei etwa 25.020 Punkten erwartet. Die Marke von 25.000 Punkten könnte erneut getestet werden. Seit Jahresbeginn liegt der DAX noch leicht im Plus.",
+        "Thyssenkrupp Nucera legt heute endgültige Jahreszahlen vor."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen und Krypto",
+      "text": [
+        "Öl fiel gestern auf ein Vier-Monats-Tief (Brent 83,17 $, WTI 76,08 $, je −1,9 %) und erholt sich heute früh leicht. Gold liegt bei rund 3.680 Dollar, Silber fiel wieder in Richtung 42 Dollar. Der Euro steht bei etwa 1,075 Dollar.",
+        "Bitcoin fiel in der Nacht kurz auf 43.629 Dollar, den tiefsten Stand seit dem 5. Dezember, und liegt jetzt um 45.000 Dollar. Ethereum kostet rund 1.400 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Dow Jones und Nasdaq im Jahr wieder im Minus",
+      "text": [
+        "Nach dem erneuten Rückgang haben der Dow Jones und die Nasdaq ihre Gewinne für 2026 komplett verloren. Der S&P 500 liegt im Jahr nur noch 0,7 % im Plus.",
+        "Hauptgründe sind Zweifel an den hohen KI-Investitionen, hohe Inflation bei den Erzeugerpreisen und die Erwartung weiterer Zinserhöhungen der US-Notenbank."
+      ],
+      "quellen": [
+        {
+          "name": "AP/Yahoo – US-Indizes am Dienstag",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+        },
+        {
+          "name": "Eurasia Business News – Dow tilgt Jahresgewinn",
+          "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
+        }
+      ]
+    },
+    {
+      "titel": "Abflüsse aus Bitcoin-ETFs – Strategy kauft weiter, Metaplanet bewegt Bitcoin",
+      "text": [
+        "Aus den US-Bitcoin-ETFs flossen am Montag rund 289 Millionen Dollar ab, vor allem bei BlackRock (IBIT, −154 Mio. $) und Fidelity (FBTC, −115 Mio. $). Die Zahlen für Dienstag kommen erst heute Abend.",
+        "Strategy (früher MicroStrategy) hat laut Börsenmeldung vom 7. bis 13. Dezember 500 Bitcoin für 23,8 Millionen Dollar gekauft und hält jetzt rund 853.500 Bitcoin. Das Rückkaufprogramm für eigene Anleihen wurde von 4 auf 5 Milliarden Dollar erhöht.",
+        "Metaplanet hat innerhalb von 18 Stunden 9.875 Bitcoin verschoben, davon 8.410 zu Coinbase Prime. Die Firma sagt, das sei kein Verkauf. Anfang Dezember hatte sie aber angekündigt, eventuell bis zu 15 % ihrer Bitcoin schrittweise zu verkaufen."
+      ],
+      "quellen": [
+        {
+          "name": "Digital Today – Abflüsse aus Bitcoin-ETFs",
+          "url": "https://digitaltoday.co.kr/en/view/140081/blackrock-fidelity-etfs-see-heavy-outflows-bitcoin-volatility-surges"
+        },
+        {
+          "name": "CoinLab – Bitcoin-Tagesbericht 16.12.",
+          "url": "https://coinlab.info/en/"
+        },
+        {
+          "name": "CoinGabbar – Krypto-News 16.12.",
+          "url": "https://coingabbar.com/en/crypto-news-dec-16-market-update-big-money-moves-today"
+        },
+        {
+          "name": "e27 – Bitcoin unter Druck, Treasury-Firmen",
+          "url": "https://e27.co/bitcoin-downward-trends-macro-pressure-etf-outflows-liquidations-and-treasury-companies-uncertainties-20261216"
+        }
+      ]
+    },
+    {
+      "titel": "Nasdaq-100: Anthropic, GM und Hilton kommen neu in den Index",
+      "text": [
+        "Bei der jährlichen Neuordnung des Nasdaq-100 werden laut Bericht Anthropic, General Motors, Hilton, Kimberly-Clark und Medline aufgenommen. Die Änderung gilt ab dem 21. Dezember.",
+        "Den Index verlassen Alnylam, CoreWeave, DexCom, Microchip Technology und Old Dominion Freight Line. Indexfonds müssen die Aktien entsprechend kaufen bzw. verkaufen."
+      ],
+      "quellen": [
+        {
+          "name": "Crypto Briefing – Nasdaq-100 nimmt Anthropic, GM, Hilton auf",
+          "url": "https://cryptobriefing.com/nasdaq-100-adds-anthropic-gm-hilton/"
+        }
+      ]
+    },
+    {
+      "titel": "Oracle steigt kräftig – Nvidia auf Jahrestief",
+      "text": [
+        "Oracle stieg nach den Zahlen vom Montagabend um rund 9,5 %. Das Cloud-Geschäft wuchs stark, und Oracle sagt, die Investitionspläne bis 2030 seien voll finanziert.",
+        "Nvidia fiel dagegen um 3,6 % auf den tiefsten Stand des Jahres und liegt 2026 rund 36 % im Minus."
+      ],
+      "quellen": [
+        {
+          "name": "Eurasia Business News – Dow tilgt Jahresgewinn",
+          "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
+        },
+        {
+          "name": "AP/WSLS – Asien gemischt",
+          "url": "https://www.wsls.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+        }
+      ]
+    },
+    {
+      "titel": "Woche der Notenbanken",
+      "text": [
+        "Morgen entscheiden die Europäische Zentralbank (14:15 Uhr) und die Bank of England über die Zinsen, am Freitag die Bank of Japan. Laut einem Bericht wird bei der EZB eine Erhöhung des Einlagenzinses von 2,50 % auf 2,75 % erwartet.",
+        "Heute entscheidet bereits die schwedische Notenbank (9:30 Uhr)."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck – Wochenausblick KW 51",
+          "url": "https://aktiencheck.de/artikel/wochenausblick-kw-51-ezb-boe-boj-zew-ifo-oracle-und-micron-welche-termine"
+        },
+        {
+          "name": "Deutsche Börse/dpa-AFX – Wochenvorschau bis 18. Dezember",
+          "url": "https://live.deutsche-boerse.com/nachrichten/WOCHENVORSCHAU-Termine-bis-18-Dezember-2026-b155fae3-af24-4330-be6a-c8527762f2cd"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "07:00",
+      "titel": "Thyssenkrupp Nucera: Jahreszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Endgültige Zahlen des Wasserstoff-Spezialisten."
+    },
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "Großbritannien: Inflation November",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erwartet 3,7 % (zuvor 3,6 %) – wichtig für die Bank of England am Donnerstag."
+    },
+    {
+      "tag": "",
+      "zeit": "09:30",
+      "titel": "Deutschland: Einkaufsmanagerindizes Dezember",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erste Stimmung in Industrie und Dienstleistung im Dezember (Eurozone 10 Uhr, Großbritannien 10:30 Uhr)."
+    },
+    {
+      "tag": "",
+      "zeit": "09:30",
+      "titel": "Schweden: Zinsentscheid der Riksbank",
+      "art": "Notenbank",
+      "warum": "Einer von mehreren Zinsentscheiden in dieser Woche."
+    },
+    {
+      "tag": "",
+      "zeit": "14:30",
+      "titel": "USA: Einzelhandelsumsätze November",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erwartet 0,0 % – zeigt, wie viel die US-Verbraucher ausgeben."
+    },
+    {
+      "tag": "",
+      "zeit": "15:15",
+      "titel": "USA: Industrieproduktion November",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie gut die US-Industrie läuft."
+    },
+    {
+      "tag": "",
+      "zeit": "15:45",
+      "titel": "USA: Einkaufsmanagerindizes Dezember",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erste Stimmungswerte aus der US-Wirtschaft im Dezember."
+    },
+    {
+      "tag": "",
+      "zeit": "16:30",
+      "titel": "USA: Öl-Lagerbestände (EIA)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für den Ölpreis."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Do.",
+      "zeit": "10:00",
+      "titel": "Deutschland: Ifo-Geschäftsklima Dezember",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Wichtigster Stimmungswert der deutschen Wirtschaft."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "11:00",
+      "titel": "Eurozone: Inflation November (endgültig)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Bestätigt die Teuerung kurz vor dem EZB-Entscheid."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:15",
+      "titel": "EZB-Zinsentscheid, 14:45 Uhr Pressekonferenz mit Lagarde",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Eine Zinserhöhung auf 2,75 % wird erwartet – sehr wichtig für DAX und Euro."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "",
+      "titel": "Großbritannien: Zinsentscheid der Bank of England",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Leitzins aktuell 4,00 %."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "USA: Philly-Fed-Index, Erstanträge Arbeitslosenhilfe, Baubeginne",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigen, wie stark die US-Wirtschaft noch ist."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "22:00",
+      "titel": "Micron: Quartalszahlen",
+      "art": "Quartalszahlen",
+      "wichtig": true,
+      "warum": "Wichtiger Test für Speicherchips und die ganze KI-Branche."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "22:15",
+      "titel": "Nike: Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Zeigt, wie gut Konsumenten weltweit einkaufen."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "AP/Yahoo – US-Indizes am Dienstag",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+    },
+    {
+      "name": "Eurasia Business News – Dow tilgt Jahresgewinn",
+      "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
+    },
+    {
+      "name": "AP/WSLS – Asien gemischt",
+      "url": "https://www.wsls.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/"
+    },
+    {
+      "name": "dpa-AFX/finanzen.at – DAX-Flash",
+      "url": "https://www.finanzen.at/nachrichten/aktien/dax-flash-schwacher-erwartet-25-000-punkte-marke-wackelt-1036843292"
+    },
+    {
+      "name": "finanzen.ch – DAX-Futures im Frühhandel",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/eurex-dax-futures-im-fruehhandel-leichter-1036843035"
+    },
+    {
+      "name": "finanzen.at – Tagesvorschau Mittwoch, 16. Dezember",
+      "url": "https://www.finanzen.at/nachrichten/aktien/tagesvorschau-mittwoch-16-dezember-vorlaufige-fassung-1036842261"
+    },
+    {
+      "name": "Deutsche Börse/dpa-AFX – Wochenvorschau bis 18. Dezember",
+      "url": "https://live.deutsche-boerse.com/nachrichten/WOCHENVORSCHAU-Termine-bis-18-Dezember-2026-b155fae3-af24-4330-be6a-c8527762f2cd"
+    },
+    {
+      "name": "aktiencheck – Wochenausblick KW 51",
+      "url": "https://aktiencheck.de/artikel/wochenausblick-kw-51-ezb-boe-boj-zew-ifo-oracle-und-micron-welche-termine"
+    },
+    {
+      "name": "Digital Today – Abflüsse aus Bitcoin-ETFs",
+      "url": "https://digitaltoday.co.kr/en/view/140081/blackrock-fidelity-etfs-see-heavy-outflows-bitcoin-volatility-surges"
+    },
+    {
+      "name": "CoinLab – Bitcoin-Tagesbericht 16.12.",
+      "url": "https://coinlab.info/en/"
+    },
+    {
+      "name": "CoinGabbar – Krypto-News 16.12.",
+      "url": "https://coingabbar.com/en/crypto-news-dec-16-market-update-big-money-moves-today"
+    },
+    {
+      "name": "e27 – Bitcoin unter Druck, Treasury-Firmen",
+      "url": "https://e27.co/bitcoin-downward-trends-macro-pressure-etf-outflows-liquidations-and-treasury-companies-uncertainties-20261216"
+    },
+    {
+      "name": "Crypto Briefing – Nasdaq-100 nimmt Anthropic, GM, Hilton auf",
+      "url": "https://cryptobriefing.com/nasdaq-100-adds-anthropic-gm-hilton/"
+    },
+    {
+      "name": "Trading Economics – Silber",
+      "url": "https://tradingeconomics.com/commodity/silver/news/608766"
+    }
+  ]
+}
