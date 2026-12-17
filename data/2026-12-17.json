@@ -1,0 +1,446 @@
+{
+  "datum": "2026-12-17",
+  "typ": "werktag",
+  "erstellt": "2026-12-17T07:50:00+01:00",
+  "schlagzeile": "Wall Street erholt sich – Nasdaq +1,5 %, AMD +9 %, Micron +8 %. DAX vorbörslich rund +1 % bei 25.070. Heute EZB-Zinsentscheid (14:15 Uhr), abends Micron-Zahlen",
+  "kurz": [
+    "Die Wall Street hat sich am Mittwoch erholt: Der S&P 500 stieg um 1,17 %, der Nasdaq um 1,48 %, der Dow Jones um 0,43 %.",
+    "Chipwerte waren die Gewinner: AMD +9,3 %, Micron +7,9 % (Großauftrag von Apple über 8,5 Mrd. Dollar), Nvidia +3,4 %. Grund sind Berichte, dass die USA mehr Chips nach China liefern wollen.",
+    "In Asien steigen die Börsen heute früh deutlich: Der Nikkei gewinnt rund 2,8 %, Taiwan über 3 %, Südkorea rund 2 %.",
+    "Der DAX schloss gestern bei 24.823 Punkten (−1,27 %). Vorbörslich wird er rund 1 % höher bei etwa 25.070 Punkten erwartet.",
+    "Heute ist ein Zins-Tag: Um 13:00 Uhr entscheidet die Bank of England, um 14:15 Uhr die EZB. Bei beiden wird eine Zinserhöhung erwartet. Um 10:00 Uhr kommt der ifo-Index.",
+    "Öl wird weiter teurer (Brent rund 87,70 Dollar) wegen Angriffen auf Tanker im Golf. Gold erholt sich leicht auf rund 3.678 Dollar.",
+    "Bitcoin hält sich um 45.000 Dollar, Ethereum um 1.400 Dollar. Aus den Bitcoin-ETFs floss in vier Tagen rund 778 Mio. Dollar ab.",
+    "Nach US-Börsenschluss legen Micron (22:00 Uhr) und Nike (22:15 Uhr) ihre Zahlen vor."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Mittwoch)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "47.916,42",
+          "veraenderung": 0.43,
+          "hinweis": "+202,91 Punkte"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "6.974,08",
+          "veraenderung": 1.17,
+          "hinweis": "rund 10,8 % unter dem Rekord vom Oktober"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "23.448,50",
+          "veraenderung": 1.48
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "26.252,68",
+          "veraenderung": 2.04
+        },
+        {
+          "name": "Nvidia",
+          "wert": "123,28 $",
+          "veraenderung": 3.41
+        },
+        {
+          "name": "AMD",
+          "wert": "–",
+          "veraenderung": 9.3
+        },
+        {
+          "name": "Micron",
+          "wert": "801,79 $",
+          "veraenderung": 7.88,
+          "hinweis": "Apple-Auftrag über 8,5 Mrd. Dollar"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "–",
+          "veraenderung": 3.07
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Mittwoch)",
+          "wert": "24.823,37",
+          "veraenderung": -1.27
+        },
+        {
+          "name": "DAX vorbörslich (IG)",
+          "wert": "25.069",
+          "veraenderung": 1.0,
+          "hinweis": "Stand ca. 7:00 Uhr"
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "–",
+          "veraenderung": 2.8,
+          "hinweis": "kurz vor Handelsende"
+        },
+        {
+          "name": "Kospi",
+          "wert": "–",
+          "veraenderung": 2.0
+        },
+        {
+          "name": "Taiwan Taiex",
+          "wert": "–",
+          "veraenderung": 3.4
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "–",
+          "veraenderung": -0.2
+        },
+        {
+          "name": "CSI 300 (China)",
+          "wert": "–",
+          "veraenderung": 0.0
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto (Stand früher Morgen)",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "ca. 87,70 $",
+          "veraenderung": 1.7
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "ca. 79,70 $",
+          "veraenderung": 1.7
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.678 $",
+          "veraenderung": 0.6,
+          "hinweis": "gestern −2,7 %"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 42,70 $",
+          "veraenderung": 0.8
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0679",
+          "veraenderung": 0.11
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 45.100 $",
+          "veraenderung": 0.77,
+          "hinweis": "24 Stunden"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.400 $",
+          "veraenderung": -0.19,
+          "hinweis": "24 Stunden"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 Jahre",
+          "wert": "4,90 %",
+          "veraenderung": 1.2,
+          "umgekehrt": true,
+          "hinweis": "+6 Basispunkte am Mittwoch"
+        },
+        {
+          "name": "VIX (Angstbarometer)",
+          "wert": "23,77",
+          "veraenderung": -6.4,
+          "umgekehrt": true,
+          "hinweis": "−1,63 Punkte"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Nach zwei Verlusttagen hat sich die Wall Street am Mittwoch erholt. Der S&P 500 schloss bei 6.974 Punkten (+1,17 %), der Nasdaq bei 23.449 (+1,48 %), der Dow Jones bei 47.916 (+0,43 %). Der Nasdaq 100 stieg sogar um 2 %.",
+        "Chipwerte zogen stark an: Der Halbleiter-Index stieg um rund 6 %. AMD gewann 9,3 %, Micron 7,9 % (Apple kauft für 8,5 Mrd. Dollar Speicherchips), Nvidia 3,4 %, Broadcom 3,1 %. Grund sind Berichte, dass die USA nach einem Treffen von Trump und Xi mehr Chips nach China exportieren lassen wollen.",
+        "Schwächer waren zyklische Werte: Die Stimmung der US-Hausbauer fiel auf ein 15-Jahres-Tief. Stellantis verlor 9,6 % nach Berichten über verspätete Zahlungen an Zulieferer. Das Angstbarometer VIX fiel auf 23,77."
+      ]
+    },
+    {
+      "titel": "Asien über Nacht",
+      "text": [
+        "Die Börsen in Asien folgen der Wall Street: Der Nikkei in Tokio steigt um rund 2,8 %, Taiwan um 3,4 %, Südkorea um rund 2 %. Vor allem Chipwerte sind gefragt.",
+        "In China ist es ruhiger: Der CSI 300 tritt auf der Stelle, der Hang Seng in Hongkong liegt leicht im Minus (−0,2 %). Anleger warten auf die Bank of Japan, die am Freitag entscheidet."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX fiel gestern um 1,27 % auf 24.823 Punkte und rutschte unter 25.000 Punkte und unter die 200-Tage-Linie. Grund waren schwache Stimmungsdaten und Zinssorgen.",
+        "Heute wird eine Erholung erwartet: Der Broker IG sah den DAX zwei Stunden vor Handelsstart rund 1 % höher bei 25.069 Punkten. Im Mittelpunkt steht die EZB um 14:15 Uhr."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl bleibt teuer: Brent kostet rund 87,70 Dollar, WTI rund 79,70 Dollar (je etwa +1,7 %). Gründe sind Angriffe auf Tanker im Golf und gesunkene US-Ölvorräte.",
+        "Gold fiel gestern um fast 3 % und erholt sich heute leicht auf rund 3.678 Dollar, Silber auf rund 42,70 Dollar. Der Dollar ist nahe seinem höchsten Stand seit 21 Monaten, der Euro kostet rund 1,068 Dollar.",
+        "Bitcoin hat sich von unter 43.000 Dollar auf rund 45.000 Dollar erholt. Ethereum liegt bei rund 1.400 Dollar. Die Stimmung bei Krypto bleibt sehr ängstlich (Angst-und-Gier-Index: 8 von 100)."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Chip-Rally: USA wollen offenbar mehr Chips nach China liefern",
+      "text": [
+        "Nach einem Treffen von Trump und Xi gibt es Berichte, dass die USA mehr Halbleiter-Exporte nach China erlauben wollen. Dazu kam der Großauftrag von Apple an Micron über 8,5 Mrd. Dollar. Chipwerte stiegen deshalb stark – AMD +9,3 %, Micron +7,9 %, Nvidia +3,4 %. Micron legt heute Abend Zahlen vor."
+      ],
+      "quellen": [
+        {
+          "name": "Motley Fool: Stock Market Today, Dec. 16",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes"
+        },
+        {
+          "name": "Portfolio Terminal: Börsenschluss 16.12.2026",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Zins-Donnerstag: EZB und Bank of England entscheiden",
+      "text": [
+        "Die EZB entscheidet heute um 14:15 Uhr. Erwartet wird eine Erhöhung des Einlagenzinses von 2,50 % auf 2,75 %, weil die Inflation hoch bleibt. Die Bank of England (13:00 Uhr) soll ihren Leitzins von 4,00 % auf 4,25 % anheben. Am Freitag folgt die Bank of Japan – dort wird eine Erhöhung von 1,25 % auf 1,5 % erwartet."
+      ],
+      "quellen": [
+        {
+          "name": "dpa-AFX via ARIVA.DE: Börsentag auf einen Blick – Gewinne erwartet",
+          "url": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-gewinne-erwartet-12244256"
+        },
+        {
+          "name": "finanzen.ch: Tagesvorschau Donnerstag, 17. Dezember",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/tagesvorschau-donnerstag-17-dezember-vorlaufige-fassung-1036843967"
+        },
+        {
+          "name": "aktiencheck.de: Bank of Japan Zinsentscheid 18. Dezember",
+          "url": "https://aktiencheck.de/artikel/bank-of-japan-zinsentscheid-18-dezember-yen-euro-nikkei-in-euro-rechnung"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin-ETFs: weiter Abflüsse – Strategy verschiebt Bitcoin",
+      "text": [
+        "Aus den US-Bitcoin-ETFs flossen in vier Handelstagen rund 778 Mio. Dollar ab, allein am Dienstag rund 251 Mio. Dollar. Mit Strategy (früher MicroStrategy) verbundene Konten haben rund 26.967 Bitcoin (ca. 1,18 Mrd. Dollar) bewegt – ein Verkauf ist nicht bestätigt. Strategy besitzt 853.500 Bitcoin. Metaplanet darf seit Anfang Dezember bis zu 15 % seiner Bitcoin verkaufen. Coinbase bietet auf seinem Netzwerk Base neue tokenisierte Aktien an, die sich auf BlackRock-ETFs beziehen."
+      ],
+      "quellen": [
+        {
+          "name": "The Crypto Basic: Bitcoin-ETFs verlieren 777,8 Mio. Dollar in vier Tagen",
+          "url": "https://thecryptobasic.com/2026/12/16/bitcoin-etfs-lose-777-8-million-in-four-trading-days-as-ethereum-etfs-return-to-positive-inflows/"
+        },
+        {
+          "name": "CoinGabbar: Crypto News Dec 17",
+          "url": "https://www.coingabbar.com/en/crypto-news-dec-17-market-twist-wallet-moves-and-key-rulings"
+        },
+        {
+          "name": "KuCoin: Crypto Daily Market Report 17.12.2026",
+          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Index-Änderung: Cheniere Energy und Roivant kommen in den S&P 500",
+      "text": [
+        "Vor Handelsbeginn am Montag, 21. Dezember, werden Cheniere Energy und Roivant Sciences in den S&P 500 aufgenommen. Alexandria Real Estate und Mosaic fliegen heraus. Indexfonds müssen deshalb bis Freitag umschichten – das fällt mit dem großen Verfallstag zusammen."
+      ],
+      "quellen": [
+        {
+          "name": "S&P Dow Jones Indices: Cheniere Energy und Roivant kommen in den S&P 500",
+          "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+        }
+      ]
+    },
+    {
+      "titel": "Ölpreis steigt weiter wegen Angriffen im Golf",
+      "text": [
+        "Nach neuen Angriffen auf Tanker im Golf und überraschend gesunkenen US-Ölvorräten steigt Öl den zweiten Tag in Folge. Brent liegt bei rund 87,70 Dollar. Ein höherer Ölpreis kann die Inflation antreiben – das spricht eher für höhere Zinsen."
+      ],
+      "quellen": [
+        {
+          "name": "HDFC Sky: Global Markets Today, 17.12.2026",
+          "url": "https://hdfcsky.com/news/global-markets-today-december-17-2026-asia-rises-after-wall-street-rebound-oil-spikes-india-may-open-lower"
+        },
+        {
+          "name": "Goodreturns: Gold- und Silberpreis 17.12.2026",
+          "url": "https://www.goodreturns.in/news/gold-silver-rate-today-live-december-17-2026-spot-gold-mcx-gold-silver-price-24k-22k-18k-gold-prices-1554637.html"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "Accenture – Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Großer IT-Berater. Zeigt, wie viel Firmen für KI und Digitalisierung ausgeben."
+    },
+    {
+      "tag": "",
+      "zeit": "10:00",
+      "titel": "ifo-Geschäftsklima Dezember",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Wichtigster Stimmungsindex für Deutschland. Erwartet: 90,5 Punkte nach 90,6."
+    },
+    {
+      "tag": "",
+      "zeit": "11:00",
+      "titel": "Eurozone – Verbraucherpreise November",
+      "art": "Wirtschaftsdaten",
+      "warum": "Inflation in der Eurozone, erwartet +3,7 % zum Vorjahr. Wichtig für die EZB."
+    },
+    {
+      "tag": "",
+      "zeit": "13:00",
+      "titel": "Bank of England – Zinsentscheid",
+      "art": "Notenbank",
+      "warum": "Erwartet wird eine Erhöhung von 4,00 % auf 4,25 %."
+    },
+    {
+      "tag": "",
+      "zeit": "14:15",
+      "titel": "EZB – Zinsentscheid (Pressekonferenz 14:45 Uhr)",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Erwartet wird eine Erhöhung des Einlagenzinses von 2,50 % auf 2,75 %. Bewegt DAX und Euro stark."
+    },
+    {
+      "tag": "",
+      "zeit": "14:30",
+      "titel": "USA – Erstanträge Arbeitslosenhilfe, Baubeginne, Philly-Fed-Index",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie stark die US-Wirtschaft ist. Erwartet: 195.000 Erstanträge."
+    },
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "Micron – Quartalszahlen",
+      "art": "Quartalszahlen",
+      "wichtig": true,
+      "warum": "Wichtiger KI-Chipwert. Die Aktie stieg gestern um fast 8 % – die Erwartungen sind hoch."
+    },
+    {
+      "tag": "",
+      "zeit": "22:15",
+      "titel": "Nike – Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Zeigt, wie gut sich Konsumgüter weltweit verkaufen."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Fr.",
+      "zeit": "00:30",
+      "titel": "Japan – Verbraucherpreise November",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für die Zinsentscheidung der Bank of Japan wenige Stunden später."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "Vormittag",
+      "titel": "Bank of Japan – Zinsentscheid",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Erwartet wird eine Erhöhung von 1,25 % auf 1,5 %. Bewegt Yen und Nikkei."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "08:00",
+      "titel": "Deutschland – Erzeugerpreise und GfK-Konsumklima",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigen Preisdruck und Kauflaune in Deutschland."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "ganztägig",
+      "titel": "Großer Verfallstag",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Viele Terminkontrakte und Optionen laufen aus, dazu Index-Umschichtungen – das kann für starke Schwankungen sorgen."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "16:00",
+      "titel": "USA – Uni-Michigan-Verbraucherstimmung (endgültig)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie zuversichtlich die US-Verbraucher sind."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Motley Fool: Stock Market Today, Dec. 16",
+      "url": "https://fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes"
+    },
+    {
+      "name": "Portfolio Terminal: Börsenschluss 16.12.2026",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/december-16-2026"
+    },
+    {
+      "name": "dpa-AFX via ARIVA.DE: Börsentag auf einen Blick – Gewinne erwartet",
+      "url": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-gewinne-erwartet-12244256"
+    },
+    {
+      "name": "finanzen.ch: Tagesvorschau Donnerstag, 17. Dezember",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/tagesvorschau-donnerstag-17-dezember-vorlaufige-fassung-1036843967"
+    },
+    {
+      "name": "HDFC Sky: Global Markets Today, 17.12.2026",
+      "url": "https://hdfcsky.com/news/global-markets-today-december-17-2026-asia-rises-after-wall-street-rebound-oil-spikes-india-may-open-lower"
+    },
+    {
+      "name": "aktiencheck.de: Goldpreis – Dollar nahe 21-Monatshoch",
+      "url": "https://aktiencheck.de/artikel/goldpreis-dollar-21-monatshoch-ezb-bank-of-england-zinsentscheid-2026-12-17"
+    },
+    {
+      "name": "Goodreturns: Gold- und Silberpreis 17.12.2026",
+      "url": "https://www.goodreturns.in/news/gold-silver-rate-today-live-december-17-2026-spot-gold-mcx-gold-silver-price-24k-22k-18k-gold-prices-1554637.html"
+    },
+    {
+      "name": "CoinCodex: Daily Market Update 17.12.2026",
+      "url": "https://coincodex.com/article/97102/daily-market-update-for-december-17-2026"
+    },
+    {
+      "name": "KuCoin: Crypto Daily Market Report 17.12.2026",
+      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-17-2026"
+    },
+    {
+      "name": "CoinGabbar: Crypto News Dec 17",
+      "url": "https://www.coingabbar.com/en/crypto-news-dec-17-market-twist-wallet-moves-and-key-rulings"
+    },
+    {
+      "name": "The Crypto Basic: Bitcoin-ETFs verlieren 777,8 Mio. Dollar in vier Tagen",
+      "url": "https://thecryptobasic.com/2026/12/16/bitcoin-etfs-lose-777-8-million-in-four-trading-days-as-ethereum-etfs-return-to-positive-inflows/"
+    },
+    {
+      "name": "S&P Dow Jones Indices: Cheniere Energy und Roivant kommen in den S&P 500",
+      "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+    },
+    {
+      "name": "aktiencheck.de: Bank of Japan Zinsentscheid 18. Dezember",
+      "url": "https://aktiencheck.de/artikel/bank-of-japan-zinsentscheid-18-dezember-yen-euro-nikkei-in-euro-rechnung"
+    },
+    {
+      "name": "Deutsche Börse / dpa-AFX: Wochenvorschau Termine bis 18. Dezember 2026",
+      "url": "https://live.deutsche-boerse.com/nachrichten/WOCHENVORSCHAU-Termine-bis-18-Dezember-2026-b155fae3-af24-4330-be6a-c8527762f2cd"
+    }
+  ]
+}
