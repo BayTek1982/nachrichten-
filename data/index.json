@@ -2,6 +2,11 @@
   "ausgaben": [
     {
       "datum": "2026-12-17",
+      "datei": "2026-12-17-abend.json",
+      "schlagzeile": "EZB erhöht auf 2,75 % – DAX steigt trotzdem um 1,42 % über 25.000. Wall Street mit Chip-Rally: Nasdaq rund +3,5 %, Nvidia +11 %. Bitcoin wieder über 46.000 Dollar. Heute Abend Micron-Zahlen"
+    },
+    {
+      "datum": "2026-12-17",
       "datei": "2026-12-17.json",
       "schlagzeile": "Wall Street erholt sich – Nasdaq +1,5 %, AMD +9 %, Micron +8 %. DAX vorbörslich rund +1 % bei 25.070. Heute EZB-Zinsentscheid (14:15 Uhr), abends Micron-Zahlen"
     },

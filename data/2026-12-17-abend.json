@@ -1,0 +1,414 @@
+{
+  "datum": "2026-12-17",
+  "typ": "abend",
+  "erstellt": "2026-12-17T20:25:00+01:00",
+  "schlagzeile": "EZB erhöht auf 2,75 % – DAX steigt trotzdem um 1,42 % über 25.000. Wall Street mit Chip-Rally: Nasdaq rund +3,5 %, Nvidia +11 %. Bitcoin wieder über 46.000 Dollar. Heute Abend Micron-Zahlen",
+  "kurz": [
+    "Der DAX hat sich heute weiter erholt und schloss bei 25.175,51 Punkten (+1,42 %) – wieder über 25.000 Punkten. Der MDAX stieg um 0,52 %, der Euro Stoxx 50 um rund 1,7 %.",
+    "Die EZB hat wie erwartet die Zinsen erhöht: Der Einlagenzins steigt von 2,50 % auf 2,75 %. EZB-Chefin Lagarde nannte den Ausblick „höchst unsicher“ und legte sich für die Zukunft nicht fest. Die Bank of England ließ ihren Zins überraschend bei 4,00 %.",
+    "Gewinner im DAX waren Infineon und Siemens Energy mit je rund +6 %. Verlierer waren die Deutsche Börse (rund −2,5 %, ein US-Gericht verlangt knapp 2 Mrd. Dollar wegen eines Iran-Rechtsstreits der Tochter Clearstream) und Bayer (−2,3 %).",
+    "An der Wall Street gibt es eine starke Tech-Rally (Stand ca. 19:45 Uhr): Nasdaq rund +3,5 %, S&P 500 rund +2,6 %, Dow Jones rund +1,7 %. Nvidia steigt um rund 11 %, nachdem eine Anhörung von US-Handelsminister Lutnick im Senat keine neuen Belastungen brachte.",
+    "In den USA gab es so wenige Erstanträge auf Arbeitslosenhilfe wie seit 1969 nicht mehr (181.000, erwartet 195.000). Die Philly-Fed-Stimmung und die Baubeginne waren dagegen schwächer als erwartet. Die 10-jährige US-Rendite steigt auf knapp 5 %.",
+    "Öl wird weiter teurer wegen Angriffen auf Tanker im Nahen Osten (WTI rund +3,8 %). Gold und Silber steigen ebenfalls. Der Euro liegt bei rund 1,071 Dollar.",
+    "Bitcoin erholt sich kräftig auf rund 46.200 Dollar (+8 %), obwohl aus den Bitcoin-ETFs den fünften Tag in Folge Geld abfloss. Ethereum steigt auf rund 1.440 Dollar.",
+    "Heute Abend nach US-Börsenschluss kommen Zahlen von Micron (22:00 Uhr) und Nike (22:15 Uhr). In der Nacht entscheidet die Bank of Japan über die Zinsen, morgen ist großer Verfallstag."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.175,51",
+          "veraenderung": 1.42,
+          "hinweis": "+352 Punkte; wieder über 25.000 und über der 200-Tage-Linie"
+        },
+        {
+          "name": "MDAX",
+          "wert": "29.932,34",
+          "veraenderung": 0.52
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "6.051",
+          "veraenderung": 1.7,
+          "hinweis": "ca.-Wert"
+        },
+        {
+          "name": "Infineon",
+          "wert": "bester DAX-Wert",
+          "veraenderung": 6.3,
+          "hinweis": "Stand 15:41 Uhr; Chip-Rally"
+        },
+        {
+          "name": "Siemens Energy",
+          "wert": "Top-Gewinner",
+          "veraenderung": 6.1,
+          "hinweis": "Stand 15:41 Uhr"
+        },
+        {
+          "name": "Deutsche Börse",
+          "wert": "schwächster DAX-Wert",
+          "veraenderung": -2.5,
+          "hinweis": "ca.-Wert; Gerichtsanordnung gegen Clearstream"
+        },
+        {
+          "name": "Bayer",
+          "wert": "Verlierer",
+          "veraenderung": -2.3
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (aktuell, Stand ca. 19:45 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "ca. 48.750",
+          "veraenderung": 1.74
+        },
+        {
+          "name": "S&P 500",
+          "wert": "ca. 7.155",
+          "veraenderung": 2.58
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "ca. 24.260",
+          "veraenderung": 3.45,
+          "hinweis": "Nasdaq 100 fast +4 %"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "ca. 136 $",
+          "veraenderung": 11.0,
+          "hinweis": "größter Tagesgewinn seit Wochen"
+        },
+        {
+          "name": "Micron",
+          "wert": "837,84 $",
+          "veraenderung": 4.5,
+          "hinweis": "Stand 18:23 Uhr; Zahlen heute 22:00 Uhr"
+        },
+        {
+          "name": "Halbleiter-Index SOX",
+          "wert": "—",
+          "veraenderung": 6.8
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "87,87 $",
+          "veraenderung": 2.0,
+          "hinweis": "Stand ca. 12:45 Uhr"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "80,93 $",
+          "veraenderung": 3.84,
+          "hinweis": "Stand ca. 18:20 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.706 $",
+          "veraenderung": 1.85,
+          "hinweis": "Stand ca. 18:20 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "43,44 $",
+          "veraenderung": 4.0,
+          "hinweis": "Stand ca. 12:45 Uhr"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0714",
+          "veraenderung": 0.1,
+          "hinweis": "Stand ca. 16:50 Uhr"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 46.200 $",
+          "veraenderung": 8.35,
+          "hinweis": "Stand ca. 18:20 Uhr, 24 Stunden"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.441 $",
+          "veraenderung": 5.8,
+          "hinweis": "Stand ca. 15:40 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "Rendite 10 J. USA",
+          "wert": "4,97 %",
+          "veraenderung": 1.6,
+          "umgekehrt": true,
+          "hinweis": "+7,8 Basispunkte, Stand ca. 18:20 Uhr"
+        },
+        {
+          "name": "EZB-Einlagenzins",
+          "wert": "2,75 %",
+          "veraenderung": 10.0,
+          "umgekehrt": true,
+          "hinweis": "vorher 2,50 %"
+        },
+        {
+          "name": "VIX (Angstbarometer)",
+          "wert": "20,82",
+          "veraenderung": -12.41,
+          "umgekehrt": true,
+          "hinweis": "Stand ca. 18:20 Uhr"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX hat seine Erholung fortgesetzt und schloss mit +1,42 % bei 25.175,51 Punkten, nahe am Tageshoch. Er liegt damit wieder über 25.000 Punkten und über der wichtigen 200-Tage-Linie.",
+        "Die Zinserhöhung der EZB war erwartet und hat die Börse nicht belastet. Viele Fachleute halten 2,75 % für den Höhepunkt – andere rechnen im März mit einem weiteren Schritt.",
+        "Chipwerte waren gefragt: Infineon stieg um rund 6 %, im MDAX/TecDAX legten Siltronic, Aixtron und Suss Microtec um 4,6 bis 7,4 % zu. Siemens Energy gewann rund 6 %, Siemens rund 3,4 %.",
+        "Die Deutsche Börse verlor rund 2 bis 3 %: Ein US-Gericht hat angeordnet, dass die Tochter Clearstream rund 1,98 Mrd. Dollar aus einem Iran-Rechtsstreit auf ein Treuhandkonto überweisen muss. Clearstream will dagegen vorgehen."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "An der Wall Street gibt es den stärksten Tag seit Wochen. Stand ca. 19:45 Uhr: Nasdaq +3,45 %, S&P 500 +2,58 %, Dow Jones +1,74 %. Die Börse ist bis 22 Uhr geöffnet.",
+        "Treiber sind die Chipwerte: Nvidia rund +11 %, der Halbleiter-Index rund +6,8 %. Bei der Anhörung von Handelsminister Lutnick im Senat ging es um Chip-Exporte nach China. Es gab keine neuen schweren Vorwürfe, das beruhigte die Anleger. Finanzminister Bessent sagte, Chips, die besser als Nvidias H200 sind, werden nicht an China verkauft.",
+        "Micron steigt um rund 4,5 % vor den Zahlen heute Abend. Micron will 25 Mrd. Dollar in ein neues Werk im Bundesstaat New York investieren und arbeitet mit Wolfspeed zusammen – Wolfspeed springt um rund 37 %. Moderna steigt um rund 25 % nach guten ersten Daten zu einer Krebs-Impfung.",
+        "Microsoft, Alphabet und Meta legen jeweils rund 4 bis 5 % zu. Der Baukonzern Lennar fällt nach schwachen Zahlen."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl wird wegen Angriffen auf Tanker im Nahen Osten weiter teurer: WTI rund 80,90 Dollar (+3,8 %), Brent am Mittag rund 87,90 Dollar. Gold steigt auf rund 3.706 Dollar, Silber auf rund 43,40 Dollar.",
+        "Der Euro liegt nach dem EZB-Entscheid bei rund 1,071 Dollar. Die Rendite der 10-jährigen US-Anleihen steigt auf 4,97 %.",
+        "Bitcoin erholt sich auf rund 46.200 Dollar, nach einem Tief von 42.450 Dollar am Mittwoch. Viele Wetten auf fallende Kurse wurden aufgelöst (Liquidationen von rund 434 Mio. Dollar). Die Stimmung ist laut Fear-&-Greed-Index aber weiter „extreme Angst“."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "EZB erhöht Zinsen auf 2,75 % – Bank of England überrascht",
+      "text": [
+        "Die EZB hat den Einlagenzins um 0,25 Prozentpunkte auf 2,75 % erhöht – zum dritten Mal in diesem Jahr. Sie erwartet jetzt für 2027 eine Inflation von 3,1 % (vorher 2,5 %). Erst 2029 soll sie wieder bei 2 % liegen.",
+        "Lagarde sagte, der Ausblick sei „höchst unsicher“; über weitere Schritte werde von Sitzung zu Sitzung entschieden. Nächster Termin: 4. Februar 2027.",
+        "Die Bank of England ließ den Leitzins dagegen überraschend bei 4,00 % (Abstimmung 5 zu 4). Erwartet war eine Erhöhung auf 4,25 %. Das Pfund fiel."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck – Live-Ticker EZB",
+          "url": "https://aktiencheck.de/artikel/live-ticker-ezb-zinsentscheid-17-dezember-2026"
+        },
+        {
+          "name": "aktiencheck – DAX-Tagesbilanz",
+          "url": "https://aktiencheck.de/artikel/dax-schluss-ezb-tag-bilanz-17-dezember-2026"
+        },
+        {
+          "name": "finanzen.at – Aktien Frankfurt Schluss",
+          "url": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-weiter-auf-erholungskurs-nach-ezb-zinserhoehung-1036846225"
+        }
+      ]
+    },
+    {
+      "titel": "Chip-Rally: Nvidia +11 % nach Lutnick-Anhörung",
+      "text": [
+        "Handelsminister Lutnick musste im US-Senat zu Chip-Exporten nach China aussagen. Er verteidigte die Regeln der Regierung. Neue, schwere Vorwürfe gegen Nvidia gab es nicht.",
+        "Nvidia stieg daraufhin um rund 11 %, der ganze Chipsektor zog mit. Auch Infineon in Deutschland profitierte."
+      ],
+      "quellen": [
+        {
+          "name": "Business Upturn – Nasdaq +3,45 %",
+          "url": "https://businessupturn.com/usa/money/us-markets/nasdaq-jumps-3-45-nvidia-surges-11-in-massive-wall-street-technology-rally/"
+        },
+        {
+          "name": "Kitco/Reuters – Chips-Rally",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/sp-500-nasdaq-jump-2-chips-extend-rally-lutnick-testimony-focus"
+        }
+      ]
+    },
+    {
+      "titel": "Wirtschaftsdaten: US-Arbeitsmarkt stark, Stimmung schwach",
+      "text": [
+        "USA: Erstanträge auf Arbeitslosenhilfe 181.000 (erwartet 195.000) – so wenig wie seit 1969 nicht mehr. Philly-Fed-Index nur 2,3 (Vormonat 6,3, erwartet deutlich mehr). Baubeginne 1,19 Mio. (erwartet 1,25 Mio.). Importpreise +0,8 % (erwartet −0,2 %).",
+        "Deutschland: Das ifo-Geschäftsklima lag bei 90,7 Punkten, etwa wie erwartet. Eurozone: Die Inflation im November wurde mit 3,7 % bestätigt."
+      ],
+      "quellen": [
+        {
+          "name": "Sunday Guardian – US-Daten",
+          "url": "https://sundayguardianlive.com/business/us-stock-market-today-nasdaq-jumps-19-sp-500-climbs-14-dow-jones-rises-287-points-06-as-nvidia-tesla-other-tech-stocks-rally-check-what-investors-should-know-337493/"
+        },
+        {
+          "name": "Yahoo Finance – Live-Blog",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+        },
+        {
+          "name": "aktiencheck – Live-Ticker EZB",
+          "url": "https://aktiencheck.de/artikel/live-ticker-ezb-zinsentscheid-17-dezember-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin erholt sich – ETF-Abflüsse gehen aber weiter",
+      "text": [
+        "Bitcoin stieg um rund 8 % auf über 46.000 Dollar. Aus den US-Bitcoin-ETFs flossen am Mittwoch aber erneut 281,6 Mio. Dollar ab – der fünfte Abflusstag in Folge, seit dem 10. Dezember über 1 Mrd. Dollar.",
+        "Die Aktien von Strategy (rund +7 %) und Coinbase (rund +5,6 %) stiegen schon vorbörslich mit Bitcoin. Zu Metaplanet gab es heute keine neuen Meldungen."
+      ],
+      "quellen": [
+        {
+          "name": "Crypto Times – ETF-Abflüsse",
+          "url": "https://www.cryptotimes.io/2026/12/17/bitcoin-and-ether-etfs-shed-294m-as-fidelity-leads-fund-outflows/"
+        },
+        {
+          "name": "The Bay Area Brief – Bitcoin",
+          "url": "https://thebayareabrief.com/articles/bitcoin-rebounds-above-45000-from-wednesday-low-etf-outflows-chip-stocks-rally-dec-17-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Deutsche Börse: US-Gericht verlangt knapp 2 Mrd. Dollar",
+      "text": [
+        "Ein US-Gericht hat angeordnet, dass die Börsen-Tochter Clearstream rund 1,98 Mrd. Dollar aus einem alten Iran-Rechtsstreit auf ein Treuhandkonto in den USA überweist. Clearstream kündigte Berufung an. Die Aktie fiel auf den tiefsten Stand seit fast zwei Monaten."
+      ],
+      "quellen": [
+        {
+          "name": "finanzen.ch – Aktien Frankfurt Schluss",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-dax-weiter-erholt-nach-ezb-zinserhoehung-1036846256"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "Micron – Quartalszahlen (Telefonkonferenz 22:30 Uhr)",
+      "art": "Quartalszahlen",
+      "wichtig": true,
+      "warum": "Wichtigster KI-Speicherchip-Wert. Micron selbst hat rund 61,5 Mrd. Dollar Umsatz angekündigt. Die Zahlen bewegen morgen Chipwerte weltweit, auch Infineon."
+    },
+    {
+      "tag": "",
+      "zeit": "22:15",
+      "titel": "Nike – Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Erwartet werden rund 11,1 Mrd. Dollar Umsatz. Zeigt, wie gut sich Konsumgüter, vor allem in China, verkaufen."
+    },
+    {
+      "tag": "",
+      "zeit": "00:30",
+      "titel": "Japan – Verbraucherpreise November",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für die Bank of Japan wenige Stunden später."
+    },
+    {
+      "tag": "",
+      "zeit": "Nacht (ca. 4–5 Uhr)",
+      "titel": "Bank of Japan – Zinsentscheid",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Erwartet wird eine Erhöhung von 1,25 % auf 1,5 %. Bewegt Yen, Nikkei und weltweit die Zinsen."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Fr.",
+      "zeit": "08:00",
+      "titel": "Deutschland – Erzeugerpreise und GfK-Konsumklima",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigen Preisdruck und Kauflaune in Deutschland."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "ganztägig",
+      "titel": "Großer Verfallstag",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Viele Optionen und Terminkontrakte laufen aus, dazu Index-Umschichtungen – das kann für starke Schwankungen sorgen."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "9:00",
+      "titel": "Reaktion auf Micron- und Nike-Zahlen",
+      "art": "Börse",
+      "warum": "Die Zahlen von heute Abend bestimmen, ob die Chip-Rally weitergeht."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "16:00",
+      "titel": "USA – Uni-Michigan-Verbraucherstimmung (endgültig)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie zuversichtlich die US-Verbraucher sind."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "finanzen.ch – Aktien Frankfurt Schluss",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-dax-weiter-erholt-nach-ezb-zinserhoehung-1036846256"
+    },
+    {
+      "name": "finanzen.at – Aktien Frankfurt Schluss",
+      "url": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-weiter-auf-erholungskurs-nach-ezb-zinserhoehung-1036846225"
+    },
+    {
+      "name": "aktiencheck – DAX-Tagesbilanz",
+      "url": "https://aktiencheck.de/artikel/dax-schluss-ezb-tag-bilanz-17-dezember-2026"
+    },
+    {
+      "name": "aktiencheck – Live-Ticker EZB",
+      "url": "https://aktiencheck.de/artikel/live-ticker-ezb-zinsentscheid-17-dezember-2026"
+    },
+    {
+      "name": "Yahoo Finance – Live-Blog",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    },
+    {
+      "name": "The Motley Fool – Markt am Mittag",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/"
+    },
+    {
+      "name": "Business Upturn – Nasdaq +3,45 %",
+      "url": "https://businessupturn.com/usa/money/us-markets/nasdaq-jumps-3-45-nvidia-surges-11-in-massive-wall-street-technology-rally/"
+    },
+    {
+      "name": "Kitco/Reuters – Chips-Rally",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/sp-500-nasdaq-jump-2-chips-extend-rally-lutnick-testimony-focus"
+    },
+    {
+      "name": "Sunday Guardian – US-Daten",
+      "url": "https://sundayguardianlive.com/business/us-stock-market-today-nasdaq-jumps-19-sp-500-climbs-14-dow-jones-rises-287-points-06-as-nvidia-tesla-other-tech-stocks-rally-check-what-investors-should-know-337493/"
+    },
+    {
+      "name": "The Bay Area Brief – Bitcoin",
+      "url": "https://thebayareabrief.com/articles/bitcoin-rebounds-above-45000-from-wednesday-low-etf-outflows-chip-stocks-rally-dec-17-2026"
+    },
+    {
+      "name": "Crypto Times – ETF-Abflüsse",
+      "url": "https://www.cryptotimes.io/2026/12/17/bitcoin-and-ether-etfs-shed-294m-as-fidelity-leads-fund-outflows/"
+    },
+    {
+      "name": "Commodity brief 17.12.2026",
+      "url": "https://github.com/tristanXHEC/commodity-risk-monitor/issues/7"
+    },
+    {
+      "name": "MLQ – Was am 17.12. wichtig ist",
+      "url": "https://mlq.ai/news/what-to-watch-thursday-dec-17-boe-and-ecb-decisions-micron-nike/"
+    },
+    {
+      "name": "NordFX – Market Pulse",
+      "url": "https://nordfx.com/market-news/market-pulse-december-17-2026"
+    }
+  ]
+}
