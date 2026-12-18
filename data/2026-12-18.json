@@ -1,0 +1,458 @@
+{
+  "datum": "2026-12-18",
+  "typ": "werktag",
+  "erstellt": "2026-12-18T07:49:00+01:00",
+  "schlagzeile": "Chip-Rally an der Wall Street: Nasdaq +4,1 %, Nvidia +12 %. Micron fällt nachbörslich trotz Rekordzahlen um rund 6 %. Japan erhöht Zins auf 1,5 %. DAX vorbörslich kaum verändert bei 25.169 – heute großer Verfallstag",
+  "kurz": [
+    "Die Wall Street hatte gestern ihren stärksten Tag seit Ende November: Dow Jones +2,21 %, S&P 500 +3,19 %, Nasdaq +4,14 %.",
+    "Chipwerte führten die Erholung an: Nvidia stieg um rund 12 %, AMD um 11,7 %. Grund waren Berichte über einen großen Chip-Deal von Nvidia mit Anthropic und Signale aus Washington, dass Chip-Exporte weniger stark gebremst werden.",
+    "Micron hat nach Börsenschluss Rekordzahlen gemeldet (Umsatz 63,6 Mrd. Dollar), aber der Ausblick enttäuschte manche Anleger. Die Aktie fiel nachbörslich um rund 6 %, die US-Futures geben leicht nach.",
+    "Die Bank von Japan hat den Leitzins wie erwartet auf 1,5 % erhöht – den höchsten Stand seit 31 Jahren. Der Nikkei stieg trotzdem um rund 1,1 %.",
+    "Der DAX schloss gestern bei 25.175,51 Punkten (+1,42 %). Vorbörslich wird er kaum verändert bei rund 25.169 Punkten erwartet.",
+    "Heute ist großer Verfallstag („Hexensabbat“): Um 13:00 Uhr laufen DAX-Terminkontrakte und Optionen aus, das kann die Kurse schwanken lassen. Nach Börsenschluss werden auch Index-Änderungen wirksam.",
+    "Bitcoin liegt bei rund 44.800 Dollar. Aus den Bitcoin-ETFs floss gestern erneut Geld ab (−89 Mio. Dollar), in die Ethereum-ETFs floss dagegen Geld hinein."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Donnerstag)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "48.973,79",
+          "veraenderung": 2.21,
+          "hinweis": "+1.057 Punkte"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.196,60",
+          "veraenderung": 3.19,
+          "hinweis": "bester Tag seit 23. November"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.420,18",
+          "veraenderung": 4.14
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "27.406,29",
+          "veraenderung": 4.39
+        },
+        {
+          "name": "Nvidia",
+          "wert": "ca. 137,77 $",
+          "veraenderung": 12.0
+        },
+        {
+          "name": "AMD",
+          "wert": "—",
+          "veraenderung": 11.7
+        },
+        {
+          "name": "Micron",
+          "wert": "805,00 $ nachbörslich",
+          "veraenderung": -6.4,
+          "hinweis": "regulär +7,2 %; dann nach den Zahlen ca. −6 %"
+        },
+        {
+          "name": "Nasdaq-100-Future",
+          "wert": "27.446",
+          "veraenderung": -0.8,
+          "hinweis": "Stand nachts ca. 01:10 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Do.)",
+          "wert": "25.175,51",
+          "veraenderung": 1.42,
+          "hinweis": "wieder über 25.000 und über der 200-Tage-Linie"
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "25.169",
+          "veraenderung": -0.03,
+          "hinweis": "Indikation CMC, ca. 2 Std. vor Xetra-Start"
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "ca. 60.590",
+          "veraenderung": 1.1,
+          "hinweis": "trotz Zinserhöhung der Bank von Japan"
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "—",
+          "veraenderung": 0.5
+        },
+        {
+          "name": "CSI 300 (China)",
+          "wert": "—",
+          "veraenderung": -0.3
+        },
+        {
+          "name": "Kospi",
+          "wert": "ca. 5.170",
+          "veraenderung": 0.2,
+          "hinweis": "Angaben schwanken zwischen −0,2 % und +0,4 %"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "89,47 $",
+          "veraenderung": -0.21,
+          "hinweis": "auf Wochensicht fast +6 % (Angriffe auf Tanker)"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "81,32 $",
+          "veraenderung": -0.23
+        },
+        {
+          "name": "Gold",
+          "wert": "3.675 $",
+          "veraenderung": -0.15,
+          "hinweis": "je Feinunze, Stand morgens"
+        },
+        {
+          "name": "Silber",
+          "wert": "42,68 $",
+          "veraenderung": null,
+          "hinweis": "je Feinunze, Stand morgens"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0738",
+          "veraenderung": 0.08
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "44.802 $",
+          "veraenderung": 0.07,
+          "hinweis": "Bitstamp, Stand ca. 07:30 Uhr"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.433 $",
+          "veraenderung": 2.2
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "Rendite 10-j. US-Anleihe",
+          "wert": "4,98 %",
+          "veraenderung": 0.24,
+          "umgekehrt": true,
+          "hinweis": "+1,2 Basispunkte; nahe 5 %"
+        },
+        {
+          "name": "VIX (Angstbarometer)",
+          "wert": "20,38",
+          "veraenderung": -14.26,
+          "umgekehrt": true
+        },
+        {
+          "name": "Leitzins Japan",
+          "wert": "1,50 %",
+          "veraenderung": null,
+          "umgekehrt": true,
+          "hinweis": "vorher 1,25 %; höchster Stand seit 31 Jahren"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Die US-Börsen haben sich gestern kräftig erholt. Der S&P 500 stieg um 3,19 % auf 7.196,60 Punkte, der Nasdaq Composite um 4,14 % auf 24.420,18 Punkte. Der Dow Jones legte um 2,21 % auf 48.973,79 Punkte zu – nachdem er am Mittwoch noch auf den tiefsten Stand seit April gefallen war.",
+        "Treiber waren Chip- und KI-Werte: Nvidia +12 %, AMD +11,7 %, Arm +12,8 %, Alphabet +5,3 %, Microsoft +4,1 %. Laut Bloomberg steht Nvidia kurz vor einem Geschäft im Wert von rund 17 Mrd. Dollar mit Anthropic. Außerdem sprach sich US-Präsident Trump für den Verkauf einfacherer KI-Chips nach China aus.",
+        "Auch Krypto-Aktien stiegen stark: Strategy (MicroStrategy) +9,4 %, Coinbase +7,2 %, Circle +10,3 %, Robinhood +12,2 %. Der VIX, das Angstbarometer, fiel um 14 % auf 20,38."
+      ]
+    },
+    {
+      "titel": "Nach US-Börsenschluss",
+      "text": [
+        "Micron meldete einen Rekordumsatz von 63,6 Mrd. Dollar (mehr als viermal so viel wie vor einem Jahr) und einen Gewinn je Aktie von 39,93 Dollar – beides besser als erwartet. Für das nächste Quartal erwartet Micron rund 68 Mrd. Dollar Umsatz. Manche Analysten hatten mit mehr gerechnet, das Wachstum wird langsamer. Die Aktie fiel nachbörslich um rund 6 %.",
+        "Nike legte ebenfalls Zahlen vor; die Aktie gab nachbörslich gut 2 % nach. Die Futures auf den Nasdaq 100 fielen in der Nacht um rund 0,8 %."
+      ]
+    },
+    {
+      "titel": "Asien",
+      "text": [
+        "Die Bank von Japan erhöhte den Leitzins um 0,25 Prozentpunkte auf 1,5 % – das ist der höchste Stand seit 31 Jahren. Zwei Mitglieder stimmten dagegen. Der Yen bleibt schwach bei rund 161 Yen je Dollar.",
+        "Der Nikkei stieg um rund 1,1 %, getragen von Chipwerten. Hongkong legte um 0,5 % zu, Chinas CSI 300 fiel um 0,3 %."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX schloss gestern trotz der EZB-Zinserhöhung bei 25.175,51 Punkten (+1,42 %). Beste Werte waren Infineon (+6,1 %), Omterra (früher Siemens Energy, +5,7 %) und Siemens (+3,7 %). Schwach waren Beiersdorf (−3,1 %) und die Deutsche Börse (−1,9 %).",
+        "Vorbörslich wird der DAX kaum verändert bei rund 25.169 Punkten gesehen. Wichtig heute: Infineon und andere Chipwerte nach den Micron-Zahlen sowie Adidas und Puma nach den Nike-Zahlen."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl bleibt teuer: Brent kostet rund 89,50 Dollar, WTI rund 81,30 Dollar. Auf Wochensicht steigt Brent um fast 6 % wegen Angriffen auf Tanker im Nahen Osten. Gold liegt bei rund 3.675 Dollar, Silber bei rund 42,70 Dollar.",
+        "Der Euro kostet 1,0738 Dollar. Die Rendite der 10-jährigen US-Anleihe liegt bei rund 4,98 %.",
+        "Bitcoin steht bei rund 44.800 Dollar, Ethereum bei rund 1.430 Dollar. Aus US-Bitcoin-ETFs flossen am Donnerstag 89,4 Mio. Dollar ab, in Ethereum-ETFs flossen 49,2 Mio. Dollar zu."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Chip-Rally: Nvidia +12 % – Bericht über Milliarden-Deal mit Anthropic",
+      "text": [
+        "Chipwerte haben gestern die ganze Wall Street nach oben gezogen. Laut Bloomberg steht Nvidia kurz vor einem Geschäft über rund 17 Mrd. Dollar, um KI-Chips an Anthropic zu verkaufen.",
+        "Zusätzlich half, dass Präsident Trump den Verkauf einfacherer KI-Chips nach China befürwortet. Nach Wochen mit großen Sorgen um den KI-Boom kaufen viele Anleger wieder Tech-Aktien."
+      ],
+      "quellen": [
+        {
+          "name": "TechFlow – US-Schluss 17.12.",
+          "url": "https://www.techflowpost.com/en-US/newsletter/150284/us-stocks-close-dec17-2026-nasdaq-up-nvidia"
+        },
+        {
+          "name": "Reuters (BusinessDay) – Asien & BoJ",
+          "url": "https://www.businessday.co.za/markets/2026-12-18-asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes/"
+        }
+      ]
+    },
+    {
+      "titel": "Micron: Rekordzahlen, aber Aktie fällt nachbörslich",
+      "text": [
+        "Micron steigerte den Quartalsumsatz auf 63,6 Mrd. Dollar und verdiente mehr als erwartet. Der Speicher für KI-Chips (HBM) ist für 2027 schon ausverkauft, außerdem wird das Aktienrückkaufprogramm um 36 Mrd. Dollar erhöht.",
+        "Der Ausblick von rund 68 Mrd. Dollar bedeutet aber langsameres Wachstum (+7 % statt +17 %). Micron nannte auch Exportregeln und schwache Nachfrage von Verbrauchern als Risiken. Die Aktie fiel nachbörslich um rund 6 %. Das kann heute auch auf Infineon drücken."
+      ],
+      "quellen": [
+        {
+          "name": "VLSI – Micron-Zahlen",
+          "url": "https://www.vlsi.kr/en/micron-fq1-record-earnings-beat-but-down-en/"
+        },
+        {
+          "name": "EconoTimes – Micron nachbörslich",
+          "url": "https://econotimes.com/Micron-Shares-Slip-Just-Over-6-After-Hours-Thursday-1787811"
+        }
+      ]
+    },
+    {
+      "titel": "Japan erhöht den Leitzins auf 1,5 %",
+      "text": [
+        "Die Bank von Japan hat den Leitzins um 0,25 Prozentpunkte auf 1,5 % angehoben – so hoch wie seit 31 Jahren nicht. Sie will verhindern, dass die Inflation zu stark über 2 % steigt.",
+        "Damit haben diese Woche mehrere große Notenbanken die Zinsen erhöht: die US-Notenbank Fed (vergangene Woche), die EZB (gestern auf 2,75 %) und jetzt Japan. Nur die Bank of England ließ ihren Zins gestern unverändert."
+      ],
+      "quellen": [
+        {
+          "name": "Reuters (BusinessDay) – Asien & BoJ",
+          "url": "https://www.businessday.co.za/markets/2026-12-18-asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes/"
+        },
+        {
+          "name": "Nikkei Asia – BoJ erhöht auf 1,5 %",
+          "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989"
+        }
+      ]
+    },
+    {
+      "titel": "Großer Verfallstag und Index-Änderungen",
+      "text": [
+        "Heute laufen Terminkontrakte und Optionen auf Indizes und Aktien gleichzeitig aus. Die DAX-Kontrakte werden um 13:00 Uhr abgerechnet, Aktienoptionen um 17:30 Uhr. Das kann zu starken Schwankungen führen.",
+        "Ab Montag, 21. Dezember, gelten neue Index-Zusammensetzungen; viele Indexfonds handeln dafür heute zum Börsenschluss. Nasdaq-100: neu sind General Motors, Hilton, Kimberly-Clark und Medline; heraus fallen u. a. CoreWeave, Alnylam, DexCom, Microchip und Old Dominion. S&P 500: Cheniere Energy und Roivant Sciences kommen hinzu. MDAX: Befesa ersetzt Suss MicroTec. Der DAX bleibt unverändert."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck – Hexensabbat 18.12.",
+          "url": "https://aktiencheck.de/artikel/hexensabbat-18-dezember-2026-was-bedeutet-der-verfallstag-fuer-die-kurse"
+        },
+        {
+          "name": "Goldesel – Hexensabbat & Indexwechsel",
+          "url": "https://goldesel.de/artikel/hexensabbat"
+        }
+      ]
+    },
+    {
+      "titel": "Krypto: Bitcoin-ETFs mit weiteren Abflüssen – Krypto-Aktien stark",
+      "text": [
+        "Aus den US-Bitcoin-ETFs flossen am Donnerstag 89,4 Mio. Dollar ab – der sechste Tag mit Abflüssen in Folge. In Ethereum-ETFs flossen dagegen 49,2 Mio. Dollar hinein.",
+        "An der Börse stiegen Krypto-Aktien trotzdem kräftig: Strategy (MicroStrategy) +9,4 %, Coinbase +7,2 %. Bitcoin liegt bei rund 44.800 Dollar, weit unter dem Rekord von rund 126.000 Dollar."
+      ],
+      "quellen": [
+        {
+          "name": "KuCoin – ETF-Flüsse 17.12.",
+          "url": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-89-4m-net-outflow-ethereum-etfs-see-49-2m-net-inflow-on-dec-17"
+        },
+        {
+          "name": "Eurasia Business News – Krypto heute",
+          "url": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
+        },
+        {
+          "name": "TechFlow – US-Schluss 17.12.",
+          "url": "https://www.techflowpost.com/en-US/newsletter/150284/us-stocks-close-dec17-2026-nasdaq-up-nvidia"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "Deutschland: Erzeugerpreise (Nov.) und NIM-Konsumklima",
+      "art": "Wirtschaftsdaten",
+      "wichtig": false,
+      "warum": "Zeigen, wie stark die Preise bei Herstellern steigen und wie die Kauflaune der Verbraucher ist."
+    },
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "Großbritannien: Einzelhandelsumsatz (Nov.)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": false,
+      "warum": "Zeigt, wie viel die Briten vor Weihnachten einkaufen."
+    },
+    {
+      "tag": "",
+      "zeit": "10:00",
+      "titel": "Bundesbank: neue Konjunkturprognose",
+      "art": "Wirtschaft",
+      "wichtig": false,
+      "warum": "Neue Schätzung, wie stark die deutsche Wirtschaft 2027 wächst."
+    },
+    {
+      "tag": "",
+      "zeit": "11:30",
+      "titel": "Russland: Zinsentscheid der Zentralbank",
+      "art": "Notenbank",
+      "wichtig": false,
+      "warum": "Weitere Notenbank-Entscheidung in einer Woche voller Zinsschritte."
+    },
+    {
+      "tag": "",
+      "zeit": "13:00",
+      "titel": "Großer Verfallstag: Abrechnung DAX-Futures und -Optionen",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Kann rund um 13:00 Uhr und zum Börsenschluss für starke Kursschwankungen sorgen."
+    },
+    {
+      "tag": "",
+      "zeit": "16:00",
+      "titel": "USA: Uni Michigan Verbrauchervertrauen (Dez., endgültig) und Frühindikatoren",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt die Stimmung der US-Verbraucher und ihre Inflationserwartungen – wichtig für die Zinsen."
+    },
+    {
+      "tag": "",
+      "zeit": "17:30",
+      "titel": "Verfall der Aktienoptionen; Indexfonds handeln zum Schluss",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Index-Änderungen (Nasdaq-100, S&P 500, MDAX) ab Montag – viele Fonds kaufen und verkaufen heute zum Börsenschluss."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mo.",
+      "zeit": "",
+      "titel": "Neue Index-Zusammensetzungen gelten",
+      "art": "Börse",
+      "warum": "Nasdaq-100, S&P 500 und MDAX handeln ab Montag mit den neuen Mitgliedern."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "12:00",
+      "titel": "Bundesbank: Monatsbericht",
+      "art": "Wirtschaft",
+      "warum": "Einschätzung der Bundesbank zur Lage der deutschen Wirtschaft."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "16:00",
+      "titel": "Eurozone: Verbrauchervertrauen (Dez., vorläufig)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie zuversichtlich die Verbraucher in Europa nach der EZB-Zinserhöhung sind."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "",
+      "titel": "Deutschland: DIW-Konjunkturbarometer",
+      "art": "Wirtschaftsdaten",
+      "warum": "Frühe Einschätzung zur deutschen Wirtschaft im vierten Quartal."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "TechFlow – US-Schluss 17.12.",
+      "url": "https://www.techflowpost.com/en-US/newsletter/150284/us-stocks-close-dec17-2026-nasdaq-up-nvidia"
+    },
+    {
+      "name": "Yahoo Finance – Marktdaten",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-17-125700962.html"
+    },
+    {
+      "name": "dpa-AFX – Börsentag auf einen Blick",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70420773-dpa-afx-boersentag-auf-einen-blick-stabil-nach-juengster-erholung-016.htm"
+    },
+    {
+      "name": "dpa-AFX – DAX-Flash",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70420643-dax-flash-kaum-veraendert-erholung-stockt-016.htm"
+    },
+    {
+      "name": "Der Aktionär – DAX-Prognose",
+      "url": "https://www.deraktionaer.de/artikel/indizes/dax-prognose-stabil-grosser-verfallstag-micron-infineon-omterra-siemens-nike-nvidia-im-fokus-20474805.html"
+    },
+    {
+      "name": "aktiencheck – DAX-Prognose Nacht",
+      "url": "https://aktiencheck.de/artikel/dax-prognose-morgen-18-12-2026-nacht"
+    },
+    {
+      "name": "Reuters (BusinessDay) – Asien & BoJ",
+      "url": "https://www.businessday.co.za/markets/2026-12-18-asian-stocks-rise-after-us-tech-rally-yen-steady-as-boj-hikes/"
+    },
+    {
+      "name": "Nikkei Asia – BoJ erhöht auf 1,5 %",
+      "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989"
+    },
+    {
+      "name": "VLSI – Micron-Zahlen",
+      "url": "https://www.vlsi.kr/en/micron-fq1-record-earnings-beat-but-down-en/"
+    },
+    {
+      "name": "EconoTimes – Micron nachbörslich",
+      "url": "https://econotimes.com/Micron-Shares-Slip-Just-Over-6-After-Hours-Thursday-1787811"
+    },
+    {
+      "name": "KuCoin – ETF-Flüsse 17.12.",
+      "url": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-89-4m-net-outflow-ethereum-etfs-see-49-2m-net-inflow-on-dec-17"
+    },
+    {
+      "name": "Eurasia Business News – Krypto heute",
+      "url": "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/"
+    },
+    {
+      "name": "aktiencheck – Hexensabbat 18.12.",
+      "url": "https://aktiencheck.de/artikel/hexensabbat-18-dezember-2026-was-bedeutet-der-verfallstag-fuer-die-kurse"
+    },
+    {
+      "name": "Goldesel – Hexensabbat & Indexwechsel",
+      "url": "https://goldesel.de/artikel/hexensabbat"
+    },
+    {
+      "name": "finanzen.net – Tagesvorschau 18.12.",
+      "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-termine-am-18-dezember-2026-16124024"
+    },
+    {
+      "name": "finanzen.net – Wochenvorschau",
+      "url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-31-dezember-2026-16124023"
+    }
+  ]
+}
