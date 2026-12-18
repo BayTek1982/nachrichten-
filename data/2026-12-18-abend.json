@@ -1,0 +1,403 @@
+{
+  "datum": "2026-12-18",
+  "typ": "abend",
+  "erstellt": "2026-12-18T20:35:00+01:00",
+  "schlagzeile": "DAX steigt am Verfallstag um 1,15 % auf 25.465 und schafft ein Wochenplus – MTU bricht um 8,8 % ein. Wall Street dritter Gewinntag (S&P 500 rund +1,5 %), Micron fällt rund 8 %. Bitcoin unter 45.000 Dollar",
+  "kurz": [
+    "Der DAX ist heute weiter gestiegen und schloss bei 25.464,88 Punkten (+1,15 %). Auf Wochensicht steht ein Plus von 0,6 %. Der MDAX stieg um 0,95 %, der Euro Stoxx 50 um rund 1,2 %.",
+    "Heute war der große Verfallstag („Hexensabbat“): Viele Optionen und Terminkontrakte liefen aus. Laut Citigroup war es der größte Verfall aller Zeiten (rund 7,6 Billionen Dollar). Der Handel blieb trotzdem ruhig und freundlich.",
+    "Bester DAX-Wert war Infineon (+4,3 %), dahinter Adidas (+3,1 %), weil die schwachen Nike-Zahlen Adidas helfen könnten. Größter Verlierer war MTU Aero Engines (−8,8 %): MTU hat Interesse am britischen Konzern Melrose bestätigt, Anleger fürchten einen teuren Bieterkampf.",
+    "An der Wall Street steigen die Kurse den dritten Tag in Folge (Stand ca. 18:10 Uhr): S&P 500 rund +1,5 %, Dow Jones rund +1,6 %, Nasdaq rund +1,5 %. Fast alle Aktien im S&P 500 sind im Plus.",
+    "Chipwerte sind dagegen schwach: Micron fällt um rund 8 %, weil der Ausblick trotz Rekordzahlen enttäuscht hat. Nvidia gibt nach dem Sprung von fast 12 % am Donnerstag leicht nach. Nike verliert rund 4 % nach schwachen Zahlen.",
+    "Die Bank of Japan hat in der Nacht den Leitzins auf 1,5 % erhöht – so hoch wie seit 1995 nicht mehr. Der Euro fällt auf rund 1,0675 Dollar, Gold verliert rund 1,6 %.",
+    "Bitcoin fällt wieder unter 45.000 Dollar. Aus den Bitcoin-ETFs fließt seit sechs Handelstagen Geld ab (zusammen über 1,15 Mrd. Dollar). Die Strategy-Aktie fiel vorbörslich um rund 6 %.",
+    "Heute Abend werden Index-Änderungen wirksam (z. B. Nasdaq-100, S&P 500, MDAX), sie gelten ab Montag. Die Weihnachtswoche hat in Deutschland nur drei Handelstage."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.464,88",
+          "veraenderung": 1.15,
+          "hinweis": "+289 Punkte; Wochenplus 0,6 %"
+        },
+        {
+          "name": "MDAX",
+          "wert": "30.217,33",
+          "veraenderung": 0.95
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "ca. +1,2 %",
+          "veraenderung": 1.2,
+          "hinweis": "Punktstand in den Quellen nicht genannt"
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (aktuell, Stand ca. 18:10 Uhr)",
+      "werte": [
+        {
+          "name": "S&P 500",
+          "wert": "7.307,71",
+          "veraenderung": 1.5,
+          "hinweis": "Tageshoch 7.314; dritter Gewinntag"
+        },
+        {
+          "name": "Dow Jones",
+          "wert": "ca. 49.760",
+          "veraenderung": 1.6,
+          "hinweis": "Punktstand aus Prozent und Vortagesschluss berechnet"
+        },
+        {
+          "name": "Nasdaq",
+          "wert": "ca. 24.790",
+          "veraenderung": 1.5,
+          "hinweis": "Punktstand aus Prozent und Vortagesschluss berechnet"
+        },
+        {
+          "name": "Micron",
+          "wert": "−8 %",
+          "veraenderung": -8.0,
+          "hinweis": "enttäuschender Ausblick"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "135,98 $",
+          "veraenderung": -1.3,
+          "hinweis": "Stand ca. 16:15 Uhr; Vortag +11,8 %"
+        },
+        {
+          "name": "Nike",
+          "wert": "−4,2 %",
+          "veraenderung": -4.2,
+          "hinweis": "Umsatz −11 %, Schätzungen verfehlt"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "ca. 90 $",
+          "veraenderung": 0.4,
+          "hinweis": "Stand ca. 17:00 Uhr; Veränderung geschätzt, Tanker-Angriffe stützen"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "82,03 $",
+          "veraenderung": 0.6,
+          "hinweis": "Stand ca. 17:00 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.634,81 $",
+          "veraenderung": -1.6,
+          "hinweis": "Stand ca. 17:00 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "42,79 $",
+          "veraenderung": -1.41,
+          "hinweis": "Stand ca. 07:00 Uhr"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0675",
+          "veraenderung": -0.5,
+          "hinweis": "Stand ca. 17:00 Uhr"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 45.115 $",
+          "veraenderung": -1.8,
+          "hinweis": "Stand ca. 17:00 Uhr"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.482 $",
+          "veraenderung": -0.5,
+          "hinweis": "Stand ca. 17:00 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 Jahre",
+          "wert": "4,98 %",
+          "veraenderung": -0.2,
+          "umgekehrt": true,
+          "hinweis": "−1 Basispunkt, Stand ca. 18:10 Uhr"
+        },
+        {
+          "name": "VIX (Angstbarometer)",
+          "wert": "18,03",
+          "veraenderung": -12.0,
+          "umgekehrt": true,
+          "hinweis": "tiefster Stand seit 11. November"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX hat an die Erholung vom Donnerstag angeknüpft und 1,15 % auf 25.464,88 Punkte gewonnen. Er liegt jetzt wieder über der 200-Tage-Linie und der 21-Tage-Linie – Chartbeobachter werten das als gutes Zeichen. Der große Verfallstag hat den Handel nicht gebremst.",
+        "Infineon (+4,3 %) profitierte vom guten Umfeld für Chipwerte, Adidas (+3,1 %) von den schwachen Nike-Zahlen. Fresenius Medical Care, Brenntag und die Telekom stiegen jeweils um mehr als 2 %.",
+        "MTU Aero Engines fiel um 8,8 % auf den tiefsten Stand seit Mitte Juni. MTU hat ein vorläufiges Interesse am britischen Luftfahrt- und Rüstungskonzern Melrose bestätigt. Dort liegt schon ein Angebot von Bain Capital und Advent vor – Anleger fürchten, dass MTU viel bezahlen muss. Auch Hochtief (−1,8 %) und Rheinmetall (−1,4 %) gaben nach.",
+        "Im MDAX stiegen TKMS (+7,5 %) nach einer Kaufempfehlung und Aixtron (+4,7 %)."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street steigt den dritten Tag in Folge. Gegen 18:10 Uhr deutscher Zeit lag der S&P 500 bei 7.307,71 Punkten (+1,5 %), Dow Jones und Nasdaq je rund 1,5–1,6 % im Plus. Alle elf Branchen stiegen, vorne waren Konsum- und Energiewerte. Der S&P 500 ist auf dem Weg zum besten Drei-Tage-Lauf seit April 2025.",
+        "Micron hatte am Donnerstagabend Rekordzahlen vorgelegt (Umsatz 63,6 Mrd. Dollar, erwartet 62,2 Mrd.). Der Ausblick und die Gewinnmargen enttäuschten aber viele Anleger, die Aktie fällt um rund 8 %. Nvidia, Broadcom und AMD geben nach dem großen Sprung vom Donnerstag etwas ab.",
+        "Die US-Verbraucherstimmung (Uni Michigan) stieg laut Bloomberg auf den höchsten Stand seit zehn Monaten. Die 10-jährige US-Rendite liegt kaum verändert bei 4,98 %, der VIX fällt deutlich auf rund 18."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl bleibt teuer: Brent liegt bei rund 90 Dollar, WTI bei rund 82 Dollar. Grund sind weitere Angriffe auf Tanker im Nahen Osten (am Donnerstag mindestens acht). Gold (−1,6 %) und Silber geben nach, weil weitere Zinserhöhungen der US-Notenbank erwartet werden.",
+        "Der Euro fällt um 0,5 % auf rund 1,0675 Dollar. Bitcoin liegt bei rund 45.100 Dollar (−1,8 %) und ist damit mehr als 65 % unter seinem Rekordhoch vom Oktober 2025. Ethereum liegt bei rund 1.480 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Rekord-Verfallstag und Index-Änderungen",
+      "text": [
+        "Heute liefen Optionen und Terminkontrakte im Wert von rund 7,6 Billionen Dollar aus – laut Citigroup der größte Verfall aller Zeiten. Zum Handelsschluss werden außerdem Index-Änderungen umgesetzt, die ab Montag gelten: Im MDAX ersetzt Befesa die SUSS MicroTec (wechselt in den SDAX), auch Nasdaq-100 und S&P 500 bekommen neue Mitglieder.",
+        "Fonds, die Indizes nachbilden, müssen dafür zum Schluss viele Aktien kaufen oder verkaufen – das kann kurz vor 22 Uhr zu starken Kursbewegungen führen."
+      ],
+      "quellen": [
+        {
+          "name": "TheStreet – Stock Market Today 18.12.",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+        },
+        {
+          "name": "aktiencheck – Börsentermine 18.12.",
+          "url": "https://aktiencheck.de/artikel/boersentermine-heute-2026-12-18"
+        }
+      ]
+    },
+    {
+      "titel": "Bank of Japan erhöht Zins auf 1,5 %",
+      "text": [
+        "Die japanische Notenbank hat den Leitzins um 0,25 Prozentpunkte auf 1,5 % angehoben – der höchste Stand seit 1995 und die dritte Erhöhung in diesem Jahr. Die Entscheidung fiel mit 7 zu 2 Stimmen.",
+        "Der Yen reagierte kaum. Wichtig ist das, weil höhere Zinsen in Japan Geld aus anderen Märkten abziehen können."
+      ],
+      "quellen": [
+        {
+          "name": "Centrino Capital – Marktnachrichten 18.12.",
+          "url": "https://centrinocapital.com/insights/market-news-2026-12-18"
+        },
+        {
+          "name": "aktiencheck – Börsentermine 18.12.",
+          "url": "https://aktiencheck.de/artikel/boersentermine-heute-2026-12-18"
+        }
+      ]
+    },
+    {
+      "titel": "Micron: Rekordzahlen, aber Ausblick enttäuscht",
+      "text": [
+        "Der Speicherchip-Hersteller meldete einen Umsatz von 63,6 Mrd. Dollar (+366 %) und einen Gewinn je Aktie von 39,93 Dollar – beides über den Erwartungen. Für das nächste Quartal erwartet Micron 66,5 bis 69,5 Mrd. Dollar, manche Anleger hatten mehr erhofft. Dazu kommt ein flacher Ausblick für die Gewinnmargen.",
+        "Die Aktie fällt um rund 8 %, nachdem sie sich 2026 mehr als verdreifacht hatte."
+      ],
+      "quellen": [
+        {
+          "name": "TechFlow – US-Börse Donnerstag 17.12.",
+          "url": "https://www.techflowpost.com/en-US/article/36258/us-stocks-dec-18-nasdaq-soars-4-14-dow-jumps-1057-nvidia-surges-12"
+        },
+        {
+          "name": "TheStreet – Stock Market Today 18.12.",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+        },
+        {
+          "name": "swissinfo / Bloomberg – Markets Wrap",
+          "url": "https://www.swissinfo.ch/eng/us-stocks-extend-gains-as-traders-look-past-micron:-markets-wrap/92564074"
+        }
+      ]
+    },
+    {
+      "titel": "MTU stürzt ab – Interesse an Melrose",
+      "text": [
+        "MTU Aero Engines hat bestätigt, dass es Interesse am britischen Konzern Melrose Industries hat. Melrose hat bereits ein bedingtes Angebot von Bain Capital und Advent erhalten – es droht ein Bieterkampf.",
+        "Die MTU-Aktie verlor 8,8 % und war damit klar Schlusslicht im DAX."
+      ],
+      "quellen": [
+        {
+          "name": "ARIVA.DE / dpa-AFX – DAX-Schluss",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820"
+        },
+        {
+          "name": "ad-hoc-news – DAX schließt 1,15 % höher",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-freitag-1-15-prozent-hoeher-nach-verfallstag/70687283"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin unter Druck – ETF-Abflüsse und Strategy schwach",
+      "text": [
+        "Bitcoin fiel wieder unter 45.000 Dollar, nachdem es am Donnerstag kurz 46.444 Dollar erreicht hatte. Aus den Bitcoin-ETFs fließt seit sechs Handelstagen Geld ab, zusammen mehr als 1,15 Mrd. Dollar seit dem 10. Dezember. 2026 summieren sich die Abflüsse auf rund 6,9 Mrd. Dollar.",
+        "Die Strategy-Aktie (früher MicroStrategy) fiel vorbörslich um 6,2 % auf 55,16 Dollar und liegt nahe ihrem 52-Wochen-Tief. Strategy hält rund 853.500 Bitcoin zu einem Durchschnittspreis von rund 75.400 Dollar – also deutlich über dem aktuellen Kurs."
+      ],
+      "quellen": [
+        {
+          "name": "Tradingpedia – Strategy-Aktie fällt",
+          "url": "https://www.tradingpedia.com/2026/12/18/strategy-inc-shares-slide-as-bitcoin-reverses-gain/"
+        },
+        {
+          "name": "FXStreet – Bitcoin 65 % unter Rekord",
+          "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-lost-over-65-from-its-record-high-what-went-wrong-and-what-comes-next-202612181322"
+        },
+        {
+          "name": "CryptoTicker – Kryptomarkt 18.12.",
+          "url": "https://cryptoticker.io/en/crypto-market-december-18-2026/"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "US-Börsenschluss mit Abrechnung des Verfallstags und Index-Umstellungen",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Zum Schluss setzen Indexfonds die Änderungen bei S&P 500, Nasdaq-100 und den S&P-Stil-Indizes um. Das kann in den letzten Minuten große Umsätze und Kurssprünge bringen."
+    },
+    {
+      "tag": "",
+      "zeit": "Abend",
+      "titel": "Keine wichtigen Quartalszahlen nach US-Börsenschluss",
+      "art": "Quartalszahlen",
+      "warum": "Vor dem Wochenende stehen laut den Terminkalendern keine großen Firmenzahlen mehr an."
+    },
+    {
+      "tag": "Sa./So.",
+      "zeit": "",
+      "titel": "Wochenende – Kryptomarkt handelt weiter",
+      "art": "Krypto",
+      "warum": "Bitcoin und Ethereum werden auch am Wochenende gehandelt. Bei dünnem Handel kann es größere Schwankungen geben."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mo.",
+      "zeit": "09:00",
+      "titel": "Index-Änderungen werden wirksam (z. B. Befesa neu im MDAX)",
+      "art": "Indizes",
+      "warum": "Ab Handelsbeginn gelten die neuen Zusammensetzungen von MDAX, SDAX, Nasdaq-100 und S&P 500."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "12:00",
+      "titel": "Bundesbank – Monatsbericht",
+      "art": "Konjunktur",
+      "warum": "Gibt einen Überblick, wie es der deutschen Wirtschaft geht."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "12:30",
+      "titel": "EZB-Chefvolkswirt Philip Lane – Rede",
+      "art": "Notenbank",
+      "warum": "Nach der Zinserhöhung vom Donnerstag achten Anleger auf Hinweise zu weiteren Schritten."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "14:30",
+      "titel": "USA – Chicago-Fed-Aktivitätsindex (November)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie stark die US-Wirtschaft insgesamt läuft."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "16:00",
+      "titel": "Eurozone – Verbrauchervertrauen Dezember",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zuletzt −16,9 Punkte. Zeigt die Kauflaune vor Weihnachten."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "",
+      "titel": "Kurze Börsenwoche: Xetra nur Mo.–Mi. offen",
+      "art": "Börse",
+      "warum": "Am 24. und 25.12. ist in Frankfurt kein Handel. Die Wall Street schließt am 24.12. schon um 19 Uhr deutscher Zeit, am 25.12. ist sie zu."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "ARIVA.DE / dpa-AFX – DAX-Schluss",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820"
+    },
+    {
+      "name": "ad-hoc-news – DAX schließt 1,15 % höher",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-freitag-1-15-prozent-hoeher-nach-verfallstag/70687283"
+    },
+    {
+      "name": "TheStreet – Stock Market Today 18.12.",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+    },
+    {
+      "name": "swissinfo / Bloomberg – Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/us-stocks-extend-gains-as-traders-look-past-micron:-markets-wrap/92564074"
+    },
+    {
+      "name": "Yahoo Finance – Live-Blog 18.12.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+    },
+    {
+      "name": "TechFlow – US-Börse Donnerstag 17.12.",
+      "url": "https://www.techflowpost.com/en-US/article/36258/us-stocks-dec-18-nasdaq-soars-4-14-dow-jumps-1057-nvidia-surges-12"
+    },
+    {
+      "name": "Admirals – Ölpreis 18.12.",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-brent-90-tanker-attacks"
+    },
+    {
+      "name": "Centrino Capital – Marktnachrichten 18.12.",
+      "url": "https://centrinocapital.com/insights/market-news-2026-12-18"
+    },
+    {
+      "name": "CryptoTicker – Kryptomarkt 18.12.",
+      "url": "https://cryptoticker.io/en/crypto-market-december-18-2026/"
+    },
+    {
+      "name": "Tradingpedia – Strategy-Aktie fällt",
+      "url": "https://www.tradingpedia.com/2026/12/18/strategy-inc-shares-slide-as-bitcoin-reverses-gain/"
+    },
+    {
+      "name": "FXStreet – Bitcoin 65 % unter Rekord",
+      "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-lost-over-65-from-its-record-high-what-went-wrong-and-what-comes-next-202612181322"
+    },
+    {
+      "name": "aktiencheck – Börsentermine 18.12.",
+      "url": "https://aktiencheck.de/artikel/boersentermine-heute-2026-12-18"
+    },
+    {
+      "name": "ad-hoc-news – Tagesvorschau 21.12.",
+      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/tagesvorschau-termine-am-21-dezember-2026/70686975"
+    },
+    {
+      "name": "finanznachrichten – Wochenvorschau 52. KW",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70366544-wochenvorschau-21-bis-27-dezember-52-kw-015.htm"
+    },
+    {
+      "name": "aktiencheck – Handelszeiten Weihnachtswoche",
+      "url": "https://aktiencheck.de/artikel/boerse-weihnachtswoche-2026-handelszeiten-xetra-tradegate-ls-wall-street"
+    },
+    {
+      "name": "Investing.com – Börse-Ausblick bis 23. Dezember",
+      "url": "https://de.investing.com/news/stock-market-news/borseausblick-bis-23-dezember-nur-3-handelstage--mittwoch-entscheidet-3817278"
+    }
+  ]
+}
