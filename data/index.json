@@ -1,6 +1,11 @@
 {
   "ausgaben": [
     {
+      "datum": "2026-12-20",
+      "datei": "2026-12-20.json",
+      "schlagzeile": "Wochenrückblick: Nasdaq +5,5 %, S&P 500 +3,3 %, DAX +0,6 %. Bitcoin am Sonntag bei rund 46.400 Dollar. Ab Montag ist Anthropic im Nasdaq-100 – am Mittwoch kommen die wichtigen US-Inflationsdaten (PCE)"
+    },
+    {
       "datum": "2026-12-19",
       "datei": "2026-12-19.json",
       "schlagzeile": "Starkes Wochenende für die Börsen: Nasdaq +5,5 % und S&P 500 +3,3 % in der Woche, DAX knapp im Plus. Bitcoin erholt sich auf rund 46.900 Dollar. Ab Montag ist Anthropic im Nasdaq-100 – kurze Weihnachtswoche mit US-Inflationsdaten am Mittwoch"

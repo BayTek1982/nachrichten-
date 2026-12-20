@@ -1,0 +1,425 @@
+{
+  "datum": "2026-12-20",
+  "typ": "wochenende",
+  "erstellt": "2026-12-20T09:20:00+01:00",
+  "schlagzeile": "Wochenrückblick: Nasdaq +5,5 %, S&P 500 +3,3 %, DAX +0,6 %. Bitcoin am Sonntag bei rund 46.400 Dollar. Ab Montag ist Anthropic im Nasdaq-100 – am Mittwoch kommen die wichtigen US-Inflationsdaten (PCE)",
+  "kurz": [
+    "Die Börsen sind am Wochenende geschlossen. Die vergangene Woche war für die Wall Street stark: Nasdaq +5,5 %, S&P 500 +3,3 %, Dow Jones +1,2 %.",
+    "Am Dienstag fielen die Kurse noch deutlich. Ab Mittwoch kam eine kräftige Erholung, vor allem bei Chipwerten wie Nvidia.",
+    "Der DAX schloss am Freitag bei 25.464,88 Punkten und schaffte ein kleines Wochenplus von 0,6 %. Gewinner war Infineon (+10 %), Verlierer MTU Aero Engines (−16 %).",
+    "Bitcoin steht am Sonntagmorgen bei rund 46.400 Dollar (−1,4 % in 24 Stunden), Ethereum bei rund 1.540 Dollar. Im Dezember hat Bitcoin über 20 % verloren.",
+    "Ab Montag gelten neue Index-Zusammensetzungen: Anthropic ist neu im Nasdaq-100, Befesa neu im MDAX.",
+    "Die Weihnachtswoche ist kurz: In Frankfurt wird nur Montag bis Mittwoch gehandelt, die Wall Street schließt am Donnerstag früher und am Freitag ganz.",
+    "Wichtigster Termin ist am Mittwoch um 14:30 Uhr die US-Inflation (PCE). Sie entscheidet mit, ob die US-Notenbank im Januar die Zinsen wieder erhöht."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Schluss Freitag (18.12.) mit Wochenbilanz",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "49.574,63",
+          "veraenderung": 1.23,
+          "hinweis": "Woche: +1,2 %"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.301,33",
+          "veraenderung": 1.46,
+          "hinweis": "Woche: +3,3 %; dritter Gewinntag in Folge"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.888,18",
+          "veraenderung": 1.92,
+          "hinweis": "Woche: +5,5 %; noch über 11 % unter dem Rekord"
+        },
+        {
+          "name": "DAX",
+          "wert": "25.464,88",
+          "veraenderung": 1.15,
+          "hinweis": "Woche: +0,6 %; seit Jahresbeginn ca. +4 %"
+        },
+        {
+          "name": "MDAX",
+          "wert": "30.217,33",
+          "veraenderung": 0.95
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Devisen (Freitag)",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "89,93 $",
+          "veraenderung": 0.3,
+          "hinweis": "Woche: über +6 %"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "81,35 $",
+          "veraenderung": -0.2,
+          "hinweis": "Woche: über +5 %"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.655,25 $",
+          "veraenderung": -1.78,
+          "hinweis": "Veränderung = Woche (Tageswert nicht verfügbar)"
+        },
+        {
+          "name": "Silber",
+          "wert": "42,89 $",
+          "veraenderung": -1.65,
+          "hinweis": "Veränderung = Woche"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "ca. 1,07",
+          "veraenderung": -0.5,
+          "hinweis": "Stand Freitag; nach der Zinserhöhung in Japan schwächer"
+        }
+      ]
+    },
+    {
+      "gruppe": "Krypto (Sonntagmorgen)",
+      "werte": [
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 46.400 $",
+          "veraenderung": -1.39,
+          "hinweis": "24 Std.; im Dezember über −20 %"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.543 $",
+          "veraenderung": -1.37,
+          "hinweis": "24 Std.; knapp über 1.500 $"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX (USA)",
+      "werte": [
+        {
+          "name": "US-Rendite 10 Jahre",
+          "wert": "4,98 %",
+          "veraenderung": 0.2,
+          "umgekehrt": true,
+          "hinweis": "+1 Basispunkt; vor einer Woche 4,88 %"
+        },
+        {
+          "name": "VIX (Angstbarometer)",
+          "wert": "17,39",
+          "veraenderung": -14.7,
+          "umgekehrt": true,
+          "hinweis": "Dienstag noch 25,40"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Wochenrückblick USA",
+      "text": [
+        "Die Woche begann schwach: Am Dienstag fiel der S&P 500 bis auf 6.893 Punkte. Ab Mittwoch drehte die Stimmung, am Donnerstag stieg der S&P 500 um 3,2 %. Am Freitag folgte der dritte Gewinntag in Folge.",
+        "Treiber waren Chipwerte und Anthropic: Die Aktie stieg am Freitag um rund 13 %, der Börsenwert liegt über 2 Billionen Dollar. Micron fiel dagegen um 6,2 % wegen eines enttäuschenden Ausblicks. Der Angstindex VIX sank auf 17,4.",
+        "Trotz der Erholung liegt der S&P 500 noch rund 8 % unter seinem Rekord vom Oktober."
+      ]
+    },
+    {
+      "titel": "Wochenrückblick Deutschland",
+      "text": [
+        "Der DAX schwankte zwischen 24.778 und 25.483 Punkten und endete mit +0,6 %. Die EZB hat den Einlagenzins am Donnerstag auf 2,75 % erhöht – die neuen Zinsen gelten ab Mittwoch.",
+        "Infineon war mit +10 % bester DAX-Wert, MTU Aero Engines (−16 %) und Heidelberg Materials (−13 %) waren die größten Verlierer."
+      ]
+    },
+    {
+      "titel": "Krypto, Rohstoffe und Devisen",
+      "text": [
+        "Bitcoin fiel in der Woche zeitweise auf rund 40.800 Dollar und erholte sich dann bis knapp 47.000 Dollar. Am Sonntag liegt er bei rund 46.400 Dollar, weit unter dem Rekord von rund 126.000 Dollar (Oktober 2025).",
+        "Öl Brent kostete am Freitag rund 90 Dollar (Woche über +6 %). Gold fiel in der Woche auf 3.655 Dollar (−1,8 %), im ganzen Jahr 2026 liegt Gold rund 14 % im Minus. Der Euro lag bei rund 1,07 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Ab Montag: Anthropic im Nasdaq-100",
+      "text": [
+        "Ab Montag, 21. Dezember, gelten neue Index-Zusammensetzungen. Neu im Nasdaq-100: Anthropic, General Motors, Hilton, Kimberly-Clark und Medline. Raus sind unter anderem CoreWeave und DexCom.",
+        "Im S&P 500 kommen Cheniere Energy und Roivant Sciences hinzu, im MDAX ersetzt Befesa die Firma Suss MicroTec. Die Indexfonds haben schon am Freitag umgeschichtet. Bei Anthropic sind nach dem starken Anstieg größere Schwankungen möglich."
+      ],
+      "quellen": [
+        {
+          "name": "Nasdaq-Mitteilung (Quiver): Nasdaq-100-Neuordnung",
+          "url": "https://www.quiverquant.com/news/Nasdaq+Announces+2026+Nasdaq-100+Index+Reconstitution;+Anthropic,+General+Motors,+Hilton,+Kimberly-Clark+and+Medline+to+Join+Index"
+        },
+        {
+          "name": "aktiencheck: Hexensabbat & Indexwechsel",
+          "url": "https://aktiencheck.de/artikel/hexensabbat-18-dezember-2026-was-bedeutet-der-verfallstag-fuer-die-kurse"
+        }
+      ]
+    },
+    {
+      "titel": "Mittwoch: US-Inflation entscheidet über Zinsen im Januar",
+      "text": [
+        "Am Mittwoch um 14:30 Uhr kommt die PCE-Inflation für November. Erwartet wird eine Kern-Inflation von 3,3 % zum Vorjahr.",
+        "An den Märkten wird zu rund 80 % mit einer weiteren US-Zinserhöhung am 27. Januar gerechnet. Fällt die Inflation höher aus, könnte das die Kurse belasten – im dünnen Feiertagshandel sind starke Ausschläge möglich."
+      ],
+      "quellen": [
+        {
+          "name": "Newsquawk: Week in Focus 21.–24.12.",
+          "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+        },
+        {
+          "name": "Finimize: Santa-Rally hängt an PCE",
+          "url": "https://finimize.com/content/santa-rally-hopes-hang-on-next-weeks-pce-read"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin-ETFs: Abflüsse über eine Milliarde Dollar",
+      "text": [
+        "Aus den US-Bitcoin-ETFs floss bis Mittwoch sechs Handelstage in Folge Geld ab, zusammen rund 1,15 Mrd. Dollar. Für Donnerstag sind die Angaben unterschiedlich, eine Quelle meldet einen kleinen Zufluss von 12,6 Mio. Dollar.",
+        "In Ethereum-ETFs floss dagegen Geld hinein (rund 49 Mio. Dollar). Wichtig ab Montag: ob die Abflüsse aufhören."
+      ],
+      "quellen": [
+        {
+          "name": "CryptoSlate: Bitcoin-ETFs verlieren 1,15 Mrd. $",
+          "url": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/"
+        },
+        {
+          "name": "Sunday Guardian: Bitcoin-Kurs 20.12.",
+          "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-20-2026-btc-trades-at-46379-4285-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-338693/"
+        }
+      ]
+    },
+    {
+      "titel": "Strategy, Metaplanet, Coinbase: Krypto-Firmen unter Druck",
+      "text": [
+        "Strategy (früher MicroStrategy) hält rund 853.500 Bitcoin und kauft zuletzt nur kleine Mengen (500 Bitcoin pro Woche). Gleichzeitig kauft die Firma eigene Vorzugsaktien zurück. Montags meldet Strategy oft neue Käufe.",
+        "Metaplanet aus Japan hat das Ziel von 100.000 Bitcoin bis Jahresende aufgegeben und prüft, rund 15 % seiner Bitcoin zu verkaufen. Die Coinbase-Aktie fiel in der Woche auf ein 52-Wochen-Tief."
+      ],
+      "quellen": [
+        {
+          "name": "Cointelegraph: Bitcoin-Firmen ändern Strategie",
+          "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn"
+        },
+        {
+          "name": "Bloomberg (bgov): Metaplanet prüft Verkäufe",
+          "url": "https://news.bgov.com/crypto/second-biggest-bitcoin-hoarder-metaplanet-weighs-crypto-sales"
+        },
+        {
+          "name": "KuCoin News: Strategy kauft 500 BTC",
+          "url": "https://www.kucoin.com/news/flash/bitcoin-etf-ends-6-week-net-outflow-strategy-buys-500-btc-spends-over-300m-to-repurchase-strc"
+        },
+        {
+          "name": "Kalkine: Coinbase auf 52-Wochen-Tief",
+          "url": "https://kalkine.com.au/news/financial/why-has-coinbase-nasdaqcoin-sunk-to-usd-8657-sliding-413-to-a-fresh-52-week-low"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "Mo.",
+      "zeit": "09:00",
+      "titel": "Neue Index-Zusammensetzungen gelten (Nasdaq-100, S&P 500, MDAX)",
+      "art": "Indizes",
+      "wichtig": true,
+      "warum": "Anthropic ist ab heute im Nasdaq-100, Befesa im MDAX. Kann bei diesen Aktien zu Bewegung führen."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "nachts",
+      "titel": "China – Leitzinsen (LPR)",
+      "art": "Notenbank",
+      "warum": "Erwartet wird keine Änderung (1 Jahr 3,00 %, 5 Jahre 3,50 %)."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "12:00",
+      "titel": "Bundesbank – Monatsbericht Dezember",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie die Bundesbank die deutsche Wirtschaft einschätzt."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "16:00",
+      "titel": "Eurozone – Verbrauchervertrauen Dezember",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt die Kauflaune der Verbraucher vor Weihnachten."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "",
+      "titel": "Strategy – mögliche Meldung neuer Bitcoin-Käufe",
+      "art": "Krypto",
+      "warum": "Strategy meldet Käufe oft montags. Wichtig für Bitcoin und Krypto-Aktien."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "08:00",
+      "titel": "Großbritannien – Wachstum Q3 (endgültig)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie stark die britische Wirtschaft gewachsen ist."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "vorbörslich",
+      "titel": "Paychex Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Der Lohnabrechner zeigt, wie es kleinen US-Firmen und dem Arbeitsmarkt geht."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "",
+      "titel": "Hornbach Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Zeigt, wie viel die Deutschen für Haus und Garten ausgeben."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "16:00",
+      "titel": "USA – Verbrauchervertrauen (Conference Board)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt, ob die US-Verbraucher vor Weihnachten Geld ausgeben wollen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:30",
+      "titel": "USA – PCE-Inflation, Einkommen und Ausgaben (November)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Die Lieblings-Inflationszahl der US-Notenbank. Erwartet: Kern-Inflation 3,3 %. Entscheidet mit über eine Zinserhöhung im Januar."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:30",
+      "titel": "USA – Wachstum Q3 (3. Schätzung) und Aufträge langlebiger Güter",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt, wie stark die US-Wirtschaft wächst und ob Firmen investieren."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "16:00",
+      "titel": "USA – Verkäufe neuer Häuser (November)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie hohe Zinsen den Häusermarkt treffen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "17:30",
+      "titel": "Letzter Handelstag in Frankfurt vor Weihnachten",
+      "art": "Börse",
+      "warum": "Am 24. und 25. Dezember ist die deutsche Börse geschlossen, weiter geht es am 28. Dezember. Neue EZB-Zinsen gelten ab heute."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "",
+      "titel": "Japan – Inflation Tokio (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für die japanische Notenbank, die gerade die Zinsen erhöht hat."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "19:00",
+      "titel": "Wall Street schließt früher (Heiligabend)",
+      "art": "Börse",
+      "warum": "US-Börsen handeln nur bis 19 Uhr deutscher Zeit. Am Freitag (25.12.) sind die Börsen geschlossen."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Sunday Guardian: Bitcoin-Kurs 20.12.",
+      "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-20-2026-btc-trades-at-46379-4285-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-338693/"
+    },
+    {
+      "name": "CryptoSlate: Bitcoin-ETFs verlieren 1,15 Mrd. $",
+      "url": "https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/"
+    },
+    {
+      "name": "Cointelegraph: Bitcoin-Firmen ändern Strategie",
+      "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn"
+    },
+    {
+      "name": "Bloomberg (bgov): Metaplanet prüft Verkäufe",
+      "url": "https://news.bgov.com/crypto/second-biggest-bitcoin-hoarder-metaplanet-weighs-crypto-sales"
+    },
+    {
+      "name": "ms-aktuell: DAX-Wochenausblick 18.12.",
+      "url": "https://ms-aktuell.de/welt/dax-wochenausblick-18-12-2026/"
+    },
+    {
+      "name": "Finimize: Santa-Rally hängt an PCE",
+      "url": "https://finimize.com/content/santa-rally-hopes-hang-on-next-weeks-pce-read"
+    },
+    {
+      "name": "Reuters (Kitco): Festive cheer? Or time for a lie-down?",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/festive-cheer-or-time-lie-down"
+    },
+    {
+      "name": "The Company Chronicle: Börsenschluss 18.12.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    },
+    {
+      "name": "Vista Global: Wall-Street-Wochenrückblick 18.12.",
+      "url": "https://vistapglobal.com/wall-street-weekly-market-summary-december-18-2026-stocks-rally-into-record-options-expiry-as-anthropic-tops-2-trillion-and-the-fed-rethinks-its-dot-plot-amzn-ant-crwd-eprx-googl-nvda-p/"
+    },
+    {
+      "name": "dpa-AFX (ariva): Aktien Frankfurt Schluss 18.12.",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-knuepft-an-12246820"
+    },
+    {
+      "name": "aktiencheck: DAX-Analyse der Woche",
+      "url": "https://aktiencheck.de/artikel/dax-analyse-der-woche"
+    },
+    {
+      "name": "PMI: Edelmetalle Wochenrückblick 18.12.",
+      "url": "https://blog.pmi.ky/2026/12/18/the-precious-metals-week-in-review-december-18th-2026/"
+    },
+    {
+      "name": "Centrino Capital: Märkte 18.12.",
+      "url": "https://centrinocapital.com/insights/market-news-2026-12-18"
+    },
+    {
+      "name": "The Crypto Basic: Krypto-Kurse 19.12.",
+      "url": "https://thecryptobasic.com/2026/12/19/crypto-price-analysis-btc-eth-pepe-sol-and-sui-dec-19-ethereum-closes-above-1500-as-bitcoin-rebounds-to-46881/"
+    },
+    {
+      "name": "CoinGabbar: Krypto-Kurse und ETF-Flüsse",
+      "url": "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-rebound-etf-flows-and-risks"
+    },
+    {
+      "name": "KuCoin News: Strategy kauft 500 BTC",
+      "url": "https://www.kucoin.com/news/flash/bitcoin-etf-ends-6-week-net-outflow-strategy-buys-500-btc-spends-over-300m-to-repurchase-strc"
+    },
+    {
+      "name": "Kalkine: Coinbase auf 52-Wochen-Tief",
+      "url": "https://kalkine.com.au/news/financial/why-has-coinbase-nasdaqcoin-sunk-to-usd-8657-sliding-413-to-a-fresh-52-week-low"
+    },
+    {
+      "name": "Nasdaq-Mitteilung (Quiver): Nasdaq-100-Neuordnung",
+      "url": "https://www.quiverquant.com/news/Nasdaq+Announces+2026+Nasdaq-100+Index+Reconstitution;+Anthropic,+General+Motors,+Hilton,+Kimberly-Clark+and+Medline+to+Join+Index"
+    },
+    {
+      "name": "aktiencheck: Hexensabbat & Indexwechsel",
+      "url": "https://aktiencheck.de/artikel/hexensabbat-18-dezember-2026-was-bedeutet-der-verfallstag-fuer-die-kurse"
+    },
+    {
+      "name": "StockTitan: Termine Woche ab 21.12.",
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+    },
+    {
+      "name": "Newsquawk: Week in Focus 21.–24.12.",
+      "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    },
+    {
+      "name": "JorgAI: Börsenwoche ab 21.12.",
+      "url": "https://jorgai.com/blog/stock-market-week-december-21-2026"
+    }
+  ]
+}
