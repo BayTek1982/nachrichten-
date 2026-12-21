@@ -1,6 +1,11 @@
 {
   "ausgaben": [
     {
+      "datum": "2026-12-21",
+      "datei": "2026-12-21.json",
+      "schlagzeile": "Ruhiger Start in die Weihnachtswoche: DAX vorbörslich +0,2 % bei 25.514, Asien im Plus. Öl steigt nach Angriffen auf Tanker auf über 90 Dollar. Bitcoin fällt unter 46.000 Dollar. Anthropic ab heute im Nasdaq-100"
+    },
+    {
       "datum": "2026-12-20",
       "datei": "2026-12-20.json",
       "schlagzeile": "Wochenrückblick: Nasdaq +5,5 %, S&P 500 +3,3 %, DAX +0,6 %. Bitcoin am Sonntag bei rund 46.400 Dollar. Ab Montag ist Anthropic im Nasdaq-100 – am Mittwoch kommen die wichtigen US-Inflationsdaten (PCE)"

@@ -1,0 +1,462 @@
+{
+  "datum": "2026-12-21",
+  "typ": "werktag",
+  "erstellt": "2026-12-21T07:50:58+01:00",
+  "schlagzeile": "Ruhiger Start in die Weihnachtswoche: DAX vorbörslich +0,2 % bei 25.514, Asien im Plus. Öl steigt nach Angriffen auf Tanker auf über 90 Dollar. Bitcoin fällt unter 46.000 Dollar. Anthropic ab heute im Nasdaq-100",
+  "kurz": [
+    "Der DAX dürfte heute leicht höher starten: Vorbörslich steht er rund 0,2 % im Plus bei 25.514 Punkten. Am Freitag schloss er bei 25.464,88 Punkten (+1,15 %).",
+    "Die Wall Street hatte am Freitag den dritten Gewinntag in Folge: S&P 500 +1,46 %, Nasdaq +1,92 %, Dow Jones +1,23 %.",
+    "Asien liegt überwiegend im Plus. Besonders stark sind Technik-Aktien in Südkorea, Taiwan und Japan.",
+    "Öl wird teurer: Brent kostet rund 90,60 Dollar. Grund sind neue Angriffe auf Tanker und auf einen Pier in Saudi-Arabien.",
+    "Bitcoin fällt auf rund 45.800 Dollar (−1,4 %), Ethereum auf rund 1.506 Dollar (−2,3 %). Aus den Bitcoin-ETFs flossen letzte Woche rund 902 Mio. Dollar ab.",
+    "Ab heute gelten die neuen Index-Listen: Anthropic ist im Nasdaq-100, Befesa im MDAX.",
+    "Heute gibt es nur wenige Termine. Wichtig wird der Mittwoch mit der US-Inflation (PCE). In Frankfurt wird nur bis Mittwoch gehandelt."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Freitag)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "49.574,63",
+          "veraenderung": 1.23
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.301,33",
+          "veraenderung": 1.46,
+          "hinweis": "dritter Gewinntag in Folge"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.888,18",
+          "veraenderung": 1.92
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "27.826,76",
+          "veraenderung": 1.53,
+          "hinweis": "Woche: +5,8 %"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "141,22 $",
+          "veraenderung": 2.5
+        },
+        {
+          "name": "Broadcom",
+          "wert": "391,05 $",
+          "veraenderung": 0.51
+        },
+        {
+          "name": "Micron",
+          "wert": "806,37 $",
+          "veraenderung": -6.22,
+          "hinweis": "vorsichtiger Ausblick"
+        },
+        {
+          "name": "Anthropic",
+          "wert": "155,07 $",
+          "veraenderung": 12.8,
+          "hinweis": "ab heute im Nasdaq-100"
+        },
+        {
+          "name": "Nasdaq-100-Future",
+          "wert": "28.256",
+          "veraenderung": 0.49,
+          "hinweis": "heute früh"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Fr.)",
+          "wert": "25.464,88",
+          "veraenderung": 1.15
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "25.514",
+          "veraenderung": 0.2,
+          "hinweis": "Indikation CMC, ca. 2 Std. vor Xetra-Start"
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "61.407,68",
+          "veraenderung": 1.56,
+          "hinweis": "im laufenden Handel"
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.201,26",
+          "veraenderung": 0.9,
+          "hinweis": "im laufenden Handel"
+        },
+        {
+          "name": "Kospi",
+          "wert": "5.240,22",
+          "veraenderung": 1.8,
+          "hinweis": "im laufenden Handel; später laut dpa knapp +3 %"
+        },
+        {
+          "name": "Shanghai Composite",
+          "wert": "3.632,42",
+          "veraenderung": 0.4,
+          "hinweis": "im laufenden Handel"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "90,61 $",
+          "veraenderung": 0.7,
+          "hinweis": "Angriffe auf Tanker"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "81,60 $",
+          "veraenderung": 0.6,
+          "hinweis": "Januar-Kontrakt, läuft heute aus"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.670 $",
+          "veraenderung": 0.5,
+          "hinweis": "je Feinunze, Stand nachts"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 43,25 $",
+          "veraenderung": 1.0,
+          "hinweis": "je Feinunze, Stand nachts; Veränderung gerundet"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0684",
+          "veraenderung": 0.18
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "45.761 $",
+          "veraenderung": -1.39,
+          "hinweis": "Bitstamp, Stand ca. 07:30 Uhr"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.506 $",
+          "veraenderung": -2.3,
+          "hinweis": "24 Std., Stand ca. 04:15 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "Rendite 10-j. US-Anleihe",
+          "wert": "4,98 %",
+          "veraenderung": 0.16,
+          "umgekehrt": true,
+          "hinweis": "nahe 5 %"
+        },
+        {
+          "name": "VIX (Angstbarometer)",
+          "wert": "17,39",
+          "veraenderung": -14.67,
+          "umgekehrt": true,
+          "hinweis": "Schluss Freitag"
+        },
+        {
+          "name": "Leitzins China (1 Jahr)",
+          "wert": "3,00 %",
+          "veraenderung": null,
+          "umgekehrt": true,
+          "hinweis": "unverändert; 5 Jahre: 3,50 %"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Am Freitag stiegen die US-Börsen den dritten Tag in Folge. Der S&P 500 gewann 1,46 % und schloss bei 7.301,33 Punkten. Der Nasdaq legte 1,92 % zu.",
+        "Bei den Chipwerten war das Bild gemischt: Nvidia stieg um 2,5 %, Broadcom um 0,5 %. Micron fiel um 6,2 %, weil der Ausblick trotz Rekordzahlen vorsichtig war. Nike verlor nach schwachen Zahlen 6,65 %.",
+        "Heute früh bewegen sich die US-Futures nur wenig: S&P 500 und Nasdaq-100 leicht im Plus, Dow Jones fast unverändert."
+      ]
+    },
+    {
+      "titel": "Asien über Nacht",
+      "text": [
+        "Die meisten Börsen in Asien steigen. Der Nikkei in Japan liegt rund 1,6 % im Plus, SoftBank gewann fast 9 %. Am stärksten sind Südkorea und Taiwan.",
+        "China lässt seine Leitzinsen den 19. Monat in Folge unverändert: 3,00 % für ein Jahr und 3,50 % für fünf Jahre."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX wird leicht höher erwartet. Rückenwind kommt aus Asien und von US-Technikwerten.",
+        "Ein Marktbeobachter von QC Partners rechnet damit, dass an den letzten sechs Handelstagen des Jahres deutlich weniger gehandelt wird. Bei wenig Handel können Kurse stärker schwanken."
+      ]
+    },
+    {
+      "titel": "Krypto, Rohstoffe und Devisen",
+      "text": [
+        "Bitcoin ist am Morgen unter 46.000 Dollar gefallen, nachdem er in den letzten 24 Stunden noch bei über 47.000 Dollar lag. Auch Ethereum gibt nach.",
+        "Öl steigt weiter. Brent hatte schon letzte Woche rund 6 % gewonnen. Gold und Silber erholen sich leicht von den Verlusten am Freitag. Der Euro steht bei rund 1,07 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Angriffe auf Tanker treiben den Ölpreis",
+      "text": [
+        "Der Iran hat letzte Woche an einem einzigen Tag mindestens acht Öltanker angegriffen, so viele wie noch nie seit Kriegsbeginn im Februar. Die Huthi-Miliz griff außerdem einen Pier nahe dem saudischen Hafen Jazan an, wo auch eine große Raffinerie steht.",
+        "Brent kostet deshalb rund 90,60 Dollar. Teures Öl kann die Inflation erhöhen und damit auch die Sorge vor höheren Zinsen."
+      ],
+      "quellen": [
+        {
+          "name": "Yahoo Finance: Ölpreis steigt nach Tanker-Angriffen",
+          "url": "https://finance.yahoo.com/energy/articles/oil-rises-iran-tanker-attacks-034057702.html"
+        },
+        {
+          "name": "The Nation: Brent steigt 21.12.",
+          "url": "https://www.nationthailand.com/news/world/40074861"
+        }
+      ]
+    },
+    {
+      "titel": "Neue Index-Listen gelten: Anthropic im Nasdaq-100",
+      "text": [
+        "Ab heute gehört Anthropic zum Nasdaq-100. Die Aktie stieg am Freitag um 12,8 % auf 155,07 Dollar und in der ganzen Woche um 27,5 %.",
+        "In Deutschland rückt Befesa in den MDAX auf, Suss Microtec steigt in den SDAX ab. Neu im SDAX sind auch Gerresheimer und Adesso."
+      ],
+      "quellen": [
+        {
+          "name": "Investing.com: Aktien im Fokus 21.–25.12.",
+          "url": "https://de.investing.com/news/stock-market-news/aktien-im-fokus-von-investingcom-die-wichtigsten-werte-der-woche-21-bis-25-dezember-2026-3818738"
+        },
+        {
+          "name": "dpa-AFX (ariva): Termine am 21.12.",
+          "url": "https://www.ariva.de/news/wdh-tagesvorschau-termine-am-21-dezember-2026-12247733"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin-ETFs: 902 Mio. Dollar Abfluss in einer Woche",
+      "text": [
+        "Aus den US-Bitcoin-ETFs flossen vom 14. bis 18. Dezember unter dem Strich rund 902 Mio. Dollar ab. Am Freitag kam erstmals nach sechs Handelstagen wieder etwas Geld herein: 12,6 Mio. Dollar.",
+        "Metaplanet hat seit dem 3. Dezember gut die Hälfte seiner Bitcoin (rund 21.900 Stück) zu Coinbase Prime übertragen. Einen Verkauf hat die Firma nach dem Stand vom 16. Dezember nicht gemeldet. Strategy hält 853.500 Bitcoin und meldet neue Käufe oft montags."
+      ],
+      "quellen": [
+        {
+          "name": "Farside: Bitcoin-ETF-Flüsse",
+          "url": "https://farside.co.uk/btc/"
+        },
+        {
+          "name": "CryptoNews: ETF-Abflüsse enden",
+          "url": "https://cryptonews.net/news/finance/33927034/"
+        },
+        {
+          "name": "BeInCrypto: Metaplanet bewegt 52 % seiner Bitcoin",
+          "url": "https://beincrypto.com/metaplanet-moves-52-percent-bitcoin-coinbase-prime/"
+        }
+      ]
+    },
+    {
+      "titel": "Chip-Branche: Politik bleibt ein Risiko",
+      "text": [
+        "Der US-Senat hat ein Gesetz beschlossen, das den Export von KI-Chips nach China begrenzen soll. Jetzt muss noch das Repräsentantenhaus zustimmen.",
+        "US-Präsident Trump sagte außerdem, Chips aus Taiwan seien „in China hergestellt“. Taiwan widersprach. Das betrifft Firmen wie Nvidia, AMD und Broadcom, die viel in Taiwan fertigen lassen."
+      ],
+      "quellen": [
+        {
+          "name": "Saxo: Asia Market Quick Take 21.12.",
+          "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
+        },
+        {
+          "name": "AP: Asiens Börsen legen zu 21.12.",
+          "url": "https://www.clickondetroit.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "09:00",
+      "titel": "Neue Index-Zusammensetzungen gelten (Nasdaq-100, MDAX, SDAX)",
+      "art": "Indizes",
+      "wichtig": true,
+      "warum": "Bei Anthropic, Befesa, Suss Microtec und Gerresheimer sind größere Bewegungen möglich."
+    },
+    {
+      "tag": "",
+      "zeit": "12:00",
+      "titel": "Bundesbank – Monatsbericht",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie die Bundesbank die deutsche Wirtschaft einschätzt."
+    },
+    {
+      "tag": "",
+      "zeit": "14:30",
+      "titel": "USA – CFNA-Index (November)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Fasst viele Daten zusammen und zeigt, ob die US-Wirtschaft schneller oder langsamer wächst."
+    },
+    {
+      "tag": "",
+      "zeit": "16:00",
+      "titel": "Eurozone – Verbrauchervertrauen Dezember (vorläufig)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt die Kauflaune der Verbraucher vor Weihnachten."
+    },
+    {
+      "tag": "",
+      "zeit": "offen",
+      "titel": "Strategy – mögliche Meldung neuer Bitcoin-Käufe",
+      "art": "Krypto",
+      "warum": "Strategy meldet Käufe oft montags. Eine feste Uhrzeit gibt es nicht."
+    },
+    {
+      "tag": "",
+      "zeit": "nach 22:00",
+      "titel": "RF Industries – Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Kleine US-Firma, für den Gesamtmarkt kaum wichtig. Große Firmen legen heute nach unserem Stand keine Zahlen vor."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Di.",
+      "zeit": "07:00",
+      "titel": "Hornbach – Zahlen zum 3. Quartal",
+      "art": "Quartalszahlen",
+      "warum": "Zeigt, wie viel für Haus und Garten ausgegeben wird."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "08:00",
+      "titel": "Großbritannien – Wachstum im 3. Quartal",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie stark die britische Wirtschaft gewachsen ist."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "vor 15:30",
+      "titel": "Paychex – Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Zeigt, wie es kleinen US-Firmen und dem Arbeitsmarkt geht."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "14:15",
+      "titel": "USA – ADP-Beschäftigung (wöchentlich)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Gibt einen frühen Hinweis auf den US-Arbeitsmarkt."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "16:00",
+      "titel": "USA – Verbrauchervertrauen (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Wichtigster Termin morgen: Zeigt, ob die US-Verbraucher Geld ausgeben wollen."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "nach 22:00",
+      "titel": "KB Home – Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Zeigt, wie hohe Zinsen den US-Häusermarkt treffen."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "dpa-AFX (ad-hoc-news): Börsentag auf einen Blick 21.12.",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dpa-afx-boersentag-auf-einen-blick-leichte-gewinne-erwartet/70691994"
+    },
+    {
+      "name": "dpa-AFX (ariva): DAX-Flash 21.12.",
+      "url": "https://www.ariva.de/news/dax-flash-leichte-gewinne-zum-auftakt-der-weihnachtswoche-12247718"
+    },
+    {
+      "name": "AP: Asiens Börsen legen zu 21.12.",
+      "url": "https://www.clickondetroit.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
+    },
+    {
+      "name": "Yahoo Finance: US-Futures und Rendite",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-us-stocks-052055213.html"
+    },
+    {
+      "name": "finanzen.net: Heute im Fokus 21.12.",
+      "url": "https://www.finanzen.net/nachricht/aktien/heute-im-fokus-21-12-2026-16125689"
+    },
+    {
+      "name": "Saxo: Asia Market Quick Take 21.12.",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-21-december-2026-21122026"
+    },
+    {
+      "name": "The Closing Print: US-Schluss 18.12.",
+      "url": "https://www.theclosingprint.net/2026/12/post-market-summary-2026-12-18/"
+    },
+    {
+      "name": "Motley Fool: Broadcom und Micron 18.12.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/"
+    },
+    {
+      "name": "Investing.com: Aktien im Fokus 21.–25.12.",
+      "url": "https://de.investing.com/news/stock-market-news/aktien-im-fokus-von-investingcom-die-wichtigsten-werte-der-woche-21-bis-25-dezember-2026-3818738"
+    },
+    {
+      "name": "Yahoo Finance: Ölpreis steigt nach Tanker-Angriffen",
+      "url": "https://finance.yahoo.com/energy/articles/oil-rises-iran-tanker-attacks-034057702.html"
+    },
+    {
+      "name": "The Nation: Brent steigt 21.12.",
+      "url": "https://www.nationthailand.com/news/world/40074861"
+    },
+    {
+      "name": "Farside: Bitcoin-ETF-Flüsse",
+      "url": "https://farside.co.uk/btc/"
+    },
+    {
+      "name": "CryptoNews: ETF-Abflüsse enden",
+      "url": "https://cryptonews.net/news/finance/33927034/"
+    },
+    {
+      "name": "BeInCrypto: Metaplanet bewegt 52 % seiner Bitcoin",
+      "url": "https://beincrypto.com/metaplanet-moves-52-percent-bitcoin-coinbase-prime/"
+    },
+    {
+      "name": "CoinGabbar: Krypto-News 21.12.",
+      "url": "https://www.coingabbar.com/en/crypto-news-dec-21-market-trend-bitcoin-ethereum-outlook"
+    },
+    {
+      "name": "Goodreturns: Gold und Silber 21.12.",
+      "url": "https://www.goodreturns.in/news/gold-rate-silver-rate-today-live-21-12-2026-spot-gold-silver-price-mcx-gold-24k-22k-18k-gold-prices-1555449.html"
+    },
+    {
+      "name": "FXStreet: China lässt Leitzinsen unverändert",
+      "url": "https://www.fxstreet.com/news/confirmed-pboc-leaves-loan-prime-rates-unchanged-in-december-202612210105"
+    },
+    {
+      "name": "dpa-AFX (ariva): Termine am 21.12.",
+      "url": "https://www.ariva.de/news/wdh-tagesvorschau-termine-am-21-dezember-2026-12247733"
+    },
+    {
+      "name": "dpa-AFX (onvista): Wochenvorschau",
+      "url": "https://www.onvista.de/news/2026/12-21-wochenvorschau-termine-bis-1-januar-2027-0-10-26595188"
+    },
+    {
+      "name": "StockTitan: Quartalszahlen ab 21.12.",
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+    }
+  ]
+}
