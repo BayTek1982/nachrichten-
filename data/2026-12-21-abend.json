@@ -1,0 +1,461 @@
+{
+  "datum": "2026-12-21",
+  "typ": "abend",
+  "erstellt": "2026-12-21T20:06:54+01:00",
+  "schlagzeile": "DAX startet mit +1,26 % auf 25.787 in die Weihnachtswoche, MTU erholt sich um 7 %. Wall Street leicht im Plus, Chip-Ausrüster fallen wegen China-Gesetz. US-Rendite wieder über 5 %, Bitcoin unter 45.000 Dollar",
+  "kurz": [
+    "Der DAX ist gut in die Weihnachtswoche gestartet: Er schloss bei 25.786,97 Punkten (+1,26 %). Der MDAX stieg um 1,28 %, der Euro Stoxx 50 um 0,65 %.",
+    "Bester DAX-Wert war MTU (+7,0 %). Die Aktie holte einen großen Teil des Verlusts vom Freitag auf. Auch Daimler Truck (+5,3 %) und Airbus (+3,8 %) waren stark. Schwächster Wert war Vonovia (−1,9 %).",
+    "Die Wall Street liegt leicht im Plus (Stand ca. 18:56 Uhr): S&P 500 und Dow Jones je +0,3 %. Der Nasdaq 100 verliert 0,3 %.",
+    "Hersteller von Chip-Maschinen fallen deutlich: Applied Materials −5,3 %, KLA −5,9 %. Grund ist ein US-Gesetz, das Chip-Verkäufe nach China stärker begrenzt.",
+    "Anthropic fiel am ersten Tag im Nasdaq-100 zeitweise um mehr als 10 % und lag zuletzt 6,8 % im Minus. Alphabet steigt um rund 3 % nach Lob für ein neues KI-Modell.",
+    "Die Rendite der 10-jährigen US-Anleihen liegt mit 5,01 % wieder über 5 %. Gold (−1,1 %) und Silber (−2,1 %) geben nach.",
+    "Bitcoin fällt unter 45.000 Dollar (−3,8 %), obwohl Strategy 1.500 Bitcoin gekauft hat.",
+    "Morgen um 16 Uhr kommt das US-Verbrauchervertrauen. Am Mittwoch folgt die wichtige US-Inflation (PCE)."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.786,97",
+          "veraenderung": 1.26,
+          "hinweis": "+322 Punkte"
+        },
+        {
+          "name": "MDAX",
+          "wert": "30.603,63",
+          "veraenderung": 1.28
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "ca. 6.160",
+          "veraenderung": 0.65
+        },
+        {
+          "name": "MTU Aero Engines",
+          "wert": "323,10 €",
+          "veraenderung": 6.95,
+          "hinweis": "Freitag: −8,8 %"
+        },
+        {
+          "name": "Daimler Truck",
+          "wert": "46,37 €",
+          "veraenderung": 5.29,
+          "hinweis": "US-Abgasregeln"
+        },
+        {
+          "name": "Vonovia",
+          "wert": "17,46 €",
+          "veraenderung": -1.94,
+          "hinweis": "höhere Zinsen belasten"
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (aktuell, Stand ca. 18:56 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "49.702",
+          "veraenderung": 0.3
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.323",
+          "veraenderung": 0.3
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "27.747",
+          "veraenderung": -0.3
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.928",
+          "veraenderung": 0.16,
+          "hinweis": "Stand ca. 17:36 Uhr"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "142,19 $",
+          "veraenderung": 0.68
+        },
+        {
+          "name": "Broadcom",
+          "wert": "+1,1 %",
+          "veraenderung": 1.1,
+          "hinweis": "Stand ca. 18:00 Uhr"
+        },
+        {
+          "name": "AMD",
+          "wert": "−2,6 %",
+          "veraenderung": -2.6,
+          "hinweis": "Stand ca. 18:00 Uhr"
+        },
+        {
+          "name": "Micron",
+          "wert": "−2,1 %",
+          "veraenderung": -2.1,
+          "hinweis": "Stand ca. 18:00 Uhr"
+        },
+        {
+          "name": "Applied Materials",
+          "wert": "−5,3 %",
+          "veraenderung": -5.3,
+          "hinweis": "Chip-Exportgesetz"
+        },
+        {
+          "name": "Anthropic",
+          "wert": "144,47 $",
+          "veraenderung": -6.8,
+          "hinweis": "erster Tag im Nasdaq-100"
+        },
+        {
+          "name": "Alphabet",
+          "wert": "290,92 $",
+          "veraenderung": 2.98,
+          "hinweis": "neues KI-Modell"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "89,95 $",
+          "veraenderung": 0.0,
+          "hinweis": "kaum verändert, Stand ca. 18:56 Uhr"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "81,17 $",
+          "veraenderung": 0.6,
+          "hinweis": "Stand ca. 18:56 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.639 $",
+          "veraenderung": -1.1,
+          "hinweis": "Stand ca. 18:56 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "42,25 $",
+          "veraenderung": -2.1,
+          "hinweis": "Stand ca. 18:56 Uhr"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0696",
+          "veraenderung": 0.2,
+          "hinweis": "Stand ca. 18:10 Uhr; Veränderung berechnet"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 44.927 $",
+          "veraenderung": -3.8,
+          "hinweis": "Stand ca. 18:56 Uhr"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "1.476,97 $",
+          "veraenderung": -4.1,
+          "hinweis": "24 Std., Stand später Nachmittag"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 Jahre",
+          "wert": "5,01 %",
+          "veraenderung": 0.6,
+          "umgekehrt": true,
+          "hinweis": "+3 Basispunkte, erstmals seit zwei Wochen über 5 %"
+        },
+        {
+          "name": "VIX (Angstbarometer)",
+          "wert": "17,39",
+          "veraenderung": null,
+          "umgekehrt": true,
+          "hinweis": "Schluss Freitag; aktueller Wert nicht verfügbar"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX hat den Tag mit 25.786,97 Punkten beendet (+1,26 %). Das Tageshoch lag bei 25.809 Punkten. Es wurde wenig gehandelt, wie oft kurz vor Jahresende – dann können einzelne Kurse stärker schwanken.",
+        "MTU stieg um 7,0 %. Am Freitag war die Aktie um 8,8 % gefallen, weil MTU Interesse am britischen Konzern Melrose bestätigt hatte. Laut einem Händler glaubt der Markt nicht an den Kauf, weil er zu teuer wäre. MTU muss sich bis 15. Januar erklären.",
+        "Lkw-Bauer waren gefragt, weil Anleger neue Entscheidungen zu den US-Abgasregeln positiv sehen: Daimler Truck +5,3 %, Traton +3,5 %. Auch Airbus (+3,8 %), Volkswagen (+3,3 %) und Mercedes (+3,2 %) legten zu. Im MDAX stiegen Thyssenkrupp (+4,5 %) und Stahlwerte, Salzgitter gewann rund 8 %.",
+        "Verlierer im DAX: Vonovia (−1,9 %) wegen gestiegener Zinsen, Brenntag (−1,4 %) und Adidas (−1,0 %)."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street steuert auf den vierten Gewinntag in Folge zu, die Gewinne sind aber klein. Gegen 18:56 Uhr lag der S&P 500 bei 7.323 Punkten (+0,3 %), der Dow Jones bei 49.702 (+0,3 %). Der Handel läuft noch bis 22 Uhr.",
+        "Bei den Chipwerten ist das Bild gemischt: Nvidia +0,7 % und Broadcom +1,1 %, aber AMD −2,6 % und Micron −2,1 %. Stark unter Druck sind Hersteller von Chip-Maschinen: Applied Materials −5,3 %, KLA −5,9 %, Lam Research −5,2 %.",
+        "Cars.com springt um rund 32 %, weil Capital One die Firma kaufen will. Vistra steigt um rund 7 % nach einer Energie-Partnerschaft mit Amazon.",
+        "Die 10-jährige US-Rendite steigt auf 5,01 %. Viele Anleger rechnen im Januar mit einer weiteren Zinserhöhung der US-Notenbank."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl bleibt teuer, Brent kostet rund 90 Dollar. Die Angriffe auf Tanker stützen den Preis, die Aussicht auf ein großes Angebot im Jahr 2027 bremst ihn. Gold fällt auf rund 3.639 Dollar, weil hohe Zinsen Gold weniger attraktiv machen.",
+        "Der Euro steht bei rund 1,07 Dollar. Bitcoin fiel auf rund 44.900 Dollar. Am Samstag hatte er noch über 47.400 Dollar gekostet. Ethereum liegt bei rund 1.477 Dollar (−4,1 %)."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "US-Gesetz gegen Chip-Exporte nach China drückt Chip-Ausrüster",
+      "text": [
+        "Der US-Senat hat am Sonntag einstimmig ein Gesetz beschlossen, das den Verkauf moderner KI-Chips an Firmen in China stark begrenzt. Es geht auch um Maschinen für die Chip-Herstellung.",
+        "Am Abend meldete CryptoNews mit Verweis auf Reuters, dass auch das Repräsentantenhaus zugestimmt hat. Ein genaues Abstimmungsergebnis und eine zweite Bestätigung haben wir noch nicht gefunden. Danach müsste noch Präsident Trump unterschreiben."
+      ],
+      "quellen": [
+        {
+          "name": "ABC News – Chip-Exportgesetz",
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+        },
+        {
+          "name": "CryptoNews (beruft sich auf Reuters) – Repräsentantenhaus",
+          "url": "https://cryptonews.net/news/legal/33930613/"
+        },
+        {
+          "name": "Benzinga – US-Börsen, Stand 18:56 Uhr",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5"
+        }
+      ]
+    },
+    {
+      "titel": "Anthropic fällt am ersten Tag im Nasdaq-100",
+      "text": [
+        "Die Aktie verlor zeitweise mehr als 10 % und lag zuletzt 6,8 % im Minus bei 144,47 Dollar. Am Freitag war sie noch um 12,8 % auf einen Rekord gestiegen.",
+        "Als Gründe werden Gewinnmitnahmen genannt und Kritik daran, dass Anthropic den Zugang von Forschern zu künftigen KI-Modellen einschränken will. Außerdem gibt es Berichte über Probleme bei einem geplanten Rechenzentrum."
+      ],
+      "quellen": [
+        {
+          "name": "Benzinga – US-Börsen, Stand 18:56 Uhr",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5"
+        },
+        {
+          "name": "ARIVA.DE / dpa-AFX – Aktien New York",
+          "url": "https://www.ariva.de/news/roundup-aktien-new-york-dow-weiter-auf-erholungskurs-12248614"
+        }
+      ]
+    },
+    {
+      "titel": "Strategy kauft 1.500 Bitcoin – Kurs fällt trotzdem",
+      "text": [
+        "Strategy (früher MicroStrategy) hat vom 14. bis 20. Dezember 1.500 Bitcoin für 68,3 Mio. Dollar gekauft, dreimal so viel wie in der Woche davor. Die Firma besitzt jetzt 855.000 Bitcoin. Der Durchschnittspreis liegt bei 75.340 Dollar, also weit über dem aktuellen Kurs. Die Aktie lag gegen 17:52 Uhr 1,0 % im Plus bei 59,75 Dollar.",
+        "Aus den Bitcoin-ETFs flossen letzte Woche 902 Mio. Dollar ab. Bei Metaplanet kamen am Freitag zu wenige Stimmen für eine Kapitalmaßnahme zusammen, am 30. Dezember wird neu abgestimmt. Die Aktie stieg heute in Tokio um 6,6 %."
+      ],
+      "quellen": [
+        {
+          "name": "Invezz – Bitcoin und Strategy",
+          "url": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/"
+        },
+        {
+          "name": "Crypto Times – Strategy-Aktie",
+          "url": "https://www.cryptotimes.io/2026/12/21/mstr-price-gains-as-strategy-adds-1500-bitcoin-after-629-5m-stock-sale/"
+        },
+        {
+          "name": "aktiencheck – Metaplanet",
+          "url": "https://aktiencheck.de/en/artikel/metaplanet-aktie-quorum-verfehlt-abstimmung-30-dezember"
+        }
+      ]
+    },
+    {
+      "titel": "Wirtschaftsdaten: Europas Verbraucher zuversichtlicher, USA schwächer",
+      "text": [
+        "Das Verbrauchervertrauen in der Eurozone stieg im Dezember auf −16,1 Punkte. Erwartet wurden je nach Quelle −16,6 bis −17,2, im November waren es −16,9. Das ist der beste Wert seit August.",
+        "In den USA fiel der Chicago-Fed-Index im November auf −0,15. Erwartet wurden 0. Das heißt: Die US-Wirtschaft wuchs etwas langsamer als im Durchschnitt."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck – Konjunkturdaten 21.12.",
+          "url": "https://aktiencheck.de/en/artikel/cfnai-verbrauchervertrauen-eurozone-21-dezember-2026"
+        },
+        {
+          "name": "aktiencheck – DAX-Check am Abend",
+          "url": "https://aktiencheck.de/en/artikel/dax-check-am-abend-mtu-daimler-truck-und-airbus-treiben-den-dax-auf-25787-punkte"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "bis ca. 22:00",
+      "titel": "US-Repräsentantenhaus: Abstimmung über das Chip-Exportgesetz",
+      "art": "Politik",
+      "wichtig": true,
+      "warum": "Laut einem Bericht ist das Gesetz schon beschlossen. Eine Bestätigung oder die Unterschrift von Trump kann Nvidia, AMD und Chip-Ausrüster bewegen."
+    },
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "US-Börsenschluss",
+      "art": "Börse",
+      "warum": "Der S&P 500 könnte den vierten Gewinntag in Folge schaffen."
+    },
+    {
+      "tag": "",
+      "zeit": "nach 22:00",
+      "titel": "Keine großen Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "In den Terminkalendern steht heute Abend keine große Firma. Auch wichtige Reden von Notenbankern haben wir nicht gefunden."
+    },
+    {
+      "tag": "",
+      "zeit": "01:30",
+      "titel": "Australien – Protokoll der Notenbank-Sitzung (RBA)",
+      "art": "Notenbank",
+      "warum": "Wichtigster Termin in Asien in dieser Nacht. Zeigt, wie die Notenbank über die Zinsen denkt."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Di.",
+      "zeit": "07:00",
+      "titel": "Hornbach – Zahlen zum 3. Quartal",
+      "art": "Quartalszahlen",
+      "warum": "Zeigt, wie viel für Haus und Garten ausgegeben wird."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "08:00",
+      "titel": "Großbritannien – Wachstum im 3. Quartal (2. Schätzung)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erste Schätzung: +0,7 %. Zeigt, wie stark die britische Wirtschaft wächst."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "14:15",
+      "titel": "USA – ADP-Beschäftigung (wöchentlich)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Früher Hinweis auf den US-Arbeitsmarkt."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "16:00",
+      "titel": "USA – Verbrauchervertrauen (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Wichtigster Termin morgen. Erwartet werden rund 102 Punkte nach 103,3 im November."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "19:00",
+      "titel": "USA – Auktion 20-jähriger Staatsanleihen",
+      "art": "Anleihen",
+      "warum": "Bei Renditen um 5 % achten Anleger darauf, wie groß die Nachfrage ist."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "nach 22:00",
+      "titel": "KB Home – Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Zeigt, wie hohe Zinsen den US-Häusermarkt treffen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:30",
+      "titel": "USA – Inflation (PCE) und Wachstum im 3. Quartal",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Wichtigster Termin der Woche. Die US-Notenbank achtet besonders auf diese Inflationszahl. Mittwoch ist auch der letzte Xetra-Handelstag vor Weihnachten."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "ARIVA.DE / dpa-AFX – DAX-Schluss 21.12.",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-die-weihnachtsrally-laeuft-12248695"
+    },
+    {
+      "name": "finanzen.at / Dow Jones – Märkte Europa",
+      "url": "https://www.finanzen.at/nachrichten/aktien/maerkte-europa-anleger-setzen-auf-jahresendspurt-1036849652"
+    },
+    {
+      "name": "aktiencheck – DAX-Check am Abend",
+      "url": "https://aktiencheck.de/en/artikel/dax-check-am-abend-mtu-daimler-truck-und-airbus-treiben-den-dax-auf-25787-punkte"
+    },
+    {
+      "name": "Benzinga – US-Börsen, Stand 18:56 Uhr",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5"
+    },
+    {
+      "name": "NewsLooks – Wall Street, Stand ca. 18 Uhr",
+      "url": "https://www.newslooks.com/wall-street-extends-rally-as-cars-com-jumps-32-7-on-capital-one-deal/"
+    },
+    {
+      "name": "Motley Fool – US-Börsen am Mittag",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
+    },
+    {
+      "name": "ARIVA.DE / dpa-AFX – Aktien New York",
+      "url": "https://www.ariva.de/news/roundup-aktien-new-york-dow-weiter-auf-erholungskurs-12248614"
+    },
+    {
+      "name": "ABC News – Chip-Exportgesetz",
+      "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+    },
+    {
+      "name": "CryptoNews (beruft sich auf Reuters) – Repräsentantenhaus",
+      "url": "https://cryptonews.net/news/legal/33930613/"
+    },
+    {
+      "name": "Legis1 – Sitzung des Repräsentantenhauses",
+      "url": "https://legis1.com/news/119th-congress-house-holds-likely-last-session-of"
+    },
+    {
+      "name": "Invezz – Bitcoin und Strategy",
+      "url": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/"
+    },
+    {
+      "name": "Crypto Times – Strategy-Aktie",
+      "url": "https://www.cryptotimes.io/2026/12/21/mstr-price-gains-as-strategy-adds-1500-bitcoin-after-629-5m-stock-sale/"
+    },
+    {
+      "name": "aktiencheck – Metaplanet",
+      "url": "https://aktiencheck.de/en/artikel/metaplanet-aktie-quorum-verfehlt-abstimmung-30-dezember"
+    },
+    {
+      "name": "aktiencheck – Konjunkturdaten 21.12.",
+      "url": "https://aktiencheck.de/en/artikel/cfnai-verbrauchervertrauen-eurozone-21-dezember-2026"
+    },
+    {
+      "name": "ARIVA.DE / dpa-AFX – Euro",
+      "url": "https://www.ariva.de/news/devisen-euro-legt-zum-us-dollar-etwas-zu-12248615"
+    },
+    {
+      "name": "ARIVA.DE / dpa-AFX – Termine am 22.12.",
+      "url": "https://www.ariva.de/news/tagesvorschau-termine-am-22-dezember-2026-12248655"
+    },
+    {
+      "name": "finanzen.net / Dow Jones – Vorschau 22.12.",
+      "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-dienstag-22-dezember-vorlaeufige-fassung-16127470"
+    },
+    {
+      "name": "LiteFinance – Wirtschaftskalender",
+      "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
+    },
+    {
+      "name": "uCapital – Asien-Wochenausblick",
+      "url": "https://ucapital.com/en/news/markets/asia-week-ahead-boj-rba-minutes-6b28422d422ffeeb5cdbfcfb"
+    },
+    {
+      "name": "StockTitan – Quartalszahlen ab 21.12.",
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+    }
+  ]
+}
