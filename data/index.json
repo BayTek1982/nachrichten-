@@ -1,6 +1,11 @@
 {
   "ausgaben": [
     {
+      "datum": "2026-12-22",
+      "datei": "2026-12-22.json",
+      "schlagzeile": "DAX vorbörslich +0,4 % bei 25.882 – Richtung 26.000. Wall Street vierter Gewinntag (S&P 500 +0,66 %), GM +7,4 % neu im Nasdaq-100. Asien schwächer wegen KI-Sorgen. Commerzbank-Chefin Orlopp bietet Rückzug an. Bitcoin bei 44.700 Dollar"
+    },
+    {
       "datum": "2026-12-21",
       "datei": "2026-12-21-abend.json",
       "schlagzeile": "DAX startet mit +1,26 % auf 25.787 in die Weihnachtswoche, MTU erholt sich um 7 %. Wall Street leicht im Plus, Chip-Ausrüster fallen wegen China-Gesetz. US-Rendite wieder über 5 %, Bitcoin unter 45.000 Dollar"

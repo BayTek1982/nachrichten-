@@ -1,0 +1,490 @@
+{
+  "datum": "2026-12-22",
+  "typ": "werktag",
+  "erstellt": "2026-12-22T07:49:51+01:00",
+  "schlagzeile": "DAX vorbörslich +0,4 % bei 25.882 – Richtung 26.000. Wall Street vierter Gewinntag (S&P 500 +0,66 %), GM +7,4 % neu im Nasdaq-100. Asien schwächer wegen KI-Sorgen. Commerzbank-Chefin Orlopp bietet Rückzug an. Bitcoin bei 44.700 Dollar",
+  "kurz": [
+    "Der DAX dürfte heute weiter steigen: Vorbörslich steht er rund 0,4 % im Plus bei 25.882 Punkten. Gestern schloss er bei 25.786,97 Punkten (+1,26 %). Bis 26.000 Punkte fehlen nur gut 100 Punkte.",
+    "Die Wall Street stieg den vierten Tag in Folge: S&P 500 +0,66 %, Dow Jones +0,45 %, Nasdaq +0,52 %. So eine Serie gab es seit Anfang Oktober nicht mehr.",
+    "General Motors war mit +7,4 % bester Wert im S&P 500 und ist neu im Nasdaq-100. Anthropic fiel am ersten Tag im Nasdaq-100 um 4,2 %.",
+    "Asien ist heute schwächer: Viele Anleger verkaufen Chip-Aktien, weil das US-Parlament strengere Regeln für Chip-Exporte nach China beschlossen hat. Der Kospi in Südkorea fiel zeitweise um 1,6 %.",
+    "Bei der Commerzbank bieten Chefin Bettina Orlopp und drei weitere Vorstände ihren Rückzug an. Die Aktie dürfte heute im Mittelpunkt stehen.",
+    "Die Rendite der 10-jährigen US-Anleihen liegt mit rund 5,01 % über 5 %. Öl kostet rund 90 Dollar (Brent).",
+    "Bitcoin steht bei rund 44.700 Dollar. Strategy hat 1.500 Bitcoin gekauft, aus den Bitcoin-ETFs floss aber wieder Geld ab.",
+    "Heute um 16 Uhr kommt das US-Verbrauchervertrauen. Morgen folgt die wichtige US-Inflation (PCE). Morgen ist auch der letzte Handelstag in Frankfurt vor Weihnachten."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Montag)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "49.799,83",
+          "veraenderung": 0.45
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.349,16",
+          "veraenderung": 0.66,
+          "hinweis": "vierter Gewinntag in Folge"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "25.017,28",
+          "veraenderung": 0.52
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "27.897,92",
+          "veraenderung": 0.26
+        },
+        {
+          "name": "Nvidia",
+          "wert": "+0,2 %",
+          "veraenderung": 0.2,
+          "hinweis": "US-Kongress prüft Chip-Lieferungen nach China"
+        },
+        {
+          "name": "AMD",
+          "wert": "−1,5 %",
+          "veraenderung": -1.5
+        },
+        {
+          "name": "Micron",
+          "wert": "−0,8 %",
+          "veraenderung": -0.8
+        },
+        {
+          "name": "Broadcom",
+          "wert": "+2,4 %",
+          "veraenderung": 2.4
+        },
+        {
+          "name": "Anthropic",
+          "wert": "148,50 $",
+          "veraenderung": -4.24,
+          "hinweis": "erster Tag im Nasdaq-100"
+        },
+        {
+          "name": "Alphabet",
+          "wert": "290,16 $",
+          "veraenderung": 2.72
+        },
+        {
+          "name": "General Motors",
+          "wert": "+7,4 %",
+          "veraenderung": 7.4,
+          "hinweis": "neu im Nasdaq-100"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Mo.)",
+          "wert": "25.786,97",
+          "veraenderung": 1.26,
+          "hinweis": "+322 Punkte"
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "25.882",
+          "veraenderung": 0.4,
+          "hinweis": "Indikation CMC, ca. 2 Std. vor Xetra-Start"
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "−0,7 %",
+          "veraenderung": -0.7,
+          "hinweis": "kurz vor Handelsschluss; Start bei 61.232"
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "+0,3 %",
+          "veraenderung": 0.3,
+          "hinweis": "im laufenden Handel"
+        },
+        {
+          "name": "Kospi",
+          "wert": "−1,6 %",
+          "veraenderung": -1.6,
+          "hinweis": "früher Handel; SK Hynix über −3 %"
+        },
+        {
+          "name": "CSI 300 (China)",
+          "wert": "−0,8 %",
+          "veraenderung": -0.8,
+          "hinweis": "im laufenden Handel"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "90,27 $",
+          "veraenderung": -0.37,
+          "hinweis": "Stand Morgen"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "81,37 $",
+          "veraenderung": -0.37,
+          "hinweis": "Stand Morgen"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.605 $",
+          "veraenderung": -0.3,
+          "hinweis": "je Feinunze, Stand Morgen"
+        },
+        {
+          "name": "Silber",
+          "wert": "42,25 $",
+          "veraenderung": -2.1,
+          "hinweis": "Stand gestern ca. 18:56 Uhr; neuer Wert nicht verfügbar"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0684",
+          "veraenderung": -0.11
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "44.736 $",
+          "veraenderung": -0.56,
+          "hinweis": "Bitstamp, Stand Morgen"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "1.476,97 $",
+          "veraenderung": -4.1,
+          "hinweis": "Stand gestern Nachmittag; neuer Wert nicht verfügbar"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "Rendite 10-j. US-Anleihe",
+          "wert": "5,01 %",
+          "veraenderung": 0.6,
+          "umgekehrt": true,
+          "hinweis": "+3 Basispunkte, wieder über 5 %"
+        },
+        {
+          "name": "VIX (Angstbarometer)",
+          "wert": "17,00",
+          "veraenderung": -2.24,
+          "umgekehrt": true,
+          "hinweis": "Schluss Montag"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Die US-Börsen stiegen am Montag den vierten Tag in Folge. Der S&P 500 gewann 0,66 % auf 7.349,16 Punkte, der Nasdaq 0,52 %. Das ist die längste Gewinnserie seit Anfang Oktober.",
+        "Bei den Chipwerten war das Bild gemischt: Broadcom +2,4 %, Nvidia +0,2 %, AMD −1,5 %, Micron −0,8 %. Hersteller von Chip-Maschinen wie Applied Materials (−3,2 %) und Lam Research (−3,1 %) fielen. Grund: Das US-Repräsentantenhaus hat ein Gesetz gegen Chip-Exporte nach China beschlossen, der Senat hatte schon zugestimmt.",
+        "Alphabet stieg um 2,7 %, Meta um 1,4 %. General Motors gewann 7,4 %. Anthropic fiel nach starken Tagen um 4,2 % – viele Anleger nahmen Gewinne mit.",
+        "Weitere Firmen-Nachrichten: Capital One kauft Cars.com für 17 Dollar je Aktie (rund 993 Mio. Dollar), Cars.com stieg um rund 32 %. Vistra stieg um 6,5 % wegen eines Atomkraft-Plans, der Amazon mit Strom versorgen könnte."
+      ]
+    },
+    {
+      "titel": "Asien über Nacht",
+      "text": [
+        "Die Börsen in Asien sind heute überwiegend schwächer. Anleger verkaufen Chip-Aktien. Dazu kommen Zweifel, ob sich die hohen Ausgaben für Künstliche Intelligenz auszahlen.",
+        "Der Nikkei in Japan lag kurz vor Schluss rund 0,7 % im Minus. Der Kospi in Südkorea fiel zeitweise um 1,6 %, SK Hynix um über 3 %. Hongkong lag leicht im Plus (+0,3 %), China (CSI 300) im Minus (−0,8 %)."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX wird höher erwartet und könnte seine Gewinnserie fortsetzen. Seit Jahresbeginn liegt er mehr als 5 % im Plus.",
+        "Der DAX hat weniger Technik-Aktien als die US-Börsen. Deshalb trifft ihn die Schwäche der Chipwerte in Asien weniger. Im Blick steht heute die Commerzbank."
+      ]
+    },
+    {
+      "titel": "Krypto, Rohstoffe und Devisen",
+      "text": [
+        "Bitcoin liegt bei rund 44.700 Dollar und damit leicht im Minus. Gestern war er unter 45.000 Dollar gefallen.",
+        "Öl gibt etwas nach, kostet aber weiter rund 90 Dollar (Brent). Im Persischen Golf (Straße von Hormus) sind zwei Tanker auf Minen gelaufen. Gold kostet rund 3.605 Dollar (−0,3 %). Der Euro steht bei rund 1,068 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "US-Gesetz gegen Chip-Exporte nach China",
+      "text": [
+        "Nach dem Senat hat auch das US-Repräsentantenhaus strengere Regeln für den Export von KI-Chips nach China beschlossen. Der US-Kongress prüft außerdem, ob Nvidia die nationale Sicherheit gefährdet hat, weil moderne Chips nach China gelangt sind.",
+        "Das belastet Chip-Aktien weltweit, vor allem Hersteller von Chip-Maschinen und Börsen in Asien. Auch Japan und die Niederlande könnten zu strengeren Regeln gedrängt werden."
+      ],
+      "quellen": [
+        {
+          "name": "AP: US-Börsen schließen im Plus 21.12.",
+          "url": "https://www.wptf.com/2026/12/21/20158/"
+        },
+        {
+          "name": "HDFC Sky: Globale Märkte 22.12.",
+          "url": "https://hdfcsky.com/news/global-markets-today-december-22-2026-asian-shares-retreat-on-renewed-ai-worries-wall-street-gains-crude-near-90"
+        },
+        {
+          "name": "dpa-AFX (ariva): Börsentag auf einen Blick 22.12.",
+          "url": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-dax-gewinnserie-setzt-12249032"
+        }
+      ]
+    },
+    {
+      "titel": "Index-Änderung: GM und Anthropic im Nasdaq-100",
+      "text": [
+        "Seit Montag gehören General Motors und Anthropic zum Nasdaq-100. GM stieg am ersten Tag um 7,4 % und war bester Wert im S&P 500.",
+        "Anthropic fiel dagegen um 4,2 % auf 148,50 Dollar, zeitweise sogar um fast 10 %. Viele Anleger hatten vorher gekauft und nahmen jetzt Gewinne mit."
+      ],
+      "quellen": [
+        {
+          "name": "AP: US-Börsen schließen im Plus 21.12.",
+          "url": "https://www.wptf.com/2026/12/21/20158/"
+        },
+        {
+          "name": "Vista Partners: US-Marktbericht 21.12.",
+          "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+        },
+        {
+          "name": "Eurasia Business News: US-Börsen 21.12.",
+          "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+        }
+      ]
+    },
+    {
+      "titel": "Commerzbank: Vorstandschefin bietet Rückzug an",
+      "text": [
+        "Bei der Commerzbank bieten Chefin Bettina Orlopp und drei weitere Vorstandsmitglieder an, ihre Posten aufzugeben. Die Meldung kam heute früh um 7:05 Uhr.",
+        "Genaue Gründe waren am Morgen noch nicht bekannt. Die Aktie dürfte heute stark schwanken."
+      ],
+      "quellen": [
+        {
+          "name": "AWP (finanzen.ch): Morning Briefing 22.12.",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/morning-briefing-international-1036849856"
+        }
+      ]
+    },
+    {
+      "titel": "Strategy kauft weiter Bitcoin – ETFs verlieren Geld",
+      "text": [
+        "Strategy (früher MicroStrategy) hat vom 14. bis 20. Dezember 1.500 Bitcoin für 68,3 Mio. Dollar gekauft, im Schnitt für 45.551 Dollar. Die Firma hält jetzt 855.000 Bitcoin. Bezahlt wurde mit dem Verkauf eigener Aktien.",
+        "Aus den US-Bitcoin-ETFs flossen am Montag nach ersten Zahlen rund 115 Mio. Dollar ab. Coinbase-Aktien stiegen am Montag um rund 4 %."
+      ],
+      "quellen": [
+        {
+          "name": "SEC: Strategy 8-K vom 21.12.",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526504333/mstr-20261221.htm"
+        },
+        {
+          "name": "Aktualita: Bitcoin-Kurs und ETF-Abflüsse 22.12.",
+          "url": "https://aktualita.co/en/money/bitcoin-price-december-22-2026"
+        },
+        {
+          "name": "Vista Partners: US-Marktbericht 21.12.",
+          "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+        }
+      ]
+    },
+    {
+      "titel": "US-Zinsen über 5 % – Sorge vor Zinserhöhung",
+      "text": [
+        "Die Rendite der 10-jährigen US-Anleihen stieg auf 5,01 %, zum ersten Mal seit dem 9. Dezember über 5 %. Gründe sind der hohe Ölpreis und die Sorge, dass die US-Notenbank die Zinsen im Januar weiter erhöht.",
+        "Darum ist die US-Inflation (PCE) am Mittwoch so wichtig."
+      ],
+      "quellen": [
+        {
+          "name": "Saxo: Asia Market Quick Take 22.12.",
+          "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--22-december-2026-22122026"
+        },
+        {
+          "name": "HDFC Sky: Globale Märkte 22.12.",
+          "url": "https://hdfcsky.com/news/global-markets-today-december-22-2026-asian-shares-retreat-on-renewed-ai-worries-wall-street-gains-crude-near-90"
+        },
+        {
+          "name": "AP: US-Börsen schließen im Plus 21.12.",
+          "url": "https://www.wptf.com/2026/12/21/20158/"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "07:00",
+      "titel": "Hornbach – Zahlen zum 3. Quartal",
+      "art": "Quartalszahlen",
+      "warum": "Zeigt, wie viel für Haus und Garten ausgegeben wird."
+    },
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "Großbritannien – Wachstum im 3. Quartal (2. Schätzung)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie stark die britische Wirtschaft gewachsen ist."
+    },
+    {
+      "tag": "",
+      "zeit": "14:00",
+      "titel": "BayWa – Jahreszahlen",
+      "art": "Unternehmen",
+      "warum": "Der Agrar- und Energiehändler steckt in einer Sanierung."
+    },
+    {
+      "tag": "",
+      "zeit": "14:15",
+      "titel": "USA – ADP-Beschäftigung (wöchentlich)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Gibt einen frühen Hinweis auf den US-Arbeitsmarkt."
+    },
+    {
+      "tag": "",
+      "zeit": "vor 15:30",
+      "titel": "Paychex – Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Zeigt, wie es kleinen US-Firmen und dem Arbeitsmarkt geht."
+    },
+    {
+      "tag": "",
+      "zeit": "16:00",
+      "titel": "USA – Verbrauchervertrauen Dezember (Conference Board)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Wichtigster Termin heute: Zeigt, ob die US-Verbraucher Geld ausgeben wollen. Erwartet: 103,3."
+    },
+    {
+      "tag": "",
+      "zeit": "16:00",
+      "titel": "USA – Richmond-Fed-Index Dezember",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt die Lage der Industrie in einer US-Region."
+    },
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "Trump empfängt Israels Ministerpräsidenten Eisenkot",
+      "art": "Politik",
+      "warum": "Wichtig für den Nahen Osten und damit für den Ölpreis. Uhrzeit laut einer anderen Quelle 23:00."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mi.",
+      "zeit": "ganztags",
+      "titel": "Letzter Handelstag in Frankfurt vor Weihnachten",
+      "art": "Börse",
+      "warum": "Am 24. und 25. Dezember ist Xetra geschlossen. Wenig Handel kann zu stärkeren Schwankungen führen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:30",
+      "titel": "USA – Inflation PCE (November)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Wichtigster Termin der Woche: Das Inflationsmaß der US-Notenbank. Erwartet: Kernrate +0,2 %."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:30",
+      "titel": "USA – Wachstum 3. Quartal (3. Schätzung)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt, wie stark die US-Wirtschaft wächst. Erwartet: 4,3 %."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:30",
+      "titel": "USA – Aufträge für langlebige Güter (November)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, ob Firmen in Maschinen und Ausrüstung investieren."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "16:00",
+      "titel": "USA – Neubauverkäufe (November)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie die hohen Zinsen den Häusermarkt treffen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "16:30",
+      "titel": "USA – Öl-Lagerbestände",
+      "art": "Wirtschaftsdaten",
+      "warum": "Kann den Ölpreis bewegen."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "dpa-AFX (ariva): Börsentag auf einen Blick 22.12.",
+      "url": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-dax-gewinnserie-setzt-12249032"
+    },
+    {
+      "name": "dpa-AFX (finanzen.net): DAX-Flash 22.12.",
+      "url": "https://www.finanzen.net/nachricht/aktien/dax-flash-vorweihnachtliche-gewinnstrecke-geht-wohl-weiter-16128486"
+    },
+    {
+      "name": "AWP (finanzen.ch): Morning Briefing 22.12.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/morning-briefing-international-1036849856"
+    },
+    {
+      "name": "AP: US-Börsen schließen im Plus 21.12.",
+      "url": "https://www.wptf.com/2026/12/21/20158/"
+    },
+    {
+      "name": "Vista Partners: US-Marktbericht 21.12.",
+      "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+    },
+    {
+      "name": "Eurasia Business News: US-Börsen 21.12.",
+      "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+    },
+    {
+      "name": "Saxo: Asia Market Quick Take 22.12.",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--22-december-2026-22122026"
+    },
+    {
+      "name": "HDFC Sky: Globale Märkte 22.12.",
+      "url": "https://hdfcsky.com/news/global-markets-today-december-22-2026-asian-shares-retreat-on-renewed-ai-worries-wall-street-gains-crude-near-90"
+    },
+    {
+      "name": "News Minimalist: Nikkei startet tiefer",
+      "url": "https://www.newsminimalist.com/articles/tokyo-stocks-open-lower-nikkei-slips-206-points-to-61232-7ff07440"
+    },
+    {
+      "name": "HDFC Sky: Ölpreis 22.12.",
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-22-2026-brent-flatlines-at-90-6-wti-edges-down-0-1percent-to-81-6"
+    },
+    {
+      "name": "Aktualita: Bitcoin-Kurs und ETF-Abflüsse 22.12.",
+      "url": "https://aktualita.co/en/money/bitcoin-price-december-22-2026"
+    },
+    {
+      "name": "SEC: Strategy 8-K vom 21.12.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526504333/mstr-20261221.htm"
+    },
+    {
+      "name": "dpa-AFX (finanzen.net): Termine am 22.12.",
+      "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-termine-am-22-dezember-2026-16128397"
+    },
+    {
+      "name": "Dow Jones (finanznachrichten): Tagesvorschau 22.12.",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70445221-tagesvorschau-dienstag-22-dezember-015.htm"
+    },
+    {
+      "name": "CMC Markets: Börsenwoche 21.–25.12.",
+      "url": "https://www.cmcmarkets.com/de-de/nachrichten-und-analysen/borsenwoche-2125-dezember-2026-us-inflation-japans-zinswende-und-geringe-marktliquiditat"
+    },
+    {
+      "name": "Trading Economics: Week Ahead",
+      "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+    }
+  ]
+}
