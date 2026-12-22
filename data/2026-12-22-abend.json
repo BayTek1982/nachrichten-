@@ -1,0 +1,454 @@
+{
+  "datum": "2026-12-22",
+  "typ": "abend",
+  "erstellt": "2026-12-22T20:10:00+01:00",
+  "schlagzeile": "DAX steigt den vierten Tag in Folge auf 25.951 (+0,64 %), Infineon fällt. Wall Street rutscht ab: neues US-Gesetz gegen Chip-Exporte nach China drückt Nvidia und AMD. US-Verbrauchervertrauen bricht ein, Öl steigt wegen Tanker-Angriffen bei Hormus über 93 Dollar",
+  "kurz": [
+    "Der DAX ist den vierten Tag in Folge gestiegen: Er schloss bei 25.951,22 Punkten (+0,64 %). Die 26.000 Punkte wurden knapp verpasst. Der MDAX stieg um 0,75 %, der Euro Stoxx 50 um 0,21 %.",
+    "Bester DAX-Wert war Bayer (+1,5 %). Schlusslicht war Infineon (−2,3 %) wegen des neuen US-Gesetzes gegen Chip-Exporte nach China.",
+    "Die Wall Street liegt im Minus (Stand ca. 18:10 Uhr): S&P 500 −0,8 %, Nasdaq 100 −2,0 %, Dow Jones −0,3 %. Damit endet vorerst die Serie von vier Gewinntagen.",
+    "Chip-Aktien fallen stark: Der Chip-Index SOX verliert rund 5,8 %, AMD rund 7 %, Nvidia fast 5 %. Grund: Der US-Kongress hat strengere Regeln für Chip-Exporte nach China beschlossen. Jetzt muss Präsident Trump noch unterschreiben.",
+    "Das US-Verbrauchervertrauen ist im Dezember stark gefallen: 92,2 Punkte statt der erwarteten 101,5.",
+    "Öl wird deutlich teurer: Brent steigt um gut 3 % auf rund 93,50 Dollar. Iran meldet erneut Treffer auf Tanker bei der Straße von Hormus (nicht unabhängig bestätigt).",
+    "Gold fällt um rund 0,8 %. Bitcoin liegt fast unverändert bei rund 45.100 Dollar.",
+    "Morgen um 14:30 Uhr kommen die wichtige US-Inflation (PCE) und das US-Wachstum. Morgen ist der letzte Handelstag in Frankfurt vor Weihnachten."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.951,22",
+          "veraenderung": 0.64,
+          "hinweis": "+164 Punkte, 4. Plus-Tag in Folge"
+        },
+        {
+          "name": "MDAX",
+          "wert": "30.832,00",
+          "veraenderung": 0.75
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "+0,21 %",
+          "veraenderung": 0.21,
+          "hinweis": "Punktestand nicht verfügbar"
+        },
+        {
+          "name": "Bayer",
+          "wert": "+1,5 %",
+          "veraenderung": 1.5,
+          "hinweis": "bester DAX-Wert"
+        },
+        {
+          "name": "Renk",
+          "wert": "+1,9 %",
+          "veraenderung": 1.93,
+          "hinweis": "Rüstung gefragt"
+        },
+        {
+          "name": "Commerzbank",
+          "wert": "32,85 €",
+          "veraenderung": 2.24,
+          "hinweis": "Stand 19:30 Uhr, verzögert; Vorstand bietet Rückzug an"
+        },
+        {
+          "name": "Infineon",
+          "wert": "−2,3 %",
+          "veraenderung": -2.25,
+          "hinweis": "schwächster DAX-Wert, US-Chipgesetz"
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (aktuell, Stand ca. 18:10 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "−0,3 %",
+          "veraenderung": -0.3,
+          "hinweis": "um 16:14 Uhr: 49.734"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.288,85",
+          "veraenderung": -0.8
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "−2,0 %",
+          "veraenderung": -2.0
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "−1,6 %",
+          "veraenderung": -1.6,
+          "hinweis": "um 15:50 Uhr: 24.683"
+        },
+        {
+          "name": "Chip-Index SOX",
+          "wert": "−5,8 %",
+          "veraenderung": -5.8
+        },
+        {
+          "name": "Nvidia",
+          "wert": "ca. 134 $",
+          "veraenderung": -5.0,
+          "hinweis": "fast −5 %"
+        },
+        {
+          "name": "AMD",
+          "wert": "−7,2 %",
+          "veraenderung": -7.2
+        },
+        {
+          "name": "Micron",
+          "wert": "761,15 $",
+          "veraenderung": -4.9,
+          "hinweis": "Stand 15:50 Uhr"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "383,52 $",
+          "veraenderung": -4.1,
+          "hinweis": "Stand 15:50 Uhr"
+        },
+        {
+          "name": "Anthropic",
+          "wert": "137,12 $",
+          "veraenderung": -7.7,
+          "hinweis": "Stand 18:10 Uhr, 2. Tag im Nasdaq-100"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "93,53 $",
+          "veraenderung": 3.19,
+          "hinweis": "Stand ca. 19:58 Uhr"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "83,89 $",
+          "veraenderung": 2.73,
+          "hinweis": "Stand Abend"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.588 $",
+          "veraenderung": -0.81,
+          "hinweis": "Stand Abend"
+        },
+        {
+          "name": "Silber",
+          "wert": "unter 42 $",
+          "veraenderung": -1.75,
+          "hinweis": "Vier-Wochen-Tief, Wert laut Schlagzeile"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,070",
+          "veraenderung": 0.05,
+          "hinweis": "kaum verändert, Stand Abend"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 45.100 $",
+          "veraenderung": 0.3,
+          "hinweis": "24 Std., Stand ca. 18:42 Uhr"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "1.487,87 $",
+          "veraenderung": -1.24,
+          "hinweis": "24 Std., Stand ca. 13:30 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 Jahre",
+          "wert": "5,01 %",
+          "veraenderung": 0.0,
+          "umgekehrt": true,
+          "hinweis": "kaum verändert, Stand ca. 18:42 Uhr"
+        },
+        {
+          "name": "VIX (Angstbarometer)",
+          "wert": "17,71",
+          "veraenderung": 4.2,
+          "umgekehrt": true,
+          "hinweis": "Stand ca. 16:14 Uhr"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX hat den Tag mit 25.951,22 Punkten beendet (+0,64 %). Es war der vierte Gewinntag in Folge. Die Marke von 26.000 Punkten wurde knapp verpasst. Seit Jahresanfang liegt der DAX knapp 6 % im Plus.",
+        "Gekauft wurden vor allem Banken, Rüstungswerte und Autowerte (Mercedes-Benz, Volkswagen, BMW). Bayer war mit +1,5 % bester DAX-Wert, die Aktie liegt seit Jahresanfang fast 50 % im Plus.",
+        "Infineon war mit −2,3 % Schlusslicht. Auch andere Chip-Werte wie Aixtron, Siltronic und Suss Microtec gaben nach. PVA Tepla fiel um 4,4 %, weil die Firma ihre Gewinnziele für dieses Jahr verfehlt.",
+        "Der MDAX stieg um 0,75 % auf 30.832 Punkte, der Euro Stoxx 50 um 0,21 %."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street liegt im Minus (Stand ca. 18:10 Uhr): S&P 500 −0,8 % auf 7.288,85 Punkte, Nasdaq 100 −2,0 %, Dow Jones −0,3 %. Die Börse ist noch bis 22 Uhr geöffnet.",
+        "Chip-Aktien fallen stark, weil der Kongress strengere Regeln für Chip-Exporte nach China beschlossen hat. Der Chip-Index SOX verliert rund 5,8 %. AMD fällt um rund 7 %, Nvidia um fast 5 %, Micron und Broadcom um 4 bis 5 %. Hersteller von Chip-Maschinen wie Lam Research und KLA fallen um rund 7 %. Die Bank Citi ist bei Chip-Aktien vorsichtiger geworden.",
+        "Andere Bereiche halten sich besser: Energie-Aktien steigen wegen des höheren Ölpreises, 8 von 11 Branchen im S&P 500 liegen im Plus. Paychex steigt nach guten Zahlen um rund 3 %, Gilead um rund 4 %.",
+        "Anthropic fällt am zweiten Tag im Nasdaq-100 weiter, zuletzt um rund 7,7 % auf 137 Dollar."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl wird den fünften Tag in Folge teurer: Brent steigt um gut 3 % auf rund 93,50 Dollar, WTI auf rund 83,90 Dollar. Grund sind neue Meldungen über Angriffe auf Tanker in der Golfregion.",
+        "Gold fällt um rund 0,8 % auf knapp 3.590 Dollar, Silber auf ein Vier-Wochen-Tief unter 42 Dollar. Der Euro kostet rund 1,07 Dollar.",
+        "Die Rendite der 10-jährigen US-Anleihen bleibt bei rund 5,01 %. Der VIX (Angstbarometer) ist gestiegen, auf rund 17,7.",
+        "Bitcoin liegt bei rund 45.100 Dollar, kaum verändert. Ethereum kostet rund 1.490 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "US-Kongress beschließt strengere Chip-Exporte nach China",
+      "text": [
+        "Nach dem Senat hat auch das Repräsentantenhaus ein Gesetzespaket beschlossen, mit 331 zu 0 Stimmen. Es verbietet den Export der stärksten KI-Chips nach China und in einige andere Länder und erschwert den Verkauf von Maschinen zur Chip-Herstellung. Außerdem sollen Chips gegen Schmuggel gesichert werden.",
+        "Jetzt muss Präsident Trump unterschreiben. Ob und wann er das tut, ist noch offen. China hat Gegenmaßnahmen angekündigt. Chip-Aktien fielen weltweit, in Deutschland vor allem Infineon."
+      ],
+      "quellen": [
+        {
+          "name": "MLQ.ai – Chipwerte fallen wegen Exportgesetz",
+          "url": "https://mlq.ai/news/chip-stocks-sink-56-as-export-bill-nears-trump-amd-and-lam-drop-7/"
+        },
+        {
+          "name": "TheStreet Pro – Stock Market Today 22.12.",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+        },
+        {
+          "name": "Around Prague – Stock Market Today",
+          "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-66-points-s-p-500-falls-0-8-and-nasdaq-drops-1-4"
+        }
+      ]
+    },
+    {
+      "titel": "US-Verbrauchervertrauen bricht ein",
+      "text": [
+        "Das Verbrauchervertrauen des Conference Board fiel im Dezember um 10,2 Punkte auf 92,2. Erwartet waren 101,5. Der Wert lag unter allen Schätzungen der Fachleute.",
+        "Das zeigt: Viele Amerikaner sind wegen der Wirtschaft besorgter. Das kann den Konsum vor Weihnachten bremsen."
+      ],
+      "quellen": [
+        {
+          "name": "TheStreet Pro – Stock Market Today 22.12.",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+        }
+      ]
+    },
+    {
+      "titel": "Öl steigt wegen Angriffen auf Tanker bei Hormus",
+      "text": [
+        "Irans Revolutionsgarden behaupten, dass erneut Tanker in der Straße von Hormus auf Minen gelaufen oder in Brand geraten sind. Unabhängig bestätigt ist das nicht; das US-Militär hat ähnliche Angaben oft bestritten. Seit Sonntag sollen in der Region mindestens 10 Schiffe angegriffen worden sein.",
+        "Brent stieg auf über 93 Dollar, zeitweise über 94 Dollar. Ein höherer Ölpreis kann die Inflation wieder antreiben."
+      ],
+      "quellen": [
+        {
+          "name": "FinScans – Iran meldet Minentreffer bei Tankern",
+          "url": "https://finscans.com/news/2026/12/22/oil-prices-rally-as-iran-claims-two-more-tankers-hit-mines"
+        },
+        {
+          "name": "finanzen.at – Ölpreis reagiert auf neuen Angriff im Golf",
+          "url": "https://www.finanzen.at/nachrichten/rohstoffe/fuenfter-anstieg-in-folge-oelpreis-reagiert-auf-neuen-angriff-im-golf-1036850194"
+        },
+        {
+          "name": "boerse.de – Brent-Ölpreis",
+          "url": "https://www.boerse.de/rohstoffe/Brent-Rohoelpreis/XC0009677409"
+        }
+      ]
+    },
+    {
+      "titel": "Commerzbank: Vorstand bietet Rückzug an",
+      "text": [
+        "Commerzbank-Chefin Bettina Orlopp und drei weitere Vorstände haben angeboten, ihre Verträge aufzulösen. Sie bleiben aber im Amt, bis Nachfolger gefunden sind. Unicredit, die rund 50 % der Commerzbank hält, hat dafür ihren Antrag auf ein Misstrauensvotum zurückgezogen.",
+        "Am 4. Februar 2027 ist eine außerordentliche Hauptversammlung. Dort soll der Aufsichtsrat neu besetzt werden. Die Aktie stieg um gut 2 %."
+      ],
+      "quellen": [
+        {
+          "name": "DER AKTIONÄR – Commerzbank: nächster Erfolg für Unicredit",
+          "url": "https://www.deraktionaer.de/artikel/aktien/commerzbank-naechster-erfolg-fuer-unicredit-20477475.html"
+        },
+        {
+          "name": "Börse Express – Commerzbank-Aktie",
+          "url": "https://www.boerse-express.com/news/articles/commerzbank-aktie-unicredit-draengt-auf-vorstands-abstimmung-971365"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin: Strategy kauft weiter, ETFs verlieren Geld",
+      "text": [
+        "Strategy (früher MicroStrategy) hat 1.500 Bitcoin zu durchschnittlich rund 45.551 Dollar gekauft und besitzt jetzt rund 855.000 Bitcoin. Im Schnitt hat die Firma 75.340 Dollar je Bitcoin bezahlt – also deutlich mehr als der heutige Preis.",
+        "Aus den US-Bitcoin-ETFs flossen am Montag rund 217 Millionen Dollar ab. Seit dem 10. Dezember sind es rund 1,36 Milliarden Dollar. Zu Metaplanet und Coinbase gab es heute keine wichtigen Neuigkeiten."
+      ],
+      "quellen": [
+        {
+          "name": "Admiral Markets – Bitcoin heute 22.12.",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-22-december-2026"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "Wall Street – Handelsschluss",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Zeigt, wie stark der Chip-Ausverkauf am Ende des Tages ist."
+    },
+    {
+      "tag": "",
+      "zeit": "nach 22:00",
+      "titel": "KB Home – Quartalszahlen (Telefonkonferenz 23:00)",
+      "art": "Quartalszahlen",
+      "warum": "Der Hausbauer zeigt, wie es dem US-Immobilienmarkt bei hohen Zinsen geht. Erwartet: rund 1,20 Dollar Gewinn je Aktie."
+    },
+    {
+      "tag": "",
+      "zeit": "offen",
+      "titel": "Unterschreibt Trump das Chip-Exportgesetz?",
+      "art": "Politik",
+      "wichtig": true,
+      "warum": "Eine Unterschrift würde die neuen Regeln in Kraft setzen. Das ist wichtig für Nvidia, AMD, Infineon und Chip-Maschinenbauer."
+    },
+    {
+      "tag": "",
+      "zeit": "Nacht",
+      "titel": "Lage im Golf / Straße von Hormus",
+      "art": "Politik",
+      "warum": "Neue Angriffe auf Tanker können den Ölpreis weiter treiben."
+    },
+    {
+      "tag": "",
+      "zeit": "Nacht",
+      "titel": "Asien: keine wichtigen Wirtschaftsdaten",
+      "art": "Wirtschaftsdaten",
+      "warum": "Die Börsen in Asien dürften vor allem auf die Chip-Schwäche an der Wall Street reagieren (z. B. SK Hynix, TSMC)."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mi.",
+      "zeit": "14:30",
+      "titel": "USA – PCE-Inflation November",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Das ist das liebste Inflationsmaß der US-Notenbank. Erwartet: Kern-Inflation +0,2 % zum Vormonat (vorher +0,3 %)."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:30",
+      "titel": "USA – Wachstum (BIP) 3. Quartal, 3. Schätzung",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erwartet: +4,3 % aufs Jahr gerechnet."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:30",
+      "titel": "USA – Einkommen, Ausgaben und Aufträge für langlebige Güter (November)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie viel die Amerikaner ausgeben und wie viel die Firmen investieren. Aufträge erwartet: −0,5 %."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "16:00",
+      "titel": "USA – Verkäufe neuer Häuser November",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie stark die hohen Zinsen den Häusermarkt bremsen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "16:30",
+      "titel": "USA – Öl-Lagerbestände",
+      "art": "Rohstoffe",
+      "warum": "Wichtig für den Ölpreis, der gerade stark steigt."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "17:30",
+      "titel": "Letzter Xetra-Handelstag vor Weihnachten",
+      "art": "Börse",
+      "warum": "Am 24. und 25.12. ist die Frankfurter Börse geschlossen, weiter geht es am Montag, 28.12. Die Wall Street handelt an Heiligabend nur bis 19 Uhr."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "ARIVA.DE / dpa-AFX – Aktien Frankfurt Schluss",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-12249767"
+    },
+    {
+      "name": "ad-hoc-news – DAX schließt 0,64 % höher",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-0-64-prozent-hoeher-weihnachtsrally-haelt-an/70695635"
+    },
+    {
+      "name": "TheStreet Pro – Stock Market Today 22.12.",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+    },
+    {
+      "name": "MLQ.ai – Chipwerte fallen wegen Exportgesetz",
+      "url": "https://mlq.ai/news/chip-stocks-sink-56-as-export-bill-nears-trump-amd-and-lam-drop-7/"
+    },
+    {
+      "name": "Around Prague – Stock Market Today",
+      "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-66-points-s-p-500-falls-0-8-and-nasdaq-drops-1-4"
+    },
+    {
+      "name": "Motley Fool – Stock Market Midday 22.12.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street"
+    },
+    {
+      "name": "boerse.de – Brent-Ölpreis",
+      "url": "https://www.boerse.de/rohstoffe/Brent-Rohoelpreis/XC0009677409"
+    },
+    {
+      "name": "finanzen.at – Ölpreis reagiert auf neuen Angriff im Golf",
+      "url": "https://www.finanzen.at/nachrichten/rohstoffe/fuenfter-anstieg-in-folge-oelpreis-reagiert-auf-neuen-angriff-im-golf-1036850194"
+    },
+    {
+      "name": "FinScans – Iran meldet Minentreffer bei Tankern",
+      "url": "https://finscans.com/news/2026/12/22/oil-prices-rally-as-iran-claims-two-more-tankers-hit-mines"
+    },
+    {
+      "name": "DER AKTIONÄR – Commerzbank: nächster Erfolg für Unicredit",
+      "url": "https://www.deraktionaer.de/artikel/aktien/commerzbank-naechster-erfolg-fuer-unicredit-20477475.html"
+    },
+    {
+      "name": "Börse Express – Commerzbank-Aktie",
+      "url": "https://www.boerse-express.com/news/articles/commerzbank-aktie-unicredit-draengt-auf-vorstands-abstimmung-971365"
+    },
+    {
+      "name": "Admiral Markets – Bitcoin heute 22.12.",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-22-december-2026"
+    },
+    {
+      "name": "FinFly – Kryptopreise 22.12.",
+      "url": "https://finfly.news/en/crypto/crypto-prices-2026-12-22"
+    },
+    {
+      "name": "aktiencheck – Börsentermine nächste Woche",
+      "url": "https://aktiencheck.de/artikel/boersentermine-naechste-woche"
+    },
+    {
+      "name": "ActionForex – Wirtschaftskalender 21.–25.12.",
+      "url": "https://www.actionforex.com/economic-calendar/664649-summary-12-21-12-25-2/"
+    }
+  ]
+}

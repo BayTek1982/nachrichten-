@@ -2,6 +2,11 @@
   "ausgaben": [
     {
       "datum": "2026-12-22",
+      "datei": "2026-12-22-abend.json",
+      "schlagzeile": "DAX steigt den vierten Tag in Folge auf 25.951 (+0,64 %), Infineon fällt. Wall Street rutscht ab: neues US-Gesetz gegen Chip-Exporte nach China drückt Nvidia und AMD. US-Verbrauchervertrauen bricht ein, Öl steigt wegen Tanker-Angriffen bei Hormus über 93 Dollar"
+    },
+    {
+      "datum": "2026-12-22",
       "datei": "2026-12-22.json",
       "schlagzeile": "DAX vorbörslich +0,4 % bei 25.882 – Richtung 26.000. Wall Street vierter Gewinntag (S&P 500 +0,66 %), GM +7,4 % neu im Nasdaq-100. Asien schwächer wegen KI-Sorgen. Commerzbank-Chefin Orlopp bietet Rückzug an. Bitcoin bei 44.700 Dollar"
     },
