@@ -4,6 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Meine Nachrichten</title>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Meine Nachrichten">
+<meta property="og:description" content="Mein tägliches Börsen-Briefing: Märkte über Tag und Nacht, wichtigste Nachrichten, Termine">
+<meta property="og:url" content="https://nachrichten.kompassapps.de/">
+<meta property="og:image" content="https://nachrichten.kompassapps.de/vorschau.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="icons/nachrichten.svg">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/nachrichten-192.png">
@@ -629,5 +638,8 @@ ladeIndex();
 addEventListener('scroll', ()=>{ $('oben').hidden = scrollY < 600; }, {passive:true});
 $('oben').addEventListener('click', ()=> scrollTo({top:0,behavior:'smooth'}));
 </script>
+<script src="kompass-start.js"></script>
+<script src="kompass-farben.js"></script>
+<script>if("serviceWorker" in navigator&&location.protocol==="https:"&&/kompassapps\.de$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(function(){})</script>
 </body>
 </html>
