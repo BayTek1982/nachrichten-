@@ -2,6 +2,11 @@
   "ausgaben": [
     {
       "datum": "2026-12-23",
+      "datei": "2026-12-23-abend.json",
+      "schlagzeile": "DAX springt vor Weihnachten um 1,4 % auf 26.306 Punkte, Dow Jones steigt wieder über 50.000"
+    },
+    {
+      "datum": "2026-12-23",
       "datei": "2026-12-23.json",
       "schlagzeile": "DAX vorbörslich +0,6 % bei 26.095 – erstmals über 26.000 erwartet. Wall Street schwächer: Chip-Aktien fallen wegen US-Exportgesetz (SOX −4,6 %, Nvidia −4,6 %). Bitcoin erholt sich auf rund 47.000 Dollar. Heute 14:30 Uhr wichtige US-Inflation (PCE)"
     },

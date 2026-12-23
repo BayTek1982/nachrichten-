@@ -1,0 +1,429 @@
+{
+  "datum": "2026-12-23",
+  "typ": "abend",
+  "schlagzeile": "DAX springt vor Weihnachten um 1,4 % auf 26.306 Punkte, Dow Jones steigt wieder über 50.000",
+  "kurz": [
+    "Der DAX ist zum fünften Mal in Folge gestiegen und schloss bei 26.305,62 Punkten (+1,41 %). Er liegt damit erstmals über 26.000 Punkten. 39 von 40 DAX-Werten stiegen, nur Zalando fiel leicht.",
+    "Bester DAX-Wert war Rheinmetall (+3,6 %), dahinter Siemens Energy (+3,1 %) und BMW (+2,3 %). Der MDAX stieg um 1,25 %, der Euro Stoxx 50 um 1,11 %.",
+    "Heute war der letzte Handelstag in Frankfurt vor Weihnachten. Erst am Montag, 28. Dezember, wird in Frankfurt wieder gehandelt.",
+    "Die Wall Street liegt im Plus (Stand ca. 19:55 Uhr): Dow Jones +0,5 % auf rund 50.020 Punkte, S&P 500 +0,5 %, Nasdaq 100 +0,85 %. Nvidia erholt sich um rund 2,8 %, Anthropic steigt um rund 10 %.",
+    "Die US-Inflation PCE war etwas höher als erwartet: 3,8 % zum Vorjahr (erwartet 3,7 %), die Kernrate 3,4 % (erwartet 3,3 %). Anleger rechnen deshalb weiter mit einer Zinserhöhung der US-Notenbank im Januar.",
+    "Öl wurde deutlich billiger: Brent fiel um rund 3 % auf rund 91 Dollar. Präsident Trump sagte, es gebe keine konkreten Pläne für neue Angriffe auf Iran.",
+    "Bitcoin gab nach den Inflationsdaten nach und kostet rund 46.800 Dollar (−2,4 %).",
+    "Morgen (Heiligabend) ist die Frankfurter Börse geschlossen. Die Wall Street handelt nur bis 19 Uhr deutscher Zeit."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss 17:30 Uhr)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.305,62",
+          "veraenderung": 1.41,
+          "hinweis": "+365,69 Punkte, 5. Plus-Tag in Folge"
+        },
+        {
+          "name": "MDAX",
+          "wert": "31.218,59",
+          "veraenderung": 1.25
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "6.241,50",
+          "veraenderung": 1.11
+        },
+        {
+          "name": "Rheinmetall",
+          "wert": "824,30 €",
+          "veraenderung": 3.56,
+          "hinweis": "bester DAX-Wert"
+        },
+        {
+          "name": "Siemens Energy",
+          "wert": "136,84 €",
+          "veraenderung": 3.12
+        },
+        {
+          "name": "BMW",
+          "wert": "62,70 €",
+          "veraenderung": 2.28
+        },
+        {
+          "name": "Commerzbank",
+          "wert": "33,47 €",
+          "veraenderung": 2.01
+        },
+        {
+          "name": "Zalando",
+          "wert": "26,46 €",
+          "veraenderung": -0.26,
+          "hinweis": "einziger DAX-Wert im Minus"
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (aktuell, Stand ca. 19:55 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "ca. 50.020",
+          "veraenderung": 0.5,
+          "hinweis": "erstmals seit fast 2 Wochen über 50.000"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "ca. 7.357",
+          "veraenderung": 0.5
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.829,12",
+          "veraenderung": 0.34,
+          "hinweis": "Stand 18:47 Uhr"
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "27.763,48",
+          "veraenderung": 0.85,
+          "hinweis": "Stand 19:56 Uhr, verzögert"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "+2,8 %",
+          "veraenderung": 2.8,
+          "hinweis": "Erholung nach −4,6 % gestern"
+        },
+        {
+          "name": "Micron",
+          "wert": "−1,3 %",
+          "veraenderung": -1.3,
+          "hinweis": "Stand Handelsbeginn 15:30 Uhr"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "−0,8 %",
+          "veraenderung": -0.8,
+          "hinweis": "Stand ca. 16:13 Uhr"
+        },
+        {
+          "name": "Anthropic",
+          "wert": "+10,2 %",
+          "veraenderung": 10.2,
+          "hinweis": "Studie der Citi, neu im Nasdaq 100"
+        },
+        {
+          "name": "SpaceX",
+          "wert": "157,50 $",
+          "veraenderung": 4.8,
+          "hinweis": "Starship-Test geglückt"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "91,20 $",
+          "veraenderung": -2.9,
+          "hinweis": "Stand ca. 18:47 Uhr"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "81,51 $",
+          "veraenderung": -3.4,
+          "hinweis": "Stand ca. 18:47 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.599,85 $",
+          "veraenderung": 0.1,
+          "hinweis": "Stand ca. 18:47 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "41,62 $",
+          "veraenderung": 0.2,
+          "hinweis": "Stand ca. 18:47 Uhr"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0672",
+          "veraenderung": -0.2,
+          "hinweis": "Stand ca. 18:47 Uhr"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "46.838 $",
+          "veraenderung": -2.4,
+          "hinweis": "Stand ca. 18:47 Uhr"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "1.512,76 $",
+          "veraenderung": -2.14,
+          "hinweis": "Stand 12:31 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,03 %",
+          "veraenderung": 0.4,
+          "umgekehrt": true,
+          "hinweis": "+0,02 Prozentpunkte, Stand ca. 18:47 Uhr"
+        },
+        {
+          "name": "VIX",
+          "wert": "16,77",
+          "veraenderung": -1.4,
+          "umgekehrt": true,
+          "hinweis": "Stand ca. 16:13 Uhr"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX schloss bei 26.305,62 Punkten (+1,41 %, +365,69 Punkte). Das war der fünfte Gewinntag in Folge. Im Tagesverlauf stieg er bis auf 26.419,69 Punkte. Fast alle Werte legten zu: 39 von 40 DAX-Aktien stiegen.",
+        "Rüstungswerte erholten sich: Rheinmetall stieg um 3,6 %, Renk um 1,4 % und Hensoldt um 1,1 %. Siemens Energy (+3,1 %) und Infineon (+1,1 %) profitierten von der Erholung bei Chip- und KI-Werten. Autowerte wie BMW, VW und Mercedes stiegen um bis zu 2,3 %, auch weil der Ölpreis fiel.",
+        "Commerzbank stieg um 2,0 %. Im Machtkampf mit Unicredit gibt es Zeichen der Entspannung. Einziger Verlierer im DAX war Zalando (−0,3 %).",
+        "Der MDAX stieg um 1,25 % auf 31.218,59 Punkte. Freenet gewann 0,8 % nach einem neuen Vertrag mit Telefónica. Borussia Dortmund fiel am ersten Tag im SDAX um 1,7 %. Der Euro Stoxx 50 stieg um 1,11 % auf 6.241,50 Punkte. In London stieg Imperial Brands um 6,7 % wegen eines Übernahmeangebots von Altria und Japan Tobacco."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street erholt sich nach dem Minus von gestern (Stand ca. 19:55 Uhr): Der Dow Jones steigt um 0,5 % auf rund 50.020 Punkte, der S&P 500 um 0,5 % auf rund 7.357 Punkte, der Nasdaq 100 um 0,85 %.",
+        "Nvidia erholt sich um rund 2,8 %, nachdem die Aktie gestern wegen des Chip-Exportgesetzes und der Herabstufung durch S&P um 4,6 % gefallen war. Andere Chip-Werte wie Micron und Broadcom lagen am frühen Nachmittag noch leicht im Minus.",
+        "Anthropic steigt um rund 10 % und holt damit fast den ganzen Verlust der letzten zwei Tage auf. Eine positive Studie der Bank Citi half. SpaceX steigt um 4,8 % auf 157,50 Dollar, weil beim Starship-Test beide Raketenstufen aufgefangen wurden.",
+        "Firmen für Seltene Erden steigen stark, z. B. MP Materials um rund 10 %. Grund: Laut Reuters überlegt China, die Ausfuhr Seltener Erden stark einzuschränken."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl wurde deutlich billiger: Brent fiel um 2,9 % auf 91,20 Dollar, WTI um 3,4 % auf 81,51 Dollar. Trump sagte, es gebe keine konkreten Pläne für neue Angriffe auf Iran. Außerdem stiegen die US-Öl-Lagerbestände.",
+        "Gold kostet rund 3.600 Dollar, Silber rund 41,60 Dollar – beide kaum verändert. Der Euro kostet 1,0672 Dollar (−0,2 %).",
+        "Die Rendite der 10-jährigen US-Anleihen stieg leicht auf 5,03 %. Der VIX (Angstbarometer) fiel am Nachmittag auf 16,77.",
+        "Bitcoin fiel nach den US-Inflationsdaten auf rund 46.800 Dollar (−2,4 %). Ethereum kostet rund 1.510 Dollar (−2,1 %, Stand Mittag)."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "US-Inflation etwas höher als erwartet",
+      "text": [
+        "Die Preise in den USA (PCE) stiegen im November um 3,8 % zum Vorjahr. Erwartet waren 3,7 %. Die Kernrate ohne Energie und Lebensmittel stieg auf 3,4 % (erwartet 3,3 %). Zum Vormonat stieg die Kernrate um 0,2 % – so wie erwartet.",
+        "Das US-Wachstum im 3. Quartal wurde mit 4,3 % bestätigt. Die Aufträge für langlebige Güter fielen um 1,6 % (erwartet −0,5 %). Die Verkäufe neuer Häuser brachen um 11,1 % auf 562.000 ein (erwartet rund 655.000).",
+        "An den Märkten wird mit rund 85 % Wahrscheinlichkeit eine Zinserhöhung der US-Notenbank im Januar erwartet."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan – Stock Market Today 23.12.",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+        },
+        {
+          "name": "finanzen.at / Dow Jones – Märkte USA",
+          "url": "https://www.finanzen.at/nachrichten/aktien/maerkte-usa-weihnachtsrally-koechelt-weiter-1036852096"
+        }
+      ]
+    },
+    {
+      "titel": "DAX klettert erstmals über 26.000 Punkte",
+      "text": [
+        "Die Weihnachtsrally hat den DAX auf 26.305,62 Punkte getrieben. Bis zum Rekordhoch fehlen nur noch rund 700 Punkte.",
+        "Gefragt waren vor allem Rüstungs-, Auto- und Energietechnik-Aktien. Der fallende Ölpreis half den Autowerten."
+      ],
+      "quellen": [
+        {
+          "name": "ARIVA.DE / dpa-AFX – Aktien Frankfurt Schluss",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+        },
+        {
+          "name": "aktiencheck – DAX Check am Abend",
+          "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-siemens-energy-und-bmw-vorn-zalando-qiagen-und"
+        }
+      ]
+    },
+    {
+      "titel": "Chip-Gesetz: Trump lässt Unterschrift offen",
+      "text": [
+        "Der US-Kongress hat das Gesetz gegen Exporte starker KI-Chips nach China beschlossen. Trump hat noch nicht gesagt, ob er unterschreibt. Er warnte, das Gesetz könne Chip-Aktien stark drücken und einen großen Handelskrieg auslösen.",
+        "China hat Gegenmaßnahmen angekündigt. Laut Reuters denkt China über starke Ausfuhr-Beschränkungen für Seltene Erden nach, bis hin zu einem Verbot."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan – Stock Market Today 23.12.",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+        },
+        {
+          "name": "shattered.io – Wall Street nach PCE",
+          "url": "https://shattered.io/pce-inflation-3-8-percent-wall-st-subdued-open-ai-worries-linger-dec-23/"
+        }
+      ]
+    },
+    {
+      "titel": "Öl fällt nach Trump-Aussage zu Iran",
+      "text": [
+        "Trump sagte, die USA und Israel hätten keine konkreten Pläne für neue Angriffe auf Iran. Daraufhin fiel der Ölpreis Brent um rund 3 % auf rund 91 Dollar.",
+        "Gestern war Öl wegen Angriffen auf Tanker bei der Straße von Hormus noch stark gestiegen."
+      ],
+      "quellen": [
+        {
+          "name": "finanzen.at / Dow Jones – Märkte USA",
+          "url": "https://www.finanzen.at/nachrichten/aktien/maerkte-usa-weihnachtsrally-koechelt-weiter-1036852096"
+        },
+        {
+          "name": "finanzen.at / dpa-AFX – Aktien New York",
+          "url": "https://www.finanzen.at/nachrichten/aktien/aktien-new-york-weiter-aufwarts-dow-steigt-ueber-50-000-punkte-1036852116"
+        }
+      ]
+    },
+    {
+      "titel": "Krypto: Bitcoin gibt nach, ETF-Abflüsse halten an",
+      "text": [
+        "Bitcoin fiel nach den US-Inflationsdaten auf rund 46.800 Dollar. Am Morgen lag er noch bei rund 47.000 Dollar.",
+        "Aus den US-Bitcoin-ETFs flossen am Dienstag 77,3 Millionen Dollar ab. Im Dezember sind es bisher rund 2 Milliarden Dollar. Zu Strategy, Metaplanet und Coinbase gab es heute keine wichtigen Neuigkeiten.",
+        "Am Freitag um 9:00 Uhr laufen Bitcoin- und Ether-Optionen im Wert von rund 10,6 Milliarden Dollar aus."
+      ],
+      "quellen": [
+        {
+          "name": "finanzen.net – Kryptomarkt 23.12.",
+          "url": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-gibt-nach-us-inflationsdaten-nach-pce-kernrate-steigt-auf-3-4-prozent-00-16131290"
+        },
+        {
+          "name": "btc-pulse – Bitcoin-ETF-Flüsse Dezember",
+          "url": "https://btc-pulse.com/bitcoin/bitcoin-etf-flows-december-2026/"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "Wall Street – Handelsschluss",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Zeigt, ob der Dow Jones über 50.000 Punkten bleibt."
+    },
+    {
+      "tag": "",
+      "zeit": "00:50",
+      "titel": "Japan – Protokoll der Bank of Japan",
+      "art": "Notenbank",
+      "warum": "Hinweise, ob Japan die Zinsen weiter erhöht. Der Termin ist in den Kalendern nicht ganz sicher."
+    },
+    {
+      "tag": "",
+      "zeit": "offen",
+      "titel": "Unterschreibt Trump das Chip-Exportgesetz?",
+      "art": "Politik",
+      "wichtig": true,
+      "warum": "Wichtig für Nvidia, AMD und Infineon. Trump hat sich noch nicht festgelegt."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Do.",
+      "zeit": "ganztägig",
+      "titel": "Heiligabend: Frankfurter Börse geschlossen",
+      "art": "Börse",
+      "warum": "Auch am 25.12. kein Xetra-Handel. Nächster Handelstag in Frankfurt: Montag, 28.12."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "USA – Arbeitslosen-Anträge",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie stabil der US-Arbeitsmarkt ist. Erwartet: 190.000."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "bis 19:00",
+      "titel": "Wall Street mit verkürztem Handel",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Die US-Börsen schließen schon um 19 Uhr deutscher Zeit, am 25.12. bleiben sie zu. Wenig Handel kann zu stärkeren Schwankungen führen."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "09:00",
+      "titel": "Verfall von Bitcoin- und Ether-Optionen (rund 10,6 Mrd. Dollar)",
+      "art": "Krypto",
+      "warum": "Große Verfälle können den Bitcoin-Preis kurzfristig stark bewegen."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "09:00",
+      "titel": "Frankfurter Börse wieder offen",
+      "art": "Börse",
+      "warum": "Erster Xetra-Handelstag nach Weihnachten."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "ARIVA.DE / dpa-AFX – Aktien Frankfurt Schluss",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+    },
+    {
+      "name": "finanzen.at / Dow Jones – Xetra-Schluss",
+      "url": "https://www.finanzen.at/nachrichten/aktien/xetra-schluss-fest-dax-in-weihnachtsstimmung-1036852036"
+    },
+    {
+      "name": "ad-hoc-news – DAX schließt 1,41 % höher",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-mittwoch-1-41-prozent-hoeher-vor-heiligabend/70697773"
+    },
+    {
+      "name": "aktiencheck – DAX Check am Abend",
+      "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-siemens-energy-und-bmw-vorn-zalando-qiagen-und"
+    },
+    {
+      "name": "ARIVA.DE / dpa-AFX – Aktien Europa Schluss",
+      "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-aufwaerts-normales-12250809"
+    },
+    {
+      "name": "finanzen.at / dpa-AFX – Aktien New York",
+      "url": "https://www.finanzen.at/nachrichten/aktien/aktien-new-york-weiter-aufwarts-dow-steigt-ueber-50-000-punkte-1036852116"
+    },
+    {
+      "name": "finanzen.at / Dow Jones – Märkte USA",
+      "url": "https://www.finanzen.at/nachrichten/aktien/maerkte-usa-weihnachtsrally-koechelt-weiter-1036852096"
+    },
+    {
+      "name": "StockTitan – Stock Market Today 23.12.",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+    },
+    {
+      "name": "aroundprague – Stock Market Today",
+      "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-rises-90-points-nasdaq-falls-0-64-as-china-chip-curbs"
+    },
+    {
+      "name": "shattered.io – Wall Street nach PCE",
+      "url": "https://shattered.io/pce-inflation-3-8-percent-wall-st-subdued-open-ai-worries-linger-dec-23/"
+    },
+    {
+      "name": "finanzen.net – Kryptomarkt 23.12.",
+      "url": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-gibt-nach-us-inflationsdaten-nach-pce-kernrate-steigt-auf-3-4-prozent-00-16131290"
+    },
+    {
+      "name": "btc-pulse – Bitcoin-ETF-Flüsse Dezember",
+      "url": "https://btc-pulse.com/bitcoin/bitcoin-etf-flows-december-2026/"
+    },
+    {
+      "name": "ActionForex – Wirtschaftskalender",
+      "url": "https://www.actionforex.com/economic-calendar/664649-summary-12-21-12-25-2/"
+    },
+    {
+      "name": "Newsquawk – Wochenkalender",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+    }
+  ],
+  "erstellt": "2026-12-23T20:07:20+01:00"
+}
