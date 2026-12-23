@@ -29,12 +29,12 @@
           "hinweis": "Future heute früh ca. +0,6 %"
         },
         {
-          "name": "Nasdaq",
+          "name": "Nasdaq Composite",
           "wert": "23.585,80",
           "veraenderung": -0.62
         },
         {
-          "name": "Nasdaq-100",
+          "name": "Nasdaq 100",
           "wert": "26.046,90",
           "veraenderung": -0.64,
           "hinweis": "Future heute früh ca. +0,6 %"
@@ -51,16 +51,16 @@
       "gruppe": "Deutschland & Asien",
       "werte": [
         {
-          "name": "DAX (Schluss Do.)",
+          "name": "DAX",
           "wert": "25.215,52",
           "veraenderung": 2.08,
-          "hinweis": "39 von 40 Werten im Plus"
+          "hinweis": "Schluss Do.; 39 von 40 Werten im Plus"
         },
         {
-          "name": "DAX-Future heute früh",
+          "name": "DAX-Future",
           "wert": "25.426",
           "veraenderung": 0.6,
-          "hinweis": "Stand 6:05 Uhr"
+          "hinweis": "heute früh; Stand 6:05 Uhr"
         },
         {
           "name": "MDAX",
@@ -79,19 +79,19 @@
           "hinweis": "heute früh"
         },
         {
-          "name": "Kospi",
-          "wert": "4.813",
-          "veraenderung": 2.2,
-          "hinweis": "heute früh; im November trotzdem rund −16 %"
-        },
-        {
           "name": "Hang Seng",
           "wert": "22.310",
           "veraenderung": 0.4,
           "hinweis": "heute früh"
         },
         {
-          "name": "ASX 200 (Australien)",
+          "name": "Kospi",
+          "wert": "4.813",
+          "veraenderung": 2.2,
+          "hinweis": "heute früh; im November trotzdem rund −16 %"
+        },
+        {
+          "name": "ASX 200",
           "wert": "8.800",
           "veraenderung": 0.4
         }
@@ -145,20 +145,20 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "Rendite US-Anleihen 10 J.",
+          "name": "US-Rendite 2 J.",
+          "wert": "4,63 %",
+          "veraenderung": 0.4,
+          "umgekehrt": true
+        },
+        {
+          "name": "US-Rendite 10 J.",
           "wert": "4,85 %",
           "veraenderung": -0.1,
           "hinweis": "kaum verändert",
           "umgekehrt": true
         },
         {
-          "name": "Rendite US-Anleihen 2 J.",
-          "wert": "4,63 %",
-          "veraenderung": 0.4,
-          "umgekehrt": true
-        },
-        {
-          "name": "VIX (Angstbarometer)",
+          "name": "VIX",
           "wert": "28,29",
           "veraenderung": 7.32,
           "hinweis": "Stand Mittwoch, Do. kein Handel",

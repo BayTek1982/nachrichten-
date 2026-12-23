@@ -1,10 +1,10 @@
 {
   "datum": "2026-12-22",
   "typ": "abend",
-  "erstellt": "2026-12-22T20:10:00+01:00",
-  "schlagzeile": "DAX steigt den vierten Tag in Folge auf 25.951 (+0,64 %), Infineon fällt. Wall Street rutscht ab: neues US-Gesetz gegen Chip-Exporte nach China drückt Nvidia und AMD. US-Verbrauchervertrauen bricht ein, Öl steigt wegen Tanker-Angriffen bei Hormus über 93 Dollar",
+  "erstellt": "2026-12-22T20:08:19+01:00",
+  "schlagzeile": "DAX steigt den vierten Tag in Folge auf 25.940 (+0,59 %), Infineon fällt. Wall Street rutscht ab: neues US-Gesetz gegen Chip-Exporte nach China drückt Nvidia und AMD. US-Verbrauchervertrauen bricht ein, Öl steigt wegen Tanker-Angriffen bei Hormus über 93 Dollar",
   "kurz": [
-    "Der DAX ist den vierten Tag in Folge gestiegen: Er schloss bei 25.951,22 Punkten (+0,64 %). Die 26.000 Punkte wurden knapp verpasst. Der MDAX stieg um 0,75 %, der Euro Stoxx 50 um 0,21 %.",
+    "Der DAX ist den vierten Tag in Folge gestiegen: Er schloss bei 25.939,93 Punkten (+0,59 %). Die 26.000 Punkte wurden knapp verpasst. Der MDAX stieg um 0,75 %, der Euro Stoxx 50 um 0,21 %.",
     "Bester DAX-Wert war Bayer (+1,5 %). Schlusslicht war Infineon (−2,3 %) wegen des neuen US-Gesetzes gegen Chip-Exporte nach China.",
     "Die Wall Street liegt im Minus (Stand ca. 18:10 Uhr): S&P 500 −0,8 %, Nasdaq 100 −2,0 %, Dow Jones −0,3 %. Damit endet vorerst die Serie von vier Gewinntagen.",
     "Chip-Aktien fallen stark: Der Chip-Index SOX verliert rund 5,8 %, AMD rund 7 %, Nvidia fast 5 %. Grund: Der US-Kongress hat strengere Regeln für Chip-Exporte nach China beschlossen. Jetzt muss Präsident Trump noch unterschreiben.",
@@ -19,9 +19,9 @@
       "werte": [
         {
           "name": "DAX",
-          "wert": "25.951,22",
-          "veraenderung": 0.64,
-          "hinweis": "+164 Punkte, 4. Plus-Tag in Folge"
+          "wert": "25.939,93",
+          "veraenderung": 0.59,
+          "hinweis": "+153 Punkte, 4. Plus-Tag in Folge"
         },
         {
           "name": "MDAX",
@@ -75,15 +75,15 @@
           "veraenderung": -0.8
         },
         {
-          "name": "Nasdaq 100",
-          "wert": "−2,0 %",
-          "veraenderung": -2.0
-        },
-        {
           "name": "Nasdaq Composite",
           "wert": "−1,6 %",
           "veraenderung": -1.6,
           "hinweis": "um 15:50 Uhr: 24.683"
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "−2,0 %",
+          "veraenderung": -2.0
         },
         {
           "name": "Chip-Index SOX",
@@ -172,14 +172,14 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "US-Rendite 10 Jahre",
+          "name": "US-Rendite 10 J.",
           "wert": "5,01 %",
           "veraenderung": 0.0,
           "umgekehrt": true,
           "hinweis": "kaum verändert, Stand ca. 18:42 Uhr"
         },
         {
-          "name": "VIX (Angstbarometer)",
+          "name": "VIX",
           "wert": "17,71",
           "veraenderung": 4.2,
           "umgekehrt": true,
@@ -192,7 +192,7 @@
     {
       "titel": "Deutschland & Europa",
       "text": [
-        "Der DAX hat den Tag mit 25.951,22 Punkten beendet (+0,64 %). Es war der vierte Gewinntag in Folge. Die Marke von 26.000 Punkten wurde knapp verpasst. Seit Jahresanfang liegt der DAX knapp 6 % im Plus.",
+        "Der DAX hat den Tag mit 25.939,93 Punkten beendet (+0,59 %). Es war der vierte Gewinntag in Folge. Die Marke von 26.000 Punkten wurde knapp verpasst. Seit Jahresanfang liegt der DAX knapp 6 % im Plus.",
         "Gekauft wurden vor allem Banken, Rüstungswerte und Autowerte (Mercedes-Benz, Volkswagen, BMW). Bayer war mit +1,5 % bester DAX-Wert, die Aktie liegt seit Jahresanfang fast 50 % im Plus.",
         "Infineon war mit −2,3 % Schlusslicht. Auch andere Chip-Werte wie Aixtron, Siltronic und Suss Microtec gaben nach. PVA Tepla fiel um 4,4 %, weil die Firma ihre Gewinnziele für dieses Jahr verfehlt.",
         "Der MDAX stieg um 0,75 % auf 30.832 Punkte, der Euro Stoxx 50 um 0,21 %."

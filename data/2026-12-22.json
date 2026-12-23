@@ -82,10 +82,10 @@
       "gruppe": "Deutschland & Asien",
       "werte": [
         {
-          "name": "DAX (Schluss Mo.)",
+          "name": "DAX",
           "wert": "25.786,97",
           "veraenderung": 1.26,
-          "hinweis": "+322 Punkte"
+          "hinweis": "Schluss Mo.; +322 Punkte"
         },
         {
           "name": "DAX vorbörslich",
@@ -106,16 +106,16 @@
           "hinweis": "im laufenden Handel"
         },
         {
+          "name": "CSI 300",
+          "wert": "−0,8 %",
+          "veraenderung": -0.8,
+          "hinweis": "im laufenden Handel"
+        },
+        {
           "name": "Kospi",
           "wert": "−1,6 %",
           "veraenderung": -1.6,
           "hinweis": "früher Handel; SK Hynix über −3 %"
-        },
-        {
-          "name": "CSI 300 (China)",
-          "wert": "−0,8 %",
-          "veraenderung": -0.8,
-          "hinweis": "im laufenden Handel"
         }
       ]
     },
@@ -169,14 +169,14 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "Rendite 10-j. US-Anleihe",
+          "name": "US-Rendite 10 J.",
           "wert": "5,01 %",
           "veraenderung": 0.6,
           "umgekehrt": true,
           "hinweis": "+3 Basispunkte, wieder über 5 %"
         },
         {
-          "name": "VIX (Angstbarometer)",
+          "name": "VIX",
           "wert": "17,00",
           "veraenderung": -2.24,
           "umgekehrt": true,

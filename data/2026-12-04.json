@@ -89,10 +89,10 @@
       "gruppe": "Deutschland & Asien",
       "werte": [
         {
-          "name": "DAX (Schluss Do.)",
+          "name": "DAX",
           "wert": "25.812,68",
           "veraenderung": 0.04,
-          "hinweis": "Infineon +4,7 %"
+          "hinweis": "Schluss Do.; Infineon +4,7 %"
         },
         {
           "name": "DAX vorbörslich",
@@ -101,20 +101,16 @@
           "hinweis": "IG-Indikation, kaum verändert erwartet"
         },
         {
-          "name": "MDAX (Schluss Do.)",
+          "name": "MDAX",
           "wert": "30.435,73",
-          "veraenderung": 0.41
+          "veraenderung": 0.41,
+          "hinweis": "Schluss Do."
         },
         {
           "name": "Nikkei 225",
           "wert": "60.343,09",
           "veraenderung": -2.1,
           "hinweis": "Stand Nachmittag, SoftBank −7,8 %"
-        },
-        {
-          "name": "Kospi",
-          "wert": "5.348,38",
-          "veraenderung": -3.1
         },
         {
           "name": "Hang Seng",
@@ -127,7 +123,12 @@
           "veraenderung": -0.6
         },
         {
-          "name": "ASX 200 (Australien)",
+          "name": "Kospi",
+          "wert": "5.348,38",
+          "veraenderung": -3.1
+        },
+        {
+          "name": "ASX 200",
           "wert": "9.164,00",
           "veraenderung": 0.5
         }
@@ -182,14 +183,14 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "Rendite 10 J. USA",
+          "name": "US-Rendite 10 J.",
           "wert": "5,08 %",
           "veraenderung": 0.2,
           "umgekehrt": true,
           "hinweis": "3. Tag über 5 %"
         },
         {
-          "name": "Rendite 30 J. USA",
+          "name": "US-Rendite 30 J.",
           "wert": "5,42 %",
           "veraenderung": 0.1,
           "umgekehrt": true

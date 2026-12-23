@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-07",
   "typ": "werktag",
-  "erstellt": "2026-12-07T07:55:00+01:00",
+  "erstellt": "2026-12-07T07:49:22+01:00",
   "schlagzeile": "DAX vor schwachem Wochenstart (rund 25.730) – Nvidia verpasst Frist für Quartalsbericht, Bitcoin erholt sich auf rund 47.500 Dollar; Mittwoch entscheidet die US-Notenbank",
   "kurz": [
     "Die Wall Street hat am Freitag deutlich verloren: S&P 500 −1,47 % auf 7.297,07 Punkte, Nasdaq −2,37 % auf 24.187, Dow Jones −0,77 % auf 50.761. Über die ganze Woche blieben die Indizes aber fast unverändert.",
@@ -16,45 +16,159 @@
     {
       "gruppe": "US-Börsen (Schluss Freitag)",
       "werte": [
-        { "name": "Dow Jones", "wert": "50.761", "veraenderung": -0.77, "hinweis": "Woche: fast unverändert" },
-        { "name": "S&P 500", "wert": "7.297,07", "veraenderung": -1.47, "hinweis": "Woche: fast unverändert" },
-        { "name": "Nasdaq Composite", "wert": "24.187", "veraenderung": -2.37, "hinweis": "Woche: ca. +0,2 %" },
-        { "name": "Nasdaq 100", "wert": "26.895,38", "veraenderung": -2.59, "hinweis": "unter 27.000 gefallen" },
-        { "name": "Russell 2000", "wert": "2.773", "veraenderung": -0.21 },
-        { "name": "Nvidia", "wert": "138,81 $", "veraenderung": -7.81, "hinweis": "Quartalsbericht verspätet" },
-        { "name": "AMD", "wert": "451,14 $", "veraenderung": -8.01 },
-        { "name": "Broadcom", "wert": "317,18 $", "veraenderung": -7.82, "hinweis": "Zahlen am Mittwoch" }
+        {
+          "name": "Dow Jones",
+          "wert": "50.761",
+          "veraenderung": -0.77,
+          "hinweis": "Woche: fast unverändert"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.297,07",
+          "veraenderung": -1.47,
+          "hinweis": "Woche: fast unverändert"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.187",
+          "veraenderung": -2.37,
+          "hinweis": "Woche: ca. +0,2 %"
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "26.895,38",
+          "veraenderung": -2.59,
+          "hinweis": "unter 27.000 gefallen"
+        },
+        {
+          "name": "Russell 2000",
+          "wert": "2.773",
+          "veraenderung": -0.21
+        },
+        {
+          "name": "Nvidia",
+          "wert": "138,81 $",
+          "veraenderung": -7.81,
+          "hinweis": "Quartalsbericht verspätet"
+        },
+        {
+          "name": "AMD",
+          "wert": "451,14 $",
+          "veraenderung": -8.01
+        },
+        {
+          "name": "Broadcom",
+          "wert": "317,18 $",
+          "veraenderung": -7.82,
+          "hinweis": "Zahlen am Mittwoch"
+        }
       ]
     },
     {
       "gruppe": "Deutschland & Asien",
       "werte": [
-        { "name": "DAX (Schluss Freitag)", "wert": "25.917,05", "veraenderung": 0.4, "hinweis": "Woche: ca. +1,9 %" },
-        { "name": "DAX vorbörslich (IG)", "wert": "ca. 25.730", "veraenderung": -0.7, "hinweis": "Stand ca. 7:30 Uhr" },
-        { "name": "Euro Stoxx 50 (Freitag)", "wert": "6.201,54", "veraenderung": -0.31 },
-        { "name": "Nikkei 225", "wert": "59.645,76", "veraenderung": -0.5 },
-        { "name": "Kospi", "wert": "5.234,60", "veraenderung": -0.1 },
-        { "name": "Hang Seng", "wert": "22.266,78", "veraenderung": 0.0, "hinweis": "kaum verändert" },
-        { "name": "Shanghai", "wert": "3.601,98", "veraenderung": -0.5 }
+        {
+          "name": "DAX",
+          "wert": "25.917,05",
+          "veraenderung": 0.4,
+          "hinweis": "Schluss Freitag; Woche: ca. +1,9 %"
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "ca. 25.730",
+          "veraenderung": -0.7,
+          "hinweis": "IG; Stand ca. 7:30 Uhr"
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "6.201,54",
+          "veraenderung": -0.31,
+          "hinweis": "Freitag"
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "59.645,76",
+          "veraenderung": -0.5
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.266,78",
+          "veraenderung": 0.0,
+          "hinweis": "kaum verändert"
+        },
+        {
+          "name": "Shanghai",
+          "wert": "3.601,98",
+          "veraenderung": -0.5
+        },
+        {
+          "name": "Kospi",
+          "wert": "5.234,60",
+          "veraenderung": -0.1
+        }
       ]
     },
     {
       "gruppe": "Rohstoffe & Krypto",
       "werte": [
-        { "name": "Öl Brent", "wert": "92,98 $", "veraenderung": 1.5 },
-        { "name": "Öl WTI", "wert": "84,38 $", "veraenderung": 1.5 },
-        { "name": "Gold", "wert": "ca. 3.766 $", "veraenderung": -0.7, "hinweis": "nach starker Vorwoche" },
-        { "name": "Silber", "wert": "ca. 46,24 $", "veraenderung": 0.95, "hinweis": "Stand Freitagabend" },
-        { "name": "Euro/Dollar", "wert": "1,0820", "veraenderung": -0.05 },
-        { "name": "Bitcoin", "wert": "ca. 47.500 $", "veraenderung": 7.0, "hinweis": "24 Std.; Samstag-Tief ca. 40.800 $" },
-        { "name": "Ethereum", "wert": "ca. 1.430 $", "veraenderung": 7.4, "hinweis": "24 Std." }
+        {
+          "name": "Öl Brent",
+          "wert": "92,98 $",
+          "veraenderung": 1.5
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "84,38 $",
+          "veraenderung": 1.5
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.766 $",
+          "veraenderung": -0.7,
+          "hinweis": "nach starker Vorwoche"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 46,24 $",
+          "veraenderung": 0.95,
+          "hinweis": "Stand Freitagabend"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0820",
+          "veraenderung": -0.05
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 47.500 $",
+          "veraenderung": 7.0,
+          "hinweis": "24 Std.; Samstag-Tief ca. 40.800 $"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.430 $",
+          "veraenderung": 7.4,
+          "hinweis": "24 Std."
+        }
       ]
     },
     {
       "gruppe": "Zinsen & VIX",
       "werte": [
-        { "name": "Rendite 10 J. USA", "wert": "5,02 %", "veraenderung": -1.0, "umgekehrt": true, "hinweis": "−5 Basispunkte am Freitag" },
-        { "name": "VIX", "wert": "21,7", "veraenderung": 17.3, "umgekehrt": true, "hinweis": "+3,2 Punkte am Freitag" }
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,02 %",
+          "veraenderung": -1.0,
+          "umgekehrt": true,
+          "hinweis": "−5 Basispunkte am Freitag"
+        },
+        {
+          "name": "VIX",
+          "wert": "21,7",
+          "veraenderung": 17.3,
+          "umgekehrt": true,
+          "hinweis": "+3,2 Punkte am Freitag"
+        }
       ]
     }
   ],
@@ -89,8 +203,14 @@
         "Außerdem will Nvidia Lieferungen an Firmen in Taiwan überprüfen, um US-Gesetze einzuhalten. Chef Jensen Huang steht wegen möglicher Risiken für die nationale Sicherheit unter Druck. Die Aktie hatte schon am Freitag 7,8 % verloren."
       ],
       "quellen": [
-        { "name": "AP / WSLS", "url": "https://www.wsls.com/business/2026/12/07/asian-shares-trade-mixed-as-caution-sets-in-over-ai-related-shares/" },
-        { "name": "finanzen.ch", "url": "https://www.finanzen.ch/nachrichten/aktien/morning-briefing-international-1036827612" }
+        {
+          "name": "AP / WSLS",
+          "url": "https://www.wsls.com/business/2026/12/07/asian-shares-trade-mixed-as-caution-sets-in-over-ai-related-shares/"
+        },
+        {
+          "name": "finanzen.ch",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/morning-briefing-international-1036827612"
+        }
       ]
     },
     {
@@ -100,7 +220,10 @@
         "Die Änderung gilt vor Börsenstart am Montag, 21. Dezember. Indexfonds müssen die Aktien dann kaufen bzw. verkaufen."
       ],
       "quellen": [
-        { "name": "StockTitan", "url": "https://www.stocktitan.net/articles/sp-500-rebalance-december-2026-stocks-added-removed" }
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/sp-500-rebalance-december-2026-stocks-added-removed"
+        }
       ]
     },
     {
@@ -110,7 +233,10 @@
         "Saylor sagte außerdem, die Verschlüsselung von Bitcoin sei weiter sicher, eine Änderung sei heute nicht nötig. Die Strategy-Aktie hat in einer Woche fast 20 % verloren, der Buchverlust auf die Bitcoins liegt bei rund 23 Milliarden Dollar."
       ],
       "quellen": [
-        { "name": "The Block", "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824" }
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824"
+        }
       ]
     },
     {
@@ -120,8 +246,14 @@
         "Die japanische Firma Metaplanet hat ihr Ziel von 100.000 Bitcoin bis Ende 2026 gestrichen. Sie erlaubt sich nun, schrittweise bis zu etwa 15 % ihrer rund 44.000 Bitcoin zu verkaufen – entschieden ist das aber noch nicht."
       ],
       "quellen": [
-        { "name": "crypto.news", "url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/" },
-        { "name": "The Block", "url": "https://theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130" }
+        {
+          "name": "crypto.news",
+          "url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/"
+        },
+        {
+          "name": "The Block",
+          "url": "https://theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130"
+        }
       ]
     },
     {
@@ -131,36 +263,133 @@
         "Am gleichen Mittwochabend legen Broadcom und Adobe ihre Zahlen vor – wichtig für die angeschlagenen KI- und Chip-Aktien."
       ],
       "quellen": [
-        { "name": "aktiencheck.de", "url": "https://aktiencheck.de/artikel/boersentermine-montag-7-dezember-2026-auftragseingang-tkms-airbus-sentix" }
+        {
+          "name": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/boersentermine-montag-7-dezember-2026-auftragseingang-tkms-airbus-sentix"
+        }
       ]
     }
   ],
   "termine": [
-    { "zeit": "07:00", "titel": "TKMS: Jahreszahlen", "art": "Quartalszahlen", "warum": "Erste Jahreszahlen des Marine-Konzerns als eigene Firma; Fokus auf Aufträge und Ausblick." },
-    { "zeit": "08:00", "titel": "Deutschland: Auftragseingang der Industrie (Oktober)", "art": "Wirtschaftsdaten", "wichtig": true, "warum": "Erwartet +1,0 % nach +4,4 % im September – zeigt, wie es der Industrie geht." },
-    { "zeit": "10:30", "titel": "Sentix-Konjunkturindex (Dezember)", "art": "Wirtschaftsdaten", "warum": "Stimmung der Anleger in der Eurozone." },
-    { "zeit": "11:00", "titel": "Eurozone: Wirtschaftswachstum 3. Quartal (3. Schätzung)", "art": "Wirtschaftsdaten", "warum": "Erwartet +0,4 % zum Vorquartal." },
-    { "zeit": "17:45", "titel": "Airbus: Auslieferungen November", "art": "Unternehmen", "warum": "Zeigt, ob Airbus sein Jahresziel erreichen kann." },
-    { "zeit": "22:30", "titel": "Toll Brothers: Quartalszahlen (nach US-Börsenschluss)", "art": "Quartalszahlen", "warum": "Hinweis auf den US-Immobilienmarkt vor dem Zinsentscheid." },
-    { "zeit": "ganztags", "titel": "Strategy: mögliche Meldung zu Bitcoin-Käufen", "art": "Unternehmen", "wichtig": true, "warum": "Saylor hat am Sonntag einen neuen Kauf angedeutet." }
+    {
+      "zeit": "07:00",
+      "titel": "TKMS: Jahreszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Erste Jahreszahlen des Marine-Konzerns als eigene Firma; Fokus auf Aufträge und Ausblick."
+    },
+    {
+      "zeit": "08:00",
+      "titel": "Deutschland: Auftragseingang der Industrie (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erwartet +1,0 % nach +4,4 % im September – zeigt, wie es der Industrie geht."
+    },
+    {
+      "zeit": "10:30",
+      "titel": "Sentix-Konjunkturindex (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Stimmung der Anleger in der Eurozone."
+    },
+    {
+      "zeit": "11:00",
+      "titel": "Eurozone: Wirtschaftswachstum 3. Quartal (3. Schätzung)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erwartet +0,4 % zum Vorquartal."
+    },
+    {
+      "zeit": "17:45",
+      "titel": "Airbus: Auslieferungen November",
+      "art": "Unternehmen",
+      "warum": "Zeigt, ob Airbus sein Jahresziel erreichen kann."
+    },
+    {
+      "zeit": "22:30",
+      "titel": "Toll Brothers: Quartalszahlen (nach US-Börsenschluss)",
+      "art": "Quartalszahlen",
+      "warum": "Hinweis auf den US-Immobilienmarkt vor dem Zinsentscheid."
+    },
+    {
+      "zeit": "ganztags",
+      "titel": "Strategy: mögliche Meldung zu Bitcoin-Käufen",
+      "art": "Unternehmen",
+      "wichtig": true,
+      "warum": "Saylor hat am Sonntag einen neuen Kauf angedeutet."
+    }
   ],
   "ausblick": [
-    { "tag": "Di.", "zeit": "08:00", "titel": "Deutschland: Industrieproduktion (Oktober)", "art": "Wirtschaftsdaten", "warum": "Zweiter wichtiger Wert zur Lage der deutschen Industrie." },
-    { "tag": "Mi.", "zeit": "20:00", "titel": "US-Notenbank Fed: Zinsentscheid (Pressekonferenz 20:30)", "art": "Notenbank", "warum": "Erwartet wird eine Zinserhöhung – wichtigstes Ereignis der Woche." },
-    { "tag": "Mi.", "zeit": "nach US-Schluss", "titel": "Broadcom und Adobe: Quartalszahlen", "art": "Quartalszahlen", "warum": "Wichtig für Chip- und KI-Aktien." },
-    { "tag": "Do.", "zeit": "14:30", "titel": "USA: Verbraucherpreise (November)", "art": "Wirtschaftsdaten", "warum": "Inflation entscheidet mit über weitere Zinsschritte." }
+    {
+      "tag": "Di.",
+      "zeit": "08:00",
+      "titel": "Deutschland: Industrieproduktion (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zweiter wichtiger Wert zur Lage der deutschen Industrie."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "20:00",
+      "titel": "US-Notenbank Fed: Zinsentscheid (Pressekonferenz 20:30)",
+      "art": "Notenbank",
+      "warum": "Erwartet wird eine Zinserhöhung – wichtigstes Ereignis der Woche."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "nach US-Schluss",
+      "titel": "Broadcom und Adobe: Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Wichtig für Chip- und KI-Aktien."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "USA: Verbraucherpreise (November)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Inflation entscheidet mit über weitere Zinsschritte."
+    }
   ],
   "quellen": [
-    { "name": "AP / WSLS – Asien", "url": "https://www.wsls.com/business/2026/12/07/asian-shares-trade-mixed-as-caution-sets-in-over-ai-related-shares/" },
-    { "name": "finanzen.ch – Morning Briefing", "url": "https://www.finanzen.ch/nachrichten/aktien/morning-briefing-international-1036827612" },
-    { "name": "finanzen.net – DAX-Futures", "url": "https://www.finanzen.net/nachricht/aktien/eurex-dax-futures-im-fruehhandel-leichter-16104762" },
-    { "name": "Globicus – Märkte 4.12.", "url": "https://globicus.com/daily-markets-2026-12-04/" },
-    { "name": "Portfolio Terminal – US-Schluss", "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026" },
-    { "name": "aktiencheck.de – Termine", "url": "https://aktiencheck.de/artikel/boersentermine-montag-7-dezember-2026-auftragseingang-tkms-airbus-sentix" },
-    { "name": "The Block – Strategy", "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824" },
-    { "name": "crypto.news – ETF-Flüsse", "url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/" },
-    { "name": "Sunday Guardian – Bitcoin", "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-7-2026-btc-trades-at-47544-check-latest-bitcoin-price-in-india-market-trends-price-snapshot-updates-332494/" },
-    { "name": "Coinotag – Ethereum", "url": "https://en.coinotag.com/ethereum-eth-jumps-7-4-short-covering-rebound" },
-    { "name": "StockTitan – S&P 500", "url": "https://www.stocktitan.net/articles/sp-500-rebalance-december-2026-stocks-added-removed" }
+    {
+      "name": "AP / WSLS – Asien",
+      "url": "https://www.wsls.com/business/2026/12/07/asian-shares-trade-mixed-as-caution-sets-in-over-ai-related-shares/"
+    },
+    {
+      "name": "finanzen.ch – Morning Briefing",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/morning-briefing-international-1036827612"
+    },
+    {
+      "name": "finanzen.net – DAX-Futures",
+      "url": "https://www.finanzen.net/nachricht/aktien/eurex-dax-futures-im-fruehhandel-leichter-16104762"
+    },
+    {
+      "name": "Globicus – Märkte 4.12.",
+      "url": "https://globicus.com/daily-markets-2026-12-04/"
+    },
+    {
+      "name": "Portfolio Terminal – US-Schluss",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+    },
+    {
+      "name": "aktiencheck.de – Termine",
+      "url": "https://aktiencheck.de/artikel/boersentermine-montag-7-dezember-2026-auftragseingang-tkms-airbus-sentix"
+    },
+    {
+      "name": "The Block – Strategy",
+      "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824"
+    },
+    {
+      "name": "crypto.news – ETF-Flüsse",
+      "url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/"
+    },
+    {
+      "name": "Sunday Guardian – Bitcoin",
+      "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-7-2026-btc-trades-at-47544-check-latest-bitcoin-price-in-india-market-trends-price-snapshot-updates-332494/"
+    },
+    {
+      "name": "Coinotag – Ethereum",
+      "url": "https://en.coinotag.com/ethereum-eth-jumps-7-4-short-covering-rebound"
+    },
+    {
+      "name": "StockTitan – S&P 500",
+      "url": "https://www.stocktitan.net/articles/sp-500-rebalance-december-2026-stocks-added-removed"
+    }
   ]
 }

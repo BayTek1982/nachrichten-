@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-15",
   "typ": "werktag",
-  "erstellt": "2026-12-15T07:55:00+01:00",
+  "erstellt": "2026-12-15T07:50:28+01:00",
   "schlagzeile": "KI-Sorgen drücken die Börsen: Wall Street −1,2 %, Asien tief im Minus (Kospi −4,3 %), DAX vorbörslich −0,4 % bei 25.249 – Oracle mit starken Zahlen, Bitcoin fällt auf rund 44.300 Dollar",
   "kurz": [
     "Die Wall Street hat gestern deutlich verloren: S&P 500 −1,2 %, Nasdaq −1,2 %, Dow Jones −1,0 %. Am Morgen lagen die Kurse noch fast 1 % im Plus, dann drehten sie ins Minus.",
@@ -28,7 +28,7 @@
           "hinweis": "10,7 % unter dem Rekord – wieder in der Korrektur"
         },
         {
-          "name": "Nasdaq",
+          "name": "Nasdaq Composite",
           "wert": "23.308,75",
           "veraenderung": -1.18
         },
@@ -44,11 +44,6 @@
           "veraenderung": -3.0
         },
         {
-          "name": "Intel",
-          "wert": "ca. −5 %",
-          "veraenderung": -5.0
-        },
-        {
           "name": "Micron",
           "wert": "−2,3 %",
           "veraenderung": -2.26,
@@ -59,6 +54,11 @@
           "wert": "leicht im Minus",
           "veraenderung": -0.8,
           "hinweis": "zeitweise +4,4 %"
+        },
+        {
+          "name": "Intel",
+          "wert": "ca. −5 %",
+          "veraenderung": -5.0
         },
         {
           "name": "Oracle",
@@ -78,10 +78,10 @@
       "gruppe": "Deutschland & Asien",
       "werte": [
         {
-          "name": "DAX (Schluss Mo.)",
+          "name": "DAX",
           "wert": "25.358,32",
           "veraenderung": 0.17,
-          "hinweis": "Spanne 25.274–25.471"
+          "hinweis": "Schluss Mo.; Spanne 25.274–25.471"
         },
         {
           "name": "DAX vorbörslich",
@@ -90,19 +90,15 @@
           "hinweis": "CMC, ca. 7:15 Uhr"
         },
         {
-          "name": "MDAX (Schluss Mo.)",
+          "name": "MDAX",
           "wert": "30.225,60",
-          "veraenderung": -0.34
+          "veraenderung": -0.34,
+          "hinweis": "Schluss Mo."
         },
         {
           "name": "Nikkei 225",
           "wert": "58.061,26",
           "veraenderung": -1.1
-        },
-        {
-          "name": "Kospi (Südkorea)",
-          "wert": "4.911,69",
-          "veraenderung": -4.3
         },
         {
           "name": "Hang Seng",
@@ -115,7 +111,12 @@
           "veraenderung": -0.2
         },
         {
-          "name": "Taiex (Taiwan)",
+          "name": "Kospi",
+          "wert": "4.911,69",
+          "veraenderung": -4.3
+        },
+        {
+          "name": "Taiex",
           "wert": "−2,5 %",
           "veraenderung": -2.5
         }
@@ -171,7 +172,7 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "US-Rendite 10 Jahre",
+          "name": "US-Rendite 10 J.",
           "wert": "4,85 %",
           "veraenderung": -0.62,
           "hinweis": "Freitag 4,88 %; 2 Jahre 4,72 %",

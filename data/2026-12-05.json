@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-05",
   "typ": "wochenende",
-  "erstellt": "2026-12-05T08:45:00+01:00",
+  "erstellt": "2026-12-05T08:41:36+01:00",
   "schlagzeile": "Bitcoin stürzt unter 45.000 Dollar – Nvidia −7,8 % zieht die Wall Street nach unten, DAX mit zweiter Gewinnwoche; Mittwoch entscheidet die US-Notenbank",
   "kurz": [
     "Bitcoin ist in der Nacht auf Samstag kräftig gefallen: am Samstagmorgen rund 45.000 Dollar, in 24 Stunden etwa −13 %. So tief stand Bitcoin seit Anfang 2024 nicht mehr. Ethereum fiel auf rund 1.410 Dollar.",
@@ -16,6 +16,12 @@
     {
       "gruppe": "Schluss Freitag (4.12.)",
       "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.917,05",
+          "veraenderung": 0.4,
+          "hinweis": "Woche: ca. +1,9 %, zweite Gewinnwoche"
+        },
         {
           "name": "Dow Jones",
           "wert": "50.761",
@@ -33,12 +39,6 @@
           "wert": "24.187",
           "veraenderung": -2.37,
           "hinweis": "Woche: ca. +0,2 %"
-        },
-        {
-          "name": "DAX",
-          "wert": "25.917,05",
-          "veraenderung": 0.4,
-          "hinweis": "Woche: ca. +1,9 %, zweite Gewinnwoche"
         },
         {
           "name": "Nvidia",
@@ -115,7 +115,7 @@
       "gruppe": "Zinsen & Angst-Index (US)",
       "werte": [
         {
-          "name": "Rendite 10 J. USA",
+          "name": "US-Rendite 10 J.",
           "wert": "ca. 5,02 %",
           "veraenderung": -1.0,
           "umgekehrt": true,

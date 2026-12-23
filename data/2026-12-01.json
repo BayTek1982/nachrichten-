@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-01",
   "typ": "werktag",
-  "erstellt": "2026-12-01T08:00:00+01:00",
+  "erstellt": "2026-12-01T07:49:57+01:00",
   "schlagzeile": "Chipwerte ziehen Nasdaq hoch, Kospi springt auf Export-Rekord – DAX vorbörslich +0,4 %, heute Euro-Inflation und ISM",
   "kurz": [
     "Die Wall Street hat am Montag im Plus geschlossen: Dow +0,1 %, S&P 500 +0,65 %, Nasdaq +1,45 %. Im ganzen November haben die Indizes aber 2 bis 4 % verloren.",
@@ -16,44 +16,153 @@
     {
       "gruppe": "US-Börsen (Schluss Montag)",
       "werte": [
-        { "name": "Dow Jones", "wert": "50.823,73", "veraenderung": 0.10, "hinweis": "November ca. −1,8 %" },
-        { "name": "S&P 500", "wert": "7.344,73", "veraenderung": 0.65, "hinweis": "November ca. −3,1 %" },
-        { "name": "Nasdaq Composite", "wert": "24.479,21", "veraenderung": 1.45, "hinweis": "November ca. −3,8 %" },
-        { "name": "Nasdaq 100", "wert": "27.065,43", "veraenderung": 1.27 },
-        { "name": "Halbleiter-Index (SOX)", "wert": "9.438,71", "veraenderung": 2.74 },
-        { "name": "Micron", "wert": "+6,7 %", "veraenderung": 6.73, "hinweis": "Speicherchips gefragt" },
-        { "name": "Nvidia", "wert": "+1,4 %", "veraenderung": 1.4, "hinweis": "nach schwachem Start" }
+        {
+          "name": "Dow Jones",
+          "wert": "50.823,73",
+          "veraenderung": 0.1,
+          "hinweis": "November ca. −1,8 %"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.344,73",
+          "veraenderung": 0.65,
+          "hinweis": "November ca. −3,1 %"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.479,21",
+          "veraenderung": 1.45,
+          "hinweis": "November ca. −3,8 %"
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "27.065,43",
+          "veraenderung": 1.27
+        },
+        {
+          "name": "Chip-Index SOX",
+          "wert": "9.438,71",
+          "veraenderung": 2.74
+        },
+        {
+          "name": "Nvidia",
+          "wert": "+1,4 %",
+          "veraenderung": 1.4,
+          "hinweis": "nach schwachem Start"
+        },
+        {
+          "name": "Micron",
+          "wert": "+6,7 %",
+          "veraenderung": 6.73,
+          "hinweis": "Speicherchips gefragt"
+        }
       ]
     },
     {
       "gruppe": "Deutschland & Asien",
       "werte": [
-        { "name": "DAX (Schluss Mo.)", "wert": "25.373,68", "veraenderung": -0.27, "hinweis": "November ca. −1,7 %" },
-        { "name": "DAX vorbörslich", "wert": "ca. 25.480", "veraenderung": 0.4, "hinweis": "Stand ca. 6:35–7:30 Uhr" },
-        { "name": "Kospi", "wert": "5.374,16", "veraenderung": 2.9, "hinweis": "Rekord-Exporte im November" },
-        { "name": "Nikkei 225", "wert": "60.454,41", "veraenderung": 0.6, "hinweis": "SoftBank +6,8 %" },
-        { "name": "Hang Seng", "wert": "22.724,23", "veraenderung": -0.8 },
-        { "name": "Shanghai", "wert": "3.663,66", "veraenderung": -0.3 },
-        { "name": "ASX 200 (Australien)", "wert": "8.995,70", "veraenderung": 0.8 }
+        {
+          "name": "DAX",
+          "wert": "25.373,68",
+          "veraenderung": -0.27,
+          "hinweis": "Schluss Mo.; November ca. −1,7 %"
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "ca. 25.480",
+          "veraenderung": 0.4,
+          "hinweis": "Stand ca. 6:35–7:30 Uhr"
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "60.454,41",
+          "veraenderung": 0.6,
+          "hinweis": "SoftBank +6,8 %"
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.724,23",
+          "veraenderung": -0.8
+        },
+        {
+          "name": "Shanghai",
+          "wert": "3.663,66",
+          "veraenderung": -0.3
+        },
+        {
+          "name": "Kospi",
+          "wert": "5.374,16",
+          "veraenderung": 2.9,
+          "hinweis": "Rekord-Exporte im November"
+        },
+        {
+          "name": "ASX 200",
+          "wert": "8.995,70",
+          "veraenderung": 0.8
+        }
       ]
     },
     {
       "gruppe": "Rohstoffe & Krypto (heute früh)",
       "werte": [
-        { "name": "Öl Brent", "wert": "91,97 $", "veraenderung": 1.69, "hinweis": "Februar-Kontrakt, ca. 6:35 Uhr" },
-        { "name": "Öl WTI", "wert": "83,88 $", "veraenderung": 1.80 },
-        { "name": "Gold", "wert": "ca. 3.630 $", "veraenderung": -0.7, "hinweis": "Montag nahe 15-Monats-Tief" },
-        { "name": "Silber", "wert": "ca. 43 $", "veraenderung": -1.3, "hinweis": "Stand Montagnachmittag" },
-        { "name": "Euro/Dollar", "wert": "1,0889", "veraenderung": 0.05 },
-        { "name": "Bitcoin", "wert": "ca. 60.300 $", "veraenderung": 1.3, "hinweis": "November ca. −24 %" },
-        { "name": "Ethereum", "wert": "ca. 1.660 $", "veraenderung": 1.3 }
+        {
+          "name": "Öl Brent",
+          "wert": "91,97 $",
+          "veraenderung": 1.69,
+          "hinweis": "Februar-Kontrakt, ca. 6:35 Uhr"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "83,88 $",
+          "veraenderung": 1.8
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.630 $",
+          "veraenderung": -0.7,
+          "hinweis": "Montag nahe 15-Monats-Tief"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 43 $",
+          "veraenderung": -1.3,
+          "hinweis": "Stand Montagnachmittag"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0889",
+          "veraenderung": 0.05
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 60.300 $",
+          "veraenderung": 1.3,
+          "hinweis": "November ca. −24 %"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.660 $",
+          "veraenderung": 1.3
+        }
       ]
     },
     {
       "gruppe": "Zinsen & Angst-Barometer",
       "werte": [
-        { "name": "Rendite 10 J. USA", "wert": "4,94 %", "veraenderung": 0.0, "umgekehrt": true, "hinweis": "2 J.: 4,76 %" },
-        { "name": "VIX", "wert": "21,72", "veraenderung": -8.77, "umgekehrt": true, "hinweis": "Schluss Montag" }
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "4,94 %",
+          "veraenderung": 0.0,
+          "umgekehrt": true,
+          "hinweis": "2 J.: 4,76 %"
+        },
+        {
+          "name": "VIX",
+          "wert": "21,72",
+          "veraenderung": -8.77,
+          "umgekehrt": true,
+          "hinweis": "Schluss Montag"
+        }
       ]
     }
   ],
@@ -98,8 +207,14 @@
         "Indexfonds mussten Strategy-Aktien für über 1 Mrd. Dollar verkaufen. Strategy hat trotzdem weiter gekauft: 1.195 Bitcoin für 71,5 Mio. Dollar. Die Firma hält jetzt 852.500 Bitcoin, im Schnitt gekauft zu rund 75.400 Dollar – also deutlich über dem heutigen Preis."
       ],
       "quellen": [
-        { "name": "Cointelegraph", "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal" },
-        { "name": "CryptoTicker", "url": "https://cryptoticker.io/en/bitcoin-price-below-59000-strategy-msci-index-exit" }
+        {
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal"
+        },
+        {
+          "name": "CryptoTicker",
+          "url": "https://cryptoticker.io/en/bitcoin-price-below-59000-strategy-msci-index-exit"
+        }
       ]
     },
     {
@@ -109,7 +224,10 @@
         "Das hat den Bitcoin-Kurs stark belastet. Heute früh erholt er sich leicht auf rund 60.000 Dollar."
       ],
       "quellen": [
-        { "name": "Bytes Europe", "url": "https://www.byteseu.com/2558938/" }
+        {
+          "name": "Bytes Europe",
+          "url": "https://www.byteseu.com/2558938/"
+        }
       ]
     },
     {
@@ -119,8 +237,14 @@
         "Heute Abend nach US-Börsenschluss legt Marvell Quartalszahlen vor. Erwartet werden rund 3,15 Mrd. Dollar Umsatz. Nvidia-Chef Jensen Huang spricht heute vor Ausschüssen des US-Kongresses."
       ],
       "quellen": [
-        { "name": "KuCoin News (Marktbericht)", "url": "https://www.kucoin.com/news/flash/u-s-stocks-rise-on-11-30-ai-and-storage-chip-stocks-surge" },
-        { "name": "AktienCheck", "url": "https://aktiencheck.de/artikel/boersentermine-am-1-dezember-euro-inflation-ism-index-und-marvell-der-dienstag" }
+        {
+          "name": "KuCoin News (Marktbericht)",
+          "url": "https://www.kucoin.com/news/flash/u-s-stocks-rise-on-11-30-ai-and-storage-chip-stocks-surge"
+        },
+        {
+          "name": "AktienCheck",
+          "url": "https://aktiencheck.de/artikel/boersentermine-am-1-dezember-euro-inflation-ism-index-und-marvell-der-dienstag"
+        }
       ]
     },
     {
@@ -130,7 +254,10 @@
         "Der Kospi stieg daraufhin um fast 3 %, nachdem er schon am Montag über 6 % zugelegt hatte."
       ],
       "quellen": [
-        { "name": "AP (WSLS)", "url": "https://www.wsls.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/" }
+        {
+          "name": "AP (WSLS)",
+          "url": "https://www.wsls.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/"
+        }
       ]
     },
     {
@@ -140,35 +267,141 @@
         "Wichtig dafür ist der US-Arbeitsmarktbericht am Freitag."
       ],
       "quellen": [
-        { "name": "Saxo", "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-1-december-2026-01122026" }
+        {
+          "name": "Saxo",
+          "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-1-december-2026-01122026"
+        }
       ]
     }
   ],
   "termine": [
-    { "tag": "", "zeit": "09:55", "titel": "Deutschland: Einkaufsmanagerindex Industrie (endgültig)", "art": "Wirtschaftsdaten", "warum": "Zeigt, wie es der deutschen Industrie geht." },
-    { "tag": "", "zeit": "10:00", "titel": "Eurozone: Einkaufsmanagerindex Industrie", "art": "Wirtschaftsdaten", "warum": "Stimmung in der Industrie im ganzen Euroraum." },
-    { "tag": "", "zeit": "11:00", "titel": "Eurozone: Inflation November (erste Schätzung)", "art": "Wirtschaftsdaten", "wichtig": true, "warum": "Erwartet 3,9 % nach 4,0 %. Wichtig für die EZB (Sitzung am 17. Dezember) und den Euro." },
-    { "tag": "", "zeit": "16:00", "titel": "USA: ISM-Industrieindex November", "art": "Wirtschaftsdaten", "wichtig": true, "warum": "Erwartet 55 nach 55,5. Wichtig vor der Zinsentscheidung der US-Notenbank." },
-    { "tag": "", "zeit": "16:00", "titel": "USA: JOLTS – offene Stellen", "art": "Wirtschaftsdaten", "wichtig": true, "warum": "Erwartet rund 7,45 Mio. Hinweis auf den Arbeitsmarktbericht am Freitag." },
-    { "tag": "", "zeit": "ganztags", "titel": "Nvidia-Chef Jensen Huang vor Ausschüssen des US-Kongresses", "art": "Unternehmen", "warum": "Nvidia ist der wichtigste KI-Wert – Aussagen zu Exporten können die Chipwerte bewegen." },
-    { "tag": "", "zeit": "nach 22:00", "titel": "Quartalszahlen: Marvell, MongoDB, Okta, NetApp", "art": "Quartalszahlen", "wichtig": true, "warum": "Marvell zeigt, wie stark die KI-Nachfrage nach Chips ist – wichtig auch für Infineon & Co. am Mittwoch." },
-    { "tag": "", "zeit": "vor 15:30", "titel": "Quartalszahlen: NIO, Trip.com", "art": "Quartalszahlen", "warum": "Zeigen, wie es chinesischen Verbrauchern und Autobauern geht." }
+    {
+      "tag": "",
+      "zeit": "09:55",
+      "titel": "Deutschland: Einkaufsmanagerindex Industrie (endgültig)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie es der deutschen Industrie geht."
+    },
+    {
+      "tag": "",
+      "zeit": "10:00",
+      "titel": "Eurozone: Einkaufsmanagerindex Industrie",
+      "art": "Wirtschaftsdaten",
+      "warum": "Stimmung in der Industrie im ganzen Euroraum."
+    },
+    {
+      "tag": "",
+      "zeit": "11:00",
+      "titel": "Eurozone: Inflation November (erste Schätzung)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erwartet 3,9 % nach 4,0 %. Wichtig für die EZB (Sitzung am 17. Dezember) und den Euro."
+    },
+    {
+      "tag": "",
+      "zeit": "16:00",
+      "titel": "USA: ISM-Industrieindex November",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erwartet 55 nach 55,5. Wichtig vor der Zinsentscheidung der US-Notenbank."
+    },
+    {
+      "tag": "",
+      "zeit": "16:00",
+      "titel": "USA: JOLTS – offene Stellen",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erwartet rund 7,45 Mio. Hinweis auf den Arbeitsmarktbericht am Freitag."
+    },
+    {
+      "tag": "",
+      "zeit": "ganztags",
+      "titel": "Nvidia-Chef Jensen Huang vor Ausschüssen des US-Kongresses",
+      "art": "Unternehmen",
+      "warum": "Nvidia ist der wichtigste KI-Wert – Aussagen zu Exporten können die Chipwerte bewegen."
+    },
+    {
+      "tag": "",
+      "zeit": "nach 22:00",
+      "titel": "Quartalszahlen: Marvell, MongoDB, Okta, NetApp",
+      "art": "Quartalszahlen",
+      "wichtig": true,
+      "warum": "Marvell zeigt, wie stark die KI-Nachfrage nach Chips ist – wichtig auch für Infineon & Co. am Mittwoch."
+    },
+    {
+      "tag": "",
+      "zeit": "vor 15:30",
+      "titel": "Quartalszahlen: NIO, Trip.com",
+      "art": "Quartalszahlen",
+      "warum": "Zeigen, wie es chinesischen Verbrauchern und Autobauern geht."
+    }
   ],
   "ausblick": [
-    { "tag": "Mi.", "zeit": "vorbörslich", "titel": "Reaktion auf die Marvell-Zahlen", "art": "Unternehmen", "warum": "Kann deutsche Chipwerte wie Infineon bewegen." },
-    { "tag": "Mi.", "zeit": "morgens", "titel": "Quartalszahlen: Inditex (Zara)", "art": "Quartalszahlen", "warum": "Wichtig für den europäischen Einzelhandel im Weihnachtsgeschäft." },
-    { "tag": "Mi.", "zeit": "14:15", "titel": "USA: ADP-Arbeitsmarktbericht (Privatwirtschaft)", "art": "Wirtschaftsdaten", "warum": "Vorbote für den offiziellen Arbeitsmarktbericht am Freitag." },
-    { "tag": "Mi.", "zeit": "nach 22:00", "titel": "Quartalszahlen: Salesforce, Snowflake", "art": "Quartalszahlen", "warum": "Software-Aktien stehen wegen KI unter Druck – zeigen, ob das Geschäft trotzdem wächst." }
+    {
+      "tag": "Mi.",
+      "zeit": "vorbörslich",
+      "titel": "Reaktion auf die Marvell-Zahlen",
+      "art": "Unternehmen",
+      "warum": "Kann deutsche Chipwerte wie Infineon bewegen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "morgens",
+      "titel": "Quartalszahlen: Inditex (Zara)",
+      "art": "Quartalszahlen",
+      "warum": "Wichtig für den europäischen Einzelhandel im Weihnachtsgeschäft."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:15",
+      "titel": "USA: ADP-Arbeitsmarktbericht (Privatwirtschaft)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Vorbote für den offiziellen Arbeitsmarktbericht am Freitag."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "nach 22:00",
+      "titel": "Quartalszahlen: Salesforce, Snowflake",
+      "art": "Quartalszahlen",
+      "warum": "Software-Aktien stehen wegen KI unter Druck – zeigen, ob das Geschäft trotzdem wächst."
+    }
   ],
   "quellen": [
-    { "name": "onvista / dpa-AFX: Börsentag auf einen Blick", "url": "https://www.onvista.de/news/2026/12-01-dpa-afx-boersentag-auf-einen-blick-leicht-im-plus-erwartet-0-10-26583787" },
-    { "name": "finanzen.at: Tagesvorschau 1. Dezember 2026", "url": "https://www.finanzen.at/nachrichten/aktien/tagesvorschau-termine-am-1-dezember-2026-1036811231" },
-    { "name": "AktienCheck: Börsentermine am 1. Dezember", "url": "https://aktiencheck.de/artikel/boersentermine-am-1-dezember-euro-inflation-ism-index-und-marvell-der-dienstag" },
-    { "name": "AP: Asian shares trade mixed", "url": "https://www.wsls.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/" },
-    { "name": "Saxo: Asia Market Quick Take", "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-1-december-2026-01122026" },
-    { "name": "NBC Palm Springs: Wall Street closes higher", "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/11/30/wall-street-closes-higher-as-nasdaq-leads-monday-market-gains" },
-    { "name": "Vista Partners: Stocks Rally Into Month End", "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/" },
-    { "name": "Cointelegraph: Strategy vor MSCI-Ausstieg", "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal" },
-    { "name": "Bytes Europe: Bitcoin unter 60.000 Dollar", "url": "https://www.byteseu.com/2558938/" }
+    {
+      "name": "onvista / dpa-AFX: Börsentag auf einen Blick",
+      "url": "https://www.onvista.de/news/2026/12-01-dpa-afx-boersentag-auf-einen-blick-leicht-im-plus-erwartet-0-10-26583787"
+    },
+    {
+      "name": "finanzen.at: Tagesvorschau 1. Dezember 2026",
+      "url": "https://www.finanzen.at/nachrichten/aktien/tagesvorschau-termine-am-1-dezember-2026-1036811231"
+    },
+    {
+      "name": "AktienCheck: Börsentermine am 1. Dezember",
+      "url": "https://aktiencheck.de/artikel/boersentermine-am-1-dezember-euro-inflation-ism-index-und-marvell-der-dienstag"
+    },
+    {
+      "name": "AP: Asian shares trade mixed",
+      "url": "https://www.wsls.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/"
+    },
+    {
+      "name": "Saxo: Asia Market Quick Take",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-1-december-2026-01122026"
+    },
+    {
+      "name": "NBC Palm Springs: Wall Street closes higher",
+      "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/11/30/wall-street-closes-higher-as-nasdaq-leads-monday-market-gains"
+    },
+    {
+      "name": "Vista Partners: Stocks Rally Into Month End",
+      "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+    },
+    {
+      "name": "Cointelegraph: Strategy vor MSCI-Ausstieg",
+      "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal"
+    },
+    {
+      "name": "Bytes Europe: Bitcoin unter 60.000 Dollar",
+      "url": "https://www.byteseu.com/2558938/"
+    }
   ]
 }

@@ -81,7 +81,7 @@
           "veraenderung": -0.27
         },
         {
-          "name": "Nasdaq",
+          "name": "Nasdaq Composite",
           "wert": "23.978,04",
           "veraenderung": -0.2
         },
@@ -169,7 +169,7 @@
           "hinweis": "ca. 19 Uhr, vorher 5,01 %"
         },
         {
-          "name": "Bundesanleihe 10 J.",
+          "name": "Bund-Rendite 10 J.",
           "wert": "3,19 %",
           "veraenderung": 0,
           "umgekehrt": true,

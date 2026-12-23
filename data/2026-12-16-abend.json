@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-16",
   "typ": "abend",
-  "erstellt": "2026-12-16T20:30:00+01:00",
+  "erstellt": "2026-12-16T20:06:42+01:00",
   "schlagzeile": "DAX fällt um 1,27 % unter 25.000 Punkte – schwache Stimmungsdaten, Rheinmetall −5 %. Wall Street erholt sich, Micron +5 %. Bitcoin fällt auf rund 43.000 Dollar. Morgen EZB-Zinsentscheid",
   "kurz": [
     "Der DAX hat heute 1,27 % verloren und schloss bei 24.823,37 Punkten – zum ersten Mal seit längerer Zeit unter 25.000 Punkten. Der MDAX fiel um knapp 1 %, der Euro Stoxx 50 um rund 1,1 %.",
@@ -77,10 +77,9 @@
           "veraenderung": 1.1
         },
         {
-          "name": "Micron",
+          "name": "Nvidia",
           "wert": "–",
-          "veraenderung": 5.4,
-          "hinweis": "Apple-Auftrag über 8,5 Mrd. Dollar"
+          "veraenderung": 0.5
         },
         {
           "name": "AMD",
@@ -88,9 +87,10 @@
           "veraenderung": 5.2
         },
         {
-          "name": "Nvidia",
+          "name": "Micron",
           "wert": "–",
-          "veraenderung": 0.5
+          "veraenderung": 5.4,
+          "hinweis": "Apple-Auftrag über 8,5 Mrd. Dollar"
         }
       ]
     },
@@ -141,14 +141,14 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "US-Rendite 10 Jahre",
+          "name": "US-Rendite 10 J.",
           "wert": "4,89 %",
           "veraenderung": 1.0,
           "umgekehrt": true,
           "hinweis": "+5 Basispunkte, Stand 18:35 Uhr"
         },
         {
-          "name": "VIX (Angstbarometer)",
+          "name": "VIX",
           "wert": "25,24",
           "veraenderung": -0.6,
           "umgekehrt": true,

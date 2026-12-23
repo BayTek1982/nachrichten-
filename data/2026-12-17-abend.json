@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-17",
   "typ": "abend",
-  "erstellt": "2026-12-17T20:25:00+01:00",
+  "erstellt": "2026-12-17T20:06:58+01:00",
   "schlagzeile": "EZB erhöht auf 2,75 % – DAX steigt trotzdem um 1,42 % über 25.000. Wall Street mit Chip-Rally: Nasdaq rund +3,5 %, Nvidia +11 %. Bitcoin wieder über 46.000 Dollar. Heute Abend Micron-Zahlen",
   "kurz": [
     "Der DAX hat sich heute weiter erholt und schloss bei 25.175,51 Punkten (+1,42 %) – wieder über 25.000 Punkten. Der MDAX stieg um 0,52 %, der Euro Stoxx 50 um rund 1,7 %.",
@@ -79,6 +79,11 @@
           "hinweis": "Nasdaq 100 fast +4 %"
         },
         {
+          "name": "Chip-Index SOX",
+          "wert": "—",
+          "veraenderung": 6.8
+        },
+        {
           "name": "Nvidia",
           "wert": "ca. 136 $",
           "veraenderung": 11.0,
@@ -89,11 +94,6 @@
           "wert": "837,84 $",
           "veraenderung": 4.5,
           "hinweis": "Stand 18:23 Uhr; Zahlen heute 22:00 Uhr"
-        },
-        {
-          "name": "Halbleiter-Index SOX",
-          "wert": "—",
-          "veraenderung": 6.8
         }
       ]
     },
@@ -148,11 +148,18 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "Rendite 10 J. USA",
+          "name": "US-Rendite 10 J.",
           "wert": "4,97 %",
           "veraenderung": 1.6,
           "umgekehrt": true,
           "hinweis": "+7,8 Basispunkte, Stand ca. 18:20 Uhr"
+        },
+        {
+          "name": "VIX",
+          "wert": "20,82",
+          "veraenderung": -12.41,
+          "umgekehrt": true,
+          "hinweis": "Stand ca. 18:20 Uhr"
         },
         {
           "name": "EZB-Einlagenzins",
@@ -160,13 +167,6 @@
           "veraenderung": 10.0,
           "umgekehrt": true,
           "hinweis": "vorher 2,50 %"
-        },
-        {
-          "name": "VIX (Angstbarometer)",
-          "wert": "20,82",
-          "veraenderung": -12.41,
-          "umgekehrt": true,
-          "hinweis": "Stand ca. 18:20 Uhr"
         }
       ]
     }

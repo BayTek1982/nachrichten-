@@ -94,7 +94,7 @@
           "hinweis": "nahe einer Korrektur (−10 % vom Rekord)"
         },
         {
-          "name": "Nasdaq",
+          "name": "Nasdaq Composite",
           "wert": "23.415",
           "veraenderung": -2.7
         },
@@ -134,7 +134,7 @@
           "hinweis": "Rechenzentrums-Zulieferer unter Druck"
         },
         {
-          "name": "Strategy (MSTR)",
+          "name": "Strategy",
           "wert": "−7,3 %",
           "veraenderung": -7.3,
           "hinweis": "ca. 18 Uhr"
@@ -192,7 +192,7 @@
       "gruppe": "Zinsen & Angst-Index (ca. 19:25 Uhr)",
       "werte": [
         {
-          "name": "US-Rendite 10 Jahre",
+          "name": "US-Rendite 10 J.",
           "wert": "4,93 %",
           "veraenderung": -0.24,
           "hinweis": "kurz nach den Inflationsdaten 4,99 %",

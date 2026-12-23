@@ -5,6 +5,21 @@ Tägliches Börsen-Briefing – **https://nachrichten.kompassapps.de**
 Die Seite wird automatisch von Claude befüllt: jeden Morgen (Mo–Fr 7:45 Uhr, Sa/So 8:36 Uhr) und zusätzlich Mo–Fr um 20 Uhr mit einer Abend-Ausgabe.
 Die Seite selbst (`index.html`) bleibt gleich, jeden Tag kommt nur eine neue Datei in `data/` dazu.
 
+## Neue Ausgabe eintragen (immer so)
+
+1. `python3 werkzeug/boersentag.py` – zeigt, ob Frankfurt und die Wall Street heute offen sind, bis wann, und den vorherigen und nächsten Handelstag.
+2. Neue Datei `data/JJJJ-MM-TT.json` bzw. `data/JJJJ-MM-TT-abend.json` schreiben (Format unten). `erstellt` weglassen.
+3. `python3 werkzeug/ausgabe.py data/<Datei>.json` – prüft, vereinheitlicht die Namen, setzt die echte Uhrzeit und baut `index.json`, `verlauf.json` (Kurven) und `suche.json` (Suche) neu. Diese drei Dateien nie von Hand ändern.
+   - `FEHLER` beheben und noch einmal starten. `WARNUNG` nachprüfen.
+4. Wurde eine ältere Ausgabe berichtigt: `python3 werkzeug/ausgabe.py --alle`.
+
+Ausgaben bleiben ein Jahr stehen; ältere löscht das Werkzeug selbst.
+
+- `schlagzeile`: ein Satz, höchstens 110 Zeichen.
+- `hinweis` (freiwillig, ganz oben in der Datei): ein Satz, wenn eine Börse geschlossen ist oder früher schließt. Erscheint als Kasten.
+- `data/meine-werte.json`: Aktien und Coins, die in jeder Ausgabe als Kachel stehen sollen.
+- Kachel-Namen immer gleich: DAX, DAX vorbörslich, MDAX, Euro Stoxx 50, Dow Jones, S&P 500, Nasdaq Composite, Nasdaq 100, Chip-Index SOX, Nikkei 225, Hang Seng, Öl Brent, Öl WTI, Gold, Silber, Euro/Dollar, Bitcoin, Ethereum, US-Rendite 10 J., VIX. Zusätze wie „Schluss Dienstag“ kommen in `hinweis` der Kachel.
+
 ## Aufbau
 
 - `data/index.json` – Liste aller Ausgaben (neueste zuerst)
@@ -23,7 +38,6 @@ Die Seite selbst (`index.html`) bleibt gleich, jeden Tag kommt nur eine neue Dat
 {
   "datum": "2026-11-12",
   "typ": "werktag",                 // oder "wochenende"
-  "erstellt": "2026-11-12T06:41:00+01:00",
   "schlagzeile": "Ein Satz, was heute am wichtigsten ist",
   "kurz": ["5–8 kurze Sätze als Absätze"],
   "kennzahlen": [

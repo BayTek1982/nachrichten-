@@ -66,9 +66,10 @@
       "gruppe": "Deutschland & Asien",
       "werte": [
         {
-          "name": "DAX (Schluss Di.)",
+          "name": "DAX",
           "wert": "25.758,99",
-          "veraenderung": -0.16
+          "veraenderung": -0.16,
+          "hinweis": "Schluss Di."
         },
         {
           "name": "DAX vorbörslich",
@@ -77,9 +78,10 @@
           "hinweis": "Broker IG, ca. 7:20 Uhr"
         },
         {
-          "name": "MDAX (Schluss Di.)",
+          "name": "MDAX",
           "wert": "30.131,96",
-          "veraenderung": -0.86
+          "veraenderung": -0.86,
+          "hinweis": "Schluss Di."
         },
         {
           "name": "Nikkei 225",
@@ -158,20 +160,20 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "US-Rendite 10 Jahre",
+          "name": "US-Rendite 2 J.",
+          "wert": "ca. 4,83 %",
+          "veraenderung": null,
+          "umgekehrt": true
+        },
+        {
+          "name": "US-Rendite 10 J.",
           "wert": "ca. 5,02 %",
           "veraenderung": null,
           "hinweis": "Vortag 5,01 %",
           "umgekehrt": true
         },
         {
-          "name": "US-Rendite 2 Jahre",
-          "wert": "ca. 4,83 %",
-          "veraenderung": null,
-          "umgekehrt": true
-        },
-        {
-          "name": "VIX (Angstbarometer)",
+          "name": "VIX",
           "wert": "21,73",
           "veraenderung": -6.58,
           "umgekehrt": true

@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-13",
   "typ": "wochenende",
-  "erstellt": "2026-12-13T08:50:00+01:00",
+  "erstellt": "2026-12-13T08:37:53+01:00",
   "schlagzeile": "Wochenrückblick: S&P 500 −3,2 %, DAX −2,3 % nach Zinserhöhung der Fed – Bitcoin erholt sich am Wochenende auf über 48.000 Dollar, nächste Woche EZB und Micron",
   "kurz": [
     "Die Börsen hatten eine schwache Woche: S&P 500 rund −3,2 %, Dow Jones rund −3,5 %, Nasdaq rund −2,5 %, DAX rund −2,3 %.",
@@ -16,6 +16,12 @@
     {
       "gruppe": "Schluss Freitag (11.12.) mit Wochenbilanz",
       "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.315,60",
+          "veraenderung": -1.13,
+          "hinweis": "Woche: ca. −2,3 %; kurz unter 25.000 Punkten"
+        },
         {
           "name": "Dow Jones",
           "wert": "48.993,88",
@@ -35,13 +41,7 @@
           "hinweis": "Woche: ca. −2,5 %"
         },
         {
-          "name": "DAX",
-          "wert": "25.315,60",
-          "veraenderung": -1.13,
-          "hinweis": "Woche: ca. −2,3 %; kurz unter 25.000 Punkten"
-        },
-        {
-          "name": "Chip-Index (SOX)",
+          "name": "Chip-Index SOX",
           "wert": "9.167,84",
           "veraenderung": 4.24,
           "hinweis": "Woche: ca. −2,1 %"
@@ -53,16 +53,16 @@
           "hinweis": "nahe Jahrestief"
         },
         {
-          "name": "Broadcom",
-          "wert": "350,80 $",
-          "veraenderung": 8.7,
-          "hinweis": "starke KI-Zahlen"
-        },
-        {
           "name": "Micron",
           "wert": "+6,6 %",
           "veraenderung": 6.6,
           "hinweis": "Zahlen am Donnerstag"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "350,80 $",
+          "veraenderung": 8.7,
+          "hinweis": "starke KI-Zahlen"
         }
       ]
     },
@@ -117,7 +117,7 @@
           "hinweis": "24 Std."
         },
         {
-          "name": "Strategy (MSTR)",
+          "name": "Strategy",
           "wert": "ca. 61,70 $",
           "veraenderung": -4.0,
           "hinweis": "Stand Freitag (US); 1 Monat ca. −49 %"
@@ -134,7 +134,7 @@
       "gruppe": "Zinsen & Angst-Index (US)",
       "werte": [
         {
-          "name": "Rendite 10 J. USA",
+          "name": "US-Rendite 10 J.",
           "wert": "4,88 %",
           "veraenderung": -0.9,
           "umgekehrt": true,

@@ -67,26 +67,20 @@
           "veraenderung": 0.3
         },
         {
-          "name": "Nasdaq 100",
-          "wert": "27.747",
-          "veraenderung": -0.3
-        },
-        {
           "name": "Nasdaq Composite",
           "wert": "24.928",
           "veraenderung": 0.16,
           "hinweis": "Stand ca. 17:36 Uhr"
         },
         {
+          "name": "Nasdaq 100",
+          "wert": "27.747",
+          "veraenderung": -0.3
+        },
+        {
           "name": "Nvidia",
           "wert": "142,19 $",
           "veraenderung": 0.68
-        },
-        {
-          "name": "Broadcom",
-          "wert": "+1,1 %",
-          "veraenderung": 1.1,
-          "hinweis": "Stand ca. 18:00 Uhr"
         },
         {
           "name": "AMD",
@@ -98,6 +92,12 @@
           "name": "Micron",
           "wert": "−2,1 %",
           "veraenderung": -2.1,
+          "hinweis": "Stand ca. 18:00 Uhr"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "+1,1 %",
+          "veraenderung": 1.1,
           "hinweis": "Stand ca. 18:00 Uhr"
         },
         {
@@ -171,14 +171,14 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "US-Rendite 10 Jahre",
+          "name": "US-Rendite 10 J.",
           "wert": "5,01 %",
           "veraenderung": 0.6,
           "umgekehrt": true,
           "hinweis": "+3 Basispunkte, erstmals seit zwei Wochen über 5 %"
         },
         {
-          "name": "VIX (Angstbarometer)",
+          "name": "VIX",
           "wert": "17,39",
           "veraenderung": null,
           "umgekehrt": true,

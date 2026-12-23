@@ -66,10 +66,10 @@
       "gruppe": "Deutschland & Asien",
       "werte": [
         {
-          "name": "DAX (Schluss Do.)",
+          "name": "DAX",
           "wert": "25.175,51",
           "veraenderung": 1.42,
-          "hinweis": "wieder über 25.000 und über der 200-Tage-Linie"
+          "hinweis": "Schluss Do.; wieder über 25.000 und über der 200-Tage-Linie"
         },
         {
           "name": "DAX vorbörslich",
@@ -89,7 +89,7 @@
           "veraenderung": 0.5
         },
         {
-          "name": "CSI 300 (China)",
+          "name": "CSI 300",
           "wert": "—",
           "veraenderung": -0.3
         },
@@ -149,14 +149,14 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "Rendite 10-j. US-Anleihe",
+          "name": "US-Rendite 10 J.",
           "wert": "4,98 %",
           "veraenderung": 0.24,
           "umgekehrt": true,
           "hinweis": "+1,2 Basispunkte; nahe 5 %"
         },
         {
-          "name": "VIX (Angstbarometer)",
+          "name": "VIX",
           "wert": "20,38",
           "veraenderung": -14.26,
           "umgekehrt": true

@@ -88,11 +88,6 @@
           "hinweis": "ca. 20:04 Uhr"
         },
         {
-          "name": "Silber",
-          "wert": "k. A.",
-          "hinweis": "heute keine verlässliche aktuelle Quelle gefunden"
-        },
-        {
           "name": "Euro/Dollar",
           "wert": "ca. 1,086",
           "veraenderung": -0.2
@@ -115,7 +110,7 @@
       "gruppe": "Zinsen & Angst-Barometer",
       "werte": [
         {
-          "name": "Rendite 10 J. USA",
+          "name": "US-Rendite 10 J.",
           "wert": "5,05 %",
           "veraenderung": 2.6,
           "umgekehrt": true,

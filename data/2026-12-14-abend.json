@@ -30,12 +30,6 @@
           "hinweis": "belastet durch Puma"
         },
         {
-          "name": "Euro Stoxx 50",
-          "wert": "praktisch unverändert",
-          "veraenderung": null,
-          "hinweis": "genauer Schlusswert nicht gefunden"
-        },
-        {
           "name": "Bayer",
           "wert": "55,94 €",
           "veraenderung": 4.84,
@@ -104,16 +98,16 @@
           "hinweis": "am Morgen noch +1 %"
         },
         {
-          "name": "Oracle",
-          "wert": "100,19 $",
-          "veraenderung": 3.1,
-          "hinweis": "Stand 18:38 Uhr, Zahlen heute 22:05 Uhr"
-        },
-        {
           "name": "Nvidia",
           "wert": "125,50 $",
           "veraenderung": -1.6,
           "hinweis": "Stand 18:38 Uhr, Sorgen um KI-Finanzierung"
+        },
+        {
+          "name": "AMD",
+          "wert": "–",
+          "veraenderung": 3.5,
+          "hinweis": "Stand ca. 16:10 Uhr"
         },
         {
           "name": "Micron",
@@ -128,10 +122,10 @@
           "hinweis": "Stand 18:38 Uhr"
         },
         {
-          "name": "AMD",
-          "wert": "–",
-          "veraenderung": 3.5,
-          "hinweis": "Stand ca. 16:10 Uhr"
+          "name": "Oracle",
+          "wert": "100,19 $",
+          "veraenderung": 3.1,
+          "hinweis": "Stand 18:38 Uhr, Zahlen heute 22:05 Uhr"
         },
         {
           "name": "Bristol Myers Squibb",
@@ -192,14 +186,14 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "Rendite US 10 Jahre",
+          "name": "US-Rendite 10 J.",
           "wert": "4,85 %",
           "veraenderung": -0.7,
           "hinweis": "Stand ca. 18:45 Uhr",
           "umgekehrt": true
         },
         {
-          "name": "VIX (Angstindex)",
+          "name": "VIX",
           "wert": "24,53",
           "veraenderung": 5.5,
           "hinweis": "Stand ca. 18:45 Uhr",

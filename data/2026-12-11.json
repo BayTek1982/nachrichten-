@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-11",
   "typ": "werktag",
-  "erstellt": "2026-12-11T07:55:00+01:00",
+  "erstellt": "2026-12-11T07:51:11+01:00",
   "schlagzeile": "Ausverkauf geht weiter: Wall Street gestern rund −3 %, Asien bricht ein (Kospi −4,3 %) – DAX vorbörslich −1,4 % bei rund 25.260, heute droht ein US-Shutdown",
   "kurz": [
     "Die Wall Street hatte gestern ihren schwersten Tag seit Langem: Dow Jones −3,1 %, S&P 500 −2,9 %, Nasdaq −3,0 %. Fast 95 % aller Aktien im S&P 500 fielen.",
@@ -29,7 +29,7 @@
           "hinweis": "rund 9,9 % unter dem Rekord"
         },
         {
-          "name": "Nasdaq",
+          "name": "Nasdaq Composite",
           "wert": "23.334,34",
           "veraenderung": -3.03
         },
@@ -67,10 +67,10 @@
       "gruppe": "Deutschland & Asien",
       "werte": [
         {
-          "name": "DAX (Schluss Do.)",
+          "name": "DAX",
           "wert": "25.605,05",
           "veraenderung": -1.43,
-          "hinweis": "−370 Punkte"
+          "hinweis": "Schluss Do.; −370 Punkte"
         },
         {
           "name": "DAX vorbörslich",
@@ -79,20 +79,15 @@
           "hinweis": "IG, ca. 7:25 Uhr"
         },
         {
-          "name": "MDAX (Schluss Do.)",
+          "name": "MDAX",
           "wert": "30.319,86",
-          "veraenderung": -0.99
+          "veraenderung": -0.99,
+          "hinweis": "Schluss Do."
         },
         {
           "name": "Nikkei 225",
           "wert": "58.020",
           "veraenderung": -3.0
-        },
-        {
-          "name": "Kospi (Südkorea)",
-          "wert": "5.121",
-          "veraenderung": -4.3,
-          "hinweis": "SK Hynix über −7 %"
         },
         {
           "name": "Hang Seng",
@@ -105,7 +100,13 @@
           "veraenderung": -1.0
         },
         {
-          "name": "Taiex (Taiwan)",
+          "name": "Kospi",
+          "wert": "5.121",
+          "veraenderung": -4.3,
+          "hinweis": "SK Hynix über −7 %"
+        },
+        {
+          "name": "Taiex",
           "wert": "−5,1 %",
           "veraenderung": -5.1
         }
@@ -161,7 +162,7 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "US-Rendite 10 Jahre",
+          "name": "US-Rendite 10 J.",
           "wert": "4,93 %",
           "veraenderung": -0.16,
           "umgekehrt": true

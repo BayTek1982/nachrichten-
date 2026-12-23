@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-19",
   "typ": "wochenende",
-  "erstellt": "2026-12-19T08:55:00+01:00",
+  "erstellt": "2026-12-19T08:39:25+01:00",
   "schlagzeile": "Starkes Wochenende für die Börsen: Nasdaq +5,5 % und S&P 500 +3,3 % in der Woche, DAX knapp im Plus. Bitcoin erholt sich auf rund 46.900 Dollar. Ab Montag ist Anthropic im Nasdaq-100 – kurze Weihnachtswoche mit US-Inflationsdaten am Mittwoch",
   "kurz": [
     "Die Wall Street hat die Woche mit dem dritten Gewinntag in Folge beendet. Am Freitag stieg der S&P 500 um 1,46 % auf 7.301 Punkte, der Nasdaq um 1,92 % und der Dow Jones um 1,23 %.",
@@ -17,6 +17,17 @@
     {
       "gruppe": "Schluss Freitag (18.12.) mit Wochenbilanz",
       "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.464,88",
+          "veraenderung": 1.15,
+          "hinweis": "Woche: +0,6 %; seit Jahresbeginn ca. +4 %"
+        },
+        {
+          "name": "MDAX",
+          "wert": "30.217,33",
+          "veraenderung": 0.95
+        },
         {
           "name": "Dow Jones",
           "wert": "49.574,63",
@@ -34,17 +45,6 @@
           "wert": "24.888,18",
           "veraenderung": 1.92,
           "hinweis": "Woche: +5,5 %; noch über 11 % unter dem Rekord"
-        },
-        {
-          "name": "DAX",
-          "wert": "25.464,88",
-          "veraenderung": 1.15,
-          "hinweis": "Woche: +0,6 %; seit Jahresbeginn ca. +4 %"
-        },
-        {
-          "name": "MDAX",
-          "wert": "30.217,33",
-          "veraenderung": 0.95
         }
       ]
     },
@@ -52,7 +52,7 @@
       "gruppe": "Tech & Chips (Freitag)",
       "werte": [
         {
-          "name": "Chip-Index (SOX)",
+          "name": "Chip-Index SOX",
           "wert": "10.194,41",
           "veraenderung": 0.14,
           "hinweis": "Freitag kaum verändert nach starkem Donnerstag"
@@ -139,14 +139,14 @@
       "gruppe": "Zinsen & VIX (USA)",
       "werte": [
         {
-          "name": "US-Rendite 10 Jahre",
+          "name": "US-Rendite 10 J.",
           "wert": "4,98 %",
           "veraenderung": 0.2,
           "umgekehrt": true,
           "hinweis": "+1 Basispunkt; vor einer Woche 4,88 %"
         },
         {
-          "name": "VIX (Angstbarometer)",
+          "name": "VIX",
           "wert": "17,39",
           "veraenderung": -14.7,
           "umgekehrt": true,

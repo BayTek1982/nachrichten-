@@ -66,15 +66,16 @@
       "gruppe": "Deutschland & Asien",
       "werte": [
         {
-          "name": "DAX (Schluss Mittwoch)",
+          "name": "DAX",
           "wert": "24.823,37",
-          "veraenderung": -1.27
+          "veraenderung": -1.27,
+          "hinweis": "Schluss Mittwoch"
         },
         {
-          "name": "DAX vorbörslich (IG)",
+          "name": "DAX vorbörslich",
           "wert": "25.069",
           "veraenderung": 1.0,
-          "hinweis": "Stand ca. 7:00 Uhr"
+          "hinweis": "IG; Stand ca. 7:00 Uhr"
         },
         {
           "name": "Nikkei 225",
@@ -83,24 +84,24 @@
           "hinweis": "kurz vor Handelsende"
         },
         {
-          "name": "Kospi",
-          "wert": "–",
-          "veraenderung": 2.0
-        },
-        {
-          "name": "Taiwan Taiex",
-          "wert": "–",
-          "veraenderung": 3.4
-        },
-        {
           "name": "Hang Seng",
           "wert": "–",
           "veraenderung": -0.2
         },
         {
-          "name": "CSI 300 (China)",
+          "name": "CSI 300",
           "wert": "–",
           "veraenderung": 0.0
+        },
+        {
+          "name": "Kospi",
+          "wert": "–",
+          "veraenderung": 2.0
+        },
+        {
+          "name": "Taiex",
+          "wert": "–",
+          "veraenderung": 3.4
         }
       ]
     },
@@ -151,14 +152,14 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "US-Rendite 10 Jahre",
+          "name": "US-Rendite 10 J.",
           "wert": "4,90 %",
           "veraenderung": 1.2,
           "umgekehrt": true,
           "hinweis": "+6 Basispunkte am Mittwoch"
         },
         {
-          "name": "VIX (Angstbarometer)",
+          "name": "VIX",
           "wert": "23,77",
           "veraenderung": -6.4,
           "umgekehrt": true,

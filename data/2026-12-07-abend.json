@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-07",
   "typ": "abend",
-  "erstellt": "2026-12-07T20:35:00+01:00",
+  "erstellt": "2026-12-07T20:07:01+01:00",
   "schlagzeile": "DAX −0,45 % auf 25.799 – Nvidia-Skandal und Tesla-Absturz (−11 %) drücken die Nasdaq; schwache deutsche Industrieaufträge, Bitcoin erholt sich auf rund 47.500 Dollar",
   "kurz": [
     "Der DAX hat den Wochenstart im Minus beendet: Schluss bei 25.799,36 Punkten (−0,45 %). Der MDAX fiel um 0,50 % auf 30.393,63, der Euro Stoxx 50 um 0,21 %.",
@@ -77,7 +77,7 @@
           "veraenderung": -1.2
         },
         {
-          "name": "Nasdaq",
+          "name": "Nasdaq Composite",
           "wert": "ca. 23.767",
           "veraenderung": -1.7
         },
@@ -86,12 +86,6 @@
           "wert": "129,86 $",
           "veraenderung": -6.5,
           "hinweis": "Quartalsbericht verspätet"
-        },
-        {
-          "name": "Tesla",
-          "wert": "366,47 $",
-          "veraenderung": -10.8,
-          "hinweis": "Fusion mit SpaceX geplatzt"
         },
         {
           "name": "Micron",
@@ -104,6 +98,12 @@
           "wert": "−3,6 %",
           "veraenderung": -3.6,
           "hinweis": "Stand Vormittag US-Zeit"
+        },
+        {
+          "name": "Tesla",
+          "wert": "366,47 $",
+          "veraenderung": -10.8,
+          "hinweis": "Fusion mit SpaceX geplatzt"
         }
       ]
     },
@@ -158,7 +158,7 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "Rendite 10 J. USA",
+          "name": "US-Rendite 10 J.",
           "wert": "5,01 %",
           "veraenderung": -0.2,
           "umgekehrt": true,

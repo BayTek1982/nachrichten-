@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-02",
   "typ": "werktag",
-  "erstellt": "2026-12-02T07:55:00+01:00",
+  "erstellt": "2026-12-02T07:50:06+01:00",
   "schlagzeile": "Warren Buffett ist tot – Chipwerte treiben Wall Street, Öl über 94 Dollar, DAX vorbörslich +0,2 %, heute ADP und Salesforce",
   "kurz": [
     "Die Wall Street hat am Dienstag im Plus geschlossen: Dow +0,22 %, S&P 500 +0,81 %, Nasdaq +1,31 %. Es war der dritte Plus-Tag in Folge.",
@@ -55,14 +55,14 @@
           "hinweis": "breite Chip-Erholung"
         },
         {
-          "name": "Broadcom",
-          "wert": "ca. +3 bis 4 %",
-          "veraenderung": 3.5
-        },
-        {
           "name": "Micron",
           "wert": "über +2 %",
           "veraenderung": 2.0
+        },
+        {
+          "name": "Broadcom",
+          "wert": "ca. +3 bis 4 %",
+          "veraenderung": 3.5
         },
         {
           "name": "Marvell (nachbörslich)",
@@ -76,9 +76,10 @@
       "gruppe": "Deutschland & Asien",
       "werte": [
         {
-          "name": "DAX (Schluss Di.)",
+          "name": "DAX",
           "wert": "25.558,80",
-          "veraenderung": 0.73
+          "veraenderung": 0.73,
+          "hinweis": "Schluss Di."
         },
         {
           "name": "DAX vorbörslich",
@@ -87,21 +88,16 @@
           "hinweis": "Broker IG, Stand früher Morgen"
         },
         {
-          "name": "MDAX (Schluss Di.)",
+          "name": "MDAX",
           "wert": "29.993,71",
-          "veraenderung": 1.07
+          "veraenderung": 1.07,
+          "hinweis": "Schluss Di."
         },
         {
           "name": "Nikkei 225",
           "wert": "ca. 60.700",
           "veraenderung": 0.6,
           "hinweis": "zeitweise fast +2 %, Gewinne abgegeben"
-        },
-        {
-          "name": "Kospi",
-          "wert": "im Plus",
-          "veraenderung": 1.2,
-          "hinweis": "zeitweise über +3 %, SK Hynix stark"
         },
         {
           "name": "Hang Seng",
@@ -114,7 +110,13 @@
           "veraenderung": 0.65
         },
         {
-          "name": "ASX 200 (Australien)",
+          "name": "Kospi",
+          "wert": "im Plus",
+          "veraenderung": 1.2,
+          "hinweis": "zeitweise über +3 %, SK Hynix stark"
+        },
+        {
+          "name": "ASX 200",
           "wert": "9.050,30",
           "veraenderung": 0.6
         }
@@ -168,7 +170,7 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "Rendite 10 J. USA",
+          "name": "US-Rendite 10 J.",
           "wert": "5,06 %",
           "veraenderung": 2.6,
           "umgekehrt": true,

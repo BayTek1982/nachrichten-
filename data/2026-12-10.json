@@ -28,7 +28,7 @@
           "hinweis": "zwischenzeitlich −1,4 %"
         },
         {
-          "name": "Nasdaq",
+          "name": "Nasdaq Composite",
           "wert": "24.063,38",
           "veraenderung": 0.16
         },
@@ -38,16 +38,16 @@
           "veraenderung": 0.68
         },
         {
-          "name": "Micron",
-          "wert": "739,08 $",
-          "veraenderung": 11.13,
-          "hinweis": "Aktienrückkauf über 35 Mrd. $"
-        },
-        {
           "name": "Nvidia",
           "wert": "132,82 $",
           "veraenderung": 2.28,
           "hinweis": "nachbörslich ca. −0,5 %"
+        },
+        {
+          "name": "Micron",
+          "wert": "739,08 $",
+          "veraenderung": 11.13,
+          "hinweis": "Aktienrückkauf über 35 Mrd. $"
         },
         {
           "name": "Broadcom",
@@ -56,7 +56,7 @@
           "hinweis": "nachbörslich ca. +1,6 bis +2,7 %"
         },
         {
-          "name": "Nasdaq-Future",
+          "name": "Nasdaq-100-Future",
           "wert": "26.598,50",
           "veraenderung": -1.06,
           "hinweis": "heute früh"
@@ -67,25 +67,21 @@
       "gruppe": "Deutschland & Asien",
       "werte": [
         {
-          "name": "DAX (Schluss gestern)",
+          "name": "DAX",
           "wert": "25.975,26",
-          "veraenderung": 0.84
+          "veraenderung": 0.84,
+          "hinweis": "Schluss gestern"
         },
         {
-          "name": "DAX vorbörslich (IG)",
+          "name": "DAX vorbörslich",
           "wert": "25.902",
           "veraenderung": -0.3,
-          "hinweis": "ca. 7 Uhr"
+          "hinweis": "IG; ca. 7 Uhr"
         },
         {
           "name": "Nikkei 225",
           "wert": "59.874,40",
           "veraenderung": 0.9
-        },
-        {
-          "name": "Kospi",
-          "wert": "5.365,20",
-          "veraenderung": 2.0
         },
         {
           "name": "Hang Seng",
@@ -96,6 +92,11 @@
           "name": "Shanghai",
           "wert": "3.673,08",
           "veraenderung": 1.1
+        },
+        {
+          "name": "Kospi",
+          "wert": "5.365,20",
+          "veraenderung": 2.0
         }
       ]
     },
@@ -154,17 +155,17 @@
           "umgekehrt": true
         },
         {
+          "name": "VIX",
+          "wert": "20,57",
+          "veraenderung": -5.78,
+          "umgekehrt": true
+        },
+        {
           "name": "US-Leitzins",
           "wert": "4,00–4,25 %",
           "veraenderung": 0,
           "umgekehrt": true,
           "hinweis": "+0,25 Prozentpunkte"
-        },
-        {
-          "name": "VIX",
-          "wert": "20,57",
-          "veraenderung": -5.78,
-          "umgekehrt": true
         }
       ]
     }

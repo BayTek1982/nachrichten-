@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-20",
   "typ": "wochenende",
-  "erstellt": "2026-12-20T09:20:00+01:00",
+  "erstellt": "2026-12-20T08:43:09+01:00",
   "schlagzeile": "Wochenrückblick: Nasdaq +5,5 %, S&P 500 +3,3 %, DAX +0,6 %. Bitcoin am Sonntag bei rund 46.400 Dollar. Ab Montag ist Anthropic im Nasdaq-100 – am Mittwoch kommen die wichtigen US-Inflationsdaten (PCE)",
   "kurz": [
     "Die Börsen sind am Wochenende geschlossen. Die vergangene Woche war für die Wall Street stark: Nasdaq +5,5 %, S&P 500 +3,3 %, Dow Jones +1,2 %.",
@@ -16,6 +16,17 @@
     {
       "gruppe": "Schluss Freitag (18.12.) mit Wochenbilanz",
       "werte": [
+        {
+          "name": "DAX",
+          "wert": "25.464,88",
+          "veraenderung": 1.15,
+          "hinweis": "Woche: +0,6 %; seit Jahresbeginn ca. +4 %"
+        },
+        {
+          "name": "MDAX",
+          "wert": "30.217,33",
+          "veraenderung": 0.95
+        },
         {
           "name": "Dow Jones",
           "wert": "49.574,63",
@@ -33,17 +44,6 @@
           "wert": "24.888,18",
           "veraenderung": 1.92,
           "hinweis": "Woche: +5,5 %; noch über 11 % unter dem Rekord"
-        },
-        {
-          "name": "DAX",
-          "wert": "25.464,88",
-          "veraenderung": 1.15,
-          "hinweis": "Woche: +0,6 %; seit Jahresbeginn ca. +4 %"
-        },
-        {
-          "name": "MDAX",
-          "wert": "30.217,33",
-          "veraenderung": 0.95
         }
       ]
     },
@@ -103,14 +103,14 @@
       "gruppe": "Zinsen & VIX (USA)",
       "werte": [
         {
-          "name": "US-Rendite 10 Jahre",
+          "name": "US-Rendite 10 J.",
           "wert": "4,98 %",
           "veraenderung": 0.2,
           "umgekehrt": true,
           "hinweis": "+1 Basispunkt; vor einer Woche 4,88 %"
         },
         {
-          "name": "VIX (Angstbarometer)",
+          "name": "VIX",
           "wert": "17,39",
           "veraenderung": -14.7,
           "umgekehrt": true,

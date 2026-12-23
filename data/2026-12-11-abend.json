@@ -1,7 +1,7 @@
 {
   "datum": "2026-12-11",
   "typ": "abend",
-  "erstellt": "2026-12-11T20:15:00+01:00",
+  "erstellt": "2026-12-11T20:06:05+01:00",
   "schlagzeile": "DAX bremst die Talfahrt: −1,13 % auf 25.315 und −2,3 % in der Woche – Wall Street erholt sich, Öl stürzt um über 5 %, Bitcoin unter 47.000 Dollar",
   "kurz": [
     "Der DAX hat heute wieder verloren, aber weniger als gestern. Er schloss bei 25.315,60 Punkten (−1,13 %). Zwischendurch fiel er sogar unter 25.000 Punkte (Tagestief 24.890).",
@@ -93,10 +93,10 @@
           "veraenderung": 1.32
         },
         {
-          "name": "Broadcom",
-          "wert": "348,89 $",
-          "veraenderung": 8.13,
-          "hinweis": "Stand 17:34 Uhr, starke KI-Zahlen"
+          "name": "Nvidia",
+          "wert": "nahe 52-Wochen-Tief",
+          "veraenderung": 1.65,
+          "hinweis": "leichte Erholung nach −5,5 % am Donnerstag"
         },
         {
           "name": "Micron",
@@ -105,10 +105,10 @@
           "hinweis": "Stand 17:34 Uhr, neuer Auto-Speicherchip"
         },
         {
-          "name": "Nvidia",
-          "wert": "nahe 52-Wochen-Tief",
-          "veraenderung": 1.65,
-          "hinweis": "leichte Erholung nach −5,5 % am Donnerstag"
+          "name": "Broadcom",
+          "wert": "348,89 $",
+          "veraenderung": 8.13,
+          "hinweis": "Stand 17:34 Uhr, starke KI-Zahlen"
         }
       ]
     },
@@ -163,13 +163,13 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "Rendite US 10 Jahre",
+          "name": "US-Rendite 10 J.",
           "wert": "ca. 4,88 %",
           "veraenderung": -1.1,
           "umgekehrt": true
         },
         {
-          "name": "VIX (Angstindex)",
+          "name": "VIX",
           "wert": "23,20",
           "veraenderung": -11.55,
           "umgekehrt": true,

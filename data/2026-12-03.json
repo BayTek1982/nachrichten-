@@ -88,10 +88,10 @@
       "gruppe": "Deutschland & Asien",
       "werte": [
         {
-          "name": "DAX (Schluss Mi.)",
+          "name": "DAX",
           "wert": "25.801,24",
           "veraenderung": 0.95,
-          "hinweis": "Airbus +6,4 %"
+          "hinweis": "Schluss Mi.; Airbus +6,4 %"
         },
         {
           "name": "DAX vorbörslich",
@@ -100,30 +100,22 @@
           "hinweis": "kaum verändert erwartet (dpa-AFX)"
         },
         {
-          "name": "MDAX (Schluss Mi.)",
+          "name": "MDAX",
           "wert": "30.311,77",
-          "veraenderung": 1.06
+          "veraenderung": 1.06,
+          "hinweis": "Schluss Mi."
         },
         {
-          "name": "Euro Stoxx 50 (Schluss Mi.)",
+          "name": "Euro Stoxx 50",
           "wert": "6.210,59",
-          "veraenderung": 1.19
+          "veraenderung": 1.19,
+          "hinweis": "Schluss Mi."
         },
         {
           "name": "Nikkei 225",
           "wert": "ca. 61.700",
           "veraenderung": 1.8,
           "hinweis": "Stand Handelsverlauf, Chip- und KI-Werte gefragt"
-        },
-        {
-          "name": "Topix",
-          "wert": "3.983,92",
-          "veraenderung": 1.7
-        },
-        {
-          "name": "Kospi",
-          "wert": "5.493,76",
-          "veraenderung": 2.7
         },
         {
           "name": "Hang Seng",
@@ -134,6 +126,16 @@
           "name": "Shanghai",
           "wert": "3.657,62",
           "veraenderung": -0.3
+        },
+        {
+          "name": "Kospi",
+          "wert": "5.493,76",
+          "veraenderung": 2.7
+        },
+        {
+          "name": "Topix",
+          "wert": "3.983,92",
+          "veraenderung": 1.7
         }
       ]
     },
@@ -187,17 +189,17 @@
       "gruppe": "Zinsen & VIX",
       "werte": [
         {
-          "name": "Rendite 10 J. USA",
+          "name": "US-Rendite 2 J.",
+          "wert": "4,87 %",
+          "veraenderung": 0.6,
+          "umgekehrt": true
+        },
+        {
+          "name": "US-Rendite 10 J.",
           "wert": "5,08 %",
           "veraenderung": 0.4,
           "umgekehrt": true,
           "hinweis": "2. Tag über 5 %"
-        },
-        {
-          "name": "Rendite 2 J. USA",
-          "wert": "4,87 %",
-          "veraenderung": 0.6,
-          "umgekehrt": true
         },
         {
           "name": "VIX",
