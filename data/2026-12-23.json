@@ -1,0 +1,435 @@
+{
+  "datum": "2026-12-23",
+  "typ": "werktag",
+  "erstellt": "2026-12-23T07:58:00+01:00",
+  "schlagzeile": "DAX vorbörslich +0,6 % bei 26.095 – erstmals über 26.000 erwartet. Wall Street schwächer: Chip-Aktien fallen wegen US-Exportgesetz (SOX −4,6 %, Nvidia −4,6 %). Bitcoin erholt sich auf rund 47.000 Dollar. Heute 14:30 Uhr wichtige US-Inflation (PCE)",
+  "kurz": [
+    "Der DAX wird vorbörslich bei 26.095 Punkten erwartet (+0,6 %). Das wäre der fünfte Plus-Tag in Folge und erstmals über 26.000 Punkte. Gestern schloss er bei 25.939,93 Punkten (+0,6 %).",
+    "Die Wall Street schloss gestern schwächer: S&P 500 −0,42 %, Nasdaq Composite −1,08 %, Dow Jones fast unverändert (−0,04 %).",
+    "Chip-Aktien fielen stark, weil der US-Kongress ein Gesetz gegen Exporte starker KI-Chips nach China beschlossen hat. Der Chip-Index SOX fiel um 4,57 %, Nvidia um 4,6 %, AMD um 5,8 %. Nvidia wurde zudem von S&P bei der Kreditwürdigkeit herabgestuft.",
+    "In Asien gab es ein gemischtes Bild: Der Nikkei in Japan fiel um 1,3 %, Hongkong stieg um 1,7 %.",
+    "Öl bleibt teuer: Brent kostet rund 92,90 Dollar, nach einem Plus von 3,6 % gestern wegen Angriffen auf Tanker bei Hormus. Gold liegt bei rund 3.600 Dollar.",
+    "Bitcoin hat sich auf rund 47.000 Dollar erholt. Strategy (früher MicroStrategy) kaufte weitere 1.500 Bitcoin, aus den Bitcoin-ETFs flossen aber erneut 77 Millionen Dollar ab.",
+    "Heute um 14:30 Uhr kommen wichtige US-Daten: die Inflation PCE, das Wachstum (BIP) und die Arbeitslosen-Anträge. Morgen (Heiligabend) ist die Frankfurter Börse geschlossen, die Wall Street handelt nur bis 19 Uhr."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Dienstag)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "49.781,23",
+          "veraenderung": -0.04
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.318,07",
+          "veraenderung": -0.42
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.745,98",
+          "veraenderung": -1.08
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "27.528,26",
+          "veraenderung": -1.33
+        },
+        {
+          "name": "Chip-Index SOX",
+          "wert": "9.662,63",
+          "veraenderung": -4.57,
+          "hinweis": "2. Minus-Tag in Folge"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "−4,6 %",
+          "veraenderung": -4.6,
+          "hinweis": "Exportgesetz und S&P-Herabstufung"
+        },
+        {
+          "name": "AMD",
+          "wert": "475,64 $",
+          "veraenderung": -5.8
+        },
+        {
+          "name": "Micron",
+          "wert": "−3,3 %",
+          "veraenderung": -3.26
+        },
+        {
+          "name": "Broadcom",
+          "wert": "−2,7 %",
+          "veraenderung": -2.71
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX (Schluss Dienstag)",
+          "wert": "25.939,93",
+          "veraenderung": 0.59
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "26.095",
+          "veraenderung": 0.6,
+          "hinweis": "CMC Markets, ca. 2 Std. vor Start"
+        },
+        {
+          "name": "Nikkei 225 (Japan)",
+          "wert": "60.191,76",
+          "veraenderung": -1.3
+        },
+        {
+          "name": "Hang Seng (Hongkong)",
+          "wert": "22.608,54",
+          "veraenderung": 1.7
+        },
+        {
+          "name": "Shanghai",
+          "wert": "3.581,33",
+          "veraenderung": -0.6
+        },
+        {
+          "name": "Kospi (Südkorea)",
+          "wert": "ca. 5.200",
+          "veraenderung": 0.5,
+          "hinweis": "Stand ca. 5:15 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "92,92 $",
+          "veraenderung": -1.0,
+          "hinweis": "Stand 7:31 Uhr; gestern +3,6 % auf 93,90 $"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "83,71 $",
+          "veraenderung": -0.7,
+          "hinweis": "Stand 7:31 Uhr; gestern +3,3 %"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.595 $",
+          "veraenderung": -0.8,
+          "hinweis": "3. Minus-Tag in Folge"
+        },
+        {
+          "name": "Silber",
+          "wert": "41,65 $",
+          "veraenderung": -2.3,
+          "hinweis": "Terminkontrakt −0,96 $"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0682",
+          "veraenderung": -0.19
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 47.040 $",
+          "veraenderung": 3.6,
+          "hinweis": "24 Std.; Stand ca. 7:30 Uhr"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.520 $",
+          "veraenderung": 1.07,
+          "hinweis": "Live-Ticker, Uhrzeit unsicher"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 Jahre",
+          "wert": "5,02 %",
+          "veraenderung": 0.0,
+          "umgekehrt": true,
+          "hinweis": "unverändert"
+        },
+        {
+          "name": "VIX (Angstbarometer)",
+          "wert": "17,35",
+          "veraenderung": 2.06,
+          "umgekehrt": true
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street schloss am Dienstag im Minus: Der S&P 500 fiel um 0,42 % auf 7.318,07 Punkte, der Nasdaq Composite um 1,08 % auf 24.745,98 Punkte. Der Dow Jones blieb fast unverändert bei 49.781,23 Punkten (−0,04 %).",
+        "Chip-Aktien waren die großen Verlierer: Der Chip-Index SOX fiel um 4,57 %. AMD verlor 5,8 %, Nvidia 4,6 %, Micron 3,3 % und Broadcom 2,7 %. Noch stärker fielen Chip-Software-Firmen wie Cadence (−13,9 %) und Synopsys (−10,7 %) sowie Marvell (−7,6 %).",
+        "Grund ist das neue Gesetz gegen Exporte starker KI-Chips nach China. Bei Nvidia kam hinzu, dass die Ratingagentur S&P die Kreditwürdigkeit von AA auf AA− gesenkt hat.",
+        "Gewinner waren Öl-Firmen wie Chevron (+2,0 %) und Exxon (+1,8 %) sowie Firmen für Seltene Erden wie MP Materials (+14 %). Anleger befürchten, dass China bei Seltenen Erden zurückschlägt."
+      ]
+    },
+    {
+      "titel": "Deutschland & Asien",
+      "text": [
+        "Der DAX schloss gestern bei 25.939,93 Punkten (+0,6 %). Heute wird er bei 26.095 Punkten erwartet (+0,6 %). Das wäre der fünfte Gewinntag in Folge. Heute ist der letzte Handelstag in Frankfurt vor Weihnachten.",
+        "Im SDAX gibt es heute eine Änderung: Borussia Dortmund kommt neu hinein, Patrizia fällt heraus.",
+        "In Asien war das Bild gemischt: Der Nikkei fiel um 1,3 % auf 60.191,76 Punkte, vor allem wegen Chip-Werten. Hongkong stieg dagegen um 1,7 %, Südkorea leicht um 0,5 %. Shanghai fiel um 0,6 %."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl ist gestern stark gestiegen: Brent um 3,6 % auf 93,90 Dollar, WTI um 3,3 % auf 84,34 Dollar. Grund sind weitere Angriffe auf Schiffe bei der Straße von Hormus. Am Morgen gibt der Preis leicht nach (Brent rund 92,90 Dollar).",
+        "Gold fiel den dritten Tag in Folge und kostet rund 3.595 Dollar. Silber liegt bei rund 41,65 Dollar. Der Euro kostet 1,0682 Dollar.",
+        "Die Rendite der 10-jährigen US-Anleihen liegt unverändert bei 5,02 %. Der VIX (Angstbarometer) stieg leicht auf 17,35.",
+        "Bitcoin hat sich nach dem Börsenschluss deutlich erholt und kostet am Morgen rund 47.000 Dollar (zeitweise über 48.000). Ethereum liegt bei rund 1.520 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Chip-Exportgesetz drückt Chip-Aktien weltweit",
+      "text": [
+        "Der US-Kongress hat ein Gesetz beschlossen, das den Export der stärksten KI-Chips nach China verbietet und den Verkauf von Maschinen zur Chip-Herstellung einschränkt. Jetzt muss Präsident Trump noch unterschreiben. China hat Gegenmaßnahmen angedroht.",
+        "Schwächere Chips wie Nvidias H200 könnten weiter mit Genehmigung verkauft werden. Chip-Aktien fielen den zweiten Tag in Folge, auch in Japan."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan – Stock Market Today 22.12.",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+        },
+        {
+          "name": "ARIVA.DE / dpa-AFX – Börsentag auf einen Blick",
+          "url": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-dax-vor-weihnachten-hoeher-12250087"
+        }
+      ]
+    },
+    {
+      "titel": "S&P senkt Kreditwürdigkeit von Nvidia",
+      "text": [
+        "Die Ratingagentur S&P Global hat die Note für Nvidia von AA auf AA− gesenkt. Sie nennt Schwächen bei internen Kontrollen und mögliche Probleme mit Export-Regeln. Der Ausblick ist negativ.",
+        "Die Nvidia-Aktie fiel um 4,6 %."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan – Stock Market Today 22.12.",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Krypto: Bitcoin erholt sich, Strategy kauft weiter",
+      "text": [
+        "Bitcoin stieg nach US-Börsenschluss von rund 45.500 auf zeitweise über 48.000 Dollar. Viele Wetten auf fallende Kurse mussten aufgelöst werden. Als ein Grund werden Forschungsnotizen von Anthropic zum Schutz von Bitcoin vor Quantencomputern genannt.",
+        "Strategy (früher MicroStrategy) hat weitere 1.500 Bitcoin gekauft und besitzt jetzt rund 855.000 Bitcoin. Nachbörslich stiegen Strategy um 4,9 % und Coinbase um 4,0 %.",
+        "Aus den US-Bitcoin-ETFs flossen am Dienstag rund 77 Millionen Dollar ab, am Montag rund 217 Millionen. Im Dezember sind es bisher rund 1,9 Milliarden Dollar. Zu Metaplanet gab es keine Neuigkeiten. Am 25. Dezember laufen Bitcoin-Optionen im Wert von rund 10 bis 12 Milliarden Dollar aus."
+      ],
+      "quellen": [
+        {
+          "name": "Finwire – Warum Bitcoin heute steigt",
+          "url": "https://finwire.io/news/crypto-news/why-is-bitcoin-price-up-today-december-23"
+        },
+        {
+          "name": "FinanceFeeds – Bitcoin über 47.000 Dollar",
+          "url": "https://financefeeds.com/bitcoin-pushes-above-47000-as-cryptocurrency-market-stages-recovery/"
+        },
+        {
+          "name": "GazeWire – Bitcoin und ETF-Abflüsse",
+          "url": "https://gazewire.com/economy/fintech-and-crypto/bitcoin-holds-near-45k-as-chip-selloff-and-etf-outflows-weigh"
+        },
+        {
+          "name": "StockTitan – Stock Market Today 22.12.",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Öl steigt wegen Angriffen bei Hormus",
+      "text": [
+        "Wegen weiterer Angriffe auf Schiffe in der Straße von Hormus stieg Brent gestern um 3,6 % auf 93,90 Dollar. Das war der fünfte Anstieg in Folge.",
+        "Ein höherer Ölpreis kann die Inflation wieder antreiben. Öl-Aktien wie Chevron und Exxon profitierten."
+      ],
+      "quellen": [
+        {
+          "name": "Guardian Gold – Edelmetalle 23.12.",
+          "url": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-23-12-2026/"
+        },
+        {
+          "name": "Mitrade – Gold vor PCE-Daten",
+          "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-pressured-oil-yields-awaits-pce"
+        }
+      ]
+    },
+    {
+      "titel": "Nach Börsenschluss: KB Home enttäuscht",
+      "text": [
+        "Der US-Hausbauer KB Home meldete 9 % weniger Umsatz und 24 % weniger neue Aufträge. Für das nächste Quartal erwartet die Firma noch schwächere Gewinnspannen.",
+        "Die Aktie fiel nachbörslich um rund 4 %. Das zeigt: Die hohen Zinsen bremsen den US-Häusermarkt."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan – Stock Market Today 22.12.",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "08:00",
+      "titel": "Deutschland – Importpreise November",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, ob Einfuhren teurer werden – ein Hinweis auf die Inflation. Vormonat: +12,2 % zum Vorjahr."
+    },
+    {
+      "tag": "",
+      "zeit": "09:00",
+      "titel": "SDAX-Änderung: Borussia Dortmund neu, Patrizia raus",
+      "art": "Index",
+      "warum": "Indexfonds müssen die Aktien kaufen bzw. verkaufen."
+    },
+    {
+      "tag": "",
+      "zeit": "14:30",
+      "titel": "USA – PCE-Inflation November",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Das liebste Inflationsmaß der US-Notenbank. Erwartet: Kern-Inflation +0,2 % zum Vormonat und +3,3 % zum Vorjahr."
+    },
+    {
+      "tag": "",
+      "zeit": "14:30",
+      "titel": "USA – Wachstum (BIP) 3. Quartal, 3. Schätzung",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erwartet: +4,3 % aufs Jahr gerechnet."
+    },
+    {
+      "tag": "",
+      "zeit": "14:30",
+      "titel": "USA – Arbeitslosen-Anträge, Einkommen, Ausgaben, Aufträge langlebiger Güter",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wegen Weihnachten kommen viele Daten heute. Anträge erwartet: 190.000, Aufträge −0,5 %."
+    },
+    {
+      "tag": "",
+      "zeit": "16:00",
+      "titel": "USA – Verkäufe neuer Häuser November",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie stark die hohen Zinsen den Häusermarkt bremsen. Erwartet: −7,3 %."
+    },
+    {
+      "tag": "",
+      "zeit": "16:30",
+      "titel": "USA – Öl-Lagerbestände",
+      "art": "Rohstoffe",
+      "warum": "Wichtig für den Ölpreis, der gerade stark steigt."
+    },
+    {
+      "tag": "",
+      "zeit": "17:30",
+      "titel": "Letzter Xetra-Handelstag vor Weihnachten",
+      "art": "Börse",
+      "warum": "Am 24. und 25.12. ist die Frankfurter Börse geschlossen."
+    },
+    {
+      "tag": "",
+      "zeit": "offen",
+      "titel": "Unterschreibt Trump das Chip-Exportgesetz?",
+      "art": "Politik",
+      "wichtig": true,
+      "warum": "Eine Unterschrift würde die Regeln in Kraft setzen – wichtig für Nvidia, AMD und Infineon."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Do.",
+      "zeit": "ganztägig",
+      "titel": "Heiligabend: Frankfurter Börse geschlossen",
+      "art": "Börse",
+      "warum": "In Deutschland gibt es keinen Xetra-Handel, auch am 25.12. nicht."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "bis 19:00",
+      "titel": "Wall Street mit verkürztem Handel",
+      "art": "Börse",
+      "warum": "Die US-Börsen schließen schon um 13 Uhr New Yorker Zeit. Am 25.12. bleiben sie geschlossen. Wenig Handel kann zu stärkeren Schwankungen führen."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "ganztägig",
+      "titel": "Verfall von Bitcoin-Optionen (rund 10–12 Mrd. Dollar)",
+      "art": "Krypto",
+      "warum": "Große Verfälle können den Bitcoin-Preis kurzfristig stark bewegen."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "ARIVA.DE / dpa-AFX – DAX-FLASH 23.12.",
+      "url": "https://www.ariva.de/news/dax-flash-anleger-bleiben-kurz-vor-weihnachten-in-kauflaune-12250082"
+    },
+    {
+      "name": "ARIVA.DE / dpa-AFX – Börsentag auf einen Blick",
+      "url": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-dax-vor-weihnachten-hoeher-12250087"
+    },
+    {
+      "name": "onvista / Reuters – Dax höher erwartet",
+      "url": "https://onvista.de/news/2026/12-23-dax-hoeher-erwartet-us-inflation-im-blick-0-20-26596253"
+    },
+    {
+      "name": "CEO Economy – US-Börsenschluss 22.12.",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
+    },
+    {
+      "name": "StockTitan – Stock Market Today 22.12.",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    },
+    {
+      "name": "FinScans – Asiens Börsen 23.12.",
+      "url": "https://finscans.com/news/2026/12/23/asian-markets-diverge-as-nikkei-slips-13-amid-us-chip"
+    },
+    {
+      "name": "Finwire – Warum Bitcoin heute steigt",
+      "url": "https://finwire.io/news/crypto-news/why-is-bitcoin-price-up-today-december-23"
+    },
+    {
+      "name": "FinanceFeeds – Bitcoin über 47.000 Dollar",
+      "url": "https://financefeeds.com/bitcoin-pushes-above-47000-as-cryptocurrency-market-stages-recovery/"
+    },
+    {
+      "name": "GazeWire – Bitcoin und ETF-Abflüsse",
+      "url": "https://gazewire.com/economy/fintech-and-crypto/bitcoin-holds-near-45k-as-chip-selloff-and-etf-outflows-weigh"
+    },
+    {
+      "name": "Guardian Gold – Edelmetalle 23.12.",
+      "url": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-23-12-2026/"
+    },
+    {
+      "name": "Mitrade – Gold vor PCE-Daten",
+      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-pressured-oil-yields-awaits-pce"
+    },
+    {
+      "name": "finanzen.ch – Tagesvorschau 23.12.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/tagesvorschau-mittwoch-23-dezember-vorlaufige-fassung-1036850342"
+    },
+    {
+      "name": "aktiencheck – Börse an Weihnachten 2026",
+      "url": "https://aktiencheck.de/artikel/boerse-weihnachten-silvester-2026-handelszeiten-feiertage"
+    },
+    {
+      "name": "CoinStats – Ethereum",
+      "url": "https://coinstats.app/news/3f494caa363a100b4ee19401d73fe1d193db7f5b9f1e59d6dcfa4bd9c504b289_Hegot-becomes-a-quantum-upgrade-Ethereum-price-eases-to-1540/"
+    }
+  ]
+}
