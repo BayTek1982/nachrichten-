@@ -1,0 +1,397 @@
+{
+  "hinweis": "Heute (Heiligabend) ist die Frankfurter Börse geschlossen, die Wall Street handelt nur bis 19:00 Uhr deutscher Zeit – die DAX-Werte sind vom Schluss am Mittwoch, 23.12.",
+  "datum": "2026-12-24",
+  "typ": "werktag",
+  "schlagzeile": "USA und China verlängern Handelsfrieden – Wall Street steigt, Dow schließt über 50.000 Punkten",
+  "kurz": [
+    "Die USA und China verlängern ihren Handels-Waffenstillstand um sechs Monate bis zum 10. Juli. China hat das heute bestätigt.",
+    "Die Wall Street schloss am Mittwoch fest: Dow Jones +0,65 % auf 50.106 Punkte, S&P 500 +0,82 %, Nasdaq Composite +1,14 %.",
+    "Chip-Aktien erholten sich kräftig: Nvidia stieg um rund 4,3 %, Broadcom um 2,9 %, AMD um 2,6 %. Anthropic sprang um fast 11 % und ist wieder über 2 Billionen Dollar wert.",
+    "In Asien ging es heute leicht nach oben: Nikkei +0,5 %, Hang Seng +0,2 % (nur halber Handelstag).",
+    "Öl wurde am Mittwoch deutlich billiger: Brent schloss bei 90,65 Dollar (−3,5 %). Gold steigt auf rund 3.650 Dollar.",
+    "Bitcoin kostet rund 47.200 Dollar. Aus den US-Bitcoin-ETFs fließt weiter Geld ab. Am Freitag laufen Bitcoin-Optionen für rund 10 Milliarden Dollar aus.",
+    "Frankfurt ist heute und morgen geschlossen. Nächster Handelstag in Frankfurt und New York ist Montag, 28. Dezember."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Mittwoch)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.106,46",
+          "veraenderung": 0.65,
+          "hinweis": "+325 Punkte"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.378,44",
+          "veraenderung": 0.82,
+          "hinweis": "höchster Schluss seit 3. Dezember"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "25.028,96",
+          "veraenderung": 1.14
+        },
+        {
+          "name": "Chip-Index SOX",
+          "wert": "9.831,26",
+          "veraenderung": 1.75
+        },
+        {
+          "name": "Nvidia",
+          "wert": "+4,3 %",
+          "veraenderung": 4.3,
+          "hinweis": "Erholung nach −4,6 % am Dienstag"
+        },
+        {
+          "name": "AMD",
+          "wert": "+2,6 %",
+          "veraenderung": 2.56
+        },
+        {
+          "name": "Micron",
+          "wert": "−0,3 %",
+          "veraenderung": -0.33
+        },
+        {
+          "name": "Broadcom",
+          "wert": "+2,9 %",
+          "veraenderung": 2.86
+        },
+        {
+          "name": "Anthropic",
+          "wert": "152,91 $",
+          "veraenderung": 10.92,
+          "hinweis": "Börsenwert wieder über 2 Billionen $"
+        },
+        {
+          "name": "SpaceX",
+          "wert": "154,91 $",
+          "veraenderung": 3.03
+        },
+        {
+          "name": "Strategy",
+          "wert": "61,41 $",
+          "veraenderung": -0.2
+        },
+        {
+          "name": "Coinbase",
+          "wert": "98,23 $",
+          "veraenderung": 1.2
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.305,62",
+          "veraenderung": 1.41,
+          "hinweis": "Schluss Mittwoch, heute geschlossen"
+        },
+        {
+          "name": "MDAX",
+          "wert": "31.218,59",
+          "veraenderung": 1.25,
+          "hinweis": "Schluss Mittwoch"
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "60.517,11",
+          "veraenderung": 0.5,
+          "hinweis": "Stand am Morgen"
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.647,72",
+          "veraenderung": 0.2,
+          "hinweis": "halber Handelstag"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "90,65 $",
+          "veraenderung": -3.46,
+          "hinweis": "Schluss Mittwoch"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "81,28 $",
+          "veraenderung": -3.63,
+          "hinweis": "Schluss Mittwoch"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.653 $",
+          "veraenderung": 0.75,
+          "hinweis": "Stand früher Morgen"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0689",
+          "veraenderung": 0.1,
+          "hinweis": "Stand früher Morgen"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "47.186 $",
+          "veraenderung": 0.4,
+          "hinweis": "Stand ca. 7 Uhr"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "1.523,66 $",
+          "veraenderung": -1.5,
+          "hinweis": "Stand 1 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,02 %",
+          "veraenderung": -0.2,
+          "umgekehrt": true,
+          "hinweis": "Schluss Mittwoch, −0,01 Prozentpunkte"
+        },
+        {
+          "name": "VIX",
+          "wert": "15,73",
+          "veraenderung": -9.34,
+          "umgekehrt": true,
+          "hinweis": "Schluss Mittwoch"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street schloss am Mittwoch klar im Plus: Der Dow Jones stieg um 325 Punkte (+0,65 %) auf 50.106,46 Punkte, der S&P 500 um 0,82 % auf 7.378,44 Punkte und der Nasdaq Composite um 1,14 % auf 25.028,96 Punkte.",
+        "Grund war vor allem die Verlängerung des Handelsfriedens mit China. Chip-Aktien erholten sich: Der Chip-Index SOX stieg um 1,75 %, Nvidia um rund 4,3 %, Broadcom um 2,9 % und AMD um 2,6 %. Micron gab leicht nach (−0,3 %).",
+        "Anthropic stieg um 10,9 % auf 152,91 Dollar und beendete damit zwei Verlusttage. SpaceX gewann 3,0 %. Firmen für Seltene Erden wie MP Materials stiegen um 6 bis 7 %, weil China über Ausfuhr-Beschränkungen nachdenkt.",
+        "Das Angstbarometer VIX fiel um 9,3 % auf 15,73. Heute handelt die Wall Street nur bis 19 Uhr deutscher Zeit, am Freitag bleibt sie geschlossen."
+      ]
+    },
+    {
+      "titel": "Deutschland & Asien",
+      "text": [
+        "Die Frankfurter Börse ist heute und morgen geschlossen. Der DAX hatte am Mittwoch bei 26.305,62 Punkten geschlossen (+1,41 %). Auch Tradegate, Eurex, Wien und Zürich sind heute zu. London schließt um 13:30 Uhr.",
+        "In Asien ging es leicht aufwärts: Der Nikkei 225 stieg auf 60.517 Punkte (+0,5 %), der Hang Seng auf 22.648 Punkte (+0,2 %). Hongkong handelt nur einen halben Tag. Der Shanghai-Index lag kaum verändert (−0,1 %), der koreanische Kospi stieg um 0,6 %."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl wurde am Mittwoch deutlich billiger: Brent schloss bei 90,65 Dollar (−3,5 %), WTI bei 81,28 Dollar (−3,6 %). Trump hatte gesagt, es gebe keine Pläne für neue Angriffe auf Iran.",
+        "Gold steigt auf rund 3.650 Dollar (+0,75 %). Der Euro kostet 1,0689 Dollar. Die Rendite der 10-jährigen US-Anleihen liegt bei rund 5,02 %.",
+        "Bitcoin kostet rund 47.200 Dollar, Ethereum rund 1.520 Dollar. Die Stimmung bei Krypto ist laut Angst-Gier-Index weiter sehr ängstlich (13 von 100)."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "USA und China verlängern Handelsfrieden um sechs Monate",
+      "text": [
+        "US-Finanzminister Bessent und Handelsbeauftragter Greer haben angekündigt: Der Handels-Waffenstillstand mit China gilt jetzt bis zum 10. Juli statt nur bis zum 10. Januar. Chinas Handelsministerium bestätigte das heute.",
+        "Ein Risiko bleibt: Das Gesetz gegen Exporte starker KI-Chips nach China hat der Kongress beschlossen, Trump hat es aber noch nicht unterschrieben. China droht mit Gegenmaßnahmen, z. B. bei Seltenen Erden."
+      ],
+      "quellen": [
+        {
+          "name": "AP via ClickOrlando – Asiens Börsen",
+          "url": "https://www.clickorlando.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+        },
+        {
+          "name": "Saxo – Asia Market Quick Take",
+          "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-24-december-2026-24122026"
+        }
+      ]
+    },
+    {
+      "titel": "Chip-Aktien erholen sich, Dow über 50.000",
+      "text": [
+        "Nach dem Minus am Dienstag kauften Anleger wieder Chip-Aktien. Nvidia stieg um rund 4,3 %, der Chip-Index SOX um 1,75 %.",
+        "Der Dow Jones schloss mit 50.106 Punkten über der Marke von 50.000. Die etwas höhere US-Inflation (PCE 3,8 %) bremste die Stimmung kaum."
+      ],
+      "quellen": [
+        {
+          "name": "AP via Yahoo Finance – US-Indizes Mittwoch",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html"
+        },
+        {
+          "name": "HDFC Sky – US-Börsenschluss",
+          "url": "https://hdfcsky.com/news/nasdaq-jumps-1-14percent-as-nvidia-rebounds-4-28percent-and-us-china-trade-truce-extension-lifts-closing-us-markets-dec-24-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Anthropic springt um fast 11 %",
+      "text": [
+        "Die Anthropic-Aktie stieg um 10,9 % auf 152,91 Dollar. Der Börsenwert liegt damit wieder bei rund 2 Billionen Dollar. Die Aktie liegt rund 66 % über dem Ausgabepreis von 83 Dollar."
+      ],
+      "quellen": [
+        {
+          "name": "Vista Partners – Tagesbericht 23.12.",
+          "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+        }
+      ]
+    },
+    {
+      "titel": "Krypto: ETF-Abflüsse und großer Optionsverfall am Freitag",
+      "text": [
+        "Aus den US-Bitcoin-ETFs flossen am Montag 216,6 Millionen Dollar ab – der 7. Abfluss-Tag in 8 Handelstagen. Bitcoin hält sich trotzdem um 47.000 Dollar.",
+        "Strategy schloss bei 61,41 Dollar (−0,2 %) und hält rund 855.000 Bitcoin. Coinbase stieg um 1,2 % auf 98,23 Dollar. Die nächste Strategy-Meldung zu Bitcoin-Käufen wird am Montag erwartet.",
+        "Am Freitag um 9 Uhr laufen an der Krypto-Börse Deribit Bitcoin-Optionen für rund 10 Milliarden Dollar aus. Das kann den Kurs kurzfristig bewegen."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck – Bitcoin an Heiligabend",
+          "url": "https://aktiencheck.de/artikel/bitcoin-kurs-heiligabend-optionsverfall-christmas-day-24-12-2026-6-uhr"
+        },
+        {
+          "name": "KuCoin – Krypto-Tagesbericht",
+          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Öl billiger nach Trump-Aussage zu Iran",
+      "text": [
+        "Brent fiel am Mittwoch um 3,5 % auf 90,65 Dollar. Trump sagte, es gebe keine Pläne für neue Angriffe auf Iran. Außerdem gibt es so viele US-Bohranlagen wie seit April 2024 nicht mehr.",
+        "Bei Basra im Irak wurden drei Tanker von Drohnen getroffen. Der Irak sagt, die Ölexporte laufen weiter."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck – Ölpreis Schluss 23.12.",
+          "url": "https://aktiencheck.de/artikel/oelpreis-brent-schluss-90-65-dollar-bohranlagen-eia-23-12-2026-22-uhr"
+        },
+        {
+          "name": "KuCoin – Krypto-Tagesbericht",
+          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "ganztägig",
+      "titel": "Frankfurter Börse geschlossen (Heiligabend)",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Auch Tradegate, Eurex, Wien und Zürich sind zu. Kein DAX-Handel bis Montag."
+    },
+    {
+      "tag": "",
+      "zeit": "13:30",
+      "titel": "London schließt früher",
+      "art": "Börse",
+      "warum": "Verkürzter Handel in London, Paris bis 14:05 Uhr."
+    },
+    {
+      "tag": "",
+      "zeit": "15:30",
+      "titel": "Wall Street – Handelsbeginn",
+      "art": "Börse",
+      "warum": "Kurzer Handelstag mit wenig Umsatz, das kann zu stärkeren Schwankungen führen."
+    },
+    {
+      "tag": "",
+      "zeit": "19:00",
+      "titel": "Wall Street – früher Handelsschluss",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Die US-Börsen schließen 3 Stunden früher, am Freitag bleiben sie zu. Der US-Anleihemarkt schließt um 20:00 Uhr."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Fr.",
+      "zeit": "00:30",
+      "titel": "Japan – Verbraucherpreise Tokio (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Hinweis, ob die Bank of Japan die Zinsen weiter erhöht."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "09:00",
+      "titel": "Verfall von Bitcoin-Optionen (rund 10 Mrd. Dollar)",
+      "art": "Krypto",
+      "warum": "Krypto wird auch an Weihnachten gehandelt. Große Verfälle können den Bitcoin-Kurs bewegen."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "09:00",
+      "titel": "Frankfurter Börse wieder offen",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Nächster Handelstag in Frankfurt und an der Wall Street (15:30 Uhr)."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "offen",
+      "titel": "Strategy – Meldung zu Bitcoin-Käufen",
+      "art": "Krypto",
+      "warum": "Zeigt, ob die größte Bitcoin-Firma weiter kauft."
+    },
+    {
+      "tag": "offen",
+      "zeit": "offen",
+      "titel": "Unterschreibt Trump das Chip-Exportgesetz?",
+      "art": "Politik",
+      "warum": "Wichtig für Nvidia, AMD und Infineon."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "AP via Yahoo Finance – US-Indizes Mittwoch",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html"
+    },
+    {
+      "name": "HDFC Sky – US-Börsenschluss",
+      "url": "https://hdfcsky.com/news/nasdaq-jumps-1-14percent-as-nvidia-rebounds-4-28percent-and-us-china-trade-truce-extension-lifts-closing-us-markets-dec-24-2026"
+    },
+    {
+      "name": "Vista Partners – Tagesbericht 23.12.",
+      "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+    },
+    {
+      "name": "AP via ClickOrlando – Asiens Börsen",
+      "url": "https://www.clickorlando.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/"
+    },
+    {
+      "name": "Saxo – Asia Market Quick Take",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-24-december-2026-24122026"
+    },
+    {
+      "name": "KuCoin – Krypto-Tagesbericht",
+      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-24-2026"
+    },
+    {
+      "name": "aktiencheck – Bitcoin an Heiligabend",
+      "url": "https://aktiencheck.de/artikel/bitcoin-kurs-heiligabend-optionsverfall-christmas-day-24-12-2026-6-uhr"
+    },
+    {
+      "name": "aktiencheck – Ölpreis Schluss 23.12.",
+      "url": "https://aktiencheck.de/artikel/oelpreis-brent-schluss-90-65-dollar-bohranlagen-eia-23-12-2026-22-uhr"
+    },
+    {
+      "name": "finanzen.at – Tagesvorschau 24./25.12.",
+      "url": "https://www.finanzen.at/nachrichten/aktien/tagesvorschau-termine-am-24-und-25-dezember-2026-1036852024"
+    },
+    {
+      "name": "wallstreet-online – Handelszeiten Heiligabend",
+      "url": "https://www.wallstreet-online.de/nachricht/21792707-handelszeiten-24-dezember-heiligabend-2026-anleger-handeln"
+    }
+  ],
+  "erstellt": "2026-12-24T07:50:02+01:00"
+}
