@@ -1,0 +1,349 @@
+{
+  "hinweis": "Heute (Heiligabend) war die Frankfurter Börse geschlossen, die Wall Street schloss schon um 19:00 Uhr deutscher Zeit – die DAX-Werte sind vom Schluss am Mittwoch, 23.12.",
+  "datum": "2026-12-24",
+  "typ": "abend",
+  "schlagzeile": "Wall Street schließt an Heiligabend fester: Dow +0,9 % auf 50.539 Punkte, Bitcoin steigt um rund 4 %",
+  "kurz": [
+    "Die Frankfurter Börse war heute geschlossen. Der DAX bleibt beim Schluss vom Mittwoch: 26.305,62 Punkte.",
+    "Die Wall Street hat nach einem kurzen Handelstag um 19 Uhr deutscher Zeit fester geschlossen: Dow Jones +0,86 % auf 50.539,15 Punkte, S&P 500 +0,71 % auf 7.430,93 Punkte, Nasdaq Composite +0,63 %.",
+    "Grund für die gute Stimmung: Die USA und China verlängern ihren Handelsfrieden um sechs Monate bis zum 10. Juli 2027. Aktien von Firmen für Seltene Erden fielen deshalb.",
+    "Kurz vor Schluss gab der Nasdaq 100 etwas nach. Trump sagte in einem Interview, er werde das Gesetz gegen Exporte von KI-Chips unterschreiben. Nvidia stieg trotzdem leicht, AMD fiel um 1,3 %.",
+    "Bitcoin erholt sich auf rund 48.900 Dollar (+4,3 %). Davon profitierten Strategy (+7,3 %) und Coinbase (+3,6 %).",
+    "Öl wurde etwas billiger, Gold stieg auf rund 3.650 Dollar. Der VIX (Angstbarometer) fiel auf 14,82.",
+    "Wichtige Wirtschaftsdaten gab es heute nicht. Morgen sind die Börsen in Frankfurt und New York geschlossen, nächster Handelstag ist Montag, 28. Dezember."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss Mittwoch, heute geschlossen)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.305,62",
+          "veraenderung": 1.41,
+          "hinweis": "Schluss Mittwoch, heute kein Handel"
+        },
+        {
+          "name": "MDAX",
+          "wert": "31.218,59",
+          "veraenderung": 1.25,
+          "hinweis": "Schluss Mittwoch"
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (Schluss 19:00 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.539,15",
+          "veraenderung": 0.86,
+          "hinweis": "+432,69 Punkte, alle 30 Werte im Plus (Stand Mittag)"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.430,93",
+          "veraenderung": 0.71,
+          "hinweis": "+52,49 Punkte"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "25.187,15",
+          "veraenderung": 0.63
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "28.003,51",
+          "veraenderung": 0.5,
+          "hinweis": "gab kurz vor Schluss etwas nach"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "ca. 142 $",
+          "veraenderung": 0.7,
+          "hinweis": "zweiter Plus-Tag in Folge"
+        },
+        {
+          "name": "AMD",
+          "wert": "−1,3 %",
+          "veraenderung": -1.3,
+          "hinweis": "Chip-Exportgesetz belastet"
+        },
+        {
+          "name": "Visa",
+          "wert": "446,90 $",
+          "veraenderung": 1.39,
+          "hinweis": "Rekordhoch, Stand 18:32 Uhr"
+        },
+        {
+          "name": "Strategy",
+          "wert": "+7,3 %",
+          "veraenderung": 7.3,
+          "hinweis": "Bitcoin erholt sich"
+        },
+        {
+          "name": "Coinbase",
+          "wert": "+3,6 %",
+          "veraenderung": 3.6
+        },
+        {
+          "name": "MP Materials",
+          "wert": "ca. −5 %",
+          "veraenderung": -5,
+          "hinweis": "Seltene Erden, Stand vorbörslich"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "90,10 $",
+          "veraenderung": -0.61,
+          "hinweis": "Stand Vormittag"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "80,51 $",
+          "veraenderung": -0.96,
+          "hinweis": "Stand ca. 19 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.648,40 $",
+          "veraenderung": 0.82,
+          "hinweis": "Stand ca. 19 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "42,54 $",
+          "veraenderung": 1.07,
+          "hinweis": "Stand 14:10 Uhr"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0710",
+          "veraenderung": 0.3,
+          "hinweis": "Stand ca. 19:30 Uhr"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "48.861 $",
+          "veraenderung": 4.28,
+          "hinweis": "Stand ca. 19 Uhr"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "1.567 $",
+          "veraenderung": 2.8,
+          "hinweis": "Stand ca. 14 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,03 %",
+          "veraenderung": 0.0,
+          "umgekehrt": true,
+          "hinweis": "unverändert, Stand ca. 19 Uhr"
+        },
+        {
+          "name": "VIX",
+          "wert": "14,82",
+          "veraenderung": -5.48,
+          "umgekehrt": true,
+          "hinweis": "Schluss"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "In Frankfurt wurde heute wegen Heiligabend nicht gehandelt. Der DAX steht weiter bei 26.305,62 Punkten vom Mittwoch. Auch am 25. Dezember bleibt die Börse geschlossen.",
+        "Erst am Montag, 28. Dezember, wird in Frankfurt wieder gehandelt. Dann zeigt sich, ob der DAX die Gewinne aus New York nachholt."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Die Wall Street schloss um 19 Uhr deutscher Zeit im Plus: Der Dow Jones stieg um 0,86 % auf 50.539,15 Punkte und blieb damit den zweiten Tag über 50.000. Der S&P 500 gewann 0,71 % auf 7.430,93 Punkte, der Nasdaq Composite 0,63 % auf 25.187,15 Punkte.",
+        "Auf die Woche gesehen stieg der Dow um rund 1,9 %, der S&P 500 um rund 1,8 %. Am Mittag lagen alle 30 Dow-Werte im Plus, vorn waren IBM (+1,7 %), Salesforce (+1,6 %) und Visa (+1,4 %, Rekordhoch).",
+        "Chip-Werte entwickelten sich gemischt: Nvidia stieg um rund 0,7 % auf rund 142 Dollar, AMD fiel um 1,3 %. Kurz vor Schluss sagte Trump, er werde das Chip-Exportgesetz unterschreiben. Der Nasdaq 100 gab daraufhin einen Teil seiner Gewinne ab (+0,50 %).",
+        "Aktien von Firmen für Seltene Erden fielen, weil der verlängerte Handelsfrieden mit China die Sorge um Lieferengpässe verringert: MP Materials vorbörslich rund −5 %."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl wurde etwas billiger: WTI fiel um rund 1 % auf 80,51 Dollar, Brent lag am Vormittag bei 90,10 Dollar (−0,6 %). Trump hatte gesagt, es gebe keine Pläne für neue Angriffe auf Iran.",
+        "Gold stieg um 0,8 % auf 3.648 Dollar, Silber um rund 1 % auf 42,54 Dollar. Der Euro kostet 1,0710 Dollar (+0,3 %).",
+        "Die Rendite der 10-jährigen US-Anleihen blieb bei 5,03 %. Der VIX fiel um 5,5 % auf 14,82.",
+        "Bitcoin stieg um rund 4,3 % auf rund 48.900 Dollar, zwischenzeitlich sogar auf fast 49.700 Dollar. Ethereum kostete am Nachmittag rund 1.570 Dollar (+2,8 %)."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "USA und China verlängern Handelsfrieden",
+      "text": [
+        "Der Handels-Waffenstillstand zwischen den USA und China wird um sechs Monate bis zum 10. Juli 2027 verlängert. Er wäre sonst am 10. Januar ausgelaufen.",
+        "Das hat die Wall Street heute gestützt. Aktien von Firmen für Seltene Erden fielen dagegen, weil China weiter liefern soll."
+      ],
+      "quellen": [
+        {
+          "name": "The Company Chronicle – Börsenschluss 24.12.",
+          "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+        },
+        {
+          "name": "Yahoo Finance – Stock Market Today 24.12.",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+        }
+      ]
+    },
+    {
+      "titel": "Trump will Chip-Exportgesetz unterschreiben",
+      "text": [
+        "In einem Interview mit dem Sender NBC sagte Trump, er werde das Gesetz gegen Exporte starker KI-Chips nach China unterschreiben.",
+        "Danach gab der Nasdaq 100 etwa eine Stunde vor Schluss einen Teil seiner Gewinne ab. AMD fiel um 1,3 %. China hatte Gegenmaßnahmen angedroht, etwa bei Seltenen Erden."
+      ],
+      "quellen": [
+        {
+          "name": "ARIVA.DE / dpa-AFX – Aktien New York Schluss",
+          "url": "https://www.ariva.de/news/aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-12251442"
+        },
+        {
+          "name": "TLDR Daily News – US-Börsen an Heiligabend",
+          "url": "https://tldrdailynews.com/news/top-news/markets/us-stocks-close-higher-on-christmas-eve-as-trade-truce-extension-eases-tensions-xjtmcxvala"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin erholt sich – Strategy und Coinbase steigen",
+      "text": [
+        "Bitcoin stieg heute um rund 4 % auf rund 48.900 Dollar. Strategy (MicroStrategy) gewann 7,3 %, Coinbase 3,6 %.",
+        "Bei den US-Bitcoin-ETFs sind die Angaben für Mittwoch unterschiedlich: Laut Farside flossen 19,8 Millionen Dollar zu, laut SoSoValue flossen 188,6 Millionen Dollar ab. Am Montag und Dienstag gab es Abflüsse.",
+        "Metaplanet bereitet eine Online-Hauptversammlung am 30. Dezember vor. Neue Index-Änderungen (MSCI, S&P 500, Nasdaq 100, DAX) wurden heute nicht gemeldet."
+      ],
+      "quellen": [
+        {
+          "name": "finanzen.net / dpa-AFX – Aktien New York Schluss",
+          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-16132852"
+        },
+        {
+          "name": "TechBullion – Crypto Markets Today 24.12.",
+          "url": "https://techbullion.com/crypto-markets-today-bitcoin-etf-inflows-sanctions-24-december-2026/"
+        },
+        {
+          "name": "aktiencheck – Bitcoin und ETF-Flüsse",
+          "url": "https://aktiencheck.de/artikel/bitcoin-kurs-santa-rally-8-von-10-etf-abfluesse-vierter-tag-24-12-2026-18-uhr"
+        }
+      ]
+    },
+    {
+      "titel": "Ruhiger Tag ohne wichtige Wirtschaftsdaten",
+      "text": [
+        "Heute gab es in den USA keine wichtigen Wirtschaftsdaten. Der Zins für 30-jährige Hauskredite stieg laut Freddie Mac auf 7,21 % (vorher 7,15 %).",
+        "Die US-Börsen waren nur bis 19 Uhr deutscher Zeit offen. An so kurzen Tagen wird wenig gehandelt."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck – Dow Jones Check 24.12.",
+          "url": "https://aktiencheck.de/artikel/dow-jones-check-mittagshandel-24-12-2026-ibm-salesforce-visa-amazon-boeing"
+        },
+        {
+          "name": "ARIVA.DE / dpa-AFX – Aktien New York Schluss",
+          "url": "https://www.ariva.de/news/aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-12251442"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "Fr.",
+      "zeit": "ganztägig",
+      "titel": "1. Weihnachtstag: Börsen in Frankfurt, New York und London geschlossen",
+      "art": "Börse",
+      "warum": "Kein Aktienhandel. Kryptowährungen werden weiter gehandelt."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "09:00",
+      "titel": "Verfall von Bitcoin- und Ether-Optionen (rund 10 Mrd. Dollar)",
+      "art": "Krypto",
+      "wichtig": true,
+      "warum": "Große Verfälle können den Bitcoin-Preis kurzfristig stark bewegen."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mo.",
+      "zeit": "09:00",
+      "titel": "Frankfurter Börse wieder offen",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Erster Xetra-Handelstag nach Weihnachten. Der DAX kann die Gewinne der Wall Street nachholen."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "15:30",
+      "titel": "Wall Street – Handelsbeginn",
+      "art": "Börse",
+      "warum": "Die US-Börsen handeln wieder normal bis 22 Uhr. Die Woche zwischen den Jahren hat meist wenig Umsatz."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "offen",
+      "titel": "Unterschrift unter das Chip-Exportgesetz",
+      "art": "Politik",
+      "warum": "Trump hat angekündigt zu unterschreiben. Wichtig für Nvidia, AMD und Infineon und für die Reaktion Chinas."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "finanzen.net / dpa-AFX – Aktien New York Schluss",
+      "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-16132852"
+    },
+    {
+      "name": "ARIVA.DE / dpa-AFX – Aktien New York Schluss",
+      "url": "https://www.ariva.de/news/aktien-new-york-schluss-gewinne-vor-der-weihnachtspause-12251442"
+    },
+    {
+      "name": "Yahoo Finance – Stock Market Today 24.12.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+      "name": "The Company Chronicle – Börsenschluss 24.12.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+    },
+    {
+      "name": "TLDR Daily News – US-Börsen an Heiligabend",
+      "url": "https://tldrdailynews.com/news/top-news/markets/us-stocks-close-higher-on-christmas-eve-as-trade-truce-extension-eases-tensions-xjtmcxvala"
+    },
+    {
+      "name": "aktiencheck – Dow Jones Check 24.12.",
+      "url": "https://aktiencheck.de/artikel/dow-jones-check-mittagshandel-24-12-2026-ibm-salesforce-visa-amazon-boeing"
+    },
+    {
+      "name": "aktiencheck – Silberpreis 24.12.",
+      "url": "https://aktiencheck.de/artikel/silberpreis-shanghai-aufschlag-comex-abfluss-24-12-2026"
+    },
+    {
+      "name": "aktiencheck – Bitcoin 14 Uhr",
+      "url": "https://aktiencheck.de/artikel/bitcoin-kurs-48500-dollar-wochenplus-zinserhoehung-85-prozent-24-12-2026-14-uhr"
+    },
+    {
+      "name": "finanzen.ch – Rohstoffe am Donnerstagvormittag",
+      "url": "https://www.finanzen.ch/nachrichten/rohstoffe/gold-heizoel-silber-&-co-am-donnerstagvormittag-1036852474"
+    },
+    {
+      "name": "TechBullion – Crypto Markets Today 24.12.",
+      "url": "https://techbullion.com/crypto-markets-today-bitcoin-etf-inflows-sanctions-24-december-2026/"
+    }
+  ],
+  "erstellt": "2026-12-24T20:06:11+01:00"
+}
