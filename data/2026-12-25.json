@@ -1,0 +1,251 @@
+{
+  "hinweis": "Heute (1. Weihnachtstag) sind die Börsen in Frankfurt und New York geschlossen. Weiter geht es am Montag, 28. Dezember – alle Aktienkurse sind Schlusskurse vom 23.12. (DAX) bzw. 24.12. (Wall Street).",
+  "datum": "2026-12-25",
+  "typ": "werktag",
+  "schlagzeile": "Frohe Weihnachten: Börsen geschlossen, Bitcoin springt auf rund 49.500 Dollar",
+  "kurz": [
+    "Heute sind die Börsen in Frankfurt und New York wegen Weihnachten geschlossen. Nächster Handelstag ist Montag, 28. Dezember.",
+    "Die Wall Street hatte an Heiligabend fester geschlossen: Dow Jones +0,86 % auf 50.539 Punkte, S&P 500 +0,71 %, Nasdaq Composite +0,63 %. Der DAX steht seit Mittwoch bei 26.305,62 Punkten.",
+    "Bitcoin wird auch an Weihnachten gehandelt und steigt auf rund 49.500 Dollar (+5 % in 24 Stunden), Ethereum auf rund 1.560 Dollar. Heute laufen Bitcoin-Optionen für fast 10 Milliarden Dollar aus.",
+    "Wichtigste Themen für Montag: der verlängerte Handelsfrieden zwischen den USA und China und Trumps angekündigte Unterschrift unter das Gesetz gegen KI-Chip-Exporte nach China."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss Donnerstag, 24.12.)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.539,15",
+          "veraenderung": 0.86,
+          "hinweis": "Schluss Do. 24.12., +432,69 Punkte"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.430,93",
+          "veraenderung": 0.71,
+          "hinweis": "Schluss Do. 24.12."
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "25.187,15",
+          "veraenderung": 0.63,
+          "hinweis": "Schluss Do. 24.12."
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "28.003,51",
+          "veraenderung": 0.5,
+          "hinweis": "Schluss Do. 24.12."
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland (Schluss Mittwoch, 23.12.)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.305,62",
+          "veraenderung": 1.41,
+          "hinweis": "Schluss Mi. 23.12., heute geschlossen"
+        },
+        {
+          "name": "MDAX",
+          "wert": "31.218,59",
+          "veraenderung": 1.25,
+          "hinweis": "Schluss Mi. 23.12."
+        }
+      ]
+    },
+    {
+      "gruppe": "Krypto (heute)",
+      "werte": [
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 49.500 $",
+          "veraenderung": 5.16,
+          "hinweis": "Stand ca. 3 Uhr, Veränderung in 24 Std."
+        },
+        {
+          "name": "Ethereum",
+          "wert": "1.560,86 $",
+          "veraenderung": 2.44,
+          "hinweis": "Stand 1 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "VIX",
+          "wert": "14,82",
+          "veraenderung": -5.48,
+          "umgekehrt": true,
+          "hinweis": "Schluss Do. 24.12."
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Weihnachtspause an den Börsen",
+      "text": [
+        "Heute ist in Frankfurt, New York und an den meisten Börsen der Welt kein Handel. In Frankfurt war schon an Heiligabend geschlossen, der DAX steht deshalb seit Mittwoch bei 26.305,62 Punkten (+1,41 %).",
+        "Die Wall Street schloss an Heiligabend nach einem kurzen Handelstag fester: Dow Jones 50.539,15 Punkte (+0,86 %), S&P 500 7.430,93 Punkte (+0,71 %), Nasdaq Composite 25.187,15 Punkte (+0,63 %). Alle 11 Branchen stiegen, der Umsatz war aber sehr niedrig. Nvidia schloss bei 141,83 Dollar (+0,7 %), AMD fiel um 1,3 %, Micron um 1,4 %. Strategy stieg um 7,3 %, Coinbase um 3,6 %."
+      ]
+    },
+    {
+      "titel": "Krypto",
+      "text": [
+        "Bitcoin steigt über Weihnachten auf rund 49.500 Dollar, das sind etwa 5 % mehr als vor 24 Stunden und rund 9 % mehr als vor einer Woche. Vor einem Jahr kostete Bitcoin an Weihnachten noch rund 88.000 Dollar.",
+        "Ethereum kostet rund 1.560 Dollar (+2,4 %). Die Stimmung bleibt laut Angst-Gier-Index sehr ängstlich (15 von 100, vorher 13)."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Bitcoin springt an Weihnachten – großer Optionsverfall",
+      "text": [
+        "Bitcoin nähert sich der Marke von 50.000 Dollar. Grund ist die bessere Stimmung nach dem verlängerten Handelsfrieden zwischen den USA und China.",
+        "Heute um 9 Uhr laufen an der Krypto-Börse Deribit Bitcoin-Optionen für rund 9,5 Milliarden Dollar aus. Das kann den Kurs kurzfristig stark bewegen. Bei 48.700 bis 51.000 Dollar sehen Analysten einen Widerstand."
+      ],
+      "quellen": [
+        {
+          "name": "Seoul Economic Daily – Bitcoin an Weihnachten",
+          "url": "https://en.sedaily.com/finance/2026/12/25/bitcoin-jumps-5-percent-on-christmas-nears-50000"
+        },
+        {
+          "name": "KuCoin – Krypto-Tagesbericht 25.12.",
+          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-25-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Handelsfrieden und Chip-Gesetz bestimmen den Start am Montag",
+      "text": [
+        "Die USA und China haben ihren Handels-Waffenstillstand um sechs Monate bis zum 10. Juli 2027 verlängert. Das hat die Wall Street vor Weihnachten gestützt.",
+        "Trump hat angekündigt, das Gesetz gegen Exporte starker KI-Chips nach China zu unterschreiben. Ein Datum gibt es noch nicht. China droht mit Gegenmaßnahmen. Das ist wichtig für Nvidia, AMD und Infineon."
+      ],
+      "quellen": [
+        {
+          "name": "Political.org – Wall Street an Heiligabend",
+          "url": "https://political.org/2026/12/24/wall-street-closes-higher-and-dollar-slips-as-trump-says-he-will-sign-ai-chip-export-crackdown/"
+        },
+        {
+          "name": "GSM Global News – Börsenschluss 24.12.",
+          "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "Fr.",
+      "zeit": "ganztägig",
+      "titel": "Börsen in Frankfurt und New York geschlossen (Weihnachten)",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Kein Aktienhandel. Nur Krypto wird gehandelt."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "09:00",
+      "titel": "Verfall von Bitcoin-Optionen (rund 9,5 Mrd. Dollar)",
+      "art": "Krypto",
+      "wichtig": true,
+      "warum": "Große Verfälle können den Bitcoin-Kurs stark bewegen."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "09:00",
+      "titel": "Frankfurter Börse wieder offen",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Erster DAX-Handelstag nach Weihnachten. London ist am Montag noch geschlossen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "20:00",
+      "titel": "USA – Protokoll der Fed-Sitzung vom 9. Dezember",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Zeigt, wie es mit den Zinsen weitergeht."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "ganztägig",
+      "titel": "Silvester – Frankfurt geschlossen, New York offen",
+      "art": "Börse",
+      "warum": "Letzter Handelstag des Jahres an der Wall Street."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mo.",
+      "zeit": "09:00",
+      "titel": "Frankfurter Börse wieder offen",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Der DAX kann die Gewinne der Wall Street vom 24.12. nachholen."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "14:30",
+      "titel": "USA – Lagerbestände im Großhandel (November)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Eher kleiner Termin in einer ruhigen Woche."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "15:30",
+      "titel": "Wall Street – Handelsbeginn",
+      "art": "Börse",
+      "warum": "Normaler Handel bis 22 Uhr, zwischen den Jahren meist wenig Umsatz."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "16:30",
+      "titel": "USA – Dallas-Fed-Index Industrie (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt die Lage der Industrie in Texas."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "offen",
+      "titel": "Strategy – Meldung zu Bitcoin-Käufen",
+      "art": "Krypto",
+      "warum": "Zeigt, ob die größte Bitcoin-Firma weiter kauft."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Seoul Economic Daily – Bitcoin an Weihnachten",
+      "url": "https://en.sedaily.com/finance/2026/12/25/bitcoin-jumps-5-percent-on-christmas-nears-50000"
+    },
+    {
+      "name": "KuCoin – Krypto-Tagesbericht 25.12.",
+      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-25-2026"
+    },
+    {
+      "name": "Global Eye 24 – Bitcoin an Weihnachten",
+      "url": "https://globaleye24.com/news/bitcoin-at-49-325-on-christmas-down-from-88-000-a-year-earlier-6859"
+    },
+    {
+      "name": "GSM Global News – Börsenschluss 24.12.",
+      "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
+    },
+    {
+      "name": "Meta Trading Club – Schlussbericht 24.12.",
+      "url": "https://www.metatradingclub.com/close-recap-dec-24-2026-christmas-eve-stock-market-dow-santa-rally/"
+    },
+    {
+      "name": "Political.org – Wall Street an Heiligabend",
+      "url": "https://political.org/2026/12/24/wall-street-closes-higher-and-dollar-slips-as-trump-says-he-will-sign-ai-chip-export-crackdown/"
+    },
+    {
+      "name": "ARIVA.DE / dpa-AFX – Wochenvorschau bis 4. Januar",
+      "url": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
+    }
+  ],
+  "erstellt": "2026-12-25T07:49:18+01:00"
+}

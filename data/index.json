@@ -1,6 +1,11 @@
 {
   "ausgaben": [
     {
+      "datum": "2026-12-25",
+      "datei": "2026-12-25.json",
+      "schlagzeile": "Frohe Weihnachten: Börsen geschlossen, Bitcoin springt auf rund 49.500 Dollar"
+    },
+    {
       "datum": "2026-12-24",
       "datei": "2026-12-24-abend.json",
       "schlagzeile": "Wall Street schließt an Heiligabend fester: Dow +0,9 % auf 50.539 Punkte, Bitcoin steigt um rund 4 %"
