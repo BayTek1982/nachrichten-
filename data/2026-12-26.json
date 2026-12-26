@@ -1,0 +1,397 @@
+{
+  "hinweis": "Letzter Handelstag war in Frankfurt Mittwoch, 23.12., an der Wall Street Donnerstag, 24.12. (kurzer Handelstag). Nächster Handelstag ist Montag, 28.12. – kommende Woche ist Frankfurt an Silvester und Neujahr geschlossen (Mittwoch nur bis 14 Uhr), die Wall Street an Neujahr.",
+  "datum": "2026-12-26",
+  "typ": "wochenende",
+  "schlagzeile": "Weihnachtsrally: DAX mit +3,3 % in der kurzen Woche, Wall Street im Plus, Bitcoin um 49.000 Dollar",
+  "kurz": [
+    "Die Börsen sind am Wochenende geschlossen. Es gelten die Schlusskurse vom Mittwoch (DAX) und von Heiligabend (Wall Street).",
+    "Der DAX schloss am Mittwoch bei 26.305,62 Punkten (+1,41 %). In der kurzen Woche stieg er um 3,3 % und hat fünf Gewinntage in Folge. Bis zur Marke von 27.000 Punkten fehlen knapp 700 Punkte.",
+    "Die Wall Street legte in der Woche ebenfalls zu: Dow Jones +1,95 % auf 50.539 Punkte, S&P 500 +1,78 %, Nasdaq Composite +1,2 %. Chipwerte fielen dagegen: Der Chip-Index SOX verlor in der Woche 4,4 %.",
+    "Gründe für die Rally: Die USA und China verlängern ihren Handelsfrieden um sechs Monate. Trump will aber das Gesetz gegen KI-Chip-Exporte nach China unterschreiben – das belastet die Chipwerte.",
+    "Die Inflation in den USA bleibt hoch (PCE-Preise 3,8 %). Anleger rechnen mit einer weiteren Zinserhöhung der US-Notenbank im Januar.",
+    "Bitcoin kostet am Samstagmorgen rund 49.000 Dollar (−1,3 % in 24 Stunden). Am 1. Weihnachtstag war er kurz über 50.000 Dollar gestiegen. Ethereum steht bei rund 1.560 Dollar.",
+    "Wichtigster Termin der neuen Woche: das Protokoll der Fed-Sitzung am Mittwoch um 20 Uhr."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Schluss letzter Handelstag mit Wochenbilanz",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.305,62",
+          "veraenderung": 1.41,
+          "hinweis": "Schluss Mi. 23.12.; Woche: +3,3 %"
+        },
+        {
+          "name": "MDAX",
+          "wert": "31.218,59",
+          "veraenderung": 1.25,
+          "hinweis": "Schluss Mi. 23.12.; Woche: +3,3 %"
+        },
+        {
+          "name": "Dow Jones",
+          "wert": "50.539,15",
+          "veraenderung": 0.86,
+          "hinweis": "Schluss Do. 24.12.; Woche: +1,95 %"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.430,93",
+          "veraenderung": 0.71,
+          "hinweis": "Schluss Do. 24.12.; Woche: +1,78 %"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "25.187,15",
+          "veraenderung": 0.63,
+          "hinweis": "Schluss Do. 24.12.; Woche: +1,2 %"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Devisen (Donnerstag, 24.12.)",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "90,80 $",
+          "veraenderung": 0.17,
+          "hinweis": "Stand Handelsschluss Do."
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "80,93 $",
+          "veraenderung": -0.44,
+          "hinweis": "Stand Handelsschluss Do."
+        },
+        {
+          "name": "Gold",
+          "wert": "3.646,70 $",
+          "veraenderung": 0.78,
+          "hinweis": "Terminkontrakt, Stand Do."
+        },
+        {
+          "name": "Silber",
+          "wert": "42,54 $",
+          "veraenderung": 1.33,
+          "hinweis": "Stand Do. Vormittag (US-Zeit)"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,071",
+          "veraenderung": 0.31,
+          "hinweis": "Stand Do."
+        }
+      ]
+    },
+    {
+      "gruppe": "Krypto (Samstagmorgen)",
+      "werte": [
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 49.040 $",
+          "veraenderung": -1.3,
+          "hinweis": "24 Std.; Fr. kurz über 50.000 $; 7 Tage: +4,3 %"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.561 $",
+          "veraenderung": -0.9,
+          "hinweis": "24 Std."
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX (USA, Schluss Do.)",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,03 %",
+          "veraenderung": 0.0,
+          "umgekehrt": true,
+          "hinweis": "unverändert"
+        },
+        {
+          "name": "VIX",
+          "wert": "14,82",
+          "veraenderung": -5.48,
+          "umgekehrt": true,
+          "hinweis": "niedrig = ruhige Stimmung"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland: Weihnachtsrally",
+      "text": [
+        "Der DAX stieg am Mittwoch um 1,41 % auf 26.305,62 Punkte. Es war der fünfte Gewinntag in Folge. In der kurzen Woche (Montag bis Mittwoch) gewann der DAX rund 3,3 %. Seit dem Tief am 16. Dezember sind es etwa 6,2 %.",
+        "Gefragt waren Banken, Bau- und Autowerte. Rheinmetall war mit +3,6 % bester DAX-Wert, Siemens Energy stieg um 3,1 %, VW, Mercedes-Benz und BMW um bis zu 2,3 %. Bis zur Marke von 27.000 Punkten fehlen knapp 700 Punkte.",
+        "Im SDAX gab es eine Änderung: Patrizia ist ausgeschieden, dafür ist Borussia Dortmund neu dabei."
+      ]
+    },
+    {
+      "titel": "USA: Zweite Plus-Woche in Folge",
+      "text": [
+        "An Heiligabend stiegen alle drei großen Indizes: Dow Jones +0,86 % auf 50.539,15 Punkte, S&P 500 +0,71 % auf 7.430,93 Punkte, Nasdaq Composite +0,63 % auf 25.187,15 Punkte. Alle 11 Branchen im S&P 500 legten zu, der Umsatz war aber sehr gering.",
+        "In der Woche gewann der Dow 1,95 %, der S&P 500 1,78 % und der Nasdaq 1,2 %. Der S&P 500 liegt noch rund 5 % unter seinem Rekord vom 6. Oktober (7.818,93 Punkte). Am stärksten waren in der Woche Energie- und Kommunikationswerte."
+      ]
+    },
+    {
+      "titel": "Tech und Chips",
+      "text": [
+        "Chipwerte hatten eine schwache Woche: Der Chip-Index SOX fiel um 4,4 %. Grund ist das neue Gesetz gegen Exporte starker KI-Chips nach China, das Trump unterschreiben will.",
+        "Nvidia schloss an Heiligabend bei rund 142 Dollar (+0,7 %). Anthropic ist seit dem 21. Dezember im Nasdaq 100 und stieg an Heiligabend um 2,7 % auf 157,05 Dollar."
+      ]
+    },
+    {
+      "titel": "Krypto",
+      "text": [
+        "Bitcoin stieg am 1. Weihnachtstag kurz über 50.000 Dollar (Hoch rund 50.400 Dollar). Dabei wurden Wetten auf fallende Kurse über rund 340 Millionen Dollar aufgelöst. Am Samstagmorgen kostet Bitcoin rund 49.000 Dollar.",
+        "Auf Sicht von 30 Tagen liegt Bitcoin noch rund 19 % im Minus. Die Stimmung bleibt laut Angst-Gier-Index sehr ängstlich (15 von 100)."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Handelsfrieden USA–China verlängert",
+      "text": [
+        "Die USA und China haben ihren Handels-Waffenstillstand um sechs Monate bis zum 10. Juli 2027 verlängert. Das hat die Börsen vor Weihnachten gestützt.",
+        "Aktien von Firmen mit Seltenen Erden wie MP Materials fielen dagegen, weil China wichtige Rohstoffe weiter liefern dürfte."
+      ],
+      "quellen": [
+        {
+          "name": "Kalkine – S&P 500 mit zweiter Plus-Woche",
+          "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-post-a-second-straight-weekly-gain-of-178-before-christmas"
+        },
+        {
+          "name": "Yahoo Finance – Börse an Heiligabend",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+        }
+      ]
+    },
+    {
+      "titel": "Chip-Exportgesetz belastet Halbleiterwerte",
+      "text": [
+        "Der US-Kongress hat ein Gesetz beschlossen, das den Export starker KI-Chips nach China weiter einschränkt. Trump hat angekündigt, es zu unterschreiben.",
+        "Chipwerte fielen darauf deutlich, der Chip-Index SOX verlor in der Woche 4,4 %. Das ist auch für Infineon und andere europäische Chipwerte wichtig."
+      ],
+      "quellen": [
+        {
+          "name": "Yahoo Finance – Börse an Heiligabend",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+        },
+        {
+          "name": "Kalkine – Wochenbilanz",
+          "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-post-a-second-straight-weekly-gain-of-178-before-christmas"
+        }
+      ]
+    },
+    {
+      "titel": "US-Inflation hoch – nächste Zinserhöhung erwartet",
+      "text": [
+        "Die PCE-Preise in den USA stiegen im November um 3,8 % zum Vorjahr, etwas mehr als erwartet. Die US-Notenbank hatte die Zinsen im Dezember bereits erhöht.",
+        "An den Märkten wird zu rund 85 % mit einer weiteren Zinserhöhung im Januar gerechnet. Die Rendite zehnjähriger US-Staatsanleihen liegt bei 5,03 %."
+      ],
+      "quellen": [
+        {
+          "name": "Vista Partners – Wochenbericht 24.12.",
+          "url": "https://vistapglobal.com/weekly-market-summary-wall-street-starts-the-santa-claus-rally-window-with-a-christmas-eve-gain-dow-at-50-5k-thursday-december-24-2026-ant-eprx-modd-mrna-nvda-panw-ser-spcx-tsla/"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin-ETFs: Geld fließt wieder zu",
+      "text": [
+        "Die US-Bitcoin-ETFs bekamen an Heiligabend 281,7 Millionen Dollar neues Geld, so viel wie seit dem 8. Dezember nicht. Fast alles ging an Fidelity und BlackRock.",
+        "Nach Abflüssen am Montag und Dienstag endete die kurze Woche damit leicht im Plus (+7,6 Mio. Dollar). In der Woche davor waren noch 902 Millionen Dollar abgeflossen. Ethereum-ETFs bekamen an Heiligabend 36,4 Millionen Dollar."
+      ],
+      "quellen": [
+        {
+          "name": "Cryptopolitan – Bitcoin-ETFs Feiertagswoche",
+          "url": "https://www.cryptopolitan.com/bitcoin-etfs-holiday-week-green-282m-inflow/"
+        },
+        {
+          "name": "KuCoin – ETF-Zuflüsse 24.12.",
+          "url": "https://www.kucoin.com/news/flash/bitcoin-etf-sees-281-7m-inflows-ethereum-etf-gains-36-4m-on-dec-24"
+        }
+      ]
+    },
+    {
+      "titel": "Strategy und Metaplanet: Weniger Bitcoin-Käufe",
+      "text": [
+        "Strategy (früher MicroStrategy) kaufte Mitte Dezember nur 1.500 Bitcoin. Vom Geld aus neuen Aktien ging nur ein kleiner Teil in Bitcoin, mehr in Rückkäufe und Bargeld. Am Montag wird wieder eine Meldung zu Käufen erwartet.",
+        "Metaplanet aus Japan hat sein Ziel von 100.000 Bitcoin bis Ende 2026 aufgegeben. Beide Firmen waren Anfang Dezember aus MSCI-Indizes entfernt worden."
+      ],
+      "quellen": [
+        {
+          "name": "Block & Model – Strategy-Käufe",
+          "url": "https://blockandmodel.substack.com/p/strategy-bitcoin-etha-oracle-december-2026"
+        },
+        {
+          "name": "Hokanews – Metaplanet",
+          "url": "https://www.hokanews.com/2026/12/metaplanet-abandons-100000-btc-target.html"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "Mo.",
+      "zeit": "09:00",
+      "titel": "Frankfurter Börse wieder offen",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Erster Handelstag nach Weihnachten. London ist am Montag noch geschlossen."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "14:30",
+      "titel": "USA – Lagerbestände im Großhandel (November)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Kleiner Termin in einer ruhigen Woche."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "16:30",
+      "titel": "USA – Dallas-Fed-Index Industrie (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt die Lage der Industrie in Texas."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "offen",
+      "titel": "USA – Auktionen von 2- und 5-jährigen Staatsanleihen",
+      "art": "Anleihen",
+      "warum": "Zeigt, wie gefragt US-Anleihen bei Renditen über 5 % sind."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "15:00",
+      "titel": "USA – Hauspreise FHFA (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie die hohen Zinsen den Häusermarkt treffen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:00",
+      "titel": "Frankfurt – letzter Handelstag des Jahres (verkürzt)",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Der DAX-Jahresschluss wird schon um 14 Uhr festgestellt."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "15:45",
+      "titel": "USA – Chicago-Einkaufsmanagerindex (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Stimmung in der US-Industrie."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "20:00",
+      "titel": "USA – Protokoll der Fed-Sitzung vom 9. Dezember",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Zeigt, ob die Notenbank im Januar die Zinsen erneut erhöhen will."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "02:30",
+      "titel": "China – Einkaufsmanagerindizes (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie es der chinesischen Wirtschaft geht."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "ganztägig",
+      "titel": "Silvester – Frankfurt geschlossen, Wall Street offen",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Letzter Handelstag des Jahres in New York. Der US-Anleihehandel endet um 20 Uhr."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "USA – Erstanträge auf Arbeitslosenhilfe",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für den Blick auf den US-Arbeitsmarkt."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "ganztägig",
+      "titel": "Neujahr – Börsen weltweit geschlossen",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Kein Aktienhandel. Nur Krypto wird gehandelt."
+    },
+    {
+      "tag": "Mo. 4.1.",
+      "zeit": "09:55",
+      "titel": "Deutschland – Einkaufsmanagerindex Industrie (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erster wichtiger Konjunkturtermin im neuen Jahr."
+    },
+    {
+      "tag": "Mo. 4.1.",
+      "zeit": "10:30",
+      "titel": "Sentix-Konjunkturindex (Januar)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt die Stimmung der Anleger zum Jahresstart."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Kalkine – S&P 500 mit zweiter Plus-Woche",
+      "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-post-a-second-straight-weekly-gain-of-178-before-christmas"
+    },
+    {
+      "name": "Yahoo Finance – Börse an Heiligabend",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+      "name": "Vista Partners – Wochenbericht 24.12.",
+      "url": "https://vistapglobal.com/weekly-market-summary-wall-street-starts-the-santa-claus-rally-window-with-a-christmas-eve-gain-dow-at-50-5k-thursday-december-24-2026-ant-eprx-modd-mrna-nvda-panw-ser-spcx-tsla/"
+    },
+    {
+      "name": "ARIVA.DE / dpa-AFX – Frankfurt Schluss 23.12.",
+      "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-weihnachtsrally-treibt-dax-12250792"
+    },
+    {
+      "name": "finanzen.at – Xetra-Schluss 23.12.",
+      "url": "https://www.finanzen.at/nachrichten/aktien/xetra-schluss-fest-dax-in-weihnachtsstimmung-1036852036"
+    },
+    {
+      "name": "Netz-Trends – DAX vor Weihnachten",
+      "url": "https://www.netz-trends.de/dax-weihnachtsrally-rekordhoch-dezember-2026/"
+    },
+    {
+      "name": "Strategitz – Globale Märkte 24.12.",
+      "url": "https://strategitz.substack.com/p/global-markets-close-122426-trade"
+    },
+    {
+      "name": "Kitco – Gold und Silber 24.12.",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+    },
+    {
+      "name": "Cryptonomist – Bitcoin 26.12.",
+      "url": "https://en.cryptonomist.ch/2026/12/26/bitcoin-price-s-monthly-drop-leaves-recovery-december-26-2026/"
+    },
+    {
+      "name": "Crypto Times – Bitcoin über 50.000 $",
+      "url": "https://www.cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets/"
+    },
+    {
+      "name": "Cryptopolitan – Bitcoin-ETFs Feiertagswoche",
+      "url": "https://www.cryptopolitan.com/bitcoin-etfs-holiday-week-green-282m-inflow/"
+    },
+    {
+      "name": "finanzen.net / dpa-AFX – Wochenvorschau bis 5. Januar",
+      "url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-5-januar-2027-16129664"
+    },
+    {
+      "name": "finanzen.ch – Wochenvorschau 53. KW",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/wochenvorschau-28-dezember-2026-bis-3-januar-2027-53-kw-1036851982"
+    }
+  ],
+  "erstellt": "2026-12-26T08:41:06+01:00"
+}
