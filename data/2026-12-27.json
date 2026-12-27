@@ -1,0 +1,403 @@
+{
+  "hinweis": "Letzter Handelstag war in Frankfurt Mittwoch, 23.12., an der Wall Street Donnerstag, 24.12. Nächster Handelstag ist Montag, 28.12. – diese Woche ist Frankfurt an Silvester und Neujahr geschlossen (Mittwoch nur bis 14 Uhr), die Wall Street an Neujahr.",
+  "datum": "2026-12-27",
+  "typ": "wochenende",
+  "schlagzeile": "Coinbase verliert rund 85 Mio. Dollar durch Hack, Bitcoin hält sich über 49.000 Dollar",
+  "kurz": [
+    "Die Börsen sind am Wochenende geschlossen. Es gelten die Schlusskurse vom Mittwoch (DAX) und von Heiligabend (Wall Street).",
+    "Rückblick auf die kurze Woche: Der DAX stieg um 3,3 % auf 26.305,62 Punkte. Bis zum Rekord von 27.001,67 Punkten fehlen knapp 700 Punkte.",
+    "Auch die Wall Street legte zu: Dow Jones +1,95 %, S&P 500 +1,78 %, Nasdaq Composite +1,2 %. Chipwerte fielen wegen des neuen Gesetzes gegen KI-Chip-Exporte nach China.",
+    "Neu am Wochenende: Die Kryptobörse Coinbase wurde am 1. Weihnachtstag gehackt. Laut Fachleuten wurden rund 80 bis 86 Millionen Dollar aus Firmengeld gestohlen, Kundengeld ist laut Coinbase sicher.",
+    "Bitcoin kostet am Sonntagmorgen rund 49.300 Dollar, in sieben Tagen ein Plus von 4,7 %. Seit Jahresanfang liegt Bitcoin aber rund 43 % im Minus. Ethereum steht bei rund 1.580 Dollar.",
+    "Die Stimmung am Kryptomarkt bleibt sehr ängstlich (Angst-Gier-Index 16 von 100).",
+    "Wichtigster Termin der neuen Woche: das Protokoll der Fed-Sitzung am Mittwoch um 20 Uhr. Am Montag wird eine neue Meldung von Strategy zu Bitcoin-Käufen erwartet."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Schluss letzter Handelstag mit Wochenbilanz",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.305,62",
+          "veraenderung": 1.41,
+          "hinweis": "Schluss Mi. 23.12.; Woche: +3,3 %"
+        },
+        {
+          "name": "MDAX",
+          "wert": "31.218,59",
+          "veraenderung": 1.25,
+          "hinweis": "Schluss Mi. 23.12.; Woche: +3,3 %"
+        },
+        {
+          "name": "Dow Jones",
+          "wert": "50.539,15",
+          "veraenderung": 0.86,
+          "hinweis": "Schluss Do. 24.12.; Woche: +1,95 %"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.430,93",
+          "veraenderung": 0.71,
+          "hinweis": "Schluss Do. 24.12.; Woche: +1,78 %"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "25.187,15",
+          "veraenderung": 0.63,
+          "hinweis": "Schluss Do. 24.12.; Woche: +1,2 %"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Devisen (Donnerstag, 24.12.)",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "90,80 $",
+          "veraenderung": 0.17,
+          "hinweis": "Stand Handelsschluss Do."
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "80,93 $",
+          "veraenderung": -0.44,
+          "hinweis": "Stand Handelsschluss Do."
+        },
+        {
+          "name": "Gold",
+          "wert": "3.646,70 $",
+          "veraenderung": 0.78,
+          "hinweis": "Terminkontrakt, Stand Do."
+        },
+        {
+          "name": "Silber",
+          "wert": "42,54 $",
+          "veraenderung": 1.33,
+          "hinweis": "Stand Do. Vormittag (US-Zeit)"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,071",
+          "veraenderung": 0.31,
+          "hinweis": "Stand Do."
+        }
+      ]
+    },
+    {
+      "gruppe": "Krypto (Sonntagmorgen)",
+      "werte": [
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 49.280 $",
+          "veraenderung": 0.5,
+          "hinweis": "ggü. Samstagmorgen; 7 Tage: +4,7 %; seit Jahresanfang −43 %"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.580 $",
+          "veraenderung": 1.2,
+          "hinweis": "ggü. Samstagmorgen; 7 Tage: +0,9 %; seit Jahresanfang −47 %"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX (USA, Schluss Do.)",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,03 %",
+          "veraenderung": 0.0,
+          "umgekehrt": true,
+          "hinweis": "unverändert"
+        },
+        {
+          "name": "VIX",
+          "wert": "14,82",
+          "veraenderung": -5.48,
+          "umgekehrt": true,
+          "hinweis": "niedrig = ruhige Stimmung"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland: Drei Tage reichen für +3,3 %",
+      "text": [
+        "Der DAX gewann in der kurzen Woche (Montag bis Mittwoch) 3,3 % und schloss am Mittwoch bei 26.305,62 Punkten. Es waren fünf Gewinntage in Folge, seit dem 16. Dezember fast 6 %.",
+        "Stärkste DAX-Werte im Wochenvergleich waren Daimler Truck (+9,1 %), MTU (+8,9 %), Mercedes-Benz (+7,9 %), BMW (+7,1 %) und VW (+6,5 %). Bis zum Rekord von 27.001,67 Punkten fehlen 696 Punkte.",
+        "In der neuen Woche gibt es nur noch zwei volle Handelstage und den Mittwoch bis 14 Uhr. Bei dünnem Handel können die Kurse stärker schwanken."
+      ]
+    },
+    {
+      "titel": "USA: Zweite Plus-Woche",
+      "text": [
+        "An Heiligabend schlossen Dow Jones bei 50.539,15 Punkten (+0,86 %), S&P 500 bei 7.430,93 Punkten (+0,71 %) und Nasdaq Composite bei 25.187,15 Punkten (+0,63 %).",
+        "In der Woche: Dow +1,95 %, S&P 500 +1,78 %, Nasdaq Composite +1,2 %. Der S&P 500 liegt rund 5 % unter seinem Rekord vom 6. Oktober. Chipwerte waren schwach: Der Chip-Index SOX fiel in der Woche um 4,4 %, Nvidia am Dienstag um 4,6 %."
+      ]
+    },
+    {
+      "titel": "Krypto",
+      "text": [
+        "Bitcoin stieg am 1. Weihnachtstag kurz über 50.000 Dollar und pendelt seitdem um 49.000 Dollar. Die Wochenspanne lag bei etwa 44.400 bis 50.700 Dollar.",
+        "Für das ganze Jahr 2026 sieht es schlecht aus: Bitcoin liegt rund 43 % im Minus, Ethereum rund 47 %. Die US-Bitcoin-ETFs haben 2026 erstmals in einem Jahr insgesamt mehr Geld verloren als bekommen."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Hack bei Coinbase am 1. Weihnachtstag",
+      "text": [
+        "Angreifer haben einen Fehler bei der Verarbeitung von Einzahlungen bei Coinbase ausgenutzt. Laut Analysefirmen wurden rund 80 bis 86 Millionen Dollar abgezogen, vor allem in der Digitalwährung USDC.",
+        "Coinbase spricht von einem „kleinen Betrag“ aus Firmengeld und hat den Fehler nach eigenen Angaben behoben. Kundengeld und Kundenkonten seien nicht betroffen. Eine genaue Summe nannte Coinbase nicht. Am Montag dürfte die Coinbase-Aktie darauf reagieren."
+      ],
+      "quellen": [
+        {
+          "name": "CryptoSlate – Coinbase-Hack",
+          "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+        },
+        {
+          "name": "Cointelegraph – Coinbase bestätigt Angriff",
+          "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+        },
+        {
+          "name": "Yahoo Finance – Coinbase-Stellungnahme",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-says-christmas-day-bug-151230321.html"
+        }
+      ]
+    },
+    {
+      "titel": "Strategy: Neue Kaufmeldung am Montag erwartet",
+      "text": [
+        "Strategy (früher MicroStrategy) besitzt rund 855.000 Bitcoin. Zuletzt kaufte die Firma nur 1.500 Bitcoin und gab mehr Geld für eigene Aktien aus.",
+        "Am Montag wird wie üblich eine Meldung zu neuen Käufen erwartet. Metaplanet hatte sein Ziel von 100.000 Bitcoin bis Ende 2026 aufgegeben."
+      ],
+      "quellen": [
+        {
+          "name": "The Block – Strategy kauft 1.500 BTC",
+          "url": "https://theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
+        },
+        {
+          "name": "Hokanews – Metaplanet",
+          "url": "https://www.hokanews.com/2026/12/metaplanet-abandons-100000-btc-target.html"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin-ETFs: Kurze Woche knapp im Plus",
+      "text": [
+        "Nach Abflüssen am Montag und Dienstag flossen an Heiligabend 281,7 Millionen Dollar in die US-Bitcoin-ETFs. Die Woche endete mit +7,6 Millionen Dollar.",
+        "Ethereum-ETFs bekamen in der Woche 16,8 Millionen Dollar. Neue ETF-Zahlen gibt es ab Montag."
+      ],
+      "quellen": [
+        {
+          "name": "Cryptoticker – Kryptomarkt KW 52",
+          "url": "https://cryptoticker.io/de/kryptomarkt-kw-52-2026/"
+        },
+        {
+          "name": "FinanceFeeds – Krypto-Jahresbilanz 2026",
+          "url": "https://financefeeds.com/crypto-market-2026-scoreboard-bitcoin-down-43-ether-47-xrp-56-with-five-days-left/"
+        }
+      ]
+    },
+    {
+      "titel": "Chip-Gesetz und Handelsfrieden prägen die Woche",
+      "text": [
+        "Trump will das Gesetz gegen Exporte starker KI-Chips nach China unterschreiben. China droht mit Gegenmaßnahmen. Das belastet Chipwerte wie Nvidia und auch Infineon.",
+        "Gleichzeitig haben die USA und China ihren Handelsfrieden bis Juli 2027 verlängert. Das stützt den Gesamtmarkt."
+      ],
+      "quellen": [
+        {
+          "name": "AktienCheck – Börsenwoche Rückblick",
+          "url": "https://aktiencheck.de/artikel/boersenwoche-rueckblick-26-12-2026"
+        },
+        {
+          "name": "Kalkine – Wochenbilanz",
+          "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-post-a-second-straight-weekly-gain-of-178-before-christmas"
+        }
+      ]
+    },
+    {
+      "titel": "US-Zinsen: Fed-Protokoll am Mittwoch",
+      "text": [
+        "Die US-Notenbank hatte die Zinsen am 9. Dezember auf 4,00 bis 4,25 % erhöht. Die Inflation bleibt hoch, die Märkte rechnen mit einer weiteren Erhöhung im Januar.",
+        "Das Protokoll der Sitzung kommt am Mittwoch um 20 Uhr deutscher Zeit. Die nächste Fed-Sitzung ist am 26. und 27. Januar."
+      ],
+      "quellen": [
+        {
+          "name": "Kalkine – Die letzten vier Handelstage 2026",
+          "url": "https://kalkine.com/news/general-news/what-will-the-last-four-trading-days-of-2026-look-like-for-wall-street"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "Mo.",
+      "zeit": "09:00",
+      "titel": "Frankfurter Börse wieder offen",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Erster Handelstag nach Weihnachten. London ist am Montag noch geschlossen."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "14:30",
+      "titel": "USA – Lagerbestände im Großhandel (November)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Kleiner Termin in einer ruhigen Woche."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "16:30",
+      "titel": "USA – Dallas-Fed-Index Industrie (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt die Lage der Industrie in Texas."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "19:00",
+      "titel": "USA – Auktionen von 2- und 5-jährigen Staatsanleihen",
+      "art": "Anleihen",
+      "warum": "Zeigt, wie gefragt US-Anleihen bei Renditen über 5 % sind."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "offen",
+      "titel": "Strategy – Meldung zu Bitcoin-Käufen",
+      "art": "Unternehmen",
+      "warum": "Zeigt, ob der größte Bitcoin-Käufer weiter kauft."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "19:00",
+      "titel": "USA – Auktion 7-jähriger Staatsanleihen",
+      "art": "Anleihen",
+      "warum": "Zeigt die Nachfrage nach US-Anleihen bei Renditen um 5 %."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "15:00",
+      "titel": "USA – Hauspreise FHFA (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie die hohen Zinsen den Häusermarkt treffen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:00",
+      "titel": "Frankfurt – letzter Handelstag des Jahres (verkürzt)",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Der DAX-Jahresschluss wird schon um 14 Uhr festgestellt."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "15:45",
+      "titel": "USA – Chicago-Einkaufsmanagerindex (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Stimmung in der US-Industrie."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "20:00",
+      "titel": "USA – Protokoll der Fed-Sitzung vom 9. Dezember",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Zeigt, ob die Notenbank im Januar die Zinsen erneut erhöhen will."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "02:30",
+      "titel": "China – Einkaufsmanagerindizes (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie es der chinesischen Wirtschaft geht."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "ganztägig",
+      "titel": "Silvester – Frankfurt geschlossen, Wall Street offen",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Letzter Handelstag des Jahres in New York. Der US-Anleihehandel endet um 20 Uhr."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "USA – Erstanträge auf Arbeitslosenhilfe",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für den Blick auf den US-Arbeitsmarkt."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "ganztägig",
+      "titel": "Neujahr – Börsen weltweit geschlossen",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Kein Aktienhandel. Nur Krypto wird gehandelt."
+    },
+    {
+      "tag": "Mo. 4.1.",
+      "zeit": "09:55",
+      "titel": "Deutschland – Einkaufsmanagerindex Industrie (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erster wichtiger Konjunkturtermin im neuen Jahr."
+    },
+    {
+      "tag": "Mo. 4.1.",
+      "zeit": "10:30",
+      "titel": "Sentix-Konjunkturindex (Januar)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt die Stimmung der Anleger zum Jahresstart."
+    },
+    {
+      "tag": "Fr. 8.1.",
+      "zeit": "14:30",
+      "titel": "USA – Arbeitsmarktbericht (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für die Zinsentscheidung der Fed Ende Januar."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "CryptoSlate – Coinbase-Hack",
+      "url": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+    },
+    {
+      "name": "Cointelegraph – Coinbase bestätigt Angriff",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+    },
+    {
+      "name": "Cryptoticker – Kryptomarkt KW 52",
+      "url": "https://cryptoticker.io/de/kryptomarkt-kw-52-2026/"
+    },
+    {
+      "name": "Yahoo Finance – Kryptomarkt 26.12.",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html"
+    },
+    {
+      "name": "FinanceFeeds – Krypto-Jahresbilanz 2026",
+      "url": "https://financefeeds.com/crypto-market-2026-scoreboard-bitcoin-down-43-ether-47-xrp-56-with-five-days-left/"
+    },
+    {
+      "name": "AktienCheck – Börsenwoche Rückblick",
+      "url": "https://aktiencheck.de/artikel/boersenwoche-rueckblick-26-12-2026"
+    },
+    {
+      "name": "ARIVA.DE / dpa-AFX – Wochenausblick",
+      "url": "https://www.ariva.de/news/wochenausblick-dax-koennte-im-ruhigen-handel-richtung-12250659"
+    },
+    {
+      "name": "Kalkine – Die letzten vier Handelstage 2026",
+      "url": "https://kalkine.com/news/general-news/what-will-the-last-four-trading-days-of-2026-look-like-for-wall-street"
+    },
+    {
+      "name": "The Block – Strategy kauft 1.500 BTC",
+      "url": "https://theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
+    },
+    {
+      "name": "Kitco – Gold und Silber 24.12.",
+      "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+    }
+  ],
+  "erstellt": "2026-12-27T08:39:04+01:00"
+}
