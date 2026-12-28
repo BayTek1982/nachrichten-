@@ -1,0 +1,328 @@
+{
+  "datum": "2026-12-28",
+  "typ": "werktag",
+  "hinweis": "Die Londoner Börse ist heute wegen eines Feiertags geschlossen; Frankfurt (bis 17:30 Uhr) und die Wall Street (15:30 bis 22:00 Uhr) handeln normal.",
+  "schlagzeile": "US-Chip-Exportgesetz drückt Tech-Futures, DAX dürfte nach Weihnachten leicht höher starten",
+  "kurz": [
+    "Nach vier Tagen Weihnachtspause öffnen Frankfurt und die Wall Street heute wieder.",
+    "Der DAX wird vorbörslich bei rund 26.344 Punkten erwartet, etwa 0,15 % über dem Schluss vom Mittwoch (26.305,62).",
+    "In den USA fallen die Futures: Nasdaq 100 etwa −0,6 %, S&P 500 −0,3 %, Dow Jones −0,2 %.",
+    "Grund: Präsident Trump lässt ein strengeres Gesetz gegen KI-Chip-Exporte nach China ohne seine Unterschrift in Kraft treten; China droht mit Gegenmaßnahmen.",
+    "In Asien geben die Börsen nach, besonders Südkorea (Kospi −1,6 %) und Hongkong (Hang Seng −1 %).",
+    "Bitcoin rutscht auf rund 48.500 Dollar, nachdem Coinbase an Weihnachten durch eine Sicherheitslücke rund 80 bis 86 Mio. Dollar eigenes Geld verloren hat; Kundengelder sind laut Coinbase sicher.",
+    "Öl und Gold geben leicht nach, die 10-jährige US-Rendite bleibt mit gut 5 % hoch.",
+    "Wichtige Wirtschaftsdaten gibt es heute kaum; der Handel dürfte ruhig und dünn sein."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.539,15",
+          "veraenderung": 0.86,
+          "hinweis": "Schluss Do. 24.12.; Futures heute früh ca. −0,2 %"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.430,93",
+          "veraenderung": 0.71,
+          "hinweis": "Schluss Do. 24.12.; Futures heute früh ca. −0,3 %"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "25.187,15",
+          "veraenderung": 0.63,
+          "hinweis": "Schluss Do. 24.12."
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "28.003,51",
+          "veraenderung": -0.6,
+          "hinweis": "Wert = Schluss Do. 24.12.; Prozent = Futures heute früh"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.305,62",
+          "veraenderung": 1.41,
+          "hinweis": "Schluss Mi. 23.12."
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "ca. 26.344",
+          "veraenderung": 0.15,
+          "hinweis": "Indikation ca. 7:20 Uhr"
+        },
+        {
+          "name": "MDAX",
+          "wert": "31.218,59",
+          "veraenderung": 1.25,
+          "hinweis": "Schluss Mi. 23.12."
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "60.031,43",
+          "veraenderung": -0.4,
+          "hinweis": "Handel heute"
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.462,31",
+          "veraenderung": -1.0,
+          "hinweis": "Handel heute"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "ca. 89,89 $",
+          "veraenderung": -1.0,
+          "hinweis": "Montagmorgen"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "ca. 80,23 $",
+          "veraenderung": -0.9,
+          "hinweis": "Montagmorgen"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.602 $",
+          "veraenderung": -1.0,
+          "hinweis": "Feinunze, Montagmorgen"
+        },
+        {
+          "name": "Silber",
+          "wert": "42,54 $",
+          "veraenderung": 1.33,
+          "hinweis": "Stand Do. 24.12."
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0684",
+          "veraenderung": -0.12,
+          "hinweis": "Montagmorgen"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 48.500 $",
+          "veraenderung": -1.6,
+          "hinweis": "Montagmorgen, 24 Std."
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.563 $",
+          "veraenderung": -1.1,
+          "hinweis": "Montagmorgen, 24 Std."
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,02 %",
+          "veraenderung": -0.2,
+          "umgekehrt": true,
+          "hinweis": "Montagmorgen"
+        },
+        {
+          "name": "VIX",
+          "wert": "14,82",
+          "veraenderung": -5.48,
+          "umgekehrt": true,
+          "hinweis": "Schluss Do. 24.12.; niedrig = ruhige Stimmung"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Am Donnerstag (24.12.) schlossen die US-Börsen in einer verkürzten Sitzung im Plus: Dow Jones +0,86 % auf 50.539,15, S&P 500 +0,71 % auf 7.430,93, Nasdaq +0,63 % auf 25.187,15. In der Weihnachtswoche gewannen Dow und S&P 500 knapp 2 %.",
+        "Über Nacht fielen die Futures, vor allem bei Technologie: Trump kündigte an, das neue Gesetz zu strengeren Exportkontrollen für KI-Chips nicht zu unterschreiben; es wird nach zehn Tagen trotzdem Gesetz. China drohte mit „entschlossenen Gegenmaßnahmen“. Intel fiel vorbörslich rund 2 %, Chipwerte allgemein schwächer. Seltene-Erden-Werte wie USA Rare Earth stiegen dagegen kräftig, weil China seine Regeln für Seltene Erden verschärft."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX hatte am Mittwoch 1,41 % auf 26.305,62 Punkte gewonnen; in fünf Tagen legte er knapp 1.500 Punkte (rund 6 %) zu. Heute wird ein ruhiger Start mit leichtem Plus erwartet.",
+        "Im Blick steht Infineon wegen des US-Chip-Gesetzes. Weil London geschlossen ist und viele Anleger Urlaub haben, sind die Umsätze dünn – einzelne Kurse können dadurch stärker schwanken. Das Rekordhoch liegt knapp über 27.000 Punkten (Mitte November)."
+      ]
+    },
+    {
+      "titel": "Asien",
+      "text": [
+        "Die Börsen in Asien starten schwächer in die letzte Woche des Jahres: Nikkei −0,4 % auf 60.031, Kospi −1,6 % auf 5.160, Hang Seng −1 % auf 22.462, Shanghai −0,1 %. In Südkorea belasten Chip-Sorgen und Verkäufe wegen des Dividendenstichtags. Australien ist geschlossen.",
+        "In Japan stieg die Kerninflation in Tokio im Dezember auf 3,1 % – deutlich über dem Ziel der Bank of Japan."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Brent fällt auf rund 90 Dollar, WTI auf gut 80 Dollar, nach zwei Wochen mit Gewinnen. Die Lage rund um Iran und die Straße von Hormus bleibt ein Risiko. Gold gibt etwa 1 % auf rund 3.600 Dollar nach. Der Euro steht bei 1,068 Dollar.",
+        "Bitcoin fällt auf rund 48.500 Dollar, nachdem er an Weihnachten kurz über 50.000 Dollar gestiegen war; Ethereum liegt bei rund 1.560 Dollar. Die Stimmung am Kryptomarkt gilt als „extreme Angst“."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "USA verschärfen Chip-Exporte nach China – Trump unterschreibt nicht, Gesetz kommt trotzdem",
+      "text": [
+        "Der Kongress hat ein Gesetz beschlossen, das den Export moderner KI-Chips nach China weiter beschränkt. Trump will es nicht unterschreiben, es tritt aber nach zehn Tagen automatisch in Kraft. China droht mit Gegenmaßnahmen und warnt vor Chaos in den Lieferketten. Das belastet Chipwerte wie Intel und in Deutschland Infineon."
+      ],
+      "quellen": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-032635822.html"
+        },
+        {
+          "name": "AP",
+          "url": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        }
+      ]
+    },
+    {
+      "titel": "Coinbase verliert durch Sicherheitslücke rund 80–86 Mio. Dollar",
+      "text": [
+        "An Weihnachten nutzten Angreifer einen Fehler bei der Verarbeitung von Einzahlungen. Abgeflossen sind vor allem USDC und cbBTC aus Firmengeld. Coinbase sagt, Kundengelder seien nicht betroffen und die Lücke sei geschlossen. Auf Terminbörsen fiel die Coinbase-Aktie rund 5 %."
+      ],
+      "quellen": [
+        {
+          "name": "KuCoin News",
+          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-28-2026"
+        },
+        {
+          "name": "crypto.news",
+          "url": "https://crypto.news/bitcoin-50k-bitmine-ethereum-coinbase-theft-weekly-recap/"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin-ETFs: Zuflüsse an Heiligabend, Strategy kauft weiter",
+      "text": [
+        "Die US-Bitcoin-ETFs sammelten am 24.12. netto rund 282 Mio. Dollar ein, vor allem bei Fidelity und BlackRock. Im Dezember bleibt aber insgesamt ein Abfluss von etwa 1,7 Mrd. Dollar.",
+        "Strategy (früher MicroStrategy) kaufte zuletzt 1.500 Bitcoin für 68,3 Mio. Dollar und hält nun rund 855.000 Bitcoin. Eine neue Meldung zu Käufen kommt oft am Montag. BitMine hat seine wöchentlichen Ether-Käufe beendet."
+      ],
+      "quellen": [
+        {
+          "name": "crypto.news",
+          "url": "https://crypto.news/bitcoin-50k-bitmine-ethereum-coinbase-theft-weekly-recap/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-continues-buying-bitcoin-heading-142800884.html"
+        }
+      ]
+    },
+    {
+      "titel": "Fed-Protokoll und kurze Börsenwoche",
+      "text": [
+        "Am Mittwoch veröffentlicht die US-Notenbank das Protokoll ihrer Dezember-Sitzung, bei der sie den Leitzins auf 4,00–4,25 % angehoben hatte. Xetra handelt am Mittwoch nur bis 14:00 Uhr, am 31.12. und 1.1. ist in Frankfurt geschlossen."
+      ],
+      "quellen": [
+        {
+          "name": "ariva.de (dpa-AFX)",
+          "url": "https://www.ariva.de/news/wochenausblick-dax-koennte-im-ruhigen-handel-richtung-12252351"
+        },
+        {
+          "name": "GoodReturns",
+          "url": "https://www.goodreturns.in/news/us-stock-market-weekly-outlook-dec-28-jan-1-dow-jones-nasdaq-sp-500-futures-fall-chips-wall-street-1556697.html"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "09:00",
+      "titel": "Xetra-Handelsstart nach Weihnachten",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Erster Handelstag seit Mittwoch – der DAX holt vier Tage Nachrichten nach."
+    },
+    {
+      "tag": "",
+      "zeit": "ganztägig",
+      "titel": "Börse London geschlossen (Feiertag)",
+      "art": "Börse",
+      "warum": "Weniger Umsatz in Europa, Kurse können stärker schwanken."
+    },
+    {
+      "tag": "",
+      "zeit": "15:30",
+      "titel": "Wall Street eröffnet",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Zeigt, wie stark Chipwerte auf das neue US-Exportgesetz reagieren."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Di.",
+      "zeit": "15:00",
+      "titel": "USA: Hauspreise (FHFA und Case-Shiller)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie der Immobilienmarkt mit hohen Zinsen zurechtkommt."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "16:30",
+      "titel": "USA: Dallas-Fed-Index Dienstleistungen",
+      "art": "Wirtschaftsdaten",
+      "warum": "Hinweis auf die Stimmung der Firmen in Texas."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "20:00",
+      "titel": "USA: Protokoll der Fed-Sitzung",
+      "art": "Notenbank",
+      "warum": "Zeigt, ob weitere Zinserhöhungen geplant sind."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "ariva.de – DAX-Flash",
+      "url": "https://www.ariva.de/news/dax-flash-ruhiger-handel-erwartet-nach-vorweihnachts-rally-12252392"
+    },
+    {
+      "name": "aktiencheck.de",
+      "url": "https://aktiencheck.de/artikel/dax-am-montag-5-dinge-vor-xetra-start-28-12-2026"
+    },
+    {
+      "name": "finanzen.at – Wochenvorschau",
+      "url": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-28-dezember-2026-bis-3-januar-2027-53-kw-1036851983"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-032635822.html"
+    },
+    {
+      "name": "AP",
+      "url": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+    },
+    {
+      "name": "Saxo",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-28-december-2026-28122026"
+    },
+    {
+      "name": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    },
+    {
+      "name": "The Crypto Basic",
+      "url": "https://thecryptobasic.com/2026/12/28/crypto-price-analysis-eth-xrp-sol-sui-and-strk-dec-28-xrp-loses-0-80-as-ethereum-falls-back-below-1600"
+    }
+  ],
+  "erstellt": "2026-12-28T07:50:17+01:00"
+}
