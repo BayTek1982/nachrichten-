@@ -2,6 +2,11 @@
   "ausgaben": [
     {
       "datum": "2026-12-28",
+      "datei": "2026-12-28-abend.json",
+      "schlagzeile": "DAX steigt zum sechsten Mal in Folge auf 26.455 Punkte, Wall Street nach US-Angriff auf Kuba im Minus"
+    },
+    {
+      "datum": "2026-12-28",
       "datei": "2026-12-28.json",
       "schlagzeile": "US-Chip-Exportgesetz drückt Tech-Futures, DAX dürfte nach Weihnachten leicht höher starten"
     },

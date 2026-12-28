@@ -1,0 +1,453 @@
+{
+  "datum": "2026-12-28",
+  "typ": "abend",
+  "schlagzeile": "DAX steigt zum sechsten Mal in Folge auf 26.455 Punkte, Wall Street nach US-Angriff auf Kuba im Minus",
+  "kurz": [
+    "Der DAX schloss bei 26.454,58 Punkten (+0,57 %). Es war der sechste Plus-Tag in Folge, der Handel war nach Weihnachten aber dünn.",
+    "Bester DAX-Wert war Rheinmetall (+3,2 %), dahinter Commerzbank (+2,2 %) und adidas (+1,4 %). Autowerte wie BMW (−1,2 %) und VW (−1,1 %) fielen.",
+    "Der MDAX stieg um 0,32 %, der Euro Stoxx 50 um 0,53 %.",
+    "Die USA haben am Morgen Ziele im Hafen von Havanna (Kuba) angegriffen. Kuba hat die letzten diplomatischen Beziehungen zu den USA abgebrochen, China verurteilt den Angriff.",
+    "Die Wall Street liegt im Minus (Stand ca. 18:11 Uhr): S&P 500 −0,4 %, Nasdaq −0,7 %, Dow Jones −0,1 %. Chipwerte wie Micron (−2,8 %) und Nvidia (−1,1 %) fallen wegen des neuen US-Gesetzes gegen Chip-Exporte nach China.",
+    "Das US-Handelsdefizit bei Waren war im November mit 162,7 Mrd. Dollar so hoch wie nie (erwartet 145,6 Mrd.).",
+    "Bitcoin fiel auf rund 48.600 Dollar (−2,6 %). Coinbase (−4,1 %) leidet weiter unter dem Hackerangriff an Weihnachten.",
+    "Gold (−1,1 %), Silber (−1,9 %) und Öl wurden billiger, die Angst-Kennzahl VIX stieg um gut 8 %."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.454,58",
+          "veraenderung": 0.57,
+          "hinweis": "+148,96 Punkte, 6. Plus-Tag in Folge"
+        },
+        {
+          "name": "MDAX",
+          "wert": "31.318,85",
+          "veraenderung": 0.32
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "6.290,64",
+          "veraenderung": 0.53,
+          "hinweis": "Schluss auf Tageshoch"
+        },
+        {
+          "name": "Rheinmetall",
+          "wert": "850,60 €",
+          "veraenderung": 3.19,
+          "hinweis": "bester DAX-Wert"
+        },
+        {
+          "name": "Commerzbank",
+          "wert": "34,19 €",
+          "veraenderung": 2.15
+        },
+        {
+          "name": "adidas",
+          "wert": "165,00 €",
+          "veraenderung": 1.44
+        },
+        {
+          "name": "BMW",
+          "wert": "61,94 €",
+          "veraenderung": -1.21,
+          "hinweis": "schwächster DAX-Wert"
+        },
+        {
+          "name": "Volkswagen Vz.",
+          "wert": "68,66 €",
+          "veraenderung": -1.12
+        },
+        {
+          "name": "RENK",
+          "wert": "40,08 €",
+          "veraenderung": 3.26,
+          "hinweis": "bester MDAX-Wert"
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (aktuell, Stand ca. 18:11 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "ca. 50.490",
+          "veraenderung": -0.1
+        },
+        {
+          "name": "S&P 500",
+          "wert": "ca. 7.403",
+          "veraenderung": -0.4
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "ca. 25.010",
+          "veraenderung": -0.7
+        },
+        {
+          "name": "Chip-Index SOX",
+          "wert": "−0,7 %",
+          "veraenderung": -0.7,
+          "hinweis": "früh am Tag −1,8 %"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "−1,1 %",
+          "veraenderung": -1.1
+        },
+        {
+          "name": "AMD",
+          "wert": "−1,5 %",
+          "veraenderung": -1.5,
+          "hinweis": "Stand ca. 16 Uhr"
+        },
+        {
+          "name": "Micron",
+          "wert": "−2,8 %",
+          "veraenderung": -2.8
+        },
+        {
+          "name": "Intel",
+          "wert": "−2,7 %",
+          "veraenderung": -2.7,
+          "hinweis": "Stand ca. 15:42 Uhr"
+        },
+        {
+          "name": "Coinbase",
+          "wert": "−4,1 %",
+          "veraenderung": -4.1,
+          "hinweis": "nach Hackerangriff"
+        },
+        {
+          "name": "USA Rare Earth",
+          "wert": "+8,1 %",
+          "veraenderung": 8.1,
+          "hinweis": "Stand ca. 16:30 Uhr; Seltene Erden gefragt"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "89,74 $",
+          "veraenderung": -1.2,
+          "hinweis": "Stand ca. 17:30 Uhr"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "79,50 $",
+          "veraenderung": -1.8,
+          "hinweis": "Stand ca. 18:11 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.605 $",
+          "veraenderung": -1.1,
+          "hinweis": "Feinunze, Stand ca. 18:11 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "41,94 $",
+          "veraenderung": -1.9,
+          "hinweis": "Stand ca. 16:07 Uhr"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0670",
+          "veraenderung": -0.3,
+          "hinweis": "Stand ca. 17:30 Uhr; Dollar stark"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 48.600 $",
+          "veraenderung": -2.6,
+          "hinweis": "Stand ca. 18:11 Uhr"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.535 $",
+          "veraenderung": -2.7,
+          "hinweis": "Stand ca. 12:45 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,03 %",
+          "veraenderung": 0.0,
+          "umgekehrt": true,
+          "hinweis": "kaum verändert, Stand ca. 18:11 Uhr"
+        },
+        {
+          "name": "VIX",
+          "wert": "16,05",
+          "veraenderung": 8.3,
+          "umgekehrt": true,
+          "hinweis": "Tageshoch 17,29; Stand ca. 18:11 Uhr"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX eröffnete bei 26.343 Punkten und stieg im Laufe des Tages bis auf 26.473 Punkte. Zum Schluss stand er bei 26.454,58 Punkten (+0,57 %). Seit Jahresbeginn liegt er knapp 8 % im Plus; das Rekordhoch von 27.001 Punkten ist etwa 2 % entfernt.",
+        "Rüstungswerte waren gefragt: Rheinmetall stieg um 3,2 %, im MDAX RENK um 3,3 % und Hensoldt um 1,6 %. Händler verweisen auf den US-Angriff auf Kuba; eine Firmenmeldung gab es nicht. Autowerte fielen, nachdem Chinas Autoindustrie für Januar bis November rund 28,5 % weniger Gewinn meldete.",
+        "Infineon gab wegen des US-Chip-Gesetzes zeitweise rund 1,4 % nach. Wegen der Feiertage und der geschlossenen Londoner Börse waren die Umsätze klein."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Die US-Börsen liegen seit Handelsbeginn im Minus. Am stärksten fallen Technologie- und Kommunikationswerte, Energie und Konsumgüter-Aktien wie Hershey oder Dollar Tree steigen dagegen.",
+        "Chipwerte stehen unter Druck: Das neue Gesetz verbietet unter anderem den Verkauf von Nvidias modernen Blackwell-Chips nach China. Speicherchip-Werte wie Micron fallen zusätzlich, weil das Pentagon den chinesischen Speicherhersteller CXMT von einer Liste chinesischer Militärfirmen gestrichen hat. US-Fluggesellschaften verlieren rund 2 %, weil Flüge nach Kuba gestrichen wurden."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Zinsen & Krypto",
+      "text": [
+        "Öl wurde trotz des Angriffs auf Kuba billiger. Gold und Silber fielen, weil viele Anleger im Januar mit einer weiteren Zinserhöhung der US-Notenbank rechnen; der Dollar ist stark.",
+        "Bitcoin fiel wieder unter 50.000 Dollar und kostet rund 48.600 Dollar. Die Stimmung unter Krypto-Anlegern ist sehr ängstlich. Strategy (MicroStrategy) gab vorbörslich rund 3,8 % nach."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "USA greifen Ziele in Kuba an",
+      "text": [
+        "US-Kampfflugzeuge haben am Morgen eine Militäranlage und eine Werft im Hafen von Havanna angegriffen. Laut US-Regierung wurden dort Drohnen und Raketen gebaut. Präsident Trump sagte, weitere Angriffe seien nicht geplant, solange Kuba nicht zurückschlägt.",
+        "Kuba hat die letzten diplomatischen Beziehungen zu den USA abgebrochen und US-Diplomaten ausgewiesen. China verurteilte den Angriff. Die US-Luftfahrtbehörde sperrte den Luftraum über Kuba zeitweise."
+      ],
+      "quellen": [
+        {
+          "name": "Political.org",
+          "url": "https://political.org/2026/12/28/wall-street-slips-after-u-s-strikes-on-cuba-as-chip-curbs-add-pressure/"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/markets/stocks-12-28-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Neues US-Gesetz gegen Chip-Exporte nach China belastet Chipwerte",
+      "text": [
+        "Trump lässt ein Gesetz zu strengeren Exportkontrollen für KI-Chips nach China ohne seine Unterschrift in Kraft treten. Es verbietet unter anderem den Verkauf von Nvidias Blackwell-Chips nach China. China droht mit Gegenmaßnahmen.",
+        "Chipwerte wie Micron, Nvidia, AMD und Intel fielen. Firmen für Seltene Erden wie USA Rare Earth und MP Materials stiegen dagegen kräftig."
+      ],
+      "quellen": [
+        {
+          "name": "JournalArta",
+          "url": "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-sp-500-slip-on-china-chip-curbs-and-cuba-strike/"
+        },
+        {
+          "name": "TheStreet Pro",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+        }
+      ]
+    },
+    {
+      "titel": "US-Wirtschaftsdaten schwächer als erwartet",
+      "text": [
+        "Das Defizit im US-Warenhandel stieg im November auf den Rekord von 162,7 Mrd. Dollar (erwartet 145,6 Mrd.). Das kann das Wachstum im vierten Quartal drücken.",
+        "Die Lager im Großhandel stiegen nur um 0,2 % (erwartet +0,5 %), im Einzelhandel sanken sie um 0,1 % (erwartet +0,5 %). Der Industrie-Index der Dallas Fed fiel auf −1,9 Punkte (erwartet 4,5)."
+      ],
+      "quellen": [
+        {
+          "name": "TheStreet Pro",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+        },
+        {
+          "name": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-commerzbank-und-adidas-vorn-bmw-vw-und-mercedes"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin wieder unter 50.000 Dollar, Coinbase unter Druck",
+      "text": [
+        "Bitcoin fiel heute auf rund 48.600 Dollar, das Tagestief lag am Morgen bei rund 47.700 Dollar. Die Bitcoin-ETFs in den USA handeln heute erstmals nach Weihnachten wieder; Zahlen zu Zu- und Abflüssen kommen erst nach Börsenschluss. Zuletzt (24.12.) flossen rund 282 Mio. Dollar hinein.",
+        "Coinbase verlor an Weihnachten durch eine Sicherheitslücke schätzungsweise 80 bis 86 Mio. Dollar eigenes Geld; Kundengelder sind laut Coinbase nicht betroffen. Die Aktie fiel um gut 4 %, Strategy und Robinhood gaben ebenfalls nach. Änderungen bei großen Aktienindizes wurden heute nicht gemeldet."
+      ],
+      "quellen": [
+        {
+          "name": "UkrMedia",
+          "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/"
+        },
+        {
+          "name": "VuFine",
+          "url": "https://vufine.com/bitcoin-price-today-december-28-2026/"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/article/price-of-bitcoin-12-28-2026/"
+        }
+      ]
+    },
+    {
+      "titel": "Rüstungswerte vorn, Autowerte hinten",
+      "text": [
+        "Im DAX stiegen Rheinmetall und im MDAX RENK und Hensoldt deutlich. Händler verbinden das mit dem Angriff auf Kuba und Berichten über Rekord-Rüstungsexporte.",
+        "BMW, VW und Mercedes-Benz fielen. Chinas Autoindustrie meldete für Januar bis November rund 28,5 % weniger Gewinn; bei BMW nahmen Anleger nach rund 7 % Plus in der Weihnachtswoche auch Gewinne mit."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-commerzbank-und-adidas-vorn-bmw-vw-und-mercedes"
+        },
+        {
+          "name": "finanzen.ch – MDAX",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/gewinne-in-frankfurt-mdax-letztendlich-staerker-1036854644"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "Wall Street – Handelsschluss",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Zeigt, wie stark Chipwerte und Technologie nach dem Kuba-Angriff und dem Chip-Gesetz am Ende fallen."
+    },
+    {
+      "tag": "",
+      "zeit": "nach 22:00",
+      "titel": "Bitcoin-ETFs: Zu- und Abflüsse vom Montag",
+      "art": "Krypto",
+      "warum": "Erste Zahlen nach Weihnachten; zeigen, ob große Anleger bei Bitcoin unter 50.000 Dollar kaufen oder verkaufen."
+    },
+    {
+      "tag": "",
+      "zeit": "nachts",
+      "titel": "Reaktion von Kuba und China",
+      "art": "Politik",
+      "wichtig": true,
+      "warum": "Ein Gegenschlag Kubas oder neue Maßnahmen Chinas gegen das Chip-Gesetz könnten die Börsen morgen belasten."
+    },
+    {
+      "tag": "",
+      "zeit": "01:00",
+      "titel": "Börse Tokio öffnet",
+      "art": "Börse",
+      "warum": "Erster Hinweis, wie Asien auf den US-Handel reagiert. Wichtige Daten aus Asien stehen heute Nacht nicht an."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Di.",
+      "zeit": "09:00",
+      "titel": "Xetra-Handel in Frankfurt",
+      "art": "Börse",
+      "warum": "Normaler Handel bis 17:30 Uhr. Kann der DAX seinen siebten Plus-Tag in Folge schaffen?"
+    },
+    {
+      "tag": "Di.",
+      "zeit": "15:00",
+      "titel": "USA – Hauspreise Case-Shiller (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie sich die hohen Zinsen auf den Immobilienmarkt auswirken."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "16:00",
+      "titel": "USA – Verbrauchervertrauen (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt die Kauflaune der US-Bürger. Termin laut Kalender noch nicht ganz sicher."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "16:30",
+      "titel": "USA – Dallas Fed Dienstleistungen (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Nach dem schwachen Industrie-Index von heute im Blick."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "19:00",
+      "titel": "USA – Auktion 7-jähriger Staatsanleihen (44 Mrd. $)",
+      "art": "Anleihen",
+      "warum": "Schwache Nachfrage könnte die Renditen über 5 % weiter steigen lassen."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "22:30",
+      "titel": "USA – Öllager (API)",
+      "art": "Rohstoffe",
+      "warum": "Hinweis für den Ölpreis."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "20:00",
+      "titel": "Protokoll der US-Notenbank (Dezember-Sitzung)",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Hinweise auf eine mögliche Zinserhöhung im Januar. Mittwoch ist zugleich der letzte Handelstag des Jahres in Frankfurt."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "ad-hoc-news – DAX schließt 0,57 % höher",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-montag-0-57-prozent-hoeher-bei-26-454-58-punkten/70706903"
+    },
+    {
+      "name": "finanzen.at – DAX zum Handelsende",
+      "url": "https://www.finanzen.at/nachrichten/aktien/starker-wochentag-in-frankfurt-dax-zum-handelsende-fester-1036854667"
+    },
+    {
+      "name": "aktiencheck.de – DAX Check am Abend",
+      "url": "https://aktiencheck.de/artikel/dax-check-am-abend-rheinmetall-commerzbank-und-adidas-vorn-bmw-vw-und-mercedes"
+    },
+    {
+      "name": "finanzen.ch – MDAX",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/gewinne-in-frankfurt-mdax-letztendlich-staerker-1036854644"
+    },
+    {
+      "name": "ad-hoc-news – Euro Stoxx 50",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-schliesst-am-montag-0-53-prozent-fester/70706948"
+    },
+    {
+      "name": "TheStreet Pro – Stock Market Today",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+    },
+    {
+      "name": "JournalArta",
+      "url": "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-sp-500-slip-on-china-chip-curbs-and-cuba-strike/"
+    },
+    {
+      "name": "Political.org",
+      "url": "https://political.org/2026/12/28/wall-street-slips-after-u-s-strikes-on-cuba-as-chip-curbs-add-pressure/"
+    },
+    {
+      "name": "Fox Business",
+      "url": "https://www.foxbusiness.com/markets/stocks-12-28-2026"
+    },
+    {
+      "name": "Yahoo Finance – Silber",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/silver-prices-today-monday-december-28-2026-silver-prices-sliding-after-us-conducts-cuban-airstrikes-150523405.html"
+    },
+    {
+      "name": "Fortune – Bitcoin",
+      "url": "https://fortune.com/article/price-of-bitcoin-12-28-2026/"
+    },
+    {
+      "name": "UkrMedia – Krypto",
+      "url": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/"
+    },
+    {
+      "name": "eOption – Wochenkalender",
+      "url": "https://www.eoption.com/weekly-event-calendar-12-27-2026-12-31-2026/"
+    }
+  ],
+  "erstellt": "2026-12-28T20:07:17+01:00"
+}
