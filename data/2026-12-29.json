@@ -1,0 +1,415 @@
+{
+  "datum": "2026-12-29",
+  "typ": "werktag",
+  "schlagzeile": "Asien erholt sich trotz US-Angriff auf Kuba, DAX dürfte nach sechs Plus-Tagen stabil starten",
+  "kurz": [
+    "Der DAX wird vorbörslich bei rund 26.450 Punkten erwartet, fast genau auf dem Schluss vom Montag (26.454,58).",
+    "Am Montag hatte der DAX zum sechsten Mal in Folge zugelegt (+0,57 %).",
+    "Die Wall Street schloss leicht im Minus: Dow Jones −0,11 %, S&P 500 −0,16 %, Nasdaq −0,38 %. Gründe waren der US-Angriff auf Kuba und das neue Gesetz gegen Chip-Exporte nach China.",
+    "In Asien steigen die Börsen heute: Nikkei etwa +0,7 bis +1 %, Hang Seng +1 %, Kospi fast +2 %.",
+    "Strategy (früher MicroStrategy) hat letzte Woche keine Bitcoin gekauft, sondern eigene Vorzugsaktien zurückgekauft; die Aktie fiel rund 4 %.",
+    "Bitcoin liegt bei rund 49.200 Dollar, die Stimmung am Kryptomarkt bleibt bei „extremer Angst“.",
+    "Öl wird wieder etwas teurer, Gold und Silber legen zu, die 10-jährige US-Rendite liegt bei gut 5 %.",
+    "Heute stehen in den USA nur wenige Daten an, am wichtigsten ist das Verbrauchervertrauen um 16 Uhr."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.481,92",
+          "veraenderung": -0.11,
+          "hinweis": "Schluss Mo. 28.12."
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.418,97",
+          "veraenderung": -0.16,
+          "hinweis": "Schluss Mo. 28.12.; Futures heute früh ca. +0,1 %"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "25.090,63",
+          "veraenderung": -0.38,
+          "hinweis": "Schluss Mo. 28.12."
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "27.924,63",
+          "veraenderung": -0.28,
+          "hinweis": "Schluss Mo. 28.12.; Futures heute früh ca. +0,2 %"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "±0,0 %",
+          "veraenderung": 0.0,
+          "hinweis": "Schluss Mo. 28.12.; früh am Tag rund −2 %"
+        },
+        {
+          "name": "AMD",
+          "wert": "+0,6 %",
+          "veraenderung": 0.6,
+          "hinweis": "Schluss Mo. 28.12."
+        },
+        {
+          "name": "Micron",
+          "wert": "−1,8 %",
+          "veraenderung": -1.8,
+          "hinweis": "Schluss Mo. 28.12."
+        },
+        {
+          "name": "Broadcom",
+          "wert": "+1,4 %",
+          "veraenderung": 1.4,
+          "hinweis": "Schluss Mo. 28.12."
+        },
+        {
+          "name": "Intel",
+          "wert": "+2,4 %",
+          "veraenderung": 2.4,
+          "hinweis": "Schluss Mo. 28.12."
+        },
+        {
+          "name": "Coinbase",
+          "wert": "−3,6 %",
+          "veraenderung": -3.6,
+          "hinweis": "Schluss Mo. 28.12.; nach Hackerangriff"
+        },
+        {
+          "name": "Strategy",
+          "wert": "ca. 63,30 $",
+          "veraenderung": -4.0,
+          "hinweis": "Stand Mo. nachmittags (US-Zeit)"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.454,58",
+          "veraenderung": 0.57,
+          "hinweis": "Schluss Mo. 28.12.; 6. Plus-Tag in Folge"
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "ca. 26.450",
+          "veraenderung": -0.02,
+          "hinweis": "Indikation ca. 7 Uhr, fast unverändert"
+        },
+        {
+          "name": "MDAX",
+          "wert": "31.318,85",
+          "veraenderung": 0.32,
+          "hinweis": "Schluss Mo. 28.12."
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "6.290,64",
+          "veraenderung": 0.53,
+          "hinweis": "Schluss Mo. 28.12."
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "60.377,70",
+          "veraenderung": 0.7,
+          "hinweis": "Zwischenstand; kurz vor Schluss ca. +1 %"
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.615,95",
+          "veraenderung": 1.0,
+          "hinweis": "Handel heute"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "91,14 $",
+          "veraenderung": 1.1,
+          "hinweis": "Dienstagmorgen"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "80,82 $",
+          "veraenderung": 1.2,
+          "hinweis": "Dienstagmorgen"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.617 $",
+          "veraenderung": 0.7,
+          "hinweis": "Feinunze, Dienstagmorgen"
+        },
+        {
+          "name": "Silber",
+          "wert": "42,46 $",
+          "veraenderung": 1.4,
+          "hinweis": "Dienstagmorgen"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0669",
+          "veraenderung": 0.02,
+          "hinweis": "Dienstagmorgen"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 49.170 $",
+          "veraenderung": 0.3,
+          "hinweis": "Stand ca. 6:50 Uhr, 24 Std."
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.575 $",
+          "veraenderung": -0.2,
+          "hinweis": "Stand ca. 1 Uhr, 24 Std."
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,03 %",
+          "veraenderung": -0.2,
+          "umgekehrt": true,
+          "hinweis": "Dienstagmorgen"
+        },
+        {
+          "name": "VIX",
+          "wert": "15,43",
+          "veraenderung": 4.12,
+          "umgekehrt": true,
+          "hinweis": "Schluss Mo. 28.12."
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Am Montag schlossen die US-Börsen leicht im Minus: Dow Jones −0,11 % auf 50.481,92, S&P 500 −0,16 % auf 7.418,97, Nasdaq Composite −0,38 % auf 25.090,63. Belastet haben der US-Angriff auf Kuba und Sorgen um das neue Gesetz gegen Chip-Exporte nach China.",
+        "Chipwerte erholten sich im Laufe des Tages: Nvidia schloss unverändert (früh rund −2 %), AMD +0,6 %, Broadcom +1,4 %, Intel +2,4 %. Micron fiel um 1,8 %. Große Tech-Werte wie Meta (−1,1 %), Alphabet (−0,9 %) und Oracle (−1,9 %) gaben nach. Reise-Aktien wie Kreuzfahrt- und Fluggesellschaften fielen wegen Kuba. Seltene-Erden-Werte stiegen stark, weil China mit neuen Exportgrenzen antworten könnte.",
+        "Heute früh liegen die US-Futures leicht im Plus (S&P 500 etwa +0,1 %, Nasdaq 100 etwa +0,2 %)."
+      ]
+    },
+    {
+      "titel": "Deutschland",
+      "text": [
+        "Der DAX gewann am Montag 0,57 % auf 26.454,58 Punkte – der sechste Plus-Tag in Folge, zusammen rund +6,6 %. Seit Jahresbeginn liegt er etwa 8 % im Plus. Bester Wert war Rheinmetall (+3,2 %).",
+        "Heute wird ein ruhiger Start ohne große Veränderung erwartet. Im Blick: Lufthansa, weil die Flugbegleiter die Tarifeinigung in einer Abstimmung abgelehnt haben, sowie Jenoptik nach einer höheren Prognose. Der Handel bleibt zwischen den Jahren dünn."
+      ]
+    },
+    {
+      "titel": "Asien",
+      "text": [
+        "Die Börsen in Asien erholen sich und lassen den Kuba-Angriff und die Chip-Sorgen hinter sich: Nikkei etwa +0,7 bis +1 % auf rund 60.400 Punkte, Kospi +1,2 bis +1,9 %, Hang Seng +1 %, Shanghai +0,2 %, Taiwan +1,8 %.",
+        "Das US-Verteidigungsministerium hat den chinesischen Speicherchip-Hersteller CXMT von seiner Liste chinesischer Militärfirmen gestrichen."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl wird wieder teurer: Brent steigt um gut 1 % auf rund 91 Dollar, WTI auf 80,82 Dollar. Gold legt auf rund 3.617 Dollar zu, Silber auf 42,46 Dollar. Der Euro steht bei 1,0669 Dollar, der Dollar war am Montag als sicherer Hafen gefragt.",
+        "Bitcoin liegt bei rund 49.200 Dollar, nachdem er am Montag kurz bis auf etwa 47.700 Dollar gefallen war. Ethereum steht bei rund 1.575 Dollar. Der Angst-Gier-Index liegt bei 12 von 100 („extreme Angst“) – schon den 45. Tag in Folge."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "USA greifen Ziele in Kuba an – Märkte bleiben gelassen",
+      "text": [
+        "Die USA haben am Montag eine Militäranlage und eine Schiffswerft im Hafen von Havanna angegriffen. Präsident Trump sagt, Ziel sei Kubas Drohnen- und Raketenprogramm. Kuba hat die letzten diplomatischen Beziehungen abgebrochen und US-Diplomaten ausgewiesen. Flüge über Kuba wurden gestoppt. An den Börsen fielen vor allem Reise-Aktien, der Ölpreis reagierte kaum."
+      ],
+      "quellen": [
+        {
+          "name": "AP (WSLS)",
+          "url": "https://www.wsls.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+        }
+      ]
+    },
+    {
+      "titel": "Chip-Exportgesetz soll am Freitag in Kraft treten",
+      "text": [
+        "Trump will das Gesetz gegen KI-Chip-Exporte nach China weder unterschreiben noch stoppen. Es soll am Freitag gelten. Chipwerte fielen am Montag erst deutlich, erholten sich dann aber größtenteils. Aktien von Firmen für Seltene Erden stiegen stark, weil China Gegenmaßnahmen androht."
+      ],
+      "quellen": [
+        {
+          "name": "AP (WSLS)",
+          "url": "https://www.wsls.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/"
+        },
+        {
+          "name": "ariva.de (dpa-AFX)",
+          "url": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-dax-stabil-erwartet-12253269"
+        }
+      ]
+    },
+    {
+      "titel": "Strategy kauft keine Bitcoin – Rückkauf von Vorzugsaktien",
+      "text": [
+        "Strategy (früher MicroStrategy) hat vom 21. bis 27. Dezember keine Bitcoin gekauft – nach acht Wochen mit Käufen. Die Firma nahm rund 300 Mio. Dollar mit neuen Aktien ein und kaufte für 243 Mio. Dollar eigene Vorzugsaktien (STRC) zurück. Sie hält weiter 855.000 Bitcoin. Die Aktie fiel am Montag rund 4 %. Die Firma Strive kaufte dagegen 94 Bitcoin dazu."
+      ],
+      "quellen": [
+        {
+          "name": "The Block",
+          "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/28/michael-saylors-strategy-skipped-bitcoin-buying-last-week-to-repurchase-243-million-of-preferred-stock-today-its-sliding-4-as-bitcoin-weakens/"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin-ETFs: erstes Jahr mit Abflüssen, Mt. Gox bewegt Bitcoin",
+      "text": [
+        "Die US-Bitcoin-ETFs sammelten am 24.12. rund 282 Mio. Dollar ein. Im Dezember bleibt aber ein Abfluss von etwa 1,7 Mrd. Dollar, im ganzen Jahr 2026 sind es rund 7,45 Mrd. Dollar – das erste Jahr mit Abflüssen. Zahlen für Montag lagen noch nicht vor.",
+        "Die Konkursverwaltung der früheren Börse Mt. Gox hat 34.358 Bitcoin (rund 1,66 Mrd. Dollar) bewegt – die erste große Überweisung seit etwa sechs Monaten. Anleger fürchten, dass Bitcoin verkauft werden könnten. Coinbase fiel nach dem Hackerangriff an Weihnachten erneut um 3,6 %."
+      ],
+      "quellen": [
+        {
+          "name": "The Crypto Times",
+          "url": "https://www.cryptotimes.io/2026/12/29/bitcoin-price-today-btc-reclaims-49k-after-trumps-cuba-attack-futures-bets-hit-14-month-high/"
+        },
+        {
+          "name": "KuCoin News",
+          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026"
+        },
+        {
+          "name": "TFTC",
+          "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Lufthansa: Flugbegleiter lehnen Tarifeinigung ab",
+      "text": [
+        "Die Tarifeinigung für das Kabinenpersonal der Lufthansa ist in der Abstimmung der Mitglieder durchgefallen. Die Aktie gab am Montag 0,9 % nach. Damit bleibt unklar, ob es zu neuen Streiks kommt."
+      ],
+      "quellen": [
+        {
+          "name": "finanzen.ch (Morning Briefing)",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/morning-briefing-deutschland-europa-1036854886"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "09:00",
+      "titel": "Xetra-Handel in Frankfurt",
+      "art": "Börse",
+      "warum": "Normaler Handel bis 17:30 Uhr. Schafft der DAX den siebten Plus-Tag in Folge?"
+    },
+    {
+      "tag": "",
+      "zeit": "15:00",
+      "titel": "USA – Hauspreise Case-Shiller (Oktober)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie der Immobilienmarkt mit hohen Zinsen zurechtkommt."
+    },
+    {
+      "tag": "",
+      "zeit": "15:30",
+      "titel": "Wall Street eröffnet",
+      "art": "Börse",
+      "warum": "Zeigt, ob sich Chipwerte weiter erholen."
+    },
+    {
+      "tag": "",
+      "zeit": "16:00",
+      "titel": "USA – Verbrauchervertrauen (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt die Kauflaune der US-Bürger – wichtig für die Wirtschaft und die Zinspolitik."
+    },
+    {
+      "tag": "",
+      "zeit": "19:00",
+      "titel": "USA – Auktion 7-jähriger Staatsanleihen",
+      "art": "Anleihen",
+      "warum": "Schwache Nachfrage könnte die Renditen über 5 % weiter steigen lassen."
+    },
+    {
+      "tag": "",
+      "zeit": "22:30",
+      "titel": "USA – Öllager (API)",
+      "art": "Rohstoffe",
+      "warum": "Hinweis für den Ölpreis."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mi.",
+      "zeit": "09:00",
+      "titel": "Letzter Handelstag des Jahres in Frankfurt (verkürzt)",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Xetra handelt nur bis 14:00 Uhr; danach ist Frankfurt bis Montag, 4. Januar, geschlossen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "20:00",
+      "titel": "Protokoll der US-Notenbank (Dezember-Sitzung)",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Hinweise, ob die Fed im Januar die Zinsen erneut erhöht."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "ariva.de (dpa-AFX) – Börsentag auf einen Blick",
+      "url": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-dax-stabil-erwartet-12253269"
+    },
+    {
+      "name": "onvista (dpa-AFX)",
+      "url": "https://www.onvista.de/news/2026/12-29-dpa-afx-boersentag-auf-einen-blick-dax-stabil-erwartet-0-10-26597873"
+    },
+    {
+      "name": "finanzen.ch – Morning Briefing",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/morning-briefing-deutschland-europa-1036854886"
+    },
+    {
+      "name": "AP (KRMG) – US-Indizes Montag",
+      "url": "https://krmg.com/2026/12/28/how-major-us-stock-indexes-fared-monday-12-28-2026/"
+    },
+    {
+      "name": "AP (WSLS) – Asien",
+      "url": "https://www.wsls.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923"
+    },
+    {
+      "name": "The Crypto Times",
+      "url": "https://www.cryptotimes.io/2026/12/29/bitcoin-price-today-btc-reclaims-49k-after-trumps-cuba-attack-futures-bets-hit-14-month-high/"
+    },
+    {
+      "name": "KuCoin News",
+      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-29-2026"
+    },
+    {
+      "name": "Macro Bullseye – Kalender",
+      "url": "https://macrobullseye.com/calendar/2026/12/29/"
+    }
+  ],
+  "erstellt": "2026-12-29T07:50:29+01:00"
+}
