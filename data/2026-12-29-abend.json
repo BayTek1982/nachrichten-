@@ -1,0 +1,427 @@
+{
+  "datum": "2026-12-29",
+  "typ": "abend",
+  "schlagzeile": "DAX schafft knapp den siebten Plus-Tag, Wall Street wartet nach Kuba-Angriff ab, Renditen über 5 %",
+  "kurz": [
+    "Der DAX schloss 0,15 % höher bei 26.493,64 Punkten – der siebte Plus-Tag in Folge, aber nur mit wenig Schwung.",
+    "Der MDAX stieg um 0,6 %, der Euro Stoxx 50 um 0,17 %. Gewinner im DAX waren Siemens Energy, VW und Rheinmetall, Verlierer Henkel, Merck und Bayer.",
+    "An der Wall Street gibt es am Abend kaum Bewegung: Dow Jones leicht im Plus, S&P 500 und Nasdaq leicht im Minus (Stand ca. 19:15 Uhr).",
+    "Chipwerte bleiben wegen des neuen US-Gesetzes gegen Chip-Exporte nach China schwach; China droht mit Gegenmaßnahmen. Aktien von Firmen mit Seltenen Erden steigen stark.",
+    "Nach dem US-Angriff auf Kuba berät der UN-Sicherheitsrat. Präsident Trump spricht von „Phase eins“.",
+    "Die Rendite 10-jähriger US-Anleihen liegt bei rund 5,06 %. Gold, Silber und der Euro geben nach.",
+    "Bitcoin fällt auf rund 48.200 Dollar, die Stimmung am Kryptomarkt bleibt sehr ängstlich.",
+    "Morgen (Mittwoch) endet der Handel in Frankfurt schon um 14 Uhr; um 20 Uhr kommt das Protokoll der US-Notenbank."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.493,64",
+          "veraenderung": 0.15,
+          "hinweis": "+39,06 Punkte, 7. Plus-Tag in Folge"
+        },
+        {
+          "name": "MDAX",
+          "wert": "ca. 31.509",
+          "veraenderung": 0.6
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "6.301,25",
+          "veraenderung": 0.17
+        },
+        {
+          "name": "Siemens Energy",
+          "wert": "140,34 €",
+          "veraenderung": 1.84,
+          "hinweis": "bester DAX-Wert"
+        },
+        {
+          "name": "Volkswagen Vz.",
+          "wert": "69,58 €",
+          "veraenderung": 1.34
+        },
+        {
+          "name": "Rheinmetall",
+          "wert": "861,90 €",
+          "veraenderung": 1.33
+        },
+        {
+          "name": "BMW",
+          "wert": "62,68 €",
+          "veraenderung": 1.19
+        },
+        {
+          "name": "Henkel Vz.",
+          "wert": "86,06 €",
+          "veraenderung": -1.13,
+          "hinweis": "schwächster DAX-Wert"
+        },
+        {
+          "name": "Merck",
+          "wert": "154,80 €",
+          "veraenderung": -1.05
+        },
+        {
+          "name": "Bayer",
+          "wert": "55,38 €",
+          "veraenderung": -1.04
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (aktuell, Stand ca. 19:15 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.515,90",
+          "veraenderung": 0.07
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.408,54",
+          "veraenderung": -0.14
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "25.048,35",
+          "veraenderung": -0.17
+        },
+        {
+          "name": "Nvidia",
+          "wert": "−0,3 %",
+          "veraenderung": -0.3
+        },
+        {
+          "name": "AMD",
+          "wert": "−1,0 %",
+          "veraenderung": -1.0
+        },
+        {
+          "name": "Micron",
+          "wert": "−1,9 %",
+          "veraenderung": -1.9,
+          "hinweis": "Stand ca. 17 Uhr"
+        },
+        {
+          "name": "Alphabet",
+          "wert": "−0,8 %",
+          "veraenderung": -0.8,
+          "hinweis": "nach Hackerangriff auf Gemini-Testmodelle"
+        },
+        {
+          "name": "Exxon Mobil",
+          "wert": "+1,4 %",
+          "veraenderung": 1.4
+        },
+        {
+          "name": "IonQ",
+          "wert": "+11,6 %",
+          "veraenderung": 11.6,
+          "hinweis": "Stand ca. 17 Uhr; kommt in den S&P MidCap 400"
+        },
+        {
+          "name": "USA Rare Earth",
+          "wert": "+6,5 %",
+          "veraenderung": 6.5,
+          "hinweis": "Stand ca. 17 Uhr; Seltene Erden gefragt"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "ca. 90 $",
+          "veraenderung": -0.1,
+          "hinweis": "Stand ca. 18 Uhr"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "80,06 $",
+          "veraenderung": 0.2,
+          "hinweis": "Stand ca. 19:15 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.588 $",
+          "veraenderung": -0.4,
+          "hinweis": "Feinunze (Future), Stand ca. 19:15 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "ca. 41,25 $",
+          "veraenderung": -1.5,
+          "hinweis": "Stand 29.12., Uhrzeit unbekannt"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0640",
+          "veraenderung": -0.3,
+          "hinweis": "Stand ca. 18 Uhr"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 48.180 $",
+          "veraenderung": -0.7,
+          "hinweis": "Stand ca. 19:15 Uhr, 24 Std."
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.575 $",
+          "veraenderung": 1.2,
+          "hinweis": "Stand Dienstagmorgen, keine neuere Zahl gefunden"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,06 %",
+          "veraenderung": 0.5,
+          "umgekehrt": true,
+          "hinweis": "Tageshoch 5,105 %"
+        },
+        {
+          "name": "VIX",
+          "wert": "15,52",
+          "veraenderung": 0.6,
+          "umgekehrt": true,
+          "hinweis": "Stand ca. 19:15 Uhr"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX ging mit einem kleinen Plus von 0,15 % bei 26.493,64 Punkten aus dem Handel. Das Tageshoch lag bei 26.545,62, das Tief bei 26.434,70. Es war der siebte Plus-Tag in Folge, die Jahresend-Rally verliert aber an Schwung. Seit Jahresbeginn liegt der DAX knapp 8 % im Plus.",
+        "Gefragt waren Siemens Energy (+1,8 %), VW (+1,3 %) und Rheinmetall (+1,3 %), das sich nach einem schwachen Jahr weiter erholt. Auch andere Rüstungswerte wie Hensoldt, Renk und TKMS legten zu. Schwach waren Henkel, Merck und Bayer mit jeweils rund −1 %.",
+        "Der Euro Stoxx 50 stieg um 0,17 % auf 6.301,25 Punkte. Ölaktien wie Eni (+1,9 %) waren gefragt, nachdem es Berichte über Angriffe auf Tanker nahe der Straße von Hormus gab. Danone und Anheuser-Busch InBev verloren. Der Handel war sehr dünn, viele Händler sind im Urlaub."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Die US-Börsen bewegen sich kaum. Gegen 19:15 Uhr lag der Dow Jones 0,07 % im Plus bei 50.515,90, der S&P 500 0,14 % im Minus bei 7.408,54 und der Nasdaq Composite 0,17 % im Minus bei 25.048,35.",
+        "Tech- und Chipwerte stehen wegen des neuen Gesetzes gegen KI-Chip-Exporte nach China unter Druck: AMD etwa −1 %, Micron −1,9 %, Nvidia leicht im Minus. Alphabet verliert, nachdem Google einen Hackerangriff auf zwei Gemini-Testmodelle gemeldet hat; Kundendaten sollen nicht betroffen sein.",
+        "Stark gefragt sind Aktien rund um Seltene Erden (z. B. Critical Metals und USA Rare Earth), weil China mit Exportgrenzen antworten könnte. Energiewerte wie Exxon Mobil steigen. Reise-Aktien wie Fluggesellschaften und Kreuzfahrt-Reedereien bleiben wegen Kuba schwach."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Zinsen & Krypto",
+      "text": [
+        "Die Rendite 10-jähriger US-Anleihen stieg auf rund 5,06 % (Tageshoch 5,105 %), weil die Nachfrage bei den Anleihe-Auktionen am Montag schwach war. Das belastet Gold (rund 3.588 $) und Silber (rund 41,25 $). Der Dollar ist gefragt, der Euro fällt auf etwa 1,064 Dollar.",
+        "Öl bleibt teuer: Brent kostet rund 90 Dollar, WTI rund 80 Dollar.",
+        "Bitcoin rutschte im Tagesverlauf wieder auf rund 48.200 Dollar (−0,7 % in 24 Stunden). Der Angst-und-Gier-Index steht bei 12 – „extreme Angst“."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Kuba: Trump spricht von „Phase eins“, UN-Sicherheitsrat berät",
+      "text": [
+        "Nach den US-Luftangriffen auf Ziele in Havanna nannte Präsident Trump den Angriff „Phase eins“. Das deutet auf weitere Schritte hin. Der UN-Sicherheitsrat kam um 16 Uhr deutscher Zeit zu einer Sondersitzung zusammen. Gespräche mit kubanischen Vertretern sollen weiterlaufen.",
+        "American Airlines hat Flüge nach Kuba bis 1. Januar ausgesetzt. Die Börsen reagieren bisher nur wenig."
+      ],
+      "quellen": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+        },
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Chip-Gesetz: China droht mit Gegenmaßnahmen",
+      "text": [
+        "Trump lässt das Gesetz gegen KI-Chip-Exporte nach China ohne seine Unterschrift in Kraft treten. Chinas Außenministerium forderte die USA auf, das Gesetz zu stoppen, und drohte mit „entschlossenen Gegenmaßnahmen“.",
+        "Anleger fürchten, dass China die Ausfuhr von Seltenen Erden begrenzt. Deshalb steigen Aktien von Seltene-Erden-Firmen kräftig, Chipwerte geben nach."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+        },
+        {
+          "name": "finanzen.net",
+          "url": "https://www.finanzen.net/nachricht/aktien/xetra-schluss-gut-behauptet-weihnachtsrally-verliert-an-schwung-16136921"
+        }
+      ]
+    },
+    {
+      "titel": "US-Zinsen über 5 % – morgen kommt das Fed-Protokoll",
+      "text": [
+        "Die Rendite 10-jähriger US-Anleihen liegt bei rund 5,06 %. Grund ist die schwache Nachfrage bei den Auktionen von 2- und 5-jährigen Anleihen am Montag. Heute um 19 Uhr wurden 7-jährige Anleihen über 44 Milliarden Dollar versteigert.",
+        "Am Mittwoch um 20 Uhr veröffentlicht die US-Notenbank das Protokoll ihrer Dezember-Sitzung. Damals hatte sie den Leitzins auf 4,00–4,25 % erhöht. Laut CME FedWatch rechnen die Märkte zu gut 80 % mit einer weiteren Erhöhung im Januar.",
+        "Heute gab es in den USA nur kleinere Daten (Hauspreise, Dallas-Fed-Umfrage); Ergebnisse lagen in unseren Quellen nicht vor."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+        },
+        {
+          "name": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/us-konjunkturdaten-heute-29-12-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Krypto: Bitcoin unter Druck, aber ETF-Zuflüsse",
+      "text": [
+        "Bitcoin fiel am Abend wieder auf rund 48.200 Dollar. Die US-Bitcoin-ETFs hatten am Montag Zuflüsse von 147,8 Millionen Dollar (vor allem iShares und Fidelity). Bei den Ethereum-ETFs flossen 9,7 Millionen Dollar ab.",
+        "Die EU verbietet ab 7. Januar Geschäfte mit allen Krypto-Anbietern aus Kirgisistan (Russland-Sanktionen)."
+      ],
+      "quellen": [
+        {
+          "name": "KuCoin News",
+          "url": "https://www.kucoin.com/news/flash/us-bitcoin-etfs-see-147-8m-net-inflow-ethereum-etfs-record-9-7m-net-outflow-on-dec-29"
+        },
+        {
+          "name": "CryptoTicker",
+          "url": "https://cryptoticker.io/en/crypto-market-december-29-2026/"
+        }
+      ]
+    },
+    {
+      "titel": "Index-Änderung: IonQ kommt in den S&P MidCap 400",
+      "text": [
+        "Der Quantencomputer-Spezialist IonQ wird vor Börsenbeginn am 4. Januar in den S&P MidCap 400 aufgenommen und ersetzt dort Equitable Holdings. Die Aktie stieg heute um mehr als 11 %."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "zeit": "19:00",
+      "titel": "Auktion 7-jähriger US-Anleihen (44 Mrd. $)",
+      "art": "Anleihen",
+      "wichtig": true,
+      "warum": "Schwache Nachfrage würde die Zinsen weiter nach oben treiben."
+    },
+    {
+      "zeit": "22:00",
+      "titel": "Handelsschluss an der Wall Street",
+      "art": "Börse",
+      "warum": "Keine wichtigen Quartalszahlen nach Börsenschluss geplant."
+    },
+    {
+      "zeit": "nachts",
+      "titel": "Keine wichtigen Daten aus Asien, keine Reden von Notenbankern",
+      "art": "Hinweis",
+      "warum": "Ruhige Nacht erwartet; im Blick bleiben Kuba und die Reaktion Chinas auf das Chip-Gesetz."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Mi.",
+      "zeit": "09:00",
+      "titel": "Spanien: Inflation (erste Schätzung)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erwartet werden 3,8 %; Hinweis auf die Inflation im Euroraum."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:00",
+      "titel": "Xetra: verkürzter Handel, Schlussauktion ab 14 Uhr",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Letzter Handelstag des Jahres in Frankfurt; am 31.12. und 1.1. ist die Börse geschlossen."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "15:45",
+      "titel": "USA: Einkaufsmanagerindex Chicago",
+      "art": "Wirtschaftsdaten",
+      "warum": "Erwartet 56,0 nach 57,4; zeigt die Lage der Industrie."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "16:30",
+      "titel": "USA: Öl-Lagerbestände (EIA)",
+      "art": "Rohstoffe",
+      "warum": "Wichtig für den Ölpreis."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "20:00",
+      "titel": "Protokoll der US-Notenbank (Fed)",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Zeigt, wie viele Notenbanker weitere Zinserhöhungen wollen."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "02:30",
+      "titel": "China: Einkaufsmanagerindizes (offiziell)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zuletzt 49,4 in der Industrie; wichtig für Asien und Rohstoffe."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "finanzen.at – DAX Schluss",
+      "url": "https://www.finanzen.at/nachrichten/aktien/zuversicht-in-frankfurt-dax-letztendlich-starker-1036855732"
+    },
+    {
+      "name": "finanzen.net – Xetra-Schluss (Dow Jones)",
+      "url": "https://www.finanzen.net/nachricht/aktien/xetra-schluss-gut-behauptet-weihnachtsrally-verliert-an-schwung-16136921"
+    },
+    {
+      "name": "finanzen.at – Euro Stoxx 50 Schluss",
+      "url": "https://www.finanzen.at/nachrichten/aktien/stoxx-handel-euro-stoxx-50-zeigt-sich-letztendlich-fester-1036855724"
+    },
+    {
+      "name": "finanzen.net – Aktien Europa Schluss",
+      "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-europa-schluss-jahresendrally-stockt-in-duennem-handel-16136962"
+    },
+    {
+      "name": "Around Prague – US-Börsen",
+      "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-edges-up-34-points-as-s-p-500-and-nasdaq-slip-tech-stays"
+    },
+    {
+      "name": "StockTitan – Live-Ticker",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+      "name": "Yahoo Finance – Live",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+      "name": "Börse Express – Silber",
+      "url": "https://www.boerse-express.com/news/articles/silber-preis-bei-der-fed-ruecken-neue-stimmen-nach-974531"
+    },
+    {
+      "name": "KuCoin News – ETF-Flüsse",
+      "url": "https://www.kucoin.com/news/flash/us-bitcoin-etfs-see-147-8m-net-inflow-ethereum-etfs-record-9-7m-net-outflow-on-dec-29"
+    },
+    {
+      "name": "CryptoTicker",
+      "url": "https://cryptoticker.io/en/crypto-market-december-29-2026/"
+    },
+    {
+      "name": "aktiencheck.de – Fahrplan letzte Handelswoche",
+      "url": "https://aktiencheck.de/artikel/fahrplan-letzte-handelswoche-2026"
+    },
+    {
+      "name": "XTB – Wirtschaftskalender",
+      "url": "https://xtb.com/de/Marktanalysen/Trading-News/wirtschaftskalender-zum-jahresende-2026-fomc-protokolle-china-pmis-und-verhaltener-europa-start"
+    }
+  ],
+  "erstellt": "2026-12-29T20:12:03+01:00"
+}
