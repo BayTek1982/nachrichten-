@@ -1,0 +1,428 @@
+{
+  "hinweis": "Frankfurt handelt heute verkürzt: Xetra schließt um 14 Uhr und bleibt bis Montag, 4. Januar, geschlossen. Die Wall Street handelt normal bis 22 Uhr.",
+  "datum": "2026-12-30",
+  "typ": "werktag",
+  "schlagzeile": "Letzter DAX-Tag 2026: leichtes Plus erwartet, Tech-Schwäche an der Wall Street, abends Fed-Protokoll",
+  "kurz": [
+    "Heute ist der letzte Handelstag des Jahres in Frankfurt – Xetra schließt schon um 14 Uhr.",
+    "Der DAX wird vorbörslich bei rund 26.550 Punkten erwartet, etwa 0,2 % über dem Schluss vom Dienstag (26.493,64). Am Dienstag gab es den siebten Plus-Tag in Folge.",
+    "Die Wall Street schloss im Minus: Dow Jones −0,05 %, S&P 500 −0,35 %, Nasdaq −0,62 %. Große Tech- und Chipwerte gaben erneut nach, Micron fiel um 4,5 %.",
+    "In Asien ist das Bild gemischt: Nikkei +0,4 %, Hang Seng +1,1 %, aber der Kospi in Südkorea fällt um 1,6 %.",
+    "Öl wird billiger (Brent rund 88 Dollar, −1,3 %), Gold liegt nahe dem tiefsten Stand seit einem Monat bei rund 3.550 Dollar.",
+    "Bitcoin steht bei rund 48.700 Dollar, die Bitcoin-ETFs hatten am Dienstag kleine Abflüsse.",
+    "Um 20 Uhr kommt das Protokoll der US-Notenbank. Die Märkte rechnen zu rund 84 % mit einer weiteren Zinserhöhung im Januar."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "50.455,94",
+          "veraenderung": -0.05,
+          "hinweis": "Schluss Di. 29.12., −25,98 Punkte"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.393,40",
+          "veraenderung": -0.35,
+          "hinweis": "Schluss Di. 29.12.; seit Jahresbeginn ca. +8 %"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.936,33",
+          "veraenderung": -0.62,
+          "hinweis": "Schluss Di. 29.12., −154,30 Punkte"
+        },
+        {
+          "name": "Nasdaq 100",
+          "wert": "27.755,77",
+          "veraenderung": -0.61,
+          "hinweis": "Schluss Di. 29.12."
+        },
+        {
+          "name": "Nvidia",
+          "wert": "−1,2 %",
+          "veraenderung": -1.2,
+          "hinweis": "Schluss Di. 29.12.; 2026 rund −25 %"
+        },
+        {
+          "name": "AMD",
+          "wert": "−1,5 %",
+          "veraenderung": -1.5,
+          "hinweis": "Schluss Di. 29.12."
+        },
+        {
+          "name": "Micron",
+          "wert": "−4,5 %",
+          "veraenderung": -4.5,
+          "hinweis": "Schluss Di. 29.12."
+        },
+        {
+          "name": "Intel",
+          "wert": "−1,6 %",
+          "veraenderung": -1.6,
+          "hinweis": "Schluss Di. 29.12."
+        },
+        {
+          "name": "Alphabet",
+          "wert": "−1,6 %",
+          "veraenderung": -1.6,
+          "hinweis": "Schluss Di. 29.12.; nach Hackerangriff"
+        },
+        {
+          "name": "IonQ",
+          "wert": "+8,4 %",
+          "veraenderung": 8.4,
+          "hinweis": "Schluss Di. 29.12.; kommt in den S&P MidCap 400"
+        },
+        {
+          "name": "Moderna",
+          "wert": "+6,9 %",
+          "veraenderung": 6.9,
+          "hinweis": "Schluss Di. 29.12.; bester Wert im S&P 500"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.493,64",
+          "veraenderung": 0.15,
+          "hinweis": "Schluss Di. 29.12.; 7. Plus-Tag in Folge"
+        },
+        {
+          "name": "DAX vorbörslich",
+          "wert": "ca. 26.550",
+          "veraenderung": 0.2,
+          "hinweis": "Indikation am frühen Morgen"
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "6.296,88",
+          "veraenderung": 0.1,
+          "hinweis": "Schluss Di. 29.12."
+        },
+        {
+          "name": "Nikkei 225",
+          "wert": "60.985,36",
+          "veraenderung": 0.4,
+          "hinweis": "Mittwoch früh; Japan Do. geschlossen"
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.744,52",
+          "veraenderung": 1.1,
+          "hinweis": "Mittwoch früh"
+        },
+        {
+          "name": "Kospi",
+          "wert": "5.153,39",
+          "veraenderung": -1.6,
+          "hinweis": "Mittwoch; SK Hynix −3,8 %"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "ca. 88,20 $",
+          "veraenderung": -1.3,
+          "hinweis": "Mittwochmorgen"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "77,94 $",
+          "veraenderung": -1.3,
+          "hinweis": "Mittwochmorgen"
+        },
+        {
+          "name": "Gold",
+          "wert": "ca. 3.550 $",
+          "veraenderung": 0.2,
+          "hinweis": "Feinunze, Mittwochmorgen; Di. über −1 %"
+        },
+        {
+          "name": "Silber",
+          "wert": "41,30 $",
+          "veraenderung": 0.4,
+          "hinweis": "Mittwochmorgen"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0628",
+          "veraenderung": 0.0,
+          "hinweis": "Mittwochmorgen"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 48.670 $",
+          "veraenderung": 1.3,
+          "hinweis": "Stand ca. 7 Uhr, 24 Std."
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.580 $",
+          "veraenderung": 0.3,
+          "hinweis": "Mittwoch früh, 24 Std."
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,06 %",
+          "veraenderung": 0.4,
+          "umgekehrt": true,
+          "hinweis": "Schluss Di. 29.12.; kurz 5,10 %"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Am Dienstag schlossen die US-Börsen im Minus: Dow Jones −0,05 % auf 50.455,94, S&P 500 −0,35 % auf 7.393,40, Nasdaq Composite −0,62 % auf 24.936,33. Rund 58 % der Aktien im S&P 500 fielen. Der S&P 500 liegt etwa 5,5 % unter seinem Rekord vom Oktober und rund 8 % im Plus seit Jahresbeginn.",
+        "Belastet haben erneut große Tech- und Chipwerte, weil am Freitag das US-Gesetz gegen Chip-Exporte nach China in Kraft tritt: Micron −4,5 %, Astera Labs −5,3 %, AMD −1,5 %, Intel −1,6 %, Nvidia −1,2 %. Alphabet fiel um 1,6 % nach dem Hackerangriff auf Gemini-Testmodelle, Netflix um 2,4 %.",
+        "Reise-Aktien blieben wegen des US-Angriffs auf Kuba schwach (Norwegian Cruise Line −1,6 %, American Airlines −0,7 %). Gefragt waren Moderna (+6,9 %), Okta (+5 %) und IonQ (+8,4 %). Heute früh liegen die US-Futures leicht im Plus."
+      ]
+    },
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX stieg am Dienstag um 0,15 % auf 26.493,64 Punkte – der siebte Plus-Tag in Folge, obwohl 27 der 40 Werte fielen. Seit Jahresbeginn liegt er rund 8,2 % im Plus. Der Rekord-Schlussstand liegt bei 26.772 Punkten (12. November).",
+        "Heute wird ein etwas höherer Start erwartet (rund 26.550 Punkte). Um 14 Uhr beginnt die Schlussauktion, der Jahres-Schlusskurs steht ab etwa 14:05 Uhr fest. Danach ist Frankfurt bis Montag, 4. Januar, geschlossen.",
+        "Der Euro Stoxx 50 gewann am Dienstag 0,10 % auf 6.296,88 Punkte. Ölwerte wie Eni (+1,9 %) waren gefragt, Danone und AB InBev gaben nach."
+      ]
+    },
+    {
+      "titel": "Asien",
+      "text": [
+        "Die Börsen in Asien sind gemischt: Nikkei +0,4 % auf 60.985,36, Hang Seng +1,1 % auf 22.744,52, Shanghai −0,1 %, Taiwan −0,2 %, Australien −0,1 %. In Südkorea fällt der Kospi um 1,6 %, Chipwerte wie SK Hynix (−3,8 %) und Samsung (−3 %) leiden unter dem US-Chipgesetz.",
+        "Japan und Südkorea sind am Donnerstag geschlossen und öffnen wieder am 4. Januar. Hongkong und Australien handeln am Donnerstag verkürzt."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl wird billiger: Brent fällt um 1,3 % auf rund 88 Dollar, WTI auf 77,94 Dollar. Gold liegt bei rund 3.550 Dollar, nahe dem tiefsten Stand seit dem 25. November; am Dienstag hatte es über 1 % verloren. 2026 hat Gold rund 17 % verloren. Silber steht bei 41,30 Dollar.",
+        "Der Dollar bleibt stark, der Euro steht bei 1,0628 Dollar. Die 10-jährige US-Rendite schloss bei 5,06 %, kurz waren es 5,10 % – der höchste Stand seit fast vier Wochen.",
+        "Bitcoin liegt bei rund 48.700 Dollar, Ethereum bei rund 1.580 Dollar. Der Angst-Gier-Index steht bei etwa 10 von 100 („extreme Angst“)."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Tech-Aktien geben wieder nach – Chipgesetz gilt ab Freitag",
+      "text": [
+        "Große Tech- und Chipwerte zogen die Wall Street am Dienstag erneut nach unten. Anleger sorgen sich wegen hoher Bewertungen und des US-Gesetzes, das Chinas Zugang zu modernen Chips und Maschinen zur Chip-Herstellung ab Freitag einschränkt. Micron verlor 4,5 %, Nvidia 1,2 %. Auch in Südkorea fielen Chipwerte heute deutlich."
+      ],
+      "quellen": [
+        {
+          "name": "AP (BNN Bloomberg)",
+          "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+        },
+        {
+          "name": "AP (WSLS)",
+          "url": "https://www.wsls.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+        }
+      ]
+    },
+    {
+      "titel": "Heute Abend: Protokoll der US-Notenbank",
+      "text": [
+        "Um 20 Uhr veröffentlicht die Fed das Protokoll ihrer Sitzung vom 8./9. Dezember. Damals hatte sie den Leitzins auf 4,00–4,25 % erhöht und weitere Erhöhungen angedeutet. Laut CME FedWatch rechnen die Märkte zu rund 84 % mit einer weiteren Erhöhung im Januar. Die hohen Zinsen belasten Gold und Aktien."
+      ],
+      "quellen": [
+        {
+          "name": "Business Recorder (Reuters)",
+          "url": "https://www.brecorder.com/news/40455983/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes"
+        },
+        {
+          "name": "onvista (Reuters)",
+          "url": "https://www.onvista.de/news/2026/12-30-dax-hoeher-erwartet-fed-protokolle-im-blick-0-20-26598231"
+        }
+      ]
+    },
+    {
+      "titel": "DAX vor dem Jahresende: rund 8 % Plus für 2026",
+      "text": [
+        "Der DAX geht mit sieben Plus-Tagen in Folge in den letzten Handelstag. Seit Jahresbeginn liegt er rund 8,2 % im Plus (Schluss 2025: 24.490,41 Punkte). Für ein Jahresplus von 10 % müsste er auf rund 26.939 Punkte steigen. Der Handel endet heute schon um 14 Uhr."
+      ],
+      "quellen": [
+        {
+          "name": "aktiencheck.de",
+          "url": "https://aktiencheck.de/artikel/letzter-handelstag-2026-dax-schlusskurs"
+        }
+      ]
+    },
+    {
+      "titel": "Krypto: kleine ETF-Abflüsse, Stimmung bleibt sehr ängstlich",
+      "text": [
+        "Aus den US-Bitcoin-ETFs flossen am Dienstag rund 12,7 Mio. Dollar ab (iShares −14,1 Mio., ARK −12,1 Mio., Fidelity +13,5 Mio.). Am Montag waren noch rund 148 Mio. Dollar zugeflossen. Bei den Ethereum-ETFs gab es Abflüsse von rund 20 Mio. Dollar.",
+        "Die Konkursverwaltung der früheren Börse Mt. Gox hatte am Montag rund 34.358 Bitcoin bewegt; ein Verkauf ist bisher nicht bestätigt. Strategy hält weiter 855.000 Bitcoin, die Aktie hat 2026 rund 60 % verloren, Coinbase knapp 57 %."
+      ],
+      "quellen": [
+        {
+          "name": "KuCoin News (Farside)",
+          "url": "https://www.kucoin.com/news/flash/bitcoin-and-ethereum-etfs-record-net-outflows-of-12-7m-and-20m-on-dec-29"
+        },
+        {
+          "name": "finanzen.net",
+          "url": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-bei-48-700-us-dollar-etf-zufluesse-und-fed-protokoll-im-fokus-00-16136216"
+        },
+        {
+          "name": "Stocktwits (Asianet)",
+          "url": "https://newsable.asianetnews.com/markets/coinbase-circle-robinhood-and-strategy-all-sank-in-2026-who-lost-the-most-articleshow-3rr7ntc"
+        }
+      ]
+    },
+    {
+      "titel": "Ölpreis fällt, Reise-Aktien leiden weiter unter Kuba-Angriff",
+      "text": [
+        "Brent fiel schon am Dienstag um 0,9 % auf 89,37 Dollar und gibt heute weiter nach. Nach dem US-Angriff auf eine Marinewerft in Havanna bleiben Fluggesellschaften und Kreuzfahrt-Aktien unter Druck. Ein US-Richter sagte außerdem, Trump verstoße wahrscheinlich gegen die Verfassung, weil Wall-Street-Firmen seine Truth-Social-Beiträge zuerst sehen dürfen; eine Anordnung gibt es noch nicht."
+      ],
+      "quellen": [
+        {
+          "name": "AP (WSLS)",
+          "url": "https://www.wsls.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+        },
+        {
+          "name": "AP (BNN Bloomberg)",
+          "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "09:00",
+      "titel": "Spanien – Inflation (erste Schätzung)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Hinweis auf die Inflation im Euroraum."
+    },
+    {
+      "tag": "",
+      "zeit": "10:00",
+      "titel": "Euroraum – Geldmenge M3",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie viel Geld in der Wirtschaft unterwegs ist – wichtig für die EZB."
+    },
+    {
+      "tag": "",
+      "zeit": "14:00",
+      "titel": "Xetra: Schlussauktion, letzter Handelstag 2026",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Der DAX-Jahresschluss steht ab etwa 14:05 Uhr fest. Danach ist Frankfurt bis 4. Januar geschlossen."
+    },
+    {
+      "tag": "",
+      "zeit": "15:30",
+      "titel": "Wall Street eröffnet",
+      "art": "Börse",
+      "warum": "Zeigt, ob sich Tech- und Chipwerte fangen."
+    },
+    {
+      "tag": "",
+      "zeit": "15:45",
+      "titel": "USA – Einkaufsmanagerindex Chicago (Dezember)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zuletzt 57,4 Punkte; zeigt die Lage der Industrie."
+    },
+    {
+      "tag": "",
+      "zeit": "16:30",
+      "titel": "USA – Öllager (EIA)",
+      "art": "Rohstoffe",
+      "warum": "Wichtig für den Ölpreis."
+    },
+    {
+      "tag": "",
+      "zeit": "20:00",
+      "titel": "Protokoll der US-Notenbank (Dezember-Sitzung)",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Zeigt, wie viele Notenbanker im Januar die Zinsen erneut erhöhen wollen."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Do.",
+      "zeit": "02:30",
+      "titel": "China – Einkaufsmanagerindizes (offiziell)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für Asien und Rohstoffe."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "",
+      "titel": "Silvester: Frankfurt, Tokio und Seoul geschlossen",
+      "art": "Börse",
+      "warum": "Die Wall Street handelt normal bis 22 Uhr; London und Paris schließen früher."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "USA – Erstanträge auf Arbeitslosenhilfe",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zeigt, wie stabil der US-Arbeitsmarkt ist – wichtig für die Zinspolitik."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "AP (BNN Bloomberg) – Wall Street Dienstag",
+      "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+    },
+    {
+      "name": "AP (WSLS) – Asien",
+      "url": "https://www.wsls.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    },
+    {
+      "name": "onvista (Reuters) – DAX höher erwartet",
+      "url": "https://www.onvista.de/news/2026/12-30-dax-hoeher-erwartet-fed-protokolle-im-blick-0-20-26598231"
+    },
+    {
+      "name": "finanzen.ch – Morning Briefing",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/morning-briefing-international-1036855930"
+    },
+    {
+      "name": "aktiencheck.de – Letzter Handelstag 2026",
+      "url": "https://aktiencheck.de/artikel/letzter-handelstag-2026-dax-schlusskurs"
+    },
+    {
+      "name": "aktiencheck.de – Fahrplan letzte Handelswoche",
+      "url": "https://aktiencheck.de/artikel/fahrplan-letzte-handelswoche-2026"
+    },
+    {
+      "name": "ariva.de (dpa-AFX) – Aktien Europa Schluss",
+      "url": "https://www.ariva.de/news/roundup-aktien-europa-schluss-jahresendrally-stockt-in-12253813"
+    },
+    {
+      "name": "Business Recorder (Reuters) – Gold",
+      "url": "https://www.brecorder.com/news/40455983/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes"
+    },
+    {
+      "name": "FXEmpire – Gold und Silber",
+      "url": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-metals-slide-ahead-of-fed-minutes-1656246"
+    },
+    {
+      "name": "KuCoin News – ETF-Flüsse",
+      "url": "https://www.kucoin.com/news/flash/bitcoin-and-ethereum-etfs-record-net-outflows-of-12-7m-and-20m-on-dec-29"
+    },
+    {
+      "name": "börse-express – Bitcoin",
+      "url": "https://www.boerse-express.com/news/articles/bitcoin-us-etfs-sammeln-wieder-geld-ein-975039"
+    }
+  ],
+  "erstellt": "2026-12-30T07:56:24+01:00"
+}
