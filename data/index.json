@@ -2,6 +2,11 @@
   "ausgaben": [
     {
       "datum": "2026-12-30",
+      "datei": "2026-12-30-abend.json",
+      "schlagzeile": "DAX beendet 2026 mit rund 8,6 % Plus, Wall Street fällt vor dem Fed-Protokoll"
+    },
+    {
+      "datum": "2026-12-30",
       "datei": "2026-12-30.json",
       "schlagzeile": "Letzter DAX-Tag 2026: leichtes Plus erwartet, Tech-Schwäche an der Wall Street, abends Fed-Protokoll"
     },

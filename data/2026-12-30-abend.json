@@ -1,0 +1,453 @@
+{
+  "datum": "2026-12-30",
+  "typ": "abend",
+  "hinweis": "Xetra schloss heute verkürzt um 14 Uhr und bleibt bis Montag, 4. Januar, geschlossen. Die Wall Street handelt bis 22 Uhr, morgen (Donnerstag) normal und ist am Freitag, 1. Januar, geschlossen.",
+  "schlagzeile": "DAX beendet 2026 mit rund 8,6 % Plus, Wall Street fällt vor dem Fed-Protokoll",
+  "kurz": [
+    "Der DAX schloss den letzten Handelstag des Jahres mit +0,35 % bei 26.585,06 Punkten – der achte Plus-Tag in Folge.",
+    "Für das ganze Jahr 2026 steht beim DAX ein Plus von rund 8,6 %. Das Rekordhoch von 27.001 Punkten aus dem November liegt nur rund 1,6 % entfernt.",
+    "Gewinner im DAX waren SAP (+1,2 %), Continental und adidas, Verlierer Hochtief, Airbus und Vonovia. Die Bewegungen waren klein.",
+    "Die Wall Street fällt den dritten Tag in Folge: Gegen 17:20 Uhr lagen Dow Jones, S&P 500 und Nasdaq jeweils etwa 0,4 bis 0,5 % im Minus.",
+    "Große Tech-Werte wie Alphabet und Meta verlieren, Cyber-Sicherheitsaktien wie CrowdStrike und Okta steigen nach dem Code-Diebstahl bei Google stark.",
+    "Der Einkaufsmanagerindex Chicago fiel auf 53,9 Punkte und lag klar unter der Erwartung von 56,0.",
+    "Öl wird deutlich billiger (Brent rund 85 Dollar, −2,6 %), weil die US-Öllager laut API stark gestiegen sind. Bitcoin liegt leicht im Plus bei rund 48.700 Dollar.",
+    "Um 20 Uhr erschien das Protokoll der US-Notenbank. Die Märkte rechnen zu rund 85–90 % mit einer weiteren Zinserhöhung im Januar."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Deutschland & Europa (Schluss)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.585,06",
+          "veraenderung": 0.35,
+          "hinweis": "Xetra-Schluss 14 Uhr, +91,42 Punkte; Jahr 2026 ca. +8,6 %"
+        },
+        {
+          "name": "MDAX",
+          "wert": "31.511,05",
+          "veraenderung": 0.01,
+          "hinweis": "Schluss; Jahr 2026 ca. +2,9 %"
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "ca. 6.313",
+          "veraenderung": 0.3,
+          "hinweis": "Stand ca. 14:30 Uhr, kein Schlusskurs bestätigt"
+        },
+        {
+          "name": "SAP",
+          "wert": "195,50 €",
+          "veraenderung": 1.21,
+          "hinweis": "bester DAX-Wert"
+        },
+        {
+          "name": "Continental",
+          "wert": "78,90 €",
+          "veraenderung": 0.92
+        },
+        {
+          "name": "adidas",
+          "wert": "165,50 €",
+          "veraenderung": 0.82
+        },
+        {
+          "name": "Hochtief",
+          "wert": "355,60 €",
+          "veraenderung": -0.89,
+          "hinweis": "schwächster DAX-Wert"
+        },
+        {
+          "name": "Airbus",
+          "wert": "208,00 €",
+          "veraenderung": -0.5
+        },
+        {
+          "name": "Vonovia",
+          "wert": "17,94 €",
+          "veraenderung": -0.44,
+          "hinweis": "höhere Zinsen belasten"
+        }
+      ]
+    },
+    {
+      "gruppe": "US-Börsen (aktuell, Stand ca. 17:20 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "ca. 50.235",
+          "veraenderung": -0.4,
+          "hinweis": "−221 Punkte gegen 17 Uhr"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "ca. 7.364",
+          "veraenderung": -0.4,
+          "hinweis": "3. Minus-Tag in Folge"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "ca. 24.810",
+          "veraenderung": -0.5
+        },
+        {
+          "name": "Nvidia",
+          "wert": "−1,9 %",
+          "veraenderung": -1.9,
+          "hinweis": "Stand ca. 15:45 Uhr"
+        },
+        {
+          "name": "AMD",
+          "wert": "+0,7 %",
+          "veraenderung": 0.7,
+          "hinweis": "Stand ca. 15:45 Uhr"
+        },
+        {
+          "name": "Broadcom",
+          "wert": "+0,4 %",
+          "veraenderung": 0.4,
+          "hinweis": "Stand ca. 15:45 Uhr; Geldgeber bei Oracle-Deal"
+        },
+        {
+          "name": "Alphabet",
+          "wert": "−1,3 %",
+          "veraenderung": -1.3,
+          "hinweis": "nach Code-Diebstahl"
+        },
+        {
+          "name": "Meta",
+          "wert": "−1,6 %",
+          "veraenderung": -1.6
+        },
+        {
+          "name": "CrowdStrike",
+          "wert": "+6,4 %",
+          "veraenderung": 6.4,
+          "hinweis": "Cyber-Sicherheit gefragt"
+        },
+        {
+          "name": "Okta",
+          "wert": "+8,4 %",
+          "veraenderung": 8.4
+        },
+        {
+          "name": "Trump Media",
+          "wert": "−8,4 %",
+          "veraenderung": -8.4,
+          "hinweis": "nach Gerichtsentscheidung"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "84,93 $",
+          "veraenderung": -2.6,
+          "hinweis": "Stand ca. 17:20 Uhr"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "76,87 $",
+          "veraenderung": -2.6,
+          "hinweis": "Stand ca. 13:45 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.530,50 $",
+          "veraenderung": -0.35,
+          "hinweis": "Feinunze, Stand ca. 13:45 Uhr"
+        },
+        {
+          "name": "Silber",
+          "wert": "40,90 $",
+          "veraenderung": -0.6,
+          "hinweis": "Stand ca. 13:45 Uhr"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0607",
+          "veraenderung": -0.2,
+          "hinweis": "tiefster Stand seit März 2025"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 48.670 $",
+          "veraenderung": 1.3,
+          "hinweis": "Stand ca. 13:45 Uhr"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.573 $",
+          "veraenderung": 2.4,
+          "hinweis": "Stand Vormittag"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,07 %",
+          "veraenderung": 0.2,
+          "hinweis": "Stand ca. 17:20 Uhr",
+          "umgekehrt": true
+        },
+        {
+          "name": "VIX",
+          "wert": "15,63",
+          "veraenderung": 0.5,
+          "hinweis": "Stand ca. 15:36 Uhr",
+          "umgekehrt": true
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX beendete den verkürzten letzten Handelstag mit +0,35 % bei 26.585,06 Punkten (Schlussauktion um 14 Uhr). Das Tageshoch lag bei 26.648,70, das Tief bei 26.536,95. Es war der achte Plus-Tag in Folge.",
+        "Im Jahr 2026 legte der DAX rund 8,6 % zu. Stärkste Werte des Jahres waren Bayer, Deutsche Börse und Symrise mit jeweils rund 45–50 % Plus. Am schwächsten waren Rheinmetall (rund −45 %) sowie Mercedes-Benz, VW und BMW mit rund −33 %.",
+        "Heute gefragt waren SAP (+1,2 %), Continental (+0,9 %) und adidas (+0,8 %) – ohne eigene Firmennachrichten. Hochtief (−0,9 %), Airbus (−0,5 %) und Vonovia (−0,4 %) gaben nach. Der MDAX blieb fast unverändert, der Euro Stoxx 50 lag am Nachmittag rund 0,3 % im Plus."
+      ]
+    },
+    {
+      "titel": "USA",
+      "text": [
+        "Die US-Börsen fallen den dritten Tag in Folge. Gegen 17 Uhr deutscher Zeit lag der Dow Jones 221 Punkte (−0,4 %) im Minus, der S&P 500 verlor 0,4 % und der Nasdaq 0,5 %. Rund 83 % der Werte im S&P 500 lagen im Minus. Der Handel ist wegen der Feiertage dünn.",
+        "Alphabet (−1,3 %) und Meta (−1,6 %) belasten. Nvidia verliert, nachdem Broadcom und nicht Nvidia als Geldgeber bei einem großen Chip-Geschäft von Oracle genannt wurde. Am 1. Januar tritt zudem das US-Gesetz gegen KI-Chip-Exporte nach China in Kraft.",
+        "Cyber-Sicherheitsaktien sind gefragt: Okta +8,4 %, CrowdStrike +6,4 %, Cisco +2,9 %. Grund ist der Diebstahl von KI-Code bei Google. Trump Media fiel um 8,4 % nach einer Gerichtsentscheidung."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Zinsen & Krypto",
+      "text": [
+        "Öl wurde deutlich billiger: Brent fiel um rund 2,6 % auf etwa 85 Dollar, WTI auf knapp 77 Dollar. Der Branchenverband API meldete einen Anstieg der US-Öllager um 8,5 Millionen Barrel. Angriffe auf saudische Anlagen hatten kaum Wirkung.",
+        "Die Rendite 10-jähriger US-Anleihen liegt bei rund 5,07 %. Das belastet Tech-Aktien und Gold (rund 3.530 Dollar, −0,4 %). Der Euro fiel auf rund 1,0607 Dollar, den tiefsten Stand seit März 2025.",
+        "Bitcoin steigt leicht auf rund 48.700 Dollar, Ethereum auf rund 1.573 Dollar. Die Stimmung bleibt aber sehr ängstlich (Angst-und-Gier-Index bei 10)."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "DAX schließt das Börsenjahr 2026 mit rund 8,6 % Plus",
+      "text": [
+        "Mit dem achten Plus-Tag in Folge ging der DAX bei 26.585,06 Punkten aus dem Jahr. Reuters nennt ein Jahresplus von 8,5 %, dpa-AFX 8,6 %. Bis zum Rekordhoch fehlen rund 1,6 %.",
+        "Frankfurt bleibt jetzt bis Montag, 4. Januar, geschlossen."
+      ],
+      "quellen": [
+        {
+          "name": "onvista / Reuters",
+          "url": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
+        },
+        {
+          "name": "finanzen.at / dpa-AFX",
+          "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-1036856397"
+        },
+        {
+          "name": "aktiencheck – DAX Jahresschluss",
+          "url": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"
+        }
+      ]
+    },
+    {
+      "titel": "Wall Street: dritter Minus-Tag, Cyber-Aktien steigen",
+      "text": [
+        "Vor dem Fed-Protokoll geben die US-Indizes nach. Große Tech-Werte wie Alphabet und Meta fallen, Cyber-Sicherheitsfirmen wie Okta und CrowdStrike steigen nach dem Code-Diebstahl bei Google kräftig.",
+        "Bei Nvidia drückt ein Bericht, dass Broadcom Geldgeber bei einem Oracle-Chipgeschäft über bis zu 15,7 Mrd. Dollar ist."
+      ],
+      "quellen": [
+        {
+          "name": "AP / KSTP",
+          "url": "https://kstp.com/kstp-news/business-news/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes/"
+        },
+        {
+          "name": "Around Prague",
+          "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-87-points-s-p-500-is-flat-and-nasdaq-edges-up"
+        },
+        {
+          "name": "Kalkine",
+          "url": "https://kalkine.com/news/technology/why-is-nvidia-nasdaqnvda-slipping-after-broadcom-not-nvidia-was-named-the-lender-behind-oracles-157-billion-usd-openai-chip-deal"
+        }
+      ]
+    },
+    {
+      "titel": "Fed-Protokoll um 20 Uhr: Zinserhöhung im Januar erwartet",
+      "text": [
+        "Die US-Notenbank hatte am 9. Dezember die Zinsen auf 4,00–4,25 % erhöht. Das Protokoll dieser Sitzung zeigt, wie viele Notenbanker weitere Erhöhungen wollen.",
+        "Die Terminmärkte rechnen zu rund 85–90 % mit einer weiteren Zinserhöhung im Januar."
+      ],
+      "quellen": [
+        {
+          "name": "swissinfo / Bloomberg",
+          "url": "https://www.swissinfo.ch/eng/treasuries-and-dollar-steady-ahead-of-fed-minutes:-markets-wrap/92612489"
+        },
+        {
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/30/stock-market-today-december-30-2026-wall-street-slips-ahead-of-fed-minutes-as-santa-rally-fades/"
+        },
+        {
+          "name": "aktiencheck – Wall Street heute",
+          "url": "https://aktiencheck.de/artikel/wall-street-heute-30-12-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Wirtschaftsdaten: Chicago schwächer, Spanien-Inflation niedriger",
+      "text": [
+        "Der Einkaufsmanagerindex Chicago fiel im Dezember auf 53,9 Punkte (Erwartung 56,0, vorher 57,4) – die Industrie dort wächst langsamer.",
+        "Die Inflation in Spanien sank im Dezember auf 3,4 % (EU-Messung, Erwartung 3,8 %). Vor allem Kraftstoff wurde billiger."
+      ],
+      "quellen": [
+        {
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/30/stock-market-today-december-30-2026-wall-street-slips-ahead-of-fed-minutes-as-santa-rally-fades/"
+        },
+        {
+          "name": "aktiencheck – DAX Check am Abend",
+          "url": "https://aktiencheck.de/artikel/dax-check-am-abend-sap-continental-und-adidas-vorn-hochtief-airbus-und-vonovia"
+        }
+      ]
+    },
+    {
+      "titel": "Krypto: Gericht stoppt Aktien-Perps, ETFs vor erstem Abfluss-Jahr",
+      "text": [
+        "Ein Gericht in New York hat die Genehmigung für Aktien-Dauerkontrakte (Perps) bei Coinbase, Kalshi und Bitnomial vorläufig ausgesetzt.",
+        "Die US-Bitcoin-ETFs steuern auf ihr erstes Jahr mit Netto-Abflüssen zu: bis 24. Dezember rund 7,45 Mrd. Dollar. Zu Strategy und Metaplanet gab es heute keine neuen Meldungen."
+      ],
+      "quellen": [
+        {
+          "name": "CryptoTicker",
+          "url": "https://cryptoticker.io/en/crypto-market-december-30-2026/"
+        },
+        {
+          "name": "Cryptonews",
+          "url": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/"
+        },
+        {
+          "name": "UkrMedia",
+          "url": "https://ukrmedia.news/en/economics/bitcoin-price-december-30-2026-btc-usd/"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "zeit": "20:00",
+      "titel": "Protokoll der US-Notenbank (Dezember-Sitzung)",
+      "art": "Notenbank",
+      "wichtig": true,
+      "warum": "Zeigt, wie viele Notenbanker im Januar die Zinsen erneut erhöhen wollen. Kann die Kurse bis Börsenschluss bewegen."
+    },
+    {
+      "zeit": "22:00",
+      "titel": "Wall Street: Handelsschluss",
+      "art": "Börse",
+      "warum": "Zeigt, ob der dritte Minus-Tag in Folge bestätigt wird."
+    },
+    {
+      "zeit": "02:30",
+      "titel": "China – Einkaufsmanagerindizes (Dezember, NBS)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Zuletzt 49,4 Punkte in der Industrie, also Schrumpfung. Wichtig für Rohstoffe und Asien-Börsen."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "USA – Erstanträge auf Arbeitslosenhilfe",
+      "art": "Wirtschaftsdaten",
+      "warum": "Der Arbeitsmarkt ist schwach (im November 6.000 Stellen weniger)."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "15:30",
+      "titel": "Wall Street: letzter Handelstag 2026",
+      "art": "Börse",
+      "warum": "Frankfurt und Japan sind geschlossen. Am Freitag, 1. Januar, ist auch die Wall Street zu."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "09:00",
+      "titel": "Xetra: erster Handelstag 2027",
+      "art": "Börse",
+      "warum": "Der DAX startet ins neue Jahr – nach fünf Tagen Pause."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "onvista / Reuters",
+      "url": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
+    },
+    {
+      "name": "finanzen.at / dpa-AFX",
+      "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-1036856397"
+    },
+    {
+      "name": "aktiencheck – DAX Check am Abend",
+      "url": "https://aktiencheck.de/artikel/dax-check-am-abend-sap-continental-und-adidas-vorn-hochtief-airbus-und-vonovia"
+    },
+    {
+      "name": "aktiencheck – DAX Jahresschluss",
+      "url": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"
+    },
+    {
+      "name": "aktiencheck – Wall Street heute",
+      "url": "https://aktiencheck.de/artikel/wall-street-heute-30-12-2026"
+    },
+    {
+      "name": "AP / KSTP",
+      "url": "https://kstp.com/kstp-news/business-news/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes/"
+    },
+    {
+      "name": "Around Prague",
+      "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-87-points-s-p-500-is-flat-and-nasdaq-edges-up"
+    },
+    {
+      "name": "Eurasia Business News",
+      "url": "https://eurasiabusinessnews.com/2026/12/30/stock-market-today-december-30-2026-wall-street-slips-ahead-of-fed-minutes-as-santa-rally-fades/"
+    },
+    {
+      "name": "swissinfo / Bloomberg",
+      "url": "https://www.swissinfo.ch/eng/treasuries-and-dollar-steady-ahead-of-fed-minutes:-markets-wrap/92612489"
+    },
+    {
+      "name": "Invezz",
+      "url": "https://invezz.com/en-ae/news/2026/12/30/brent-and-wti-fall-after-large-us-crude-stock-build/"
+    },
+    {
+      "name": "Invezz (deutsch)",
+      "url": "https://invezz.com/de/news/2026/12/30/dow-jones-startet-kaum-verandert-ki-sorgen-und-fed-protokoll-belasten-aktien/"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+      "name": "Kalkine",
+      "url": "https://kalkine.com/news/technology/why-is-nvidia-nasdaqnvda-slipping-after-broadcom-not-nvidia-was-named-the-lender-behind-oracles-157-billion-usd-openai-chip-deal"
+    },
+    {
+      "name": "CryptoTicker",
+      "url": "https://cryptoticker.io/en/crypto-market-december-30-2026/"
+    },
+    {
+      "name": "UkrMedia",
+      "url": "https://ukrmedia.news/en/economics/bitcoin-price-december-30-2026-btc-usd/"
+    },
+    {
+      "name": "Cryptonews",
+      "url": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/"
+    },
+    {
+      "name": "Admiral Markets",
+      "url": "https://admiralmarkets.com/fr/analyses/actualite-marches/apercu-pmi-chine-decembre-2026"
+    }
+  ],
+  "erstellt": "2026-12-30T20:07:42+01:00"
+}
