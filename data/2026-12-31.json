@@ -1,0 +1,400 @@
+{
+  "hinweis": "Silvester: Frankfurt (Xetra) ist heute geschlossen und öffnet wieder am Montag, 4. Januar. Die Wall Street handelt normal bis 22 Uhr, London schließt schon um 13:30 Uhr.",
+  "datum": "2026-12-31",
+  "typ": "werktag",
+  "schlagzeile": "Wall Street fällt den dritten Tag in Folge nach strengem Fed-Protokoll – Bitcoin springt über 50.000 Dollar",
+  "kurz": [
+    "Heute ist Silvester: Frankfurt bleibt geschlossen, nur die Wall Street handelt normal bis 22 Uhr.",
+    "Der DAX hat das Jahr am Mittwoch mit 26.585,06 Punkten beendet (+0,35 %). Für 2026 steht ein Plus von rund 8,5 %.",
+    "Die US-Börsen fielen den dritten Tag in Folge: Dow Jones −0,98 %, S&P 500 −0,84 %, Nasdaq −0,83 %. Chipwerte wie Nvidia (−2,5 %) gaben erneut nach.",
+    "Das Protokoll der US-Notenbank zeigt: Fast alle Notenbanker halten weitere Zinserhöhungen für nötig.",
+    "In Asien ist es ruhig: Tokio und Seoul sind geschlossen, Hongkong (−0,4 %) und Australien (−1,0 %) handeln verkürzt.",
+    "Bitcoin steigt auf rund 51.200 Dollar (+5 %), auch Ethereum legt deutlich zu.",
+    "Um 14:30 Uhr kommen die US-Erstanträge auf Arbeitslosenhilfe – die letzten wichtigen Daten des Jahres."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Schluss)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "49.962,51",
+          "veraenderung": -0.98,
+          "hinweis": "Schluss Mi. 30.12., −493,43 Punkte; wieder unter 50.000"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.331,44",
+          "veraenderung": -0.84,
+          "hinweis": "Schluss Mi. 30.12.; 2026 bisher ca. +7,1 %"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.729,82",
+          "veraenderung": -0.83,
+          "hinweis": "Schluss Mi. 30.12., −206,51 Punkte"
+        },
+        {
+          "name": "Chip-Index SOX",
+          "wert": "9.491,35",
+          "veraenderung": -1.49,
+          "hinweis": "Schluss Mi. 30.12."
+        },
+        {
+          "name": "Nvidia",
+          "wert": "136,67 $",
+          "veraenderung": -2.46,
+          "hinweis": "Schluss Mi. 30.12."
+        },
+        {
+          "name": "Meta",
+          "wert": "705,19 $",
+          "veraenderung": -2.34,
+          "hinweis": "Schluss Mi. 30.12."
+        },
+        {
+          "name": "CoreWeave",
+          "wert": "53,82 $",
+          "veraenderung": -4.68,
+          "hinweis": "Schluss Mi. 30.12."
+        },
+        {
+          "name": "Palantir",
+          "wert": "212,92 $",
+          "veraenderung": 2.11,
+          "hinweis": "Schluss Mi. 30.12."
+        },
+        {
+          "name": "Tesla",
+          "wert": "387,54 $",
+          "veraenderung": 0.86,
+          "hinweis": "Schluss Mi. 30.12."
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland & Asien",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.585,06",
+          "veraenderung": 0.35,
+          "hinweis": "Jahresschluss Mi. 30.12.; 2026 ca. +8,5 %"
+        },
+        {
+          "name": "Euro Stoxx 50",
+          "wert": "ca. 6.313",
+          "veraenderung": 0.3,
+          "hinweis": "Mi. 30.12., Stand Nachmittag"
+        },
+        {
+          "name": "Hang Seng",
+          "wert": "22.644,56",
+          "veraenderung": -0.4,
+          "hinweis": "Donnerstag früh, verkürzter Handel"
+        },
+        {
+          "name": "Shanghai",
+          "wert": "3.587,28",
+          "veraenderung": 0.1,
+          "hinweis": "Donnerstag früh"
+        },
+        {
+          "name": "ASX 200",
+          "wert": "8.985,50",
+          "veraenderung": -1.0,
+          "hinweis": "Australien, Donnerstag früh"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "87,03 $",
+          "veraenderung": -2.62,
+          "hinweis": "Schluss Mi. 30.12."
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "77,27 $",
+          "veraenderung": 1.2,
+          "hinweis": "Donnerstag früh; Mi. −3,3 %"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.520,72 $",
+          "veraenderung": -0.1,
+          "hinweis": "Feinunze, Donnerstag früh; nahe Monatstief"
+        },
+        {
+          "name": "Silber",
+          "wert": "40,57 $",
+          "veraenderung": -2.2,
+          "hinweis": "März-Future, Schluss Mi. 30.12."
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0598",
+          "veraenderung": 0.0,
+          "hinweis": "Donnerstag früh"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "ca. 51.200 $",
+          "veraenderung": 5.4,
+          "hinweis": "Stand ca. 6:30 Uhr, 24 Std."
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.648 $",
+          "veraenderung": 4.8,
+          "hinweis": "Stand ca. 6:30 Uhr, 24 Std."
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,07 %",
+          "veraenderung": 0.2,
+          "umgekehrt": true,
+          "hinweis": "Donnerstag früh; Mi. Schluss 5,06 %"
+        },
+        {
+          "name": "VIX",
+          "wert": "16,82",
+          "veraenderung": 8.17,
+          "umgekehrt": true,
+          "hinweis": "Schluss Mi. 30.12."
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Am Mittwoch fielen die US-Börsen den dritten Tag in Folge: Dow Jones −0,98 % auf 49.962,51, S&P 500 −0,84 % auf 7.331,44, Nasdaq Composite −0,83 % auf 24.729,82. Kleinere Firmen litten stärker (Russell 2000 −1,53 %). Seit Jahresbeginn liegt der S&P 500 noch rund 7,1 % im Plus.",
+        "Gründe waren erneut Zweifel an den hohen Bewertungen von Tech-Firmen und an den hohen KI-Ausgaben sowie die strenge Zinspolitik. Der Chip-Index SOX fiel um 1,5 %, Nvidia um 2,5 %, Lam Research um 3 %, Meta um 2,3 % und CoreWeave um 4,7 %. Gefragt waren Palantir (+2,1 %) und Cisco (+1,8 %).",
+        "Die Angst-Kurve VIX stieg um gut 8 % auf 16,82. Die US-Futures liegen heute früh leicht im Minus (−0,1 %). Heute ist ein normaler Handelstag bis 22 Uhr, an Neujahr ist die Wall Street geschlossen."
+      ]
+    },
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Der DAX schloss am Mittwoch, dem letzten Handelstag 2026, bei 26.585,06 Punkten (+0,35 %). Für das ganze Jahr ergibt sich ein Plus von rund 8,5 % (Schluss 2025: 24.490,41). Zwischenzeitlich war der Rekord von gut 27.000 Punkten etwa 1,3 % entfernt.",
+        "Gewinner des Jahres im DAX sind Bayer, Deutsche Börse und Symrise mit jeweils rund 45–50 % Plus. Die größten Verlierer sind Rheinmetall, Mercedes-Benz und Volkswagen mit rund 30–45 % Minus.",
+        "Heute ist Frankfurt geschlossen. Der nächste Handelstag ist Montag, 4. Januar. London und Paris handeln heute nur verkürzt."
+      ]
+    },
+    {
+      "titel": "Asien",
+      "text": [
+        "Wegen Silvester ist es in Asien sehr ruhig. Tokio und Seoul sind geschlossen und öffnen erst am 4. Januar wieder. Hongkong und Sydney handeln nur bis mittags.",
+        "Der Hang Seng fällt um 0,4 % auf 22.644,56, Shanghai steigt leicht um 0,1 % auf 3.587,28, der australische ASX 200 verliert rund 1 %. Chinas Industrie-Stimmung (offizieller Einkaufsmanagerindex) stieg im Dezember leicht auf 49,5 Punkte (zuvor 49,4), liegt aber weiter unter der Wachstumsschwelle von 50."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Devisen & Krypto",
+      "text": [
+        "Öl wurde am Mittwoch deutlich billiger: Brent fiel um 2,6 % auf 87,03 Dollar, WTI um 3,3 % auf 76,36 Dollar, weil die US-Öllager um rund 5 Millionen Barrel stiegen. Heute früh erholt sich WTI auf 77,27 Dollar (+1,2 %).",
+        "Gold liegt mit rund 3.520 Dollar nahe dem tiefsten Stand seit einem Monat. Silber fiel am Mittwoch auf rund 40,57 Dollar (März-Future). Der Euro steht bei 1,0598 Dollar, die 10-jährige US-Rendite bei 5,07 %.",
+        "Bitcoin ist über 50.000 Dollar gesprungen und steht bei rund 51.200 Dollar (+5 % in 24 Stunden). Ethereum steigt auf rund 1.650 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "Fed-Protokoll: Fast alle Notenbanker wollen weitere Zinserhöhungen",
+      "text": [
+        "Das am Mittwochabend veröffentlichte Protokoll der Dezember-Sitzung zeigt: Alle Mitglieder stimmten für die Erhöhung auf 4,00–4,25 %. Fast alle halten weitere Erhöhungen für nötig, weil sie die Inflationsgefahr als hoch einschätzen. Die Märkte rechnen zu rund 85 % mit einer weiteren Erhöhung bei der nächsten Sitzung am 26./27. Januar. Das belastete Aktien und Gold."
+      ],
+      "quellen": [
+        {
+          "name": "Bloomberg (swissinfo)",
+          "url": "https://www.swissinfo.ch/eng/asian-stocks-dip-in-thin-trading,-dollar-steadies:-markets-wrap/92616744"
+        },
+        {
+          "name": "TraderFactor",
+          "url": "https://traderfactor.com/forex-market-2026-ends-with-hawkish-fomc-minutes"
+        }
+      ]
+    },
+    {
+      "titel": "DAX-Bilanz 2026: rund 8,5 % Plus – Bayer vorn, Rheinmetall hinten",
+      "text": [
+        "Der DAX beendete das Börsenjahr am Mittwoch bei 26.585,06 Punkten. Das ist ein Jahresplus von rund 8,5 %. Bayer, Deutsche Börse und Symrise waren die besten Werte, Rheinmetall, Mercedes-Benz und Volkswagen die schwächsten."
+      ],
+      "quellen": [
+        {
+          "name": "onvista (Reuters)",
+          "url": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
+        },
+        {
+          "name": "ad-hoc-news",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-mittwoch-0-35-prozent-hoeher-bei-26-585-06-punkten/70712322"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin wieder über 50.000 Dollar – ETFs mit Zuflüssen",
+      "text": [
+        "Bitcoin stieg über Nacht um rund 5 % auf etwa 51.200 Dollar. Gründe: Entwickler einigten sich etwas bei einem geplanten Sicherheits-Update gegen Quantencomputer, und viele Wetten auf fallende Kurse mussten aufgelöst werden (rund 343 Mio. Dollar).",
+        "Die US-Bitcoin-ETFs hatten am Mittwoch Zuflüsse von 53,2 Mio. Dollar (vor allem Fidelity +56,7 Mio.), die Ethereum-ETFs von 21,9 Mio. Dollar. Für das ganze Jahr 2026 stehen bei den Bitcoin-ETFs aber Abflüsse von rund 7,4 Mrd. Dollar – das erste Jahr mit Abflüssen."
+      ],
+      "quellen": [
+        {
+          "name": "crypto.news",
+          "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/"
+        },
+        {
+          "name": "KuCoin News",
+          "url": "https://www.kucoin.com/news/flash/us-bitcoin-and-ethereum-spot-etfs-see-net-inflows-on-december-31"
+        },
+        {
+          "name": "Coin Turk (SoSoValue)",
+          "url": "https://en.coin-turk.com/us-bitcoin-etf-net-outflows-reach-7-4-billion-in-2026-despite-449-million-inflow/"
+        }
+      ]
+    },
+    {
+      "titel": "Strategy kauft keine Bitcoin, aber eigene Vorzugsaktien zurück",
+      "text": [
+        "Strategy (früher MicroStrategy) hat in der Woche bis 27. Dezember keine Bitcoin gekauft und hält weiter 855.000 Stück (Einstand im Schnitt rund 75.340 Dollar). Stattdessen kaufte die Firma für 242,6 Mio. Dollar eigene Vorzugsaktien (STRC) zurück, bezahlt mit dem Verkauf von MSTR-Aktien für 300 Mio. Dollar. Die Aktie ist an der Börse weniger wert als die Bitcoin der Firma; auch Metaplanet liegt deutlich darunter."
+      ],
+      "quellen": [
+        {
+          "name": "cryptonews.com",
+          "url": "https://cryptonews.com/news/strategy-no-bitcoin-purchases-strc-buyback/"
+        },
+        {
+          "name": "cryptonews.net",
+          "url": "https://cryptonews.net/news/finance/33950573/"
+        }
+      ]
+    },
+    {
+      "titel": "Ölpreis fällt nach Lageraufbau in den USA",
+      "text": [
+        "Die US-Öllager stiegen in der Woche bis 25. Dezember um rund 5 Millionen Barrel. WTI fiel daraufhin am Mittwoch um 3,3 % auf 76,36 Dollar, Brent um 2,6 % auf 87,03 Dollar. Heute früh erholen sich die Preise etwas wegen Spannungen im Nahen Osten."
+      ],
+      "quellen": [
+        {
+          "name": "TraderFactor",
+          "url": "https://traderfactor.com/forex-market-2026-ends-with-hawkish-fomc-minutes"
+        },
+        {
+          "name": "AP (WSLS)",
+          "url": "https://www.wsls.com/business/2026/12/31/tokyo-and-some-other-asian-markets-are-closed-for-a-holiday-while-those-that-are-open-trade-mixed/"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "",
+      "titel": "Silvester: Frankfurt, Tokio und Seoul geschlossen",
+      "art": "Börse",
+      "warum": "Nur die Wall Street handelt normal; Hongkong, Sydney, London und Paris schließen früher."
+    },
+    {
+      "tag": "",
+      "zeit": "13:30",
+      "titel": "London: Handelsende (verkürzt)",
+      "art": "Börse",
+      "warum": "Danach wird es in Europa sehr ruhig."
+    },
+    {
+      "tag": "",
+      "zeit": "14:30",
+      "titel": "USA – Erstanträge auf Arbeitslosenhilfe",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erwartet rund 188.000 (zuvor 181.000). Zeigt, wie stabil der Arbeitsmarkt ist – wichtig für weitere Zinserhöhungen."
+    },
+    {
+      "tag": "",
+      "zeit": "15:30",
+      "titel": "Wall Street eröffnet – letzter Handelstag 2026",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Zeigt, ob die Verlustserie von drei Tagen endet. Jahresschluss um 22 Uhr."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Fr.",
+      "zeit": "",
+      "titel": "Neujahr: alle großen Börsen geschlossen",
+      "art": "Börse",
+      "warum": "Auch die Wall Street hat am 1. Januar frei. Nur Krypto wird gehandelt."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "09:00",
+      "titel": "Frankfurt: erster Handelstag 2027",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Der DAX startet ins neue Jahr; auch Tokio und Seoul öffnen wieder."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "",
+      "titel": "Strategy: Wochen-Update zu Bitcoin-Käufen",
+      "art": "Unternehmen",
+      "warum": "Zeigt, ob die Firma wieder Bitcoin kauft. Am Montag beginnen auch die Dividenden-Zahlungen für ihre Vorzugsaktien."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "CEO Economy – US-Schluss Mittwoch",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-30"
+    },
+    {
+      "name": "AP (WSLS) – Asien Donnerstag",
+      "url": "https://www.wsls.com/business/2026/12/31/tokyo-and-some-other-asian-markets-are-closed-for-a-holiday-while-those-that-are-open-trade-mixed/"
+    },
+    {
+      "name": "Bloomberg (swissinfo) – Markets Wrap",
+      "url": "https://www.swissinfo.ch/eng/asian-stocks-dip-in-thin-trading,-dollar-steadies:-markets-wrap/92616744"
+    },
+    {
+      "name": "onvista (Reuters) – DAX Jahresbilanz",
+      "url": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
+    },
+    {
+      "name": "ad-hoc-news – DAX Schluss",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-mittwoch-0-35-prozent-hoeher-bei-26-585-06-punkten/70712322"
+    },
+    {
+      "name": "TraderFactor – Fed-Protokoll, Öl, Termine",
+      "url": "https://traderfactor.com/forex-market-2026-ends-with-hawkish-fomc-minutes"
+    },
+    {
+      "name": "NDFX – China-PMI und Erstanträge",
+      "url": "https://www.ndfxbonus.com/china-pmi-us-jobless-claims-daily-market-update-dec-31-2026/"
+    },
+    {
+      "name": "AP (Yahoo) – Gold und Silber Futures",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200014272.html"
+    },
+    {
+      "name": "crypto.news – Bitcoin",
+      "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/"
+    },
+    {
+      "name": "KuCoin News – ETF-Flüsse",
+      "url": "https://www.kucoin.com/news/flash/us-bitcoin-and-ethereum-spot-etfs-see-net-inflows-on-december-31"
+    },
+    {
+      "name": "cryptonews.com – Strategy",
+      "url": "https://cryptonews.com/news/strategy-no-bitcoin-purchases-strc-buyback/"
+    }
+  ],
+  "erstellt": "2026-12-31T07:50:41+01:00"
+}

@@ -1,6 +1,11 @@
 {
   "ausgaben": [
     {
+      "datum": "2026-12-31",
+      "datei": "2026-12-31.json",
+      "schlagzeile": "Wall Street fällt den dritten Tag in Folge nach strengem Fed-Protokoll – Bitcoin springt über 50.000 Dollar"
+    },
+    {
       "datum": "2026-12-30",
       "datei": "2026-12-30-abend.json",
       "schlagzeile": "DAX beendet 2026 mit rund 8,6 % Plus, Wall Street fällt vor dem Fed-Protokoll"
