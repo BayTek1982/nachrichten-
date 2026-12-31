@@ -2,6 +2,11 @@
   "ausgaben": [
     {
       "datum": "2026-12-31",
+      "datei": "2026-12-31-abend.json",
+      "schlagzeile": "Iran-Sorgen treiben Öl um 6 % hoch – Wall Street fällt am letzten Tag des Jahres deutlich"
+    },
+    {
+      "datum": "2026-12-31",
       "datei": "2026-12-31.json",
       "schlagzeile": "Wall Street fällt den dritten Tag in Folge nach strengem Fed-Protokoll – Bitcoin springt über 50.000 Dollar"
     },

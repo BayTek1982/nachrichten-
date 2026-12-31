@@ -1,0 +1,327 @@
+{
+  "hinweis": "Silvester: Frankfurt (Xetra) war heute geschlossen, deshalb gibt es keine DAX-Kurse von heute. Die Wall Street handelt normal bis 22 Uhr; nächster Handelstag in Frankfurt und New York ist Montag, 4. Januar.",
+  "datum": "2026-12-31",
+  "typ": "abend",
+  "schlagzeile": "Iran-Sorgen treiben Öl um 6 % hoch – Wall Street fällt am letzten Tag des Jahres deutlich",
+  "kurz": [
+    "Heute war Frankfurt wegen Silvester geschlossen. Der DAX bleibt beim Jahresschluss vom Mittwoch: 26.585,06 Punkte, rund 8,5 % Plus für 2026.",
+    "Die Wall Street fällt den vierten Tag in Folge: Gegen 19:30 Uhr lagen Dow Jones (−1,2 %), S&P 500 (−1,2 %) und Nasdaq (−1,4 %) klar im Minus.",
+    "Hauptgrund: Laut New York Times prüft die US-Regierung neue Angriffe auf den Iran. Der Ölpreis Brent stieg daraufhin um rund 6 % auf fast 90 Dollar.",
+    "Auch die Zinsen steigen: Die 10-jährige US-Rendite liegt bei rund 5,19 % – das erste Jahresende über 5 % seit 2001.",
+    "Kupfer springt um rund 10 %, weil ab Freitag ein US-Zoll von 15 % auf raffiniertes Kupfer gilt. Kupfer-Firmen wie Freeport steigen um über 12 %.",
+    "Gold und Silber sind als sicherer Hafen gefragt. Bitcoin fiel nach dem Sprung über 51.000 Dollar wieder auf rund 49.100 Dollar zurück.",
+    "Die US-Erstanträge auf Arbeitslosenhilfe lagen mit 188.000 etwas besser als erwartet (190.000).",
+    "Morgen, an Neujahr, sind alle großen Börsen geschlossen."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "US-Börsen (Stand ca. 19:30 Uhr)",
+      "werte": [
+        {
+          "name": "Dow Jones",
+          "wert": "49.374,35",
+          "veraenderung": -1.18,
+          "hinweis": "−588 Punkte; 2026 bisher gut +3 %"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.241,60",
+          "veraenderung": -1.23,
+          "hinweis": "vierter Verlusttag in Folge; 2026 ca. +6 %"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.381,65",
+          "veraenderung": -1.41,
+          "hinweis": "Technik-Werte am schwächsten"
+        },
+        {
+          "name": "Nvidia",
+          "wert": "134,27 $",
+          "veraenderung": -1.8,
+          "hinweis": "Stand US-Mittag"
+        },
+        {
+          "name": "Anthropic",
+          "wert": "142,46 $",
+          "veraenderung": -7.12,
+          "hinweis": "Stand 19:05 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Deutschland (heute geschlossen)",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.585,06",
+          "veraenderung": 0.35,
+          "hinweis": "Jahresschluss Mi. 30.12.; 2026 ca. +8,5 %"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Krypto",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "89,45 $",
+          "veraenderung": 6.08,
+          "hinweis": "Stand 19:05 Uhr; Iran-Sorgen"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "80,86 $",
+          "veraenderung": 5.89,
+          "hinweis": "Stand ca. 13 Uhr"
+        },
+        {
+          "name": "Gold",
+          "wert": "3.580,70 $",
+          "veraenderung": 1.58,
+          "hinweis": "Feinunze, Stand US-Mittag"
+        },
+        {
+          "name": "Silber",
+          "wert": "42,30 $",
+          "veraenderung": 4.78,
+          "hinweis": "Stand US-Mittag"
+        },
+        {
+          "name": "Bitcoin",
+          "wert": "49.144 $",
+          "veraenderung": 1.81,
+          "hinweis": "Stand ca. 19:30 Uhr; Tageshoch 51.567 $"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "ca. 1.640 $",
+          "veraenderung": 3.9,
+          "hinweis": "Stand Donnerstagmittag (Asien-Abend)"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,19 %",
+          "veraenderung": 2.7,
+          "umgekehrt": true,
+          "hinweis": "Stand 19:05 Uhr; Vortag 5,06 %"
+        },
+        {
+          "name": "VIX",
+          "wert": "19,27",
+          "veraenderung": 14.59,
+          "umgekehrt": true,
+          "hinweis": "Stand ca. 19:30 Uhr"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "USA",
+      "text": [
+        "Am letzten Handelstag des Jahres geht es an der Wall Street deutlich bergab. Gegen 19:30 Uhr deutscher Zeit stand der Dow Jones bei 49.374 Punkten (−1,2 %), der S&P 500 bei 7.242 (−1,2 %) und der Nasdaq Composite bei 24.382 (−1,4 %). Alle elf Branchen im S&P 500 lagen im Minus, Technik und Industrie am stärksten (je rund −1,8 %).",
+        "Gründe sind die Iran-Sorgen, der starke Anstieg von Öl und Zinsen und das strenge Fed-Protokoll vom Vortag. Fluggesellschaften und Kreuzfahrt-Firmen litten unter dem teureren Öl: JetBlue −11 %, United −5 %, Carnival −5 %. Die neu an der Börse notierte Anthropic-Aktie fiel um rund 7 %.",
+        "Für das ganze Jahr 2026 steuern die US-Indizes auf ein einstelliges Plus zu: S&P 500 rund +6 %, Nasdaq rund +6 %, Dow gut +3 %. Für den S&P 500 wäre es das schwächste Jahr seit 2022. Die Wall Street schließt um 22 Uhr."
+      ]
+    },
+    {
+      "titel": "Deutschland & Europa",
+      "text": [
+        "Frankfurt war heute geschlossen. Der DAX hat das Börsenjahr bereits am Mittwoch bei 26.585,06 Punkten beendet – ein Plus von rund 8,5 % für 2026. In London und Paris gab es heute nur einen kurzen Handel.",
+        "Der nächste Handelstag in Frankfurt ist Montag, 4. Januar. Dann muss der DAX auf den Ölpreis-Sprung und die Kursverluste an der Wall Street von heute reagieren."
+      ]
+    },
+    {
+      "titel": "Rohstoffe, Zinsen & Krypto",
+      "text": [
+        "Öl wurde stark teurer: Brent stieg bis 19 Uhr um rund 6 % auf 89,45 Dollar, WTI auf rund 80,90 Dollar. Gold stieg um rund 1,6 % auf etwa 3.580 Dollar, Silber um fast 5 % auf rund 42,30 Dollar. Kupfer sprang um rund 10 % wegen des neuen US-Zolls.",
+        "Die 10-jährige US-Rendite kletterte auf rund 5,19 % (Vortag 5,06 %). Die Angst-Kurve VIX stieg um rund 15 % auf über 19.",
+        "Bitcoin erreichte in der Nacht 51.567 Dollar, den höchsten Stand seit etwa vier Wochen, fiel aber im Tagesverlauf auf rund 49.100 Dollar zurück. Für das Jahr 2026 liegt Bitcoin rund 43 % im Minus."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "USA erwägen neue Angriffe auf den Iran – Öl steigt um 6 %",
+      "text": [
+        "Laut New York Times prüft die US-Regierung neue Angriffe auf den Iran; die brüchige Waffenruhe ist damit in Gefahr. Ein US-Vertreter sagte, es sei noch keine Entscheidung gefallen. Irans Außenminister schrieb: „Bedroht uns nicht.“ Irans Armee meldete, sieben Schiffe seien nahe der Straße von Hormus auf Minen gelaufen; das ist nicht unabhängig bestätigt. Brent stieg um rund 6 % auf fast 90 Dollar."
+      ],
+      "quellen": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+        },
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        }
+      ]
+    },
+    {
+      "titel": "US-Zinsen zum Jahresende über 5 %",
+      "text": [
+        "Die Rendite der 10-jährigen US-Anleihen stieg auf rund 5,19 %. Das ist das erste Jahresende über 5 % seit 2001. Gründe sind der höhere Ölpreis und das Fed-Protokoll: Fast alle Notenbanker halten weitere Zinserhöhungen für nötig. Die Märkte rechnen zu rund 85 % mit einer Erhöhung im Januar."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/"
+        }
+      ]
+    },
+    {
+      "titel": "Neuer US-Zoll auf Kupfer: Preis springt um 10 %",
+      "text": [
+        "Präsident Trump hat einen Zoll von 15 % auf eingeführtes raffiniertes Kupfer angeordnet. Er gilt ab Freitag, 1. Januar, und steigt am 1. Januar 2028 auf 30 %. Erze sind ausgenommen. Kupfer in New York stieg um rund 10 % auf 6,03 Dollar je Pfund. Freeport-McMoRan und Hudbay legten jeweils über 12 % zu."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/"
+        }
+      ]
+    },
+    {
+      "titel": "Arbeitsmarkt: Erstanträge etwas besser als erwartet",
+      "text": [
+        "In der Woche bis 26. Dezember stellten 188.000 Menschen in den USA einen Erstantrag auf Arbeitslosenhilfe. Erwartet waren 190.000, in der Vorwoche waren es 182.000. Der Arbeitsmarkt bleibt also stabil – das spricht eher für weitere Zinserhöhungen."
+      ],
+      "quellen": [
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        }
+      ]
+    },
+    {
+      "titel": "Krypto: Bitcoin kurz über 51.500 Dollar, dann zurück – Hackerangriff bei Bittensor",
+      "text": [
+        "Bitcoin stieg in der Nacht auf 51.567 Dollar, weil viele Wetten auf fallende Kurse aufgelöst werden mussten. Bis zum Abend fiel der Kurs auf rund 49.100 Dollar. Die US-Bitcoin-ETFs hatten am Mittwoch Zuflüsse. Strategy-Aktien stiegen früh um 7 %, später nur noch um knapp 2 %; Coinbase legte gut 1 % zu.",
+        "Beim Krypto-Projekt Bittensor wurden bei einem Hackerangriff TAO-Coins im Wert von rund 39 Mio. Dollar gestohlen. Der Mitgründer will den Schaden aus eigener Tasche ersetzen. TAO fiel um rund 14 %."
+      ],
+      "quellen": [
+        {
+          "name": "CryptoTicker",
+          "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/"
+        },
+        {
+          "name": "EconoTimes",
+          "url": "https://econotimes.com/Bitcoin-Stands-at-49-086-in-Dec-31-Price-Snapshot-1791212"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "",
+      "zeit": "22:00",
+      "titel": "Wall Street: Handelsschluss 2026",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Zeigt, wie das Börsenjahr in den USA endet – und ob der S&P 500 den vierten Verlustmonat in Folge macht."
+    },
+    {
+      "tag": "",
+      "zeit": "",
+      "titel": "Keine Quartalszahlen und keine Daten aus Asien in der Nacht",
+      "art": "Hinweis",
+      "warum": "Wegen Neujahr ist es heute Nacht sehr ruhig; nur Krypto wird gehandelt."
+    },
+    {
+      "tag": "",
+      "zeit": "0:00",
+      "titel": "Neuer US-Zoll auf Kupfer und US-Chip-Gesetz gegen China treten in Kraft",
+      "art": "Politik",
+      "wichtig": true,
+      "warum": "Beides kann Kupfer- und Chipwerte im neuen Jahr bewegen."
+    },
+    {
+      "tag": "",
+      "zeit": "",
+      "titel": "Iran: Entscheidung über neue US-Angriffe offen",
+      "art": "Politik",
+      "wichtig": true,
+      "warum": "Neue Meldungen über die Feiertage können Öl und Bitcoin stark bewegen."
+    }
+  ],
+  "ausblick": [
+    {
+      "tag": "Fr.",
+      "zeit": "",
+      "titel": "Neujahr: alle großen Börsen geschlossen",
+      "art": "Börse",
+      "warum": "Auch die Wall Street hat frei. Nur Krypto wird gehandelt."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "09:00",
+      "titel": "Frankfurt: erster Handelstag 2027",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Der DAX reagiert dann auf den Ölpreis-Sprung und die Verluste an der Wall Street. Auch Tokio und Seoul öffnen wieder."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "15:30",
+      "titel": "Wall Street: erster Handelstag 2027",
+      "art": "Börse",
+      "warum": "Zeigt, ob die Verlustserie weitergeht."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "",
+      "titel": "Strategy: Wochen-Update zu Bitcoin-Käufen",
+      "art": "Unternehmen",
+      "warum": "Zeigt, ob die Firma wieder Bitcoin kauft."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Yahoo Finance – Live-Blog 31.12.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+      "name": "StockTitan – Live 31.12.",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+      "name": "Motley Fool – Mittag 31.12.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/"
+    },
+    {
+      "name": "Eurasia Business News – Iran, Öl, Gold",
+      "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/"
+    },
+    {
+      "name": "CryptoTicker – Krypto 31.12.",
+      "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/"
+    },
+    {
+      "name": "EconoTimes – Bitcoin 31.12.",
+      "url": "https://econotimes.com/Bitcoin-Stands-at-49-086-in-Dec-31-Price-Snapshot-1791212"
+    },
+    {
+      "name": "onvista (Reuters) – DAX Jahresbilanz",
+      "url": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
+    }
+  ],
+  "erstellt": "2026-12-31T20:05:39+01:00"
+}
