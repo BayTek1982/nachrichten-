@@ -1,0 +1,341 @@
+{
+  "hinweis": "Letzter Handelstag war in Frankfurt Mittwoch, 30.12., an der Wall Street Donnerstag, 31.12. – nächster Handelstag an beiden Börsen ist Montag, 4. Januar; in der kommenden Woche gibt es keine Börsenfeiertage.",
+  "datum": "2027-01-02",
+  "typ": "wochenende",
+  "schlagzeile": "USA greifen Iran an: Bitcoin fällt unter 47.000 Dollar, Öl dürfte am Montag weiter steigen",
+  "kurz": [
+    "Am Neujahrsabend hat US-Präsident Trump neue Angriffe mit Raketen, Flugzeugen und Drohnen auf den Iran gemeldet. Israel war laut Berichten beteiligt.",
+    "Die Börsen waren geschlossen. Bitcoin reagierte aber sofort und fiel um rund 4,6 % auf etwa 46.900 Dollar, Ethereum auf rund 1.526 Dollar.",
+    "Öl war schon am Donnerstag stark gestiegen: Brent +7 % auf 90,33 Dollar. Auf einer Krypto-Börse stieg ein Öl-Kontrakt am Neujahrstag auf rund 85 Dollar (WTI-Basis).",
+    "Die Wall Street hat eine schwache Woche hinter sich: S&P 500 −2,2 %, Nasdaq −2,8 %, Dow Jones −2,0 %.",
+    "Der DAX schaffte in seiner kurzen Woche (bis Mittwoch) dagegen ein Plus von rund 1,1 % auf 26.585 Punkte.",
+    "Die 10-jährige US-Rendite stieg auf 5,21 %. Am Terminmarkt wird mit rund 80 % Wahrscheinlichkeit eine Zinserhöhung der US-Notenbank Ende Januar erwartet.",
+    "Am Montag geht der Handel wieder los. Der wichtigste Termin der Woche ist der US-Arbeitsmarktbericht am Freitag um 14:30 Uhr."
+  ],
+  "kennzahlen": [
+    {
+      "gruppe": "Schluss letzter Handelstag mit Wochenbilanz",
+      "werte": [
+        {
+          "name": "DAX",
+          "wert": "26.585,06",
+          "veraenderung": 0.35,
+          "hinweis": "Schluss Mi. 30.12.; Woche: +1,1 %; 2026: ca. +8,5 %"
+        },
+        {
+          "name": "Dow Jones",
+          "wert": "49.520,78",
+          "veraenderung": -0.88,
+          "hinweis": "Schluss Do. 31.12.; Woche: −2,0 %"
+        },
+        {
+          "name": "S&P 500",
+          "wert": "7.265,61",
+          "veraenderung": -0.9,
+          "hinweis": "Schluss Do. 31.12.; Woche: −2,2 %"
+        },
+        {
+          "name": "Nasdaq Composite",
+          "wert": "24.493,17",
+          "veraenderung": -0.96,
+          "hinweis": "Schluss Do. 31.12.; Woche: −2,8 %"
+        }
+      ]
+    },
+    {
+      "gruppe": "Rohstoffe & Devisen (Schluss Do. 31.12.)",
+      "werte": [
+        {
+          "name": "Öl Brent",
+          "wert": "90,33 $",
+          "veraenderung": 7.13,
+          "hinweis": "Schluss Do. 31.12.; neuer Handel ab Sonntagabend"
+        },
+        {
+          "name": "Öl WTI",
+          "wert": "80,87 $",
+          "veraenderung": 5.91,
+          "hinweis": "Schluss Do. 31.12."
+        },
+        {
+          "name": "Gold",
+          "wert": "3.596,70 $",
+          "veraenderung": 1.78,
+          "hinweis": "Feinunze (Future); Woche: −1,4 %"
+        },
+        {
+          "name": "Silber",
+          "wert": "42,73 $",
+          "veraenderung": 5.34,
+          "hinweis": "Future; Woche: ±0 %"
+        },
+        {
+          "name": "Euro/Dollar",
+          "wert": "1,0582",
+          "hinweis": "Stand Do. 31.12.; 2026: −9,9 %"
+        }
+      ]
+    },
+    {
+      "gruppe": "Krypto (aktuell)",
+      "werte": [
+        {
+          "name": "Bitcoin",
+          "wert": "46.890 $",
+          "veraenderung": -4.62,
+          "hinweis": "Stand Sa. ca. 7 Uhr; Iran-Angriffe"
+        },
+        {
+          "name": "Ethereum",
+          "wert": "1.526 $",
+          "veraenderung": -4.13,
+          "hinweis": "Stand Sa. ca. 7 Uhr"
+        }
+      ]
+    },
+    {
+      "gruppe": "Zinsen & VIX (Schluss Do. 31.12.)",
+      "werte": [
+        {
+          "name": "US-Rendite 10 J.",
+          "wert": "5,21 %",
+          "veraenderung": 2.96,
+          "umgekehrt": true,
+          "hinweis": "höchstes Jahresende seit 1999"
+        },
+        {
+          "name": "VIX",
+          "wert": "17,69",
+          "veraenderung": 5.17,
+          "umgekehrt": true,
+          "hinweis": "Angst-Barometer"
+        }
+      ]
+    }
+  ],
+  "maerkte": [
+    {
+      "titel": "Wall Street: schwache letzte Woche",
+      "text": [
+        "Die Wall Street verlor in der letzten Woche des Jahres an allen vier Handelstagen. Der S&P 500 fiel um 2,2 % auf 7.265,61 Punkte, der Nasdaq um 2,8 %, der Dow Jones um 2,0 %. Der Nebenwerte-Index Russell 2000 verlor sogar 3 %.",
+        "Gründe waren die Sorgen um den Iran, der starke Ölpreis und steigende Zinsen. Chipwerte waren am Donnerstag schwach, zum Beispiel Nvidia −1,3 % und Micron −2,6 %. Für das ganze Jahr 2026 bleibt trotzdem ein Plus: S&P 500 +6,1 %, Nasdaq +5,4 %, Dow +3,0 %."
+      ]
+    },
+    {
+      "titel": "DAX: kleines Plus zum Jahresende",
+      "text": [
+        "Der DAX handelte nur bis Mittwochmittag und schloss bei 26.585,06 Punkten. In der kurzen Woche war das ein Plus von rund 1,1 %. Es war der achte Gewinntag in Folge, bei sehr wenig Handel.",
+        "Für 2026 steht ein Plus von rund 8,5 %. Am Montag muss der DAX aber die schwachen Tage der Wall Street und die neuen Iran-Nachrichten verarbeiten."
+      ]
+    },
+    {
+      "titel": "Öl, Gold & Krypto",
+      "text": [
+        "Öl Brent stieg am Donnerstag um rund 7 % auf 90,33 Dollar. Gold legte um 1,8 % auf 3.596,70 Dollar zu, Silber um 5,3 % auf 42,73 Dollar. Auf das ganze Jahr gesehen hat Gold aber rund 17 % verloren.",
+        "Bitcoin fiel nach den Angriffen zeitweise auf etwa 46.400 Dollar und steht jetzt bei rund 46.900 Dollar. Ethereum liegt bei rund 1.526 Dollar."
+      ]
+    }
+  ],
+  "nachrichten": [
+    {
+      "titel": "USA und Israel greifen Iran an",
+      "text": [
+        "Trump schrieb am Neujahrsabend (ca. 0:20 Uhr deutscher Zeit), die USA hätten den Iran mit Raketen, Flugzeugen und Drohnen angegriffen. Er warnte: Greift der Iran Energie-Anlagen in der Region an, werde auch Irans eigene Wirtschaft zerstört.",
+        "Laut Israel ging es um Militär-Kommandeure, Raketen-Stellungen und Luftabwehr. Da die Börsen geschlossen waren, zeigt sich die volle Reaktion erst beim Handelsstart – Öl-Futures ab Sonntagabend, Aktien am Montag."
+      ],
+      "quellen": [
+        {
+          "name": "BOE Report",
+          "url": "https://boereport.com/2027/01/01/trump-announces-u-s-strikes-on-iran-issues-stark-warning-over-energy-infrastructure/"
+        },
+        {
+          "name": "ByteWire News",
+          "url": "https://bytewire.news/jumps-israeli-strikes-hit-iran-bitcoin-slides-below-48/"
+        }
+      ]
+    },
+    {
+      "titel": "Bitcoin fällt unter 47.000 Dollar",
+      "text": [
+        "Bitcoin verlor nach den Angriffen mehr als 1.900 Dollar. Der ganze Krypto-Markt ist nur noch rund 1,73 Billionen Dollar wert. In 30 Tagen hat Bitcoin rund 20 % verloren."
+      ],
+      "quellen": [
+        {
+          "name": "CoinCodex",
+          "url": "https://coincodex.com/article/97797/daily-market-update-for-january-02-2027/"
+        },
+        {
+          "name": "The Crypto Times",
+          "url": "https://www.cryptotimes.io/2027/01/02/bitcoin-price-today-bitcoin-enters-2027-near-46800-after-sharp-weekly-drop/"
+        }
+      ]
+    },
+    {
+      "titel": "Strategy: Wochen-Update am Montag erwartet",
+      "text": [
+        "Strategy (früher MicroStrategy) hat zuletzt am 21. Dezember gemeldet, 1.500 Bitcoin für 68,3 Mio. Dollar gekauft zu haben. Die Firma hielt damit 855.000 Bitcoin. Meist kommt montags ein neues Update. Die US-Bitcoin-ETFs hatten am 30.12. Zuflüsse von rund 53 Mio. Dollar."
+      ],
+      "quellen": [
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/strategy-buys-1500-btc-68-million/"
+        }
+      ]
+    },
+    {
+      "titel": "S&P 500: Axiom Solutions ersetzt Aptiv",
+      "text": [
+        "Ab Montag, 4. Januar, gehört Axiom Solutions (Abspaltung von Flex) zum S&P 500 und ersetzt den Autozulieferer Aptiv. Aptiv wechselt in den kleineren S&P SmallCap 600. IonQ (Quantencomputer) kommt in den S&P MidCap 400."
+      ],
+      "quellen": [
+        {
+          "name": "S&P Dow Jones Indices (Morningstar)",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261228ny27208/c-o-r-r-e-c-t-i-o-n-sp-dow-jones-indices"
+        }
+      ]
+    },
+    {
+      "titel": "US-Notenbank: Zinserhöhung im Januar erwartet",
+      "text": [
+        "Die 10-jährige US-Rendite schloss bei rund 5,2 %, so hoch wie seit Mitte Oktober nicht. Am Terminmarkt wird mit rund 80 % Wahrscheinlichkeit erwartet, dass die Fed am 26./27. Januar den Leitzins auf 4,25–4,5 % anhebt. Der Arbeitsmarktbericht am Freitag ist dafür sehr wichtig."
+      ],
+      "quellen": [
+        {
+          "name": "FinFlash",
+          "url": "https://www.finflashapp.com/trending/stock-market-week-ahead-jobs-report-january-2027"
+        }
+      ]
+    }
+  ],
+  "termine": [
+    {
+      "tag": "So.",
+      "zeit": "",
+      "titel": "Öl-Futures: Handel startet wieder (Sonntagabend)",
+      "art": "Rohstoffe",
+      "wichtig": true,
+      "warum": "Erste echte Reaktion des Ölpreises auf die Iran-Angriffe."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "09:00",
+      "titel": "Frankfurt: erster Handelstag 2027",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Der DAX reagiert auf Iran, Öl und die schwache Wall Street."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "15:30",
+      "titel": "Wall Street: erster Handelstag 2027; Axiom neu im S&P 500",
+      "art": "Börse",
+      "wichtig": true,
+      "warum": "Zeigt, ob die Verlustserie weitergeht."
+    },
+    {
+      "tag": "Mo.",
+      "zeit": "15:45",
+      "titel": "USA: Einkaufsmanager Industrie (endgültig)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt, wie es der Industrie geht."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "",
+      "titel": "Deutschland: Inflation Dezember (vorläufig)",
+      "art": "Wirtschaftsdaten",
+      "warum": "Wichtig für die Zinsen der EZB."
+    },
+    {
+      "tag": "Di.",
+      "zeit": "16:00",
+      "titel": "USA: ISM Industrie und offene Stellen (JOLTS)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erste große US-Daten des Jahres."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "11:00",
+      "titel": "Eurozone: Inflation Dezember (Schnellschätzung)",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Wichtig für EZB und Euro."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "14:15",
+      "titel": "USA: ADP-Arbeitsmarkt",
+      "art": "Wirtschaftsdaten",
+      "warum": "Vorgeschmack auf den Arbeitsmarktbericht."
+    },
+    {
+      "tag": "Mi.",
+      "zeit": "nach US-Börsenschluss",
+      "titel": "Constellation Brands: Quartalszahlen",
+      "art": "Quartalszahlen",
+      "warum": "Bier- und Weinkonzern, erste große Zahlen 2027."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "14:30",
+      "titel": "USA: Erstanträge Arbeitslosenhilfe, Handelsbilanz",
+      "art": "Wirtschaftsdaten",
+      "warum": "Zeigt den Arbeitsmarkt und die Folgen der Zölle."
+    },
+    {
+      "tag": "Do.",
+      "zeit": "16:00",
+      "titel": "USA: ISM Dienstleistungen",
+      "art": "Wirtschaftsdaten",
+      "warum": "Der größte Teil der US-Wirtschaft."
+    },
+    {
+      "tag": "Fr.",
+      "zeit": "14:30",
+      "titel": "USA: Arbeitsmarktbericht Dezember",
+      "art": "Wirtschaftsdaten",
+      "wichtig": true,
+      "warum": "Erwartet: +67.000 Stellen, Arbeitslosenquote 4,1 %. Entscheidend für die Zinserhöhung im Januar."
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Yahoo Finance (AP) – US-Indizes 31.12. mit Wochenbilanz",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+    },
+    {
+      "name": "onvista (Reuters) – DAX 30.12.",
+      "url": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
+    },
+    {
+      "name": "aktiencheck – DAX Jahresschluss",
+      "url": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027"
+    },
+    {
+      "name": "El Fondo – Gold und Silber 31.12.",
+      "url": "https://www.el-fondo.com/en/news/gold-closes-at-359670-but-ends-2026-down-1714"
+    },
+    {
+      "name": "Global View – Euro/Dollar 31.12.",
+      "url": "https://global-view.com/market-desk/evening-wrap-last-close-of-2026/"
+    },
+    {
+      "name": "CoinCodex – Krypto 2.1.",
+      "url": "https://coincodex.com/article/97797/daily-market-update-for-january-02-2027/"
+    },
+    {
+      "name": "BOE Report – Iran-Angriffe",
+      "url": "https://boereport.com/2027/01/01/trump-announces-u-s-strikes-on-iran-issues-stark-warning-over-energy-infrastructure/"
+    },
+    {
+      "name": "FX Leaders – Termine der Woche",
+      "url": "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+    },
+    {
+      "name": "FinFlash – Wochenausblick",
+      "url": "https://www.finflashapp.com/trending/stock-market-week-ahead-jobs-report-january-2027"
+    }
+  ],
+  "erstellt": "2027-01-02T08:39:46+01:00"
+}
